@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsTrace.GDHProofs
+
+theorem TamarinProofs.Distribution.examples.sp14.GDH_executable2_executable3_executable4_executable5_secure.Esk_fresh_name.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.GDH_executable2_executable3_executable4_executable5_secure.deep _root_.GDH_executable2_executable3_executable4_executable5_secure.Esk_fresh_name.deep :=
+  _root_.GDH_executable2_executable3_executable4_executable5_secure.Esk_fresh_name.holds

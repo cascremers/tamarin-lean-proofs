@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinReplay.examples.csf18_alethea.alethea_votingphase_malS_abstain.functional
+
+theorem TamarinProofs.Distribution.examples.csf18_alethea.alethea_votingphase_malS_abstain.functional.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.alethea_votingphase_malS_abstain.deep _root_.alethea_votingphase_malS_abstain.functional.deep :=
+  _root_.alethea_votingphase_malS_abstain.functional.holds

@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.Marmot.delivery_reordered_clients_select_same_branch
+
+theorem TamarinProofs.Large.marmot.distributed_convergence_v0.delivery_reordered_clients_select_same_branch.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.delivery_reordered_clients_select_same_branch.deep :=
+  _root_.distributed_convergence_v0.delivery_reordered_clients_select_same_branch.holds

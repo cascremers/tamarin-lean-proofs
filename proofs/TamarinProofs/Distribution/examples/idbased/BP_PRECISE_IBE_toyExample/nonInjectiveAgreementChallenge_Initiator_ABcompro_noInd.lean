@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsTrace.IdBasedIbeExampleAttackProofs
+
+theorem TamarinProofs.Distribution.examples.idbased.BP_PRECISE_IBE_toyExample.nonInjectiveAgreementChallenge_Initiator_ABcompro_noInd.fails :
+    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BP_PRECISE_IBE_toyExample.deep _root_.BP_PRECISE_IBE_toyExample.nonInjectiveAgreementChallenge_Initiator_ABcompro_noInd.deep :=
+  _root_.BP_PRECISE_IBE_toyExample.nonInjectiveAgreementChallenge_Initiator_ABcompro_noInd.fails

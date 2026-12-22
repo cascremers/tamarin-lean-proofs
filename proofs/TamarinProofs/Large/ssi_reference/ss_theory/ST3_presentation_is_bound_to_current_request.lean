@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.SsiReference.ST3_presentation_is_bound_to_current_request
+
+theorem TamarinProofs.Large.ssi_reference.ss_theory.ST3_presentation_is_bound_to_current_request.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.ST3_presentation_is_bound_to_current_request.deep :=
+  _root_.Reference_SSI.ST3_presentation_is_bound_to_current_request.holds

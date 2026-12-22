@@ -1,0 +1,23 @@
+/*
+ * Conflicting verdicts from the translation: the subterm relation on a user-defined AC symbol.
+ * Tamarin (CSF23 subterms, processACSubterm) counts a sub-multiset as a strict subterm, so
+ * madd($x, $y) << madd($x, $y, $z): it verifies sub_exists and falsifies no_sub. The DSL's
+ * StrictSubterm had sub-multisets only for the builtin union, not for user AC symbols, so
+ * Lean proved no_sub and refuted sub_exists (the replay reported mismatch for both). Fixed by
+ * D290 (StrictSubtermAC): Lean now proves sub_exists and refutes no_sub, as Tamarin.
+ */
+theory ContraSubAC
+begin
+
+functions: madd/2 [AC]
+
+rule R: [ In($x), In($y), In($z) ] --[ A(madd($x, $y), madd($x, madd($y, $z))) ]-> [ ]
+
+// Tamarin: a sub-multiset is a strict subterm (CSF'23)
+lemma sub_exists: exists-trace
+  "Ex a b #i. A(a, b) @ #i & a << b"
+
+lemma no_sub:
+  "All a b #i. A(a, b) @ #i ==> not (a << b)"
+
+end

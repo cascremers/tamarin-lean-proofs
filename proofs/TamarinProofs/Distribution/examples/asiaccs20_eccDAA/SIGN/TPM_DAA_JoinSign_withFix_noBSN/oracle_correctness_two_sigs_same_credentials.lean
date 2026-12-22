@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinReplay.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.oracle_correctness_two_sigs_same_credentials
+
+theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.oracle_correctness_two_sigs_same_credentials.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinSign_withFix_NoBSN.deep _root_.TPM_DAA_JoinSign_withFix_NoBSN.oracle_correctness_two_sigs_same_credentials.deep :=
+  _root_.TPM_DAA_JoinSign_withFix_NoBSN.oracle_correctness_two_sigs_same_credentials.holds

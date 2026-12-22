@@ -1,0 +1,11 @@
+import TamarinTests.ThAletheaDVotShHhF
+import TamarinTestsTrace.AletheaDShHhFunctionalEligibility
+import TamarinTestsTrace.AletheaFunctionalEligibilityTactic
+
+open DY Tamarin
+namespace aletheaD_vot_ShHh_functional.FunctionalEligibility
+
+theorem EligVerif_7_proof : EligVerif_7 := by
+  prove_functional_eligibility rules rules_ok act_inv encp_inj union_comm
+
+end aletheaD_vot_ShHh_functional.FunctionalEligibility

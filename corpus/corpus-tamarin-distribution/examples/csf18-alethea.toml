@@ -1,0 +1,455 @@
+# Settings for examples/csf18-alethea/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[file]]
+path = "csf18-alethea/alethea_selectionphase_malS.spthy"
+
+[file.paper]
+reference = "David Basin, Sasa Radomirovic, Lara Schmid: \"Alethea: A Provably Secure Random Sample Voting Protocol\". IEEE CSF 2018, pp. 283-297, IEEE, 2018."
+url = "https://doi.org/10.1109/CSF.2018.00028"
+notes = "Each model file of the artifact starts with a RESULTS list by the authors giving the verdict of every lemma and the paper lemma it establishes (Lemmas 2-4 and 7-9 of the paper). Claims are taken from these lists; the proof file alethea_votingphase_malS_Proof_functional.spthy adds a saved proof of functional for the malS voting-phase model, and its other lemmas take the malS model's annotations."
+
+[[file.claim]]
+lemma = "establishedIK"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"establishedIK: verified (aut)\"."
+url = "csf18-alethea/alethea_selectionphase_malS.spthy#L70"
+
+[[file.claim]]
+lemma = "functional_env1"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"functional_env1: verified (aut)\"."
+url = "csf18-alethea/alethea_selectionphase_malS.spthy#L59"
+
+[[file.claim]]
+lemma = "functional_env2"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"functional_env2: verified (aut)\"."
+url = "csf18-alethea/alethea_selectionphase_malS.spthy#L60"
+
+[[file.claim]]
+lemma = "individualVerifiability_sel"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"individualVerifiability_sel: verified (aut)\"."
+url = "csf18-alethea/alethea_selectionphase_malS.spthy#L65"
+
+[[file.claim]]
+lemma = "individualVerifiability_votercode"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"individualVerifiability_votercode: verified (aut)\"."
+url = "csf18-alethea/alethea_selectionphase_malS.spthy#L64"
+
+[[file.claim]]
+lemma = "universalVerifiability_sel"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"universalVerifiability_sel: verified (aut)\"."
+url = "csf18-alethea/alethea_selectionphase_malS.spthy#L62"
+
+[[file]]
+path = "csf18-alethea/alethea_votingphase_malS.spthy"
+
+[file.paper]
+reference = "David Basin, Sasa Radomirovic, Lara Schmid: \"Alethea: A Provably Secure Random Sample Voting Protocol\". IEEE CSF 2018, pp. 283-297, IEEE, 2018."
+url = "https://doi.org/10.1109/CSF.2018.00028"
+notes = "Each model file of the artifact starts with a RESULTS list by the authors giving the verdict of every lemma and the paper lemma it establishes (Lemmas 2-4 and 7-9 of the paper). Claims are taken from these lists; the proof file alethea_votingphase_malS_Proof_functional.spthy adds a saved proof of functional for the malS voting-phase model, and its other lemmas take the malS model's annotations."
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"functional: verified (by hand, also see proof in separate file)\"."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L59"
+
+[[file.claim]]
+lemma = "indivVerif"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"indivVerif: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L61"
+
+[[file.claim]]
+lemma = "Universal_VerProofV_v1"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofV_v1: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L63"
+
+[[file.claim]]
+lemma = "Universal_VerProofV_v2"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofV_v2: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L64"
+
+[[file.claim]]
+lemma = "Universal_VerProofV_v3"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofV_v3: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L65"
+
+[[file.claim]]
+lemma = "Universal_VerProofV_v4"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofV_v4: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L66"
+
+[[file.claim]]
+lemma = "Universal_VerProofV_v5"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofV_v5: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L67"
+
+[[file.claim]]
+lemma = "Universal_VerProofV_v6"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofV_v6: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L68"
+
+[[file.claim]]
+lemma = "Universal_VerProofV_v7"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofV_v7: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L69"
+
+[[file.claim]]
+lemma = "Universal_VerProofV_v8"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofV_v8: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L70"
+
+[[file.claim]]
+lemma = "Universal_VerProofY_v1"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofY_v1: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L72"
+
+[[file.claim]]
+lemma = "Universal_VerProofY_v2"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofY_v2: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L73"
+
+[[file.claim]]
+lemma = "Universal_VerProofY_v3"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofY_v3: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L74"
+
+[[file.claim]]
+lemma = "Universal_VerProofY_v4"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofY_v4: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L75"
+
+[[file.claim]]
+lemma = "Universal_VerProofY_v5"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofY_v5: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L76"
+
+[[file.claim]]
+lemma = "Universal_VerProofY_v6"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofY_v6: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L77"
+
+[[file.claim]]
+lemma = "Universal_VerProofY_v7"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofY_v7: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L78"
+
+[[file.claim]]
+lemma = "Universal_VerProofY_v8"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofY_v8: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L79"
+
+[[file]]
+path = "csf18-alethea/alethea_votingphase_malS_Proof_functional.spthy"
+module = "TamarinTestsTrace.AletheaPaperVotingFunctional"
+
+[file.paper]
+reference = "David Basin, Sasa Radomirovic, Lara Schmid: \"Alethea: A Provably Secure Random Sample Voting Protocol\". IEEE CSF 2018, pp. 283-297, IEEE, 2018."
+url = "https://doi.org/10.1109/CSF.2018.00028"
+notes = "Each model file of the artifact starts with a RESULTS list by the authors giving the verdict of every lemma and the paper lemma it establishes (Lemmas 2-4 and 7-9 of the paper). Claims are taken from these lists; the proof file alethea_votingphase_malS_Proof_functional.spthy adds a saved proof of functional for the malS voting-phase model, and its other lemmas take the malS model's annotations."
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "saved proof"
+evidence = "The saved proof of the exists-trace lemma functional ends in \"SOLVED // trace found\"; the README calls this file Tamarin's proof of functional for alethea_votingphase_malS.spthy."
+url = "csf18-alethea/alethea_votingphase_malS_Proof_functional.spthy#L1004"
+
+[[file.claim]]
+lemma = "indivVerif"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"indivVerif: verified (aut)\". That list belongs to alethea_votingphase_malS.spthy; the README calls this file the proof of functional for that model, and here the lemma is left as sorry."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L61"
+
+[[file.claim]]
+lemma = "Universal_VerProofV_v1"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofV_v1: verified (aut)\". That list belongs to alethea_votingphase_malS.spthy; the README calls this file the proof of functional for that model, and here the lemma is left as sorry."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L63"
+
+[[file.claim]]
+lemma = "Universal_VerProofV_v2"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofV_v2: verified (aut)\". That list belongs to alethea_votingphase_malS.spthy; the README calls this file the proof of functional for that model, and here the lemma is left as sorry."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L64"
+
+[[file.claim]]
+lemma = "Universal_VerProofV_v3"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofV_v3: verified (aut)\". That list belongs to alethea_votingphase_malS.spthy; the README calls this file the proof of functional for that model, and here the lemma is left as sorry."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L65"
+
+[[file.claim]]
+lemma = "Universal_VerProofV_v4"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofV_v4: verified (aut)\". That list belongs to alethea_votingphase_malS.spthy; the README calls this file the proof of functional for that model, and here the lemma is left as sorry."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L66"
+
+[[file.claim]]
+lemma = "Universal_VerProofV_v5"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofV_v5: verified (aut)\". That list belongs to alethea_votingphase_malS.spthy; the README calls this file the proof of functional for that model, and here the lemma is left as sorry."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L67"
+
+[[file.claim]]
+lemma = "Universal_VerProofV_v6"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofV_v6: verified (aut)\". That list belongs to alethea_votingphase_malS.spthy; the README calls this file the proof of functional for that model, and here the lemma is left as sorry."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L68"
+
+[[file.claim]]
+lemma = "Universal_VerProofV_v7"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofV_v7: verified (aut)\". That list belongs to alethea_votingphase_malS.spthy; the README calls this file the proof of functional for that model, and here the lemma is left as sorry."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L69"
+
+[[file.claim]]
+lemma = "Universal_VerProofV_v8"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofV_v8: verified (aut)\". That list belongs to alethea_votingphase_malS.spthy; the README calls this file the proof of functional for that model, and here the lemma is left as sorry."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L70"
+
+[[file.claim]]
+lemma = "Universal_VerProofY_v1"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofY_v1: verified (aut)\". That list belongs to alethea_votingphase_malS.spthy; the README calls this file the proof of functional for that model, and here the lemma is left as sorry."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L72"
+
+[[file.claim]]
+lemma = "Universal_VerProofY_v2"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofY_v2: verified (aut)\". That list belongs to alethea_votingphase_malS.spthy; the README calls this file the proof of functional for that model, and here the lemma is left as sorry."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L73"
+
+[[file.claim]]
+lemma = "Universal_VerProofY_v3"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofY_v3: verified (aut)\". That list belongs to alethea_votingphase_malS.spthy; the README calls this file the proof of functional for that model, and here the lemma is left as sorry."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L74"
+
+[[file.claim]]
+lemma = "Universal_VerProofY_v4"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofY_v4: verified (aut)\". That list belongs to alethea_votingphase_malS.spthy; the README calls this file the proof of functional for that model, and here the lemma is left as sorry."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L75"
+
+[[file.claim]]
+lemma = "Universal_VerProofY_v5"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofY_v5: verified (aut)\". That list belongs to alethea_votingphase_malS.spthy; the README calls this file the proof of functional for that model, and here the lemma is left as sorry."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L76"
+
+[[file.claim]]
+lemma = "Universal_VerProofY_v6"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofY_v6: verified (aut)\". That list belongs to alethea_votingphase_malS.spthy; the README calls this file the proof of functional for that model, and here the lemma is left as sorry."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L77"
+
+[[file.claim]]
+lemma = "Universal_VerProofY_v7"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofY_v7: verified (aut)\". That list belongs to alethea_votingphase_malS.spthy; the README calls this file the proof of functional for that model, and here the lemma is left as sorry."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L78"
+
+[[file.claim]]
+lemma = "Universal_VerProofY_v8"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofY_v8: verified (aut)\". That list belongs to alethea_votingphase_malS.spthy; the README calls this file the proof of functional for that model, and here the lemma is left as sorry."
+url = "csf18-alethea/alethea_votingphase_malS.spthy#L79"
+
+[[file]]
+path = "csf18-alethea/alethea_votingphase_malS_abstain.spthy"
+
+[file.paper]
+reference = "David Basin, Sasa Radomirovic, Lara Schmid: \"Alethea: A Provably Secure Random Sample Voting Protocol\". IEEE CSF 2018, pp. 283-297, IEEE, 2018."
+url = "https://doi.org/10.1109/CSF.2018.00028"
+notes = "Each model file of the artifact starts with a RESULTS list by the authors giving the verdict of every lemma and the paper lemma it establishes (Lemmas 2-4 and 7-9 of the paper). Claims are taken from these lists; the proof file alethea_votingphase_malS_Proof_functional.spthy adds a saved proof of functional for the malS voting-phase model, and its other lemmas take the malS model's annotations."
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"functional: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS_abstain.spthy#L61"
+
+[[file.claim]]
+lemma = "indivVerif"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"indivVerif: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS_abstain.spthy#L63"
+
+[[file.claim]]
+lemma = "Universal_VerProofV_v1"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofV_v1: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS_abstain.spthy#L65"
+
+[[file.claim]]
+lemma = "Universal_VerProofV_v2"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofV_v2: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS_abstain.spthy#L66"
+
+[[file.claim]]
+lemma = "Universal_VerProofV_v3"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofV_v3: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS_abstain.spthy#L67"
+
+[[file.claim]]
+lemma = "Universal_VerProofV_v4"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofV_v4: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS_abstain.spthy#L68"
+
+[[file.claim]]
+lemma = "Universal_VerProofV_v5"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofV_v5: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS_abstain.spthy#L69"
+
+[[file.claim]]
+lemma = "Universal_VerProofV_v6"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofV_v6: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS_abstain.spthy#L70"
+
+[[file.claim]]
+lemma = "Universal_VerProofV_v7"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofV_v7: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS_abstain.spthy#L71"
+
+[[file.claim]]
+lemma = "Universal_VerProofV_v8"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofV_v8: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS_abstain.spthy#L72"
+
+[[file.claim]]
+lemma = "Universal_VerProofY_v1"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofY_v1: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS_abstain.spthy#L74"
+
+[[file.claim]]
+lemma = "Universal_VerProofY_v2"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofY_v2: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS_abstain.spthy#L75"
+
+[[file.claim]]
+lemma = "Universal_VerProofY_v3"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofY_v3: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS_abstain.spthy#L76"
+
+[[file.claim]]
+lemma = "Universal_VerProofY_v4"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofY_v4: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS_abstain.spthy#L77"
+
+[[file.claim]]
+lemma = "Universal_VerProofY_v5"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofY_v5: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS_abstain.spthy#L78"
+
+[[file.claim]]
+lemma = "Universal_VerProofY_v6"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofY_v6: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS_abstain.spthy#L79"
+
+[[file.claim]]
+lemma = "Universal_VerProofY_v7"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofY_v7: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS_abstain.spthy#L80"
+
+[[file.claim]]
+lemma = "Universal_VerProofY_v8"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list states \"Universal_VerProofY_v8: verified (aut)\"."
+url = "csf18-alethea/alethea_votingphase_malS_abstain.spthy#L81"

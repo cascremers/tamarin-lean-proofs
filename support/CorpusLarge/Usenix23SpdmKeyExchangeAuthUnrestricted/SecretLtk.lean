@@ -1,0 +1,7 @@
+import CorpusLarge.Usenix23SpdmKeyExchangeAuth.SecretLtk
+import CorpusLarge.Usenix23SpdmKeyExchangeAuthUnrestricted.Admissibility
+
+theorem spdm_kex_unrestricted.SecretLtk.proof : spdm_kex_unrestricted.SecretLtk :=
+  spdm_kex_unrestricted.of_fast spdm_kex.SecretLtk.proof
+
+#tamarin_check_axioms spdm_kex_unrestricted.SecretLtk.proof

@@ -1,0 +1,12 @@
+-- The theory of `corpus-large/5g-eap-tls/pk_ausf_source.spthy` for the modules of its replayed lemmas in `TamarinReplay/`
+-- (spthy2lean replay, D398). Regenerate instead of editing.
+/- The spthy file from `pk_ausf_source.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+import TamarinDyLean.Replay.Semantics
+
+open Tamarin.DSL
+set_option tamarin.corpusLemmas true
+
+@@SPTHY@@
+#end_spthy
+
+#tamarin_dylean «5G_EAP_TLS».deep as «5G_EAP_TLS».Replay

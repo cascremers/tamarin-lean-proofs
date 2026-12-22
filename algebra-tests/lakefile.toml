@@ -1,0 +1,10 @@
+name = "algebra-replay-tests"
+version = "0.1.0"
+defaultTargets = ["TamarinTests"]
+
+[[require]]
+name = "tamarin-integration"
+path = "../.method/integration"
+
+[[lean_lib]]
+name = "TamarinTests"

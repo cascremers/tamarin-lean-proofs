@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinReplay.examples.jcs19_xor.LAK06_state.noninjectiveagreementREADER
+
+theorem TamarinProofs.Distribution.examples.jcs19_xor.LAK06_state.noninjectiveagreementREADER.fails :
+    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.LAK06_state.deep _root_.LAK06_state.noninjectiveagreementREADER.deep :=
+  _root_.LAK06_state.noninjectiveagreementREADER.fails

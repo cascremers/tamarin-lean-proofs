@@ -1,0 +1,14 @@
+/-
+  A further library of test theories whose names repeat those of the other test libraries (never
+  imported together with them).
+-/
+import TamarinTestsAlt4.XorLAK06StateNiagreeTag
+import TamarinTestsAlt4.XorLAK06StateNiagreeTagProofs
+import TamarinTestsAlt4.ACXorCRxorFast
+import TamarinTestsAlt4.ACXorCRxorFastProofs
+import TamarinTestsAlt4.LastACXorCH07Pair
+import TamarinTestsAlt4.LastACXorCH07PairProofs
+import TamarinTestsAlt4.BeyondACXorKCL07
+import TamarinTestsAlt4.BeyondACXorKCL07Proofs
+import TamarinTestsAlt4.BeyondCsf26AcAletheaVotingphaseMalS
+import TamarinTestsAlt4.BeyondCsf26AcAletheaVotingphaseMalSAutoSrcProofs

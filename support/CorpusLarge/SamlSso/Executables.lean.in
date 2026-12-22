@@ -1,0 +1,10 @@
+/- The spthy file from `SAML_signed_norelaystate_weakid_corpus.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+import Tamarin.DSL
+
+open Tamarin.DSL
+set_option tamarin.corpusLemmas true
+set_option tamarin.flags "INCLUDE_EXECUTABLE,INCLUDE_HELPERS,ONE_AGENT_PER_TYPE,ONE_SESSION_PER_AGENT"
+set_option tamarin.namespaceSuffix "_Executables"
+
+@@SPTHY@@
+#end_spthy

@@ -1,0 +1,35 @@
+import TamarinTestsConfig.BluetoothBleSecOOBoLegJW
+import TamarinTestsConfig.BluetoothOOBProofs
+
+namespace BluetoothLowEnergyPairing_SecOOBoLegJW
+open Bluetooth.Channel Tamarin.Semantics
+
+def outOfBand : Flow.Certificate :=
+  oob true true false
+    [ "InitDoneSecOOBinout_out",
+      "InitWaitOOBInout",
+      "InitWaitOOBInput",
+      "LowEntropy",
+      "LowEntropyf4",
+      "RespOOBchannel" ]
+
+set_option maxHeartbeats 2500000 in
+/-- The selected peer cannot supply the out-of-band field required at confirmation. -/
+theorem noChannelConfirmation {ex : Execution FV PV deep.sig.equations}
+    (valid : ex.Valid deep.sig deep.protocolAndDeductionRules)
+    {i r σ} (fire : Execution.Fired deep ex i r σ)
+    (member : r ∈ deep.protocolAndDeductionRules ++ [freshRule]) (name : r.name ∈ outOfBand.blocked) :
+    False :=
+  impossible deep outOfBand (by bluetooth_channel_equations)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+    valid fire member name
+
+/-- Pairing requires the unavailable confirmation. -/
+theorem secOOBo_legJW_functional_refutation : ¬ secOOBo_legJW_functional :=
+  incompatibleOOB deep secOOBo_legJW_functional.deep outOfBand
+    [ "InitiatorFinishedSecPairing",
+      "InitSecExpectKeysize",
+      "InitEndedDHKeyCheck" ]
+    noChannelConfirmation rfl (by decide +kernel) (by decide +kernel)
+
+end BluetoothLowEnergyPairing_SecOOBoLegJW

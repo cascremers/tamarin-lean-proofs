@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsTrace.GroupJouxParticipants3Proofs
+
+theorem TamarinProofs.Distribution.examples.sp14.group_joux_executable_generationtest.create_3_participants.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.group_joux_executable_generationtest.deep _root_.group_joux_executable_generationtest.create_3_participants.deep :=
+  _root_.group_joux_executable_generationtest.create_3_participants.holds

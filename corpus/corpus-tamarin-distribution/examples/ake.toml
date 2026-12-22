@@ -1,0 +1,249 @@
+# Settings for examples/ake/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[file]]
+path = "ake/bilinear/Chen_Kudla.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt: \"Formal analysis of key exchange protocols and physical protocols\". PhD thesis, ETH Zurich, 2012"
+url = "https://doi.org/10.3929/ethz-a-009898924"
+notes = "examples/ake/bilinear/README says these case studies come from this thesis, and the ake/dh files were added in commit 50d2068e 'add examples from my thesis'. Section 3.5.4 (PDF pages 101 to 103) gives one result per protocol and adversary model in Tables 3.1 (NAXOS), 3.2 (one- and three-pass UM, NAXOS-C+DHKEA) and 3.3 (bilinear pairing); rows were matched by protocol, file header and file name. No row covers RYY_PFS (PFS without ephemeral reveals; Table 3.3's second RYY row adds ephemeral reveals), UM_three_pass alone, or DHKEA_NAXOS_C without key registration, and the key_agreement_reachable, session_key_establish and execution_match_same_key_NAXOS lemmas have no reported result."
+
+[[file.claim]]
+lemma = "key_secrecy_ephemeral_no_WPFS"
+result = "verified"
+kind = "published run summary"
+evidence = "Thesis Table 3.3 reports \"Chen-Kudla (ID-based, sorted concatenation for point addition), eCK-like: proof\"; this file contains only that restricted lemma."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/9515c739-e084-4134-a3da-410c511e4fcb/content#page=103"
+
+[[file]]
+path = "ake/bilinear/Chen_Kudla_eCK.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt: \"Formal analysis of key exchange protocols and physical protocols\". PhD thesis, ETH Zurich, 2012"
+url = "https://doi.org/10.3929/ethz-a-009898924"
+notes = "examples/ake/bilinear/README says these case studies come from this thesis, and the ake/dh files were added in commit 50d2068e 'add examples from my thesis'. Section 3.5.4 (PDF pages 101 to 103) gives one result per protocol and adversary model in Tables 3.1 (NAXOS), 3.2 (one- and three-pass UM, NAXOS-C+DHKEA) and 3.3 (bilinear pairing); rows were matched by protocol, file header and file name. No row covers RYY_PFS (PFS without ephemeral reveals; Table 3.3's second RYY row adds ephemeral reveals), UM_three_pass alone, or DHKEA_NAXOS_C without key registration, and the key_agreement_reachable, session_key_establish and execution_match_same_key_NAXOS lemmas have no reported result."
+
+[[file.claim]]
+lemma = "key_secrecy_eCK_like"
+result = "falsified"
+kind = "published run summary"
+evidence = "Thesis Table 3.3 reports \"Chen-Kudla, eCK: attack\"; the file comments \"For this property, there is an attack where both ephemeral keys are revealed\"."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/9515c739-e084-4134-a3da-410c511e4fcb/content#page=103"
+
+[[file]]
+path = "ake/bilinear/Joux.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt: \"Formal analysis of key exchange protocols and physical protocols\". PhD thesis, ETH Zurich, 2012"
+url = "https://doi.org/10.3929/ethz-a-009898924"
+notes = "examples/ake/bilinear/README says these case studies come from this thesis, and the ake/dh files were added in commit 50d2068e 'add examples from my thesis'. Section 3.5.4 (PDF pages 101 to 103) gives one result per protocol and adversary model in Tables 3.1 (NAXOS), 3.2 (one- and three-pass UM, NAXOS-C+DHKEA) and 3.3 (bilinear pairing); rows were matched by protocol, file header and file name. No row covers RYY_PFS (PFS without ephemeral reveals; Table 3.3's second RYY row adds ephemeral reveals), UM_three_pass alone, or DHKEA_NAXOS_C without key registration, and the key_agreement_reachable, session_key_establish and execution_match_same_key_NAXOS lemmas have no reported result."
+
+[[file.claim]]
+lemma = "Session_Key_Secrecy_PFS"
+result = "verified"
+kind = "published run summary"
+evidence = "Thesis Table 3.3 reports \"SIGJOUX (tripartite), PFS: proof\"; this is the file's secrecy lemma."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/9515c739-e084-4134-a3da-410c511e4fcb/content#page=103"
+
+[[file]]
+path = "ake/bilinear/Joux_EphkRev.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt: \"Formal analysis of key exchange protocols and physical protocols\". PhD thesis, ETH Zurich, 2012"
+url = "https://doi.org/10.3929/ethz-a-009898924"
+notes = "examples/ake/bilinear/README says these case studies come from this thesis, and the ake/dh files were added in commit 50d2068e 'add examples from my thesis'. Section 3.5.4 (PDF pages 101 to 103) gives one result per protocol and adversary model in Tables 3.1 (NAXOS), 3.2 (one- and three-pass UM, NAXOS-C+DHKEA) and 3.3 (bilinear pairing); rows were matched by protocol, file header and file name. No row covers RYY_PFS (PFS without ephemeral reveals; Table 3.3's second RYY row adds ephemeral reveals), UM_three_pass alone, or DHKEA_NAXOS_C without key registration, and the key_agreement_reachable, session_key_establish and execution_match_same_key_NAXOS lemmas have no reported result."
+
+[[file.claim]]
+lemma = "Session_Key_Secrecy_PFS"
+result = "falsified"
+kind = "published run summary"
+evidence = "Thesis Table 3.3 reports \"SIGJOUX (tripartite), PFS, eph-reveal: attack\"; the file adds ephemeral key reveals."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/9515c739-e084-4134-a3da-410c511e4fcb/content#page=103"
+
+[[file]]
+path = "ake/bilinear/RYY.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt: \"Formal analysis of key exchange protocols and physical protocols\". PhD thesis, ETH Zurich, 2012"
+url = "https://doi.org/10.3929/ethz-a-009898924"
+notes = "examples/ake/bilinear/README says these case studies come from this thesis, and the ake/dh files were added in commit 50d2068e 'add examples from my thesis'. Section 3.5.4 (PDF pages 101 to 103) gives one result per protocol and adversary model in Tables 3.1 (NAXOS), 3.2 (one- and three-pass UM, NAXOS-C+DHKEA) and 3.3 (bilinear pairing); rows were matched by protocol, file header and file name. No row covers RYY_PFS (PFS without ephemeral reveals; Table 3.3's second RYY row adds ephemeral reveals), UM_three_pass alone, or DHKEA_NAXOS_C without key registration, and the key_agreement_reachable, session_key_establish and execution_match_same_key_NAXOS lemmas have no reported result."
+
+[[file.claim]]
+lemma = "key_secrecy_WPFS"
+result = "verified"
+kind = "published run summary"
+evidence = "Thesis Table 3.3 reports \"RYY (ID-based), wPFS: proof\"; this is the file's wPFS secrecy lemma."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/9515c739-e084-4134-a3da-410c511e4fcb/content#page=103"
+
+[[file]]
+path = "ake/bilinear/Scott.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt: \"Formal analysis of key exchange protocols and physical protocols\". PhD thesis, ETH Zurich, 2012"
+url = "https://doi.org/10.3929/ethz-a-009898924"
+notes = "examples/ake/bilinear/README says these case studies come from this thesis, and the ake/dh files were added in commit 50d2068e 'add examples from my thesis'. Section 3.5.4 (PDF pages 101 to 103) gives one result per protocol and adversary model in Tables 3.1 (NAXOS), 3.2 (one- and three-pass UM, NAXOS-C+DHKEA) and 3.3 (bilinear pairing); rows were matched by protocol, file header and file name. No row covers RYY_PFS (PFS without ephemeral reveals; Table 3.3's second RYY row adds ephemeral reveals), UM_three_pass alone, or DHKEA_NAXOS_C without key registration, and the key_agreement_reachable, session_key_establish and execution_match_same_key_NAXOS lemmas have no reported result."
+
+[[file.claim]]
+lemma = "key_secrecy"
+result = "verified"
+kind = "published run summary"
+evidence = "Thesis Table 3.3 reports \"Scott (ID-based), wPFS: proof\"; the file was changed in 2022 (commit 6bede4af) to add a non-neutral-element check, so it is a later version of the thesis model."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/9515c739-e084-4134-a3da-410c511e4fcb/content#page=103"
+
+[[file]]
+path = "ake/bilinear/Scott_EphkRev.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt: \"Formal analysis of key exchange protocols and physical protocols\". PhD thesis, ETH Zurich, 2012"
+url = "https://doi.org/10.3929/ethz-a-009898924"
+notes = "examples/ake/bilinear/README says these case studies come from this thesis, and the ake/dh files were added in commit 50d2068e 'add examples from my thesis'. Section 3.5.4 (PDF pages 101 to 103) gives one result per protocol and adversary model in Tables 3.1 (NAXOS), 3.2 (one- and three-pass UM, NAXOS-C+DHKEA) and 3.3 (bilinear pairing); rows were matched by protocol, file header and file name. No row covers RYY_PFS (PFS without ephemeral reveals; Table 3.3's second RYY row adds ephemeral reveals), UM_three_pass alone, or DHKEA_NAXOS_C without key registration, and the key_agreement_reachable, session_key_establish and execution_match_same_key_NAXOS lemmas have no reported result."
+
+[[file.claim]]
+lemma = "key_secrecy"
+result = "falsified"
+kind = "published run summary"
+evidence = "Thesis Table 3.3 reports \"Scott (ID-based), wPFS+eph-reveal: attack\"; the file adds ephemeral key reveals."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/9515c739-e084-4134-a3da-410c511e4fcb/content#page=103"
+
+[[file]]
+path = "ake/bilinear/TAK1.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt: \"Formal analysis of key exchange protocols and physical protocols\". PhD thesis, ETH Zurich, 2012"
+url = "https://doi.org/10.3929/ethz-a-009898924"
+notes = "examples/ake/bilinear/README says these case studies come from this thesis, and the ake/dh files were added in commit 50d2068e 'add examples from my thesis'. Section 3.5.4 (PDF pages 101 to 103) gives one result per protocol and adversary model in Tables 3.1 (NAXOS), 3.2 (one- and three-pass UM, NAXOS-C+DHKEA) and 3.3 (bilinear pairing); rows were matched by protocol, file header and file name. No row covers RYY_PFS (PFS without ephemeral reveals; Table 3.3's second RYY row adds ephemeral reveals), UM_three_pass alone, or DHKEA_NAXOS_C without key registration, and the key_agreement_reachable, session_key_establish and execution_match_same_key_NAXOS lemmas have no reported result."
+
+[[file.claim]]
+lemma = "Session_Key_Secrecy"
+result = "verified"
+kind = "published run summary"
+evidence = "Thesis Table 3.3 reports \"TAK1 (tripartite), weakened eCK-like: proof\"; this file has the weakened property."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/9515c739-e084-4134-a3da-410c511e4fcb/content#page=103"
+
+[[file]]
+path = "ake/bilinear/TAK1_eCK_like.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt: \"Formal analysis of key exchange protocols and physical protocols\". PhD thesis, ETH Zurich, 2012"
+url = "https://doi.org/10.3929/ethz-a-009898924"
+notes = "examples/ake/bilinear/README says these case studies come from this thesis, and the ake/dh files were added in commit 50d2068e 'add examples from my thesis'. Section 3.5.4 (PDF pages 101 to 103) gives one result per protocol and adversary model in Tables 3.1 (NAXOS), 3.2 (one- and three-pass UM, NAXOS-C+DHKEA) and 3.3 (bilinear pairing); rows were matched by protocol, file header and file name. No row covers RYY_PFS (PFS without ephemeral reveals; Table 3.3's second RYY row adds ephemeral reveals), UM_three_pass alone, or DHKEA_NAXOS_C without key registration, and the key_agreement_reachable, session_key_establish and execution_match_same_key_NAXOS lemmas have no reported result."
+
+[[file.claim]]
+lemma = "Session_Key_Secrecy"
+result = "falsified"
+kind = "published run summary"
+evidence = "Thesis Table 3.3 reports \"TAK1 (tripartite), eCK-like: attack\"; this file has the eCK-like property."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/9515c739-e084-4134-a3da-410c511e4fcb/content#page=103"
+
+[[file]]
+path = "ake/dh/DHKEA_NAXOS_C_eCK_PFS_keyreg_partially_matching.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt: \"Formal analysis of key exchange protocols and physical protocols\". PhD thesis, ETH Zurich, 2012"
+url = "https://doi.org/10.3929/ethz-a-009898924"
+notes = "examples/ake/bilinear/README says these case studies come from this thesis, and the ake/dh files were added in commit 50d2068e 'add examples from my thesis'. Section 3.5.4 (PDF pages 101 to 103) gives one result per protocol and adversary model in Tables 3.1 (NAXOS), 3.2 (one- and three-pass UM, NAXOS-C+DHKEA) and 3.3 (bilinear pairing); rows were matched by protocol, file header and file name. No row covers RYY_PFS (PFS without ephemeral reveals; Table 3.3's second RYY row adds ephemeral reveals), UM_three_pass alone, or DHKEA_NAXOS_C without key registration, and the key_agreement_reachable, session_key_establish and execution_match_same_key_NAXOS lemmas have no reported result."
+
+[[file.claim]]
+lemma = "eCK_key_secrecy"
+result = "verified"
+kind = "published run summary"
+evidence = "Thesis Table 3.2 reports \"NAXOS-C+DHKEA, eCKPFS with partially matching sessions, reg-PK: proof\"; this file adds adversarial key registration and this is its secrecy lemma."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/9515c739-e084-4134-a3da-410c511e4fcb/content#page=102"
+
+[[file]]
+path = "ake/dh/NAXOS_eCK.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt: \"Formal analysis of key exchange protocols and physical protocols\". PhD thesis, ETH Zurich, 2012"
+url = "https://doi.org/10.3929/ethz-a-009898924"
+notes = "examples/ake/bilinear/README says these case studies come from this thesis, and the ake/dh files were added in commit 50d2068e 'add examples from my thesis'. Section 3.5.4 (PDF pages 101 to 103) gives one result per protocol and adversary model in Tables 3.1 (NAXOS), 3.2 (one- and three-pass UM, NAXOS-C+DHKEA) and 3.3 (bilinear pairing); rows were matched by protocol, file header and file name. No row covers RYY_PFS (PFS without ephemeral reveals; Table 3.3's second RYY row adds ephemeral reveals), UM_three_pass alone, or DHKEA_NAXOS_C without key registration, and the key_agreement_reachable, session_key_establish and execution_match_same_key_NAXOS lemmas have no reported result."
+
+[[file.claim]]
+lemma = "eCK_key_secrecy"
+result = "verified"
+kind = "published run summary"
+evidence = "Thesis Table 3.1 reports \"NAXOS, eCK: proof\" for the formalization of Section 3.5.2; this is the file's eCK secrecy lemma."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/9515c739-e084-4134-a3da-410c511e4fcb/content#page=101"
+
+[[file]]
+path = "ake/dh/NAXOS_eCK_PFS.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt: \"Formal analysis of key exchange protocols and physical protocols\". PhD thesis, ETH Zurich, 2012"
+url = "https://doi.org/10.3929/ethz-a-009898924"
+notes = "examples/ake/bilinear/README says these case studies come from this thesis, and the ake/dh files were added in commit 50d2068e 'add examples from my thesis'. Section 3.5.4 (PDF pages 101 to 103) gives one result per protocol and adversary model in Tables 3.1 (NAXOS), 3.2 (one- and three-pass UM, NAXOS-C+DHKEA) and 3.3 (bilinear pairing); rows were matched by protocol, file header and file name. No row covers RYY_PFS (PFS without ephemeral reveals; Table 3.3's second RYY row adds ephemeral reveals), UM_three_pass alone, or DHKEA_NAXOS_C without key registration, and the key_agreement_reachable, session_key_establish and execution_match_same_key_NAXOS lemmas have no reported result."
+
+[[file.claim]]
+lemma = "eCK_PFS_key_secrecy"
+result = "falsified"
+kind = "published run summary"
+evidence = "Thesis Table 3.1 reports \"NAXOS, eCKPFS: attack\"; the file comments \"This property is not satisfied by NAXOS\"."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/9515c739-e084-4134-a3da-410c511e4fcb/content#page=101"
+
+[[file]]
+path = "ake/dh/UM_one_pass_attack.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt: \"Formal analysis of key exchange protocols and physical protocols\". PhD thesis, ETH Zurich, 2012"
+url = "https://doi.org/10.3929/ethz-a-009898924"
+notes = "examples/ake/bilinear/README says these case studies come from this thesis, and the ake/dh files were added in commit 50d2068e 'add examples from my thesis'. Section 3.5.4 (PDF pages 101 to 103) gives one result per protocol and adversary model in Tables 3.1 (NAXOS), 3.2 (one- and three-pass UM, NAXOS-C+DHKEA) and 3.3 (bilinear pairing); rows were matched by protocol, file header and file name. No row covers RYY_PFS (PFS without ephemeral reveals; Table 3.3's second RYY row adds ephemeral reveals), UM_three_pass alone, or DHKEA_NAXOS_C without key registration, and the key_agreement_reachable, session_key_establish and execution_match_same_key_NAXOS lemmas have no reported result."
+
+[[file.claim]]
+lemma = "CK_secure"
+result = "falsified"
+kind = "published run summary"
+evidence = "Thesis Table 3.2 reports \"UM-one-pass, CK-like: attack*\" (an attack contradicting the published proof); the file header says this property is not valid because of a flaw in the model and proof."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/9515c739-e084-4134-a3da-410c511e4fcb/content#page=102"
+
+[[file]]
+path = "ake/dh/UM_one_pass_fix.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt: \"Formal analysis of key exchange protocols and physical protocols\". PhD thesis, ETH Zurich, 2012"
+url = "https://doi.org/10.3929/ethz-a-009898924"
+notes = "examples/ake/bilinear/README says these case studies come from this thesis, and the ake/dh files were added in commit 50d2068e 'add examples from my thesis'. Section 3.5.4 (PDF pages 101 to 103) gives one result per protocol and adversary model in Tables 3.1 (NAXOS), 3.2 (one- and three-pass UM, NAXOS-C+DHKEA) and 3.3 (bilinear pairing); rows were matched by protocol, file header and file name. No row covers RYY_PFS (PFS without ephemeral reveals; Table 3.3's second RYY row adds ephemeral reveals), UM_three_pass alone, or DHKEA_NAXOS_C without key registration, and the key_agreement_reachable, session_key_establish and execution_match_same_key_NAXOS lemmas have no reported result."
+
+[[file.claim]]
+lemma = "CK_secure"
+result = "verified"
+kind = "published run summary"
+evidence = "Thesis Table 3.2 reports \"UM-one-pass, CK-like (role added to session identifier): proof\", the fix this file implements."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/9515c739-e084-4134-a3da-410c511e4fcb/content#page=102"
+
+[[file]]
+path = "ake/dh/UM_three_pass_combined.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt: \"Formal analysis of key exchange protocols and physical protocols\". PhD thesis, ETH Zurich, 2012"
+url = "https://doi.org/10.3929/ethz-a-009898924"
+notes = "examples/ake/bilinear/README says these case studies come from this thesis, and the ake/dh files were added in commit 50d2068e 'add examples from my thesis'. Section 3.5.4 (PDF pages 101 to 103) gives one result per protocol and adversary model in Tables 3.1 (NAXOS), 3.2 (one- and three-pass UM, NAXOS-C+DHKEA) and 3.3 (bilinear pairing); rows were matched by protocol, file header and file name. No row covers RYY_PFS (PFS without ephemeral reveals; Table 3.3's second RYY row adds ephemeral reveals), UM_three_pass alone, or DHKEA_NAXOS_C without key registration, and the key_agreement_reachable, session_key_establish and execution_match_same_key_NAXOS lemmas have no reported result."
+
+[[file.claim]]
+lemma = "CK_secure_UM3"
+result = "falsified"
+kind = "published run summary"
+evidence = "Thesis Table 3.2 reports \"UM-C+UM-one-pass, CK-like: attack\" for the joint model; this is the file's only security lemma."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/9515c739-e084-4134-a3da-410c511e4fcb/content#page=102"
+
+[[file]]
+path = "ake/dh/UM_three_pass_combined_fixed.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt: \"Formal analysis of key exchange protocols and physical protocols\". PhD thesis, ETH Zurich, 2012"
+url = "https://doi.org/10.3929/ethz-a-009898924"
+notes = "examples/ake/bilinear/README says these case studies come from this thesis, and the ake/dh files were added in commit 50d2068e 'add examples from my thesis'. Section 3.5.4 (PDF pages 101 to 103) gives one result per protocol and adversary model in Tables 3.1 (NAXOS), 3.2 (one- and three-pass UM, NAXOS-C+DHKEA) and 3.3 (bilinear pairing); rows were matched by protocol, file header and file name. No row covers RYY_PFS (PFS without ephemeral reveals; Table 3.3's second RYY row adds ephemeral reveals), UM_three_pass alone, or DHKEA_NAXOS_C without key registration, and the key_agreement_reachable, session_key_establish and execution_match_same_key_NAXOS lemmas have no reported result."
+
+[[file.claim]]
+lemma = "CK_secure"
+result = "verified"
+kind = "author group claim"
+evidence = "Thesis Table 3.2 reports \"UM-C+UM-one-pass with protocol identifier in the key string, CK-like: proof\" for the joint model, which covers both of its security lemmas."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/9515c739-e084-4134-a3da-410c511e4fcb/content#page=102"
+
+[[file.claim]]
+lemma = "CK_secure_UM3"
+result = "verified"
+kind = "author group claim"
+evidence = "Thesis Table 3.2 reports \"UM-C+UM-one-pass with protocol identifier in the key string, CK-like: proof\" for the joint model, which covers both of its security lemmas."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/9515c739-e084-4134-a3da-410c511e4fcb/content#page=102"

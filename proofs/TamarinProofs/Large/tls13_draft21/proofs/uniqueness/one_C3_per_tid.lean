@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.Tls13Draft21.UniquenessProofs
+
+theorem TamarinProofs.Large.tls13_draft21.proofs.uniqueness.one_C3_per_tid.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TLS13_uniqueness.deep _root_.TLS13_uniqueness.one_C3_per_tid.deep :=
+  _root_.TLS13_uniqueness.one_C3_per_tid.holds

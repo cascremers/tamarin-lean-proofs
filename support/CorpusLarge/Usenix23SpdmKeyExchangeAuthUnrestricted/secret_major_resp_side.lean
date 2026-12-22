@@ -1,0 +1,7 @@
+import CorpusLarge.Usenix23SpdmKeyExchangeAuth.secret_major_resp_side
+import CorpusLarge.Usenix23SpdmKeyExchangeAuthUnrestricted.Admissibility
+
+theorem spdm_kex_unrestricted.secret_major_resp_side.proof : spdm_kex_unrestricted.secret_major_resp_side :=
+  spdm_kex_unrestricted.of_fast spdm_kex.secret_major_resp_side.proof
+
+#tamarin_check_axioms spdm_kex_unrestricted.secret_major_resp_side.proof

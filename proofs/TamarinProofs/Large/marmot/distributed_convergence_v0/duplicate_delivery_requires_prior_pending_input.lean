@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.Marmot.duplicate_delivery_requires_prior_pending_input
+
+theorem TamarinProofs.Large.marmot.distributed_convergence_v0.duplicate_delivery_requires_prior_pending_input.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.duplicate_delivery_requires_prior_pending_input.deep :=
+  _root_.distributed_convergence_v0.duplicate_delivery_requires_prior_pending_input.holds

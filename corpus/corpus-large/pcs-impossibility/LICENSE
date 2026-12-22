@@ -1,0 +1,16 @@
+SPDX-License-Identifier: CC-BY-4.0
+
+The Tamarin models and saved proof output in the files listed below are
+licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0). This license also covers copies embedded in the Lean sources.
+
+https://creativecommons.org/licenses/by/4.0/
+
+  Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.spthy
+
+Attribution
+Cas Cremers, Niklas Medinger, Aurora Naska
+Impossibility Results for Post-Compromise Security in Real-World
+Communication Systems
+IEEE S&P 2025
+https://doi.org/10.1109/SP61157.2025.00229

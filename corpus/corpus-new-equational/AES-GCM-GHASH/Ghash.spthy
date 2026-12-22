@@ -1,0 +1,351 @@
+theory Ghash
+begin
+
+// Eric Rescorla, TLS 1.3, directional record nonces and traffic secret updates.
+// https://www.rfc-editor.org/rfc/rfc9846.html#section-4.7.3
+// https://www.rfc-editor.org/rfc/rfc9846.html#section-5.3
+// https://www.rfc-editor.org/rfc/rfc9846.html#section-7.2
+// https://www.rfc-editor.org/rfc/rfc9846.html#appendix-F.2
+// David McGrew and John Viega, GCM. Morris Dworkin, SP 800-38D, Algorithms 2, 4 and 5.
+// Section 8 and Appendix A state the nonce uniqueness requirement and the
+// forgery that follows from a repeated nonce, after Joux, Reference [5].
+// https://csrc.nist.gov/pubs/sp/800/38/d/final
+// Hanno Böck, Aaron Zauner, Sean Devlin, Juraj Somorovsky and Philipp
+// Jovanovic, Nonce-Disrespecting Adversaries, WOOT 2016, Section 3.1.
+// https://eprint.iacr.org/2016/475
+
+functions:
+  client/0, server/0, zero/0, succ/1, encode/1, initial/2 [private],
+  update/1, writeKey/1, writeIV/1, privateBlock/2 [private],
+  fieldXor/2, nilblock/0, textPad/2, tagPad/2, multiplier/1,
+  mul/2, toField/1, lengths/0
+// Built-in XOR gives ACUN for fieldXor. GHASH linearity would put that same
+// operator in a user equation for mul.
+// XOR forms the nonce from the write IV and sequence number
+// and masks the plaintext and tag.
+equations:
+  // The operation fieldXor is associative and commutative.
+  fieldXor(fieldXor(a,b),c) = fieldXor(a,fieldXor(b,c)),
+  fieldXor(a,b) = fieldXor(b,a),
+  // Each block is its own inverse. The all-zero block is neutral.
+  fieldXor(a,nilblock()) = a,
+  fieldXor(a,a) = nilblock(),
+  // Multiplication by the GHASH subkey h preserves XOR and zero.
+  mul(h,fieldXor(a,b)) = fieldXor(mul(h,a),mul(h,b)),
+  mul(h,nilblock()) = nilblock(),
+  // GHASH reads each 16-byte block as the field element with the same bits.
+  // Addition in GF(2^128) is that bitwise XOR, so the reading is additive.
+  toField(fieldXor(a,b)) = fieldXor(toField(a),toField(b))
+
+// A completed handshake installs sending and receiving states for each direction.
+rule Connect:
+  [ Fr(~cid), In($c), In($s) ]
+  --[ Connected(~cid,$c,$s), Installed(~cid,client(),writeKey(initial(~cid,client()))),
+      Installed(~cid,server(),writeKey(initial(~cid,server()))) ]->
+  [ Write(~cid,client(),initial(~cid,client()),zero()),
+    Write(~cid,server(),initial(~cid,server()),zero()),
+    Read(~cid,client(),initial(~cid,client()),zero()),
+    Read(~cid,server(),initial(~cid,server()),zero()), Out(~cid) ]
+
+// Send and Choose encrypt one block. The three send rules share a counter
+// and authenticate a header, a ciphertext and a fixed length block.
+rule Send:
+  let
+    k = writeKey(x)
+    v = fieldXor(writeIV(x),encode(n))
+    m = privateBlock(x,n)
+    c = fieldXor(m,textPad(k,v))
+    h = multiplier(k)
+    body = mul(h,fieldXor(mul(h,toField(a)),toField(c)))
+    t = fieldXor(mul(h,fieldXor(body,lengths())),tagPad(k,v))
+  in
+  [ Write(s,d,x,n), In(a) ]
+  --[ Wrote(s,d,k,n,v,m), Sent(s,d,k,n,v,a,m,c,t), Protected(s,d,k,n,v,m) ]->
+  [ Write(s,d,x,succ(n)), Out(encode(n)), Out(c), Out(t) ]
+
+// A KeyUpdate is a chosen public plaintext. Ready records the next
+// counter so that only the most recent send can authorize a key change.
+rule Choose:
+  let
+    k = writeKey(x)
+    v = fieldXor(writeIV(x),encode(n))
+    c = fieldXor(m,textPad(k,v))
+    h = multiplier(k)
+    body = mul(h,fieldXor(mul(h,toField(a)),toField(c)))
+    t = fieldXor(mul(h,fieldXor(body,lengths())),tagPad(k,v))
+  in
+  [ Write(s,d,x,n), In(a), In(m) ]
+  --[ Wrote(s,d,k,n,v,m), Sent(s,d,k,n,v,a,m,c,t), Chosen(s,d,k,n,v,m) ]->
+  [ Write(s,d,x,succ(n)), Ready(s,d,x,succ(n),m),
+    Out(encode(n)), Out(c), Out(t) ]
+
+// We also let the adversary choose both inputs to GHASH before the length
+// block. Tag computes the implied plaintext locally. This additional service
+// models the tag calculation in SP 800-38D, Algorithm 4. TLS omits it.
+rule Tag:
+  let
+    k = writeKey(x)
+    v = fieldXor(writeIV(x),encode(n))
+    m = fieldXor(c,textPad(k,v))
+    h = multiplier(k)
+    body = mul(h,fieldXor(mul(h,toField(a)),toField(c)))
+    t = fieldXor(mul(h,fieldXor(body,lengths())),tagPad(k,v))
+  in
+  [ Write(s,d,x,n), In(a), In(c) ]
+  --[ Wrote(s,d,k,n,v,m), Sent(s,d,k,n,v,a,m,c,t), Tagged(s,d,k,n,v,m) ]->
+  [ Write(s,d,x,succ(n)), Out(encode(n)), Out(t) ]
+
+// The receiver computes the nonce from its own next sequence number.
+// The adversary supplies the header, ciphertext and tag. The receiver
+// combines the two weighted contributions before adding the length block.
+rule Receive:
+  let
+    k = writeKey(x)
+    v = fieldXor(writeIV(x),encode(n))
+    h = multiplier(k)
+    body = fieldXor(mul(h,mul(h,toField(a))),mul(h,toField(c)))
+    t = fieldXor(mul(h,fieldXor(body,lengths())),tagPad(k,v))
+    m = fieldXor(c,textPad(k,v))
+  in
+  [ Read(s,d,x,n), In(a), In(c), In(t) ]
+  --[ Accepted(s,d,k,n,v,a,m,c,t) ]->
+  [ Read(s,d,x,succ(n)), Checked(s,d,x,n,v,a,c,t) ]
+
+// A key change erases only this endpoint's copy of the old secret.
+// The two copies for direction d can be revealed independently.
+rule Rotate:
+  [ Write(s,d,x,n), Ready(s,d,x,n,'key_update') ]
+  --[ Erased(s,d,x,writeKey(x)), Installed(s,d,writeKey(update(x))) ]->
+  [ Write(s,d,update(x),zero()) ]
+
+rule Reveal:
+  [ Write(s,d,x,n) ]
+  --[ Exposed(s,d,x) ]->
+  [ Write(s,d,x,n), Out(x) ]
+
+// Advance only on a KeyUpdate in the most recently accepted record.
+// The new key has its own sequence number starting at zero.
+rule Advance:
+  let
+    k = writeKey(x)
+    c = fieldXor('key_update',textPad(k,v))
+  in
+  [ Read(s,d,x,succ(n)), Checked(s,d,x,n,v,a,c,t) ]
+  --[ Advanced(s,d,x,update(x)), ReadErased(s,d,x,k) ]->
+  [ Read(s,d,update(x),zero()) ]
+
+rule RevealRead:
+  [ Read(s,d,x,n) ]
+  --[ ReadExposed(s,d,x) ]->
+  [ Read(s,d,x,n), Out(x) ]
+
+// SP 800-38D §8 forbids two authenticated encryptions under one key with the
+// same nonce. Repeat is the sender that leaves its counter alone, as in the
+// HTTPS servers scanned by Böck, Zauner, Devlin, Somorovsky and Jovanovic.
+// It authenticates another chosen header and ciphertext at the nonce the next
+// send will use. It emits Sent, so every tag it releases still has a send,
+// and Repeated, which marks the reuse. Its plaintext stays implicit, so no
+// keystream becomes public.
+rule Repeat:
+  let
+    k = writeKey(x)
+    v = fieldXor(writeIV(x),encode(n))
+    m = fieldXor(c,textPad(k,v))
+    h = multiplier(k)
+    body = mul(h,fieldXor(mul(h,toField(a)),toField(c)))
+    t = fieldXor(mul(h,fieldXor(body,lengths())),tagPad(k,v))
+  in
+  [ Write(s,d,x,n), In(a), In(c) ]
+  --[ Sent(s,d,k,n,v,a,m,c,t), Repeated(s,d,k) ]->
+  [ Write(s,d,x,n), Out(encode(n)), Out(t) ]
+
+// Rotation requires an earlier KeyUpdate encrypted under the old key.
+lemma sentUpdate:
+  all-traces "All s d x k #i. Erased(s,d,x,k) @i ==>
+    Ex n #j. Chosen(s,d,k,n,fieldXor(writeIV(x),encode(n)),'key_update') @j & #j < #i"
+
+// RFC 9846 §4.7.3 requires the receiver to accept a KeyUpdate under the
+// preceding key before accepting a record under the new key.
+lemma updateOrder:
+  all-traces "All s d k n v a m c t #i. Accepted(s,d,k,n,v,a,m,c,t) @i ==>
+    k = writeKey(initial(s,d)) |
+    (Ex y r w b u #j #l.
+      Accepted(s,d,writeKey(y),r,w,b,'key_update',fieldXor('key_update',textPad(writeKey(y),w)),u) @j &
+      Advanced(s,d,y,update(y)) @l & #j < #l & #l < #i & k = writeKey(update(y)))"
+
+// Each record uses an earlier key installation in the same direction.
+lemma installation:
+  all-traces "All s d k n v m #i. Wrote(s,d,k,n,v,m) @i ==>
+    (Ex #j. Installed(s,d,k) @j & #j < #i)"
+
+lemma uniqueNonce:
+  all-traces "All s d k n v m q b r z #i #j.
+    Wrote(s,d,k,n,v,m) @i & Wrote(q,b,k,r,v,z) @j ==> #i = #j"
+
+// RFC 9846 Appendix F.2 requires confidentiality. With chosen records and
+// reveals at either endpoint, knowledge requires an earlier reveal in
+// this connection and direction.
+lemma recordSecrecy:
+  all-traces "All s d k n v m #i #j.
+    Protected(s,d,k,n,v,m) @i & (K(m) @j | K(k) @j) ==>
+    Ex y #h. #h < #j & (Exposed(s,d,y) @h | ReadExposed(s,d,y) @h)"
+
+// RFC 9846 §7.2 recommends deleting the old secret and keys. The adversary
+// can reveal either endpoint's current secret. A reveal after that endpoint's
+// erasure gives no exception, even if the other endpoint has yet to update.
+lemma erasedKey:
+  all-traces "All s d x k #i #j.
+    (Erased(s,d,x,k) @i | ReadErased(s,d,x,k) @i) & (K(x) @j | K(k) @j) ==>
+    Ex y #h. #h < #j &
+      ((Exposed(s,d,y) @h & (All z #r. Erased(s,d,z,k) @r ==> #h < #r)) |
+       (ReadExposed(s,d,y) @h & (All z #r. ReadErased(s,d,z,k) @r ==> #h < #r)))"
+
+// RFC 9846 Appendix F.2 concerns old records after a key change. An active
+// adversary must reveal a secret before knowledge and before the corresponding
+// endpoint erases its copy. The two endpoints need not update together.
+lemma forwardSecrecy:
+  all-traces "All s d x k n v m #i #j #t.
+    Protected(s,d,k,n,v,m) @i & (Erased(s,d,x,k) @t | ReadErased(s,d,x,k) @t) & K(m) @j ==>
+    Ex y #h. #h < #j &
+      ((Exposed(s,d,y) @h & (All z #r. Erased(s,d,z,k) @r ==> #h < #r)) |
+       (ReadExposed(s,d,y) @h & (All z #r. ReadErased(s,d,z,k) @r ==> #h < #r)))"
+
+// SP 800-38D §5.3 protects the hash subkey. Even with chosen inputs, learning
+// it or the write key requires a prior reveal in this connection and direction
+// before any erasure of this key at the revealing endpoint.
+lemma hashSecrecy:
+  all-traces "All s d k #i #j.
+    Installed(s,d,k) @i & (K(multiplier(k)) @j | K(k) @j) ==>
+    Ex y #h. #h < #j &
+      ((Exposed(s,d,y) @h & (All z #r. Erased(s,d,z,k) @r ==> #h < #r)) |
+       (ReadExposed(s,d,y) @h & (All z #r. ReadErased(s,d,z,k) @r ==> #h < #r)))"
+
+// GCM authenticates the header and ciphertext (SP 800-38D §§5 and 7). A valid
+// tag requires a prior send, an earlier nonce reuse under this key, or a prior
+// reveal in this direction before erasure at the revealing endpoint.
+lemma tagOrigin:
+  all-traces "All s d k a c w #i #j.
+    Installed(s,d,k) @i & K(fieldXor(mul(multiplier(k),fieldXor(
+        fieldXor(mul(multiplier(k),mul(multiplier(k),toField(a))),
+             mul(multiplier(k),toField(c))),lengths())),tagPad(k,w))) @j ==>
+    (Ex r z #l. Sent(s,d,k,r,w,a,z,c,fieldXor(mul(multiplier(k),fieldXor(
+        fieldXor(mul(multiplier(k),mul(multiplier(k),toField(a))),
+             mul(multiplier(k),toField(c))),lengths())),tagPad(k,w))) @l & #l < #j) |
+    (Ex q b #p. Repeated(q,b,k) @p & #p < #j) |
+    (Ex y #h. #h < #j &
+      ((Exposed(s,d,y) @h & (All z #r. Erased(s,d,z,k) @r ==> #h < #r)) |
+       (ReadExposed(s,d,y) @h & (All z #r. ReadErased(s,d,z,k) @r ==> #h < #r))))"
+
+// Acceptance requires a matching earlier send, an earlier nonce reuse under
+// this key, or a timely reveal. The receiver has only its local state and the
+// adversary's inputs. The reuse disjunct is necessary: after Repeat the
+// adversary knows the batched tag at the receiver's nonce for a record no
+// sender authenticated, as forbiddenAttack shows, and Receive has no extra
+// check, so it would accept it. report.md explains why we witness this at the
+// knowledge level rather than by a second Receive execution.
+lemma origin:
+  all-traces "All s d k n v a m c t #i. Accepted(s,d,k,n,v,a,m,c,t) @i ==>
+    (Ex #j. Sent(s,d,k,n,v,a,m,c,t) @j & #j < #i) |
+    (Ex q b #p. Repeated(q,b,k) @p & #p < #i) |
+    (Ex y #h. #h < #i &
+      ((Exposed(s,d,y) @h & (All z #r. Erased(s,d,z,k) @r ==> #h < #r)) |
+       (ReadExposed(s,d,y) @h & (All z #r. ReadErased(s,d,z,k) @r ==> #h < #r))))"
+
+// SP 800-38D §8 requires a fresh nonce for each record under one key. Two
+// sends ordered in time that share a key and a nonce can only come from the
+// sender that leaves its counter alone, so Repeat is the only source of reuse.
+lemma sharedNonce:
+  all-traces "All s d k n v a m c t q b r w z y u #i #j.
+    Sent(s,d,k,n,v,a,m,c,t) @i & Sent(q,b,k,r,v,w,z,y,u) @j & #i < #j ==>
+    Ex e f #p. Repeated(e,f,k) @p"
+
+lemma once:
+  all-traces "All s d k n v a m c t b q z u #i #j.
+    Accepted(s,d,k,n,v,a,m,c,t) @i & Accepted(s,d,k,n,v,b,q,z,u) @j ==> #i = #j"
+
+// RFC 9846 §5.3 and Appendix F.2 require ordered processing per key.
+// The local sequence number advances even when a secret was revealed.
+lemma recordOrder:
+  all-traces "All s d k n v a m c t #i. Accepted(s,d,k,succ(n),v,a,m,c,t) @i ==>
+    (Ex w b p z u #j. Accepted(s,d,k,n,w,b,p,z,u) @j & #j < #i)"
+
+lemma executable:
+  exists-trace "Ex s b x k u v w m p q y #a #i #j #r #h #o #l.
+    Exposed(s,server(),b) @a &
+    Wrote(s,client(),k,zero(),v,m) @i &
+    Wrote(s,client(),k,succ(zero()),w,p) @j &
+    Erased(s,client(),x,k) @r &
+    Exposed(s,client(),update(x)) @h & K(update(x)) @o &
+    Wrote(s,client(),u,zero(),y,q) @l &
+    #a < #i & #i < #j & #j < #r & #r < #h & #h < #o & #o < #l & not (k = u)"
+
+// Under one key the receiver accepts the chosen block before the private one.
+// After delivery each endpoint reveals only the successor. The sender's
+// reveal comes before the receiver erases its own copy.
+lemma delivery:
+  exists-trace "Ex s k v w a b m c t x c0 t0 #i #o #j #l #r #u #q #e #f.
+    Chosen(s,client(),k,zero(),v,b) @i &
+    Accepted(s,client(),k,zero(),v,a,b,c0,t0) @o &
+    Protected(s,client(),k,succ(zero()),w,m) @j &
+    Accepted(s,client(),k,succ(zero()),w,a,m,c,t) @l &
+    Erased(s,client(),x,k) @r & Exposed(s,client(),update(x)) @u & K(update(x)) @q &
+    #i < #o & #o < #j & #j < #l & #l < #r & #r < #u & #u < #q &
+    ReadErased(s,client(),x,k) @e & ReadExposed(s,client(),update(x)) @f &
+    #q < #e & #e < #f & not (x = update(x)) &
+    (All y #p. Exposed(s,client(),y) @p ==> #p = #u) &
+    (All y #p. ReadExposed(s,client(),y) @p ==> #p = #f)"
+
+// The adversary supplies both blocks, waits until the sender erases the
+// write key and learns the next secret before delivering the earlier tag.
+// Only then does it reveal the receiver's still current old secret.
+lemma publicBlocks:
+  exists-trace "Ex s k v m t x #i #q #h #u #j #r #f #g.
+    Tagged(s,client(),k,zero(),v,m) @i &
+    Sent(s,client(),k,zero(),v,'header',m,'known',t) @i &
+    Erased(s,client(),x,k) @q & Exposed(s,client(),update(x)) @h &
+    K(update(x)) @u & K(t) @j & Accepted(s,client(),k,zero(),v,'header',m,'known',t) @r &
+    ReadExposed(s,client(),x) @f & K(x) @g &
+    #i < #q & #q < #h & #h < #u & #u < #j & #j < #r & #r < #f & #f < #g &
+    (All y #p. Exposed(s,client(),y) @p ==> #p = #h) &
+    (All y #p. ReadExposed(s,client(),y) @p ==> #p = #f)"
+
+// The sender already transmits application data under the new key while
+// the KeyUpdate is in flight. The receiver accepts the KeyUpdate first.
+lemma updatedDelivery:
+  exists-trace "Ex s x v w m c t b u #h #i #j #k #l #p.
+    Chosen(s,client(),writeKey(x),zero(),v,'key_update') @h &
+    Erased(s,client(),x,writeKey(x)) @i &
+    Protected(s,client(),writeKey(update(x)),zero(),w,m) @j &
+    Accepted(s,client(),writeKey(x),zero(),v,'header','key_update',c,t) @k &
+    Advanced(s,client(),x,update(x)) @l &
+    Accepted(s,client(),writeKey(update(x)),zero(),w,'header',m,b,u) @p &
+    #h < #i & #i < #j & #j < #k & #k < #l & #l < #p &
+    not (writeKey(x) = writeKey(update(x))) &
+    not (Ex d y #q. Exposed(s,d,y) @q | ReadExposed(s,d,y) @q)"
+
+// The forbidden attack of Joux, SP 800-38D Ref [5] and Appendix A, measured
+// against HTTPS by Böck, Zauner, Devlin, Somorovsky and Jovanovic §3.1.
+// Three records share one nonce. Each tag adds the same mask and the same
+// header and length terms, so the XOR of the three tags keeps one copy of
+// each and is the tag the receiver computes for the XOR of the three
+// ciphertexts, which no sender authenticated. That step is the linearity of
+// GHASH over GF(2^128) and is inside this theory. Factoring a tag difference
+// to recover the hash subkey, which is how Joux recovers it, is not.
+lemma forbiddenAttack:
+  exists-trace "Ex s k v m1 m2 m3 t1 t2 t3 #i #j #l #q.
+    Sent(s,client(),k,zero(),v,'header',m1,'one',t1) @i &
+    Repeated(s,client(),k) @i &
+    Sent(s,client(),k,zero(),v,'header',m2,'two',t2) @j &
+    Repeated(s,client(),k) @j &
+    Sent(s,client(),k,zero(),v,'header',m3,'three',t3) @l &
+    Repeated(s,client(),k) @l &
+    K(fieldXor(fieldXor(t1,t2),t3)) @q & #i < #j & #j < #l & #l < #q &
+    fieldXor(fieldXor(t1,t2),t3) = fieldXor(mul(multiplier(k),fieldXor(fieldXor(
+      mul(multiplier(k),mul(multiplier(k),toField('header'))),
+      mul(multiplier(k),toField(fieldXor(fieldXor('one','two'),'three')))),lengths())),tagPad(k,v)) &
+    not(fieldXor(fieldXor('one','two'),'three') = 'one') &
+    not(fieldXor(fieldXor('one','two'),'three') = 'two') &
+    not(fieldXor(fieldXor('one','two'),'three') = 'three') &
+    not(Ex b y #p. Exposed(s,b,y) @p | ReadExposed(s,b,y) @p)"
+
+end

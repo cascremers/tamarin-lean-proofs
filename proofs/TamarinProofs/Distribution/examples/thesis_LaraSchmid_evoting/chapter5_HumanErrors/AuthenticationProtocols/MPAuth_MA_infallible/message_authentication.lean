@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsConfig.MPAuthMAInfallibleProofs
+
+theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.MPAuth_MA_infallible.message_authentication.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.MPAuth_MA_infallible.deep _root_.MPAuth_MA_infallible.message_authentication.deep :=
+  _root_.MPAuth_MA_infallible.message_authentication.holds

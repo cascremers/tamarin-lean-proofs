@@ -1,0 +1,17 @@
+# Settings for examples/usenix23-ens/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[file]]
+path = "usenix23-ens/dp3t.spthy"
+
+[file.paper]
+reference = "Kevin Morio, Ilkan Esiyok, Dennis Jackson, Robert Künnemann: \"Automated Security Analysis of Exposure Notification Systems\". USENIX Security 2023, pp. 6593-6610, 2023."
+url = "https://www.usenix.org/conference/usenixsecurity23/presentation/morio"
+notes = "Table 1 (page 10 of the USENIX PDF, page 9 of arXiv:2210.00649) gives time, memory and proof steps for upload authorisation and soundness per protocol; Section 5 explains that each lemma states the property with its attack patterns as disjuncts and was proven. Only dp3t.spthy is in the lemma list, with one lemma; the saved summary in the file (line 597) agrees. Reference: dblp key conf/uss/MorioEJK23 found through a web search (the dblp API is behind a bot check); dblp gives no DOI, so the USENIX page is used; full version arXiv:2210.00649 named in the directory README.."
+
+[[file.claim]]
+lemma = "upload_auth"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports a finished proof of upload authorisation for DP3T (75 proof steps; the lemma lists the attack patterns as disjuncts); the saved summary at the end of the file reports upload_auth verified (75 steps)."
+url = "https://www.usenix.org/system/files/usenixsecurity23-morio.pdf#page=10"

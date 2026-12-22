@@ -1,0 +1,21 @@
+/-
+  `noninjectiveagreement_hss_ue_snname_noKeyRev` for
+  `examples/csf26-ac/ccs18-5G-xor-UD/5G-AKA-nonBindingChannel/5G_AKA.spthy`.
+-/
+import TamarinTests5G.ACXorAKA
+import TamarinTests5G.ACXorAKAExportLabelHelpers
+
+open DY Tamarin
+open Tamarin.Notation
+
+namespace «5G_aka»
+
+open AE
+
+theorem noninjectiveagreement_hss_ue_snname_noKeyRev_proof :
+    noninjectiveagreement_hss_ue_snname_noKeyRev := by
+  intro tr h _ _ a b t i hi
+  obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h
+  exact (commit_agree hinv (.inl rfl) hi).1 t (.inl rfl)
+
+end «5G_aka»

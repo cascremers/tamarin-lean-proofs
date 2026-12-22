@@ -1,0 +1,12 @@
+import CorpusLarge.Usenix23SpdmDeviceAttestation.Theory
+import TamarinDyLean.Replay.Semantics
+import TamarinDyLean.Replay.Kernel
+
+set_option maxRecDepth 16384
+set_option maxHeartbeats 8000000
+
+#tamarin_dylean initphase_device_attestation.deep as initphase_device_attestation.Replay
+
+namespace initphase_device_attestation.Replay
+#tamarin_model_correspondence
+end initphase_device_attestation.Replay

@@ -1,0 +1,52 @@
+# Settings for examples/wireguard/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[file]]
+path = "wireguard/wireguard.spthy"
+
+[file.paper]
+reference = "Jason A. Donenfeld, Kevin Milner: \"Formal Verification of the WireGuard Protocol\". Technical report (draft revision b956944, 7 June 2018), wireguard.com"
+url = "https://www.wireguard.com/papers/wireguard-formal-verification.pdf"
+notes = "Section 4.3 (PDF pages 8-10) states \"the following properties are verified by the model\" and gives Lemmas 1-7 as formulas. They were matched to the lemmas of the model (added to Tamarin by Kevin Milner in 2019) by formula: Lemma 1 and 2 to the two disagreement lemmas, Lemma 3 to UKS_resistance, Lemma 4 to key_secrecy, Lemmas 5 and 6 to the conjunction session_uniqueness, Lemma 7 to identity_hiding. The executability lemmas exists_session and exists_two_sessions are not in the report. Reference: not on dblp (SPARQL title search finds no record; only Donenfeld's NDSS 2017 WireGuard paper is listed); not an IACR eprint; read from the authors' PDF."
+
+[[file.claim]]
+lemma = "I_disagreement_implies_Sr_or_SiEi_compromise_and_PSK_compromise"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Report Lemma 1 (unmatched initiator session requires Sr or (Si, Ei) compromise, and Q compromise), listed among the properties \"verified by the model\"; same formula."
+url = "https://www.wireguard.com/papers/wireguard-formal-verification.pdf#page=8"
+
+[[file.claim]]
+lemma = "R_disagreement_implies_Si_or_SrEr_compromise_and_PSK_compromise"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Report Lemma 2 (unmatched responder session requires Si or (Sr, Er) compromise, and Q compromise), listed among the verified properties; same formula."
+url = "https://www.wireguard.com/papers/wireguard-formal-verification.pdf#page=9"
+
+[[file.claim]]
+lemma = "UKS_resistance"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Report Lemma 3 (session derivation implies key agreement, preventing unknown key-share), listed among the verified properties; same formula."
+url = "https://www.wireguard.com/papers/wireguard-formal-verification.pdf#page=9"
+
+[[file.claim]]
+lemma = "key_secrecy"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Report Lemma 4 (key secrecy unless (Si, Ei) or (Sr, Er), and Q, are compromised), listed among the verified properties; same formula."
+url = "https://www.wireguard.com/papers/wireguard-formal-verification.pdf#page=9"
+
+[[file.claim]]
+lemma = "session_uniqueness"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Report Lemmas 5 and 6 (initiator and responder session uniqueness) are listed among the verified properties; the model states both as one conjunction, with the initiator part keeping the PSK fixed."
+url = "https://www.wireguard.com/papers/wireguard-formal-verification.pdf#page=10"
+
+[[file.claim]]
+lemma = "identity_hiding"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Report Lemma 7 (initiator identity surrogate hiding unless Sr, Si or Ei is revealed) is listed among the verified properties; same property."
+url = "https://www.wireguard.com/papers/wireguard-formal-verification.pdf#page=10"

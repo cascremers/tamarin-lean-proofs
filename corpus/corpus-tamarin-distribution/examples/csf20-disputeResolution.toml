@@ -1,0 +1,1083 @@
+# Settings for examples/csf20-disputeResolution/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[file]]
+path = "csf20-disputeResolution/PR1_ShHh.spthy"
+
+[file.paper]
+reference = "David A. Basin, Sasa Radomirovic, Lara Schmid: \"Dispute Resolution in Voting\". CSF 2020, pp. 1-16, 2020."
+url = "https://doi.org/10.1109/CSF49147.2020.00009"
+notes = "The paper states in prose that Tamarin proves timely dispute resolution (TimelyP and AuthP) for the seven minimal protocols Pr1-Pr7 (Theorem 1, page 10 of arXiv:2005.03749v2) and the MixVote properties for one voter (Section VI, page 14), pointing to these files; it has no per-lemma table. Each model file starts with the authors' RESULTS list naming every lemma and its result, which gives the per-lemma claims; the README adds that all PR and non-RF mixvote lemmas were proven automatically. Reference: dblp key conf/csfw/BasinRS20 (and CoRR abs/2005.03749) found through a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "AuthP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma AuthP as verified. The paper reports automated Tamarin proofs that protocol Pr1 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR1_ShHh.spthy#L21"
+
+[[file.claim]]
+lemma = "TimelyP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma TimelyP as verified. The paper reports automated Tamarin proofs that protocol Pr1 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR1_ShHh.spthy#L20"
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma functional as verified."
+url = "csf20-disputeResolution/PR1_ShHh.spthy#L19"
+
+[[file]]
+path = "csf20-disputeResolution/PR1_ShHm.spthy"
+
+[file.paper]
+reference = "David A. Basin, Sasa Radomirovic, Lara Schmid: \"Dispute Resolution in Voting\". CSF 2020, pp. 1-16, 2020."
+url = "https://doi.org/10.1109/CSF49147.2020.00009"
+notes = "The paper states in prose that Tamarin proves timely dispute resolution (TimelyP and AuthP) for the seven minimal protocols Pr1-Pr7 (Theorem 1, page 10 of arXiv:2005.03749v2) and the MixVote properties for one voter (Section VI, page 14), pointing to these files; it has no per-lemma table. Each model file starts with the authors' RESULTS list naming every lemma and its result, which gives the per-lemma claims; the README adds that all PR and non-RF mixvote lemmas were proven automatically. Reference: dblp key conf/csfw/BasinRS20 (and CoRR abs/2005.03749) found through a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "AuthP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma AuthP as verified. The paper reports automated Tamarin proofs that protocol Pr1 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR1_ShHm.spthy#L20"
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma functional as verified."
+url = "csf20-disputeResolution/PR1_ShHm.spthy#L19"
+
+[[file]]
+path = "csf20-disputeResolution/PR1_SmHh.spthy"
+
+[file.paper]
+reference = "David A. Basin, Sasa Radomirovic, Lara Schmid: \"Dispute Resolution in Voting\". CSF 2020, pp. 1-16, 2020."
+url = "https://doi.org/10.1109/CSF49147.2020.00009"
+notes = "The paper states in prose that Tamarin proves timely dispute resolution (TimelyP and AuthP) for the seven minimal protocols Pr1-Pr7 (Theorem 1, page 10 of arXiv:2005.03749v2) and the MixVote properties for one voter (Section VI, page 14), pointing to these files; it has no per-lemma table. Each model file starts with the authors' RESULTS list naming every lemma and its result, which gives the per-lemma claims; the README adds that all PR and non-RF mixvote lemmas were proven automatically. Reference: dblp key conf/csfw/BasinRS20 (and CoRR abs/2005.03749) found through a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "TimelyP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma TimelyP as verified. The paper reports automated Tamarin proofs that protocol Pr1 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR1_SmHh.spthy#L20"
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma functional as verified."
+url = "csf20-disputeResolution/PR1_SmHh.spthy#L19"
+
+[[file]]
+path = "csf20-disputeResolution/PR2_ShHh.spthy"
+
+[file.paper]
+reference = "David A. Basin, Sasa Radomirovic, Lara Schmid: \"Dispute Resolution in Voting\". CSF 2020, pp. 1-16, 2020."
+url = "https://doi.org/10.1109/CSF49147.2020.00009"
+notes = "The paper states in prose that Tamarin proves timely dispute resolution (TimelyP and AuthP) for the seven minimal protocols Pr1-Pr7 (Theorem 1, page 10 of arXiv:2005.03749v2) and the MixVote properties for one voter (Section VI, page 14), pointing to these files; it has no per-lemma table. Each model file starts with the authors' RESULTS list naming every lemma and its result, which gives the per-lemma claims; the README adds that all PR and non-RF mixvote lemmas were proven automatically. Reference: dblp key conf/csfw/BasinRS20 (and CoRR abs/2005.03749) found through a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "AuthP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma AuthP as verified. The paper reports automated Tamarin proofs that protocol Pr2 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR2_ShHh.spthy#L21"
+
+[[file.claim]]
+lemma = "TimelyP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma TimelyP as verified. The paper reports automated Tamarin proofs that protocol Pr2 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR2_ShHh.spthy#L20"
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma functional as verified."
+url = "csf20-disputeResolution/PR2_ShHh.spthy#L19"
+
+[[file]]
+path = "csf20-disputeResolution/PR2_ShHm.spthy"
+
+[file.paper]
+reference = "David A. Basin, Sasa Radomirovic, Lara Schmid: \"Dispute Resolution in Voting\". CSF 2020, pp. 1-16, 2020."
+url = "https://doi.org/10.1109/CSF49147.2020.00009"
+notes = "The paper states in prose that Tamarin proves timely dispute resolution (TimelyP and AuthP) for the seven minimal protocols Pr1-Pr7 (Theorem 1, page 10 of arXiv:2005.03749v2) and the MixVote properties for one voter (Section VI, page 14), pointing to these files; it has no per-lemma table. Each model file starts with the authors' RESULTS list naming every lemma and its result, which gives the per-lemma claims; the README adds that all PR and non-RF mixvote lemmas were proven automatically. Reference: dblp key conf/csfw/BasinRS20 (and CoRR abs/2005.03749) found through a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "AuthP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma AuthP as verified. The paper reports automated Tamarin proofs that protocol Pr2 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR2_ShHm.spthy#L20"
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma functional as verified."
+url = "csf20-disputeResolution/PR2_ShHm.spthy#L19"
+
+[[file]]
+path = "csf20-disputeResolution/PR2_SmHh.spthy"
+
+[file.paper]
+reference = "David A. Basin, Sasa Radomirovic, Lara Schmid: \"Dispute Resolution in Voting\". CSF 2020, pp. 1-16, 2020."
+url = "https://doi.org/10.1109/CSF49147.2020.00009"
+notes = "The paper states in prose that Tamarin proves timely dispute resolution (TimelyP and AuthP) for the seven minimal protocols Pr1-Pr7 (Theorem 1, page 10 of arXiv:2005.03749v2) and the MixVote properties for one voter (Section VI, page 14), pointing to these files; it has no per-lemma table. Each model file starts with the authors' RESULTS list naming every lemma and its result, which gives the per-lemma claims; the README adds that all PR and non-RF mixvote lemmas were proven automatically. Reference: dblp key conf/csfw/BasinRS20 (and CoRR abs/2005.03749) found through a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "TimelyP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma TimelyP as verified. The paper reports automated Tamarin proofs that protocol Pr2 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR2_SmHh.spthy#L20"
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma functional as verified."
+url = "csf20-disputeResolution/PR2_SmHh.spthy#L19"
+
+[[file]]
+path = "csf20-disputeResolution/PR3_ShHh.spthy"
+
+[file.paper]
+reference = "David A. Basin, Sasa Radomirovic, Lara Schmid: \"Dispute Resolution in Voting\". CSF 2020, pp. 1-16, 2020."
+url = "https://doi.org/10.1109/CSF49147.2020.00009"
+notes = "The paper states in prose that Tamarin proves timely dispute resolution (TimelyP and AuthP) for the seven minimal protocols Pr1-Pr7 (Theorem 1, page 10 of arXiv:2005.03749v2) and the MixVote properties for one voter (Section VI, page 14), pointing to these files; it has no per-lemma table. Each model file starts with the authors' RESULTS list naming every lemma and its result, which gives the per-lemma claims; the README adds that all PR and non-RF mixvote lemmas were proven automatically. Reference: dblp key conf/csfw/BasinRS20 (and CoRR abs/2005.03749) found through a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "AuthP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma AuthP as verified. The paper reports automated Tamarin proofs that protocol Pr3 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR3_ShHh.spthy#L21"
+
+[[file.claim]]
+lemma = "TimelyP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma TimelyP as verified. The paper reports automated Tamarin proofs that protocol Pr3 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR3_ShHh.spthy#L20"
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma functional as verified."
+url = "csf20-disputeResolution/PR3_ShHh.spthy#L19"
+
+[[file]]
+path = "csf20-disputeResolution/PR3_ShHm.spthy"
+
+[file.paper]
+reference = "David A. Basin, Sasa Radomirovic, Lara Schmid: \"Dispute Resolution in Voting\". CSF 2020, pp. 1-16, 2020."
+url = "https://doi.org/10.1109/CSF49147.2020.00009"
+notes = "The paper states in prose that Tamarin proves timely dispute resolution (TimelyP and AuthP) for the seven minimal protocols Pr1-Pr7 (Theorem 1, page 10 of arXiv:2005.03749v2) and the MixVote properties for one voter (Section VI, page 14), pointing to these files; it has no per-lemma table. Each model file starts with the authors' RESULTS list naming every lemma and its result, which gives the per-lemma claims; the README adds that all PR and non-RF mixvote lemmas were proven automatically. Reference: dblp key conf/csfw/BasinRS20 (and CoRR abs/2005.03749) found through a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "AuthP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma AuthP as verified. The paper reports automated Tamarin proofs that protocol Pr3 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR3_ShHm.spthy#L20"
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma functional as verified."
+url = "csf20-disputeResolution/PR3_ShHm.spthy#L19"
+
+[[file]]
+path = "csf20-disputeResolution/PR3_SmHh.spthy"
+
+[file.paper]
+reference = "David A. Basin, Sasa Radomirovic, Lara Schmid: \"Dispute Resolution in Voting\". CSF 2020, pp. 1-16, 2020."
+url = "https://doi.org/10.1109/CSF49147.2020.00009"
+notes = "The paper states in prose that Tamarin proves timely dispute resolution (TimelyP and AuthP) for the seven minimal protocols Pr1-Pr7 (Theorem 1, page 10 of arXiv:2005.03749v2) and the MixVote properties for one voter (Section VI, page 14), pointing to these files; it has no per-lemma table. Each model file starts with the authors' RESULTS list naming every lemma and its result, which gives the per-lemma claims; the README adds that all PR and non-RF mixvote lemmas were proven automatically. Reference: dblp key conf/csfw/BasinRS20 (and CoRR abs/2005.03749) found through a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "TimelyP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma TimelyP as verified. The paper reports automated Tamarin proofs that protocol Pr3 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR3_SmHh.spthy#L20"
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma functional as verified."
+url = "csf20-disputeResolution/PR3_SmHh.spthy#L19"
+
+[[file]]
+path = "csf20-disputeResolution/PR4_ShHh.spthy"
+
+[file.paper]
+reference = "David A. Basin, Sasa Radomirovic, Lara Schmid: \"Dispute Resolution in Voting\". CSF 2020, pp. 1-16, 2020."
+url = "https://doi.org/10.1109/CSF49147.2020.00009"
+notes = "The paper states in prose that Tamarin proves timely dispute resolution (TimelyP and AuthP) for the seven minimal protocols Pr1-Pr7 (Theorem 1, page 10 of arXiv:2005.03749v2) and the MixVote properties for one voter (Section VI, page 14), pointing to these files; it has no per-lemma table. Each model file starts with the authors' RESULTS list naming every lemma and its result, which gives the per-lemma claims; the README adds that all PR and non-RF mixvote lemmas were proven automatically. Reference: dblp key conf/csfw/BasinRS20 (and CoRR abs/2005.03749) found through a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "AuthP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma AuthP as verified. The paper reports automated Tamarin proofs that protocol Pr4 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR4_ShHh.spthy#L29"
+
+[[file.claim]]
+lemma = "TimelyP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma TimelyP as verified. The paper reports automated Tamarin proofs that protocol Pr4 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR4_ShHh.spthy#L28"
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma functional as verified."
+url = "csf20-disputeResolution/PR4_ShHh.spthy#L27"
+
+[[file.claim]]
+lemma = "onlyonce1"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce1 as verified."
+url = "csf20-disputeResolution/PR4_ShHh.spthy#L20"
+
+[[file.claim]]
+lemma = "onlyonce2"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce2 as verified."
+url = "csf20-disputeResolution/PR4_ShHh.spthy#L21"
+
+[[file.claim]]
+lemma = "onlyonce3"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce3 as verified."
+url = "csf20-disputeResolution/PR4_ShHh.spthy#L22"
+
+[[file.claim]]
+lemma = "onlyonce4"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce4 as verified."
+url = "csf20-disputeResolution/PR4_ShHh.spthy#L23"
+
+[[file.claim]]
+lemma = "onlyonce5"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce5 as verified."
+url = "csf20-disputeResolution/PR4_ShHh.spthy#L24"
+
+[[file.claim]]
+lemma = "onlyonce6"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce6 as verified."
+url = "csf20-disputeResolution/PR4_ShHh.spthy#L25"
+
+[[file.claim]]
+lemma = "onlyonce7"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce7 as verified."
+url = "csf20-disputeResolution/PR4_ShHh.spthy#L26"
+
+[[file]]
+path = "csf20-disputeResolution/PR4_ShHm.spthy"
+
+[file.paper]
+reference = "David A. Basin, Sasa Radomirovic, Lara Schmid: \"Dispute Resolution in Voting\". CSF 2020, pp. 1-16, 2020."
+url = "https://doi.org/10.1109/CSF49147.2020.00009"
+notes = "The paper states in prose that Tamarin proves timely dispute resolution (TimelyP and AuthP) for the seven minimal protocols Pr1-Pr7 (Theorem 1, page 10 of arXiv:2005.03749v2) and the MixVote properties for one voter (Section VI, page 14), pointing to these files; it has no per-lemma table. Each model file starts with the authors' RESULTS list naming every lemma and its result, which gives the per-lemma claims; the README adds that all PR and non-RF mixvote lemmas were proven automatically. Reference: dblp key conf/csfw/BasinRS20 (and CoRR abs/2005.03749) found through a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "AuthP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma AuthP as verified. The paper reports automated Tamarin proofs that protocol Pr4 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR4_ShHm.spthy#L25"
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma functional as verified."
+url = "csf20-disputeResolution/PR4_ShHm.spthy#L24"
+
+[[file.claim]]
+lemma = "onlyonce3"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce3 as verified."
+url = "csf20-disputeResolution/PR4_ShHm.spthy#L20"
+
+[[file.claim]]
+lemma = "onlyonce4"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce4 as verified."
+url = "csf20-disputeResolution/PR4_ShHm.spthy#L21"
+
+[[file.claim]]
+lemma = "onlyonce5"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce5 as verified."
+url = "csf20-disputeResolution/PR4_ShHm.spthy#L22"
+
+[[file.claim]]
+lemma = "onlyonce7"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce7 as verified."
+url = "csf20-disputeResolution/PR4_ShHm.spthy#L23"
+
+[[file]]
+path = "csf20-disputeResolution/PR4_SmHh.spthy"
+
+[file.paper]
+reference = "David A. Basin, Sasa Radomirovic, Lara Schmid: \"Dispute Resolution in Voting\". CSF 2020, pp. 1-16, 2020."
+url = "https://doi.org/10.1109/CSF49147.2020.00009"
+notes = "The paper states in prose that Tamarin proves timely dispute resolution (TimelyP and AuthP) for the seven minimal protocols Pr1-Pr7 (Theorem 1, page 10 of arXiv:2005.03749v2) and the MixVote properties for one voter (Section VI, page 14), pointing to these files; it has no per-lemma table. Each model file starts with the authors' RESULTS list naming every lemma and its result, which gives the per-lemma claims; the README adds that all PR and non-RF mixvote lemmas were proven automatically. Reference: dblp key conf/csfw/BasinRS20 (and CoRR abs/2005.03749) found through a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "TimelyP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma TimelyP as verified. The paper reports automated Tamarin proofs that protocol Pr4 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR4_SmHh.spthy#L28"
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma functional as verified."
+url = "csf20-disputeResolution/PR4_SmHh.spthy#L27"
+
+[[file.claim]]
+lemma = "onlyonce1"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce1 as verified."
+url = "csf20-disputeResolution/PR4_SmHh.spthy#L20"
+
+[[file.claim]]
+lemma = "onlyonce2"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce2 as verified."
+url = "csf20-disputeResolution/PR4_SmHh.spthy#L21"
+
+[[file.claim]]
+lemma = "onlyonce3"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce3 as verified."
+url = "csf20-disputeResolution/PR4_SmHh.spthy#L22"
+
+[[file.claim]]
+lemma = "onlyonce4"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce4 as verified."
+url = "csf20-disputeResolution/PR4_SmHh.spthy#L23"
+
+[[file.claim]]
+lemma = "onlyonce5"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce5 as verified."
+url = "csf20-disputeResolution/PR4_SmHh.spthy#L24"
+
+[[file.claim]]
+lemma = "onlyonce6"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce6 as verified."
+url = "csf20-disputeResolution/PR4_SmHh.spthy#L25"
+
+[[file.claim]]
+lemma = "onlyonce7"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce7 as verified."
+url = "csf20-disputeResolution/PR4_SmHh.spthy#L26"
+
+[[file]]
+path = "csf20-disputeResolution/PR5_ShHh.spthy"
+
+[file.paper]
+reference = "David A. Basin, Sasa Radomirovic, Lara Schmid: \"Dispute Resolution in Voting\". CSF 2020, pp. 1-16, 2020."
+url = "https://doi.org/10.1109/CSF49147.2020.00009"
+notes = "The paper states in prose that Tamarin proves timely dispute resolution (TimelyP and AuthP) for the seven minimal protocols Pr1-Pr7 (Theorem 1, page 10 of arXiv:2005.03749v2) and the MixVote properties for one voter (Section VI, page 14), pointing to these files; it has no per-lemma table. Each model file starts with the authors' RESULTS list naming every lemma and its result, which gives the per-lemma claims; the README adds that all PR and non-RF mixvote lemmas were proven automatically. Reference: dblp key conf/csfw/BasinRS20 (and CoRR abs/2005.03749) found through a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "AuthP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma AuthP as verified. The paper reports automated Tamarin proofs that protocol Pr5 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR5_ShHh.spthy#L21"
+
+[[file.claim]]
+lemma = "TimelyP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma TimelyP as verified. The paper reports automated Tamarin proofs that protocol Pr5 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR5_ShHh.spthy#L20"
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma functional as verified."
+url = "csf20-disputeResolution/PR5_ShHh.spthy#L19"
+
+[[file]]
+path = "csf20-disputeResolution/PR5_ShHm.spthy"
+
+[file.paper]
+reference = "David A. Basin, Sasa Radomirovic, Lara Schmid: \"Dispute Resolution in Voting\". CSF 2020, pp. 1-16, 2020."
+url = "https://doi.org/10.1109/CSF49147.2020.00009"
+notes = "The paper states in prose that Tamarin proves timely dispute resolution (TimelyP and AuthP) for the seven minimal protocols Pr1-Pr7 (Theorem 1, page 10 of arXiv:2005.03749v2) and the MixVote properties for one voter (Section VI, page 14), pointing to these files; it has no per-lemma table. Each model file starts with the authors' RESULTS list naming every lemma and its result, which gives the per-lemma claims; the README adds that all PR and non-RF mixvote lemmas were proven automatically. Reference: dblp key conf/csfw/BasinRS20 (and CoRR abs/2005.03749) found through a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "AuthP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma AuthP as verified. The paper reports automated Tamarin proofs that protocol Pr5 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR5_ShHm.spthy#L19"
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma functional as verified."
+url = "csf20-disputeResolution/PR5_ShHm.spthy#L18"
+
+[[file]]
+path = "csf20-disputeResolution/PR5_SmHh.spthy"
+
+[file.paper]
+reference = "David A. Basin, Sasa Radomirovic, Lara Schmid: \"Dispute Resolution in Voting\". CSF 2020, pp. 1-16, 2020."
+url = "https://doi.org/10.1109/CSF49147.2020.00009"
+notes = "The paper states in prose that Tamarin proves timely dispute resolution (TimelyP and AuthP) for the seven minimal protocols Pr1-Pr7 (Theorem 1, page 10 of arXiv:2005.03749v2) and the MixVote properties for one voter (Section VI, page 14), pointing to these files; it has no per-lemma table. Each model file starts with the authors' RESULTS list naming every lemma and its result, which gives the per-lemma claims; the README adds that all PR and non-RF mixvote lemmas were proven automatically. Reference: dblp key conf/csfw/BasinRS20 (and CoRR abs/2005.03749) found through a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "TimelyP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma TimelyP as verified. The paper reports automated Tamarin proofs that protocol Pr5 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR5_SmHh.spthy#L20"
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma functional as verified."
+url = "csf20-disputeResolution/PR5_SmHh.spthy#L19"
+
+[[file]]
+path = "csf20-disputeResolution/PR6_ShHh.spthy"
+
+[file.paper]
+reference = "David A. Basin, Sasa Radomirovic, Lara Schmid: \"Dispute Resolution in Voting\". CSF 2020, pp. 1-16, 2020."
+url = "https://doi.org/10.1109/CSF49147.2020.00009"
+notes = "The paper states in prose that Tamarin proves timely dispute resolution (TimelyP and AuthP) for the seven minimal protocols Pr1-Pr7 (Theorem 1, page 10 of arXiv:2005.03749v2) and the MixVote properties for one voter (Section VI, page 14), pointing to these files; it has no per-lemma table. Each model file starts with the authors' RESULTS list naming every lemma and its result, which gives the per-lemma claims; the README adds that all PR and non-RF mixvote lemmas were proven automatically. Reference: dblp key conf/csfw/BasinRS20 (and CoRR abs/2005.03749) found through a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "AuthP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma AuthP as verified. The paper reports automated Tamarin proofs that protocol Pr6 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR6_ShHh.spthy#L21"
+
+[[file.claim]]
+lemma = "TimelyP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma TimelyP as verified. The paper reports automated Tamarin proofs that protocol Pr6 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR6_ShHh.spthy#L20"
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma functional as verified."
+url = "csf20-disputeResolution/PR6_ShHh.spthy#L19"
+
+[[file]]
+path = "csf20-disputeResolution/PR6_ShHm.spthy"
+
+[file.paper]
+reference = "David A. Basin, Sasa Radomirovic, Lara Schmid: \"Dispute Resolution in Voting\". CSF 2020, pp. 1-16, 2020."
+url = "https://doi.org/10.1109/CSF49147.2020.00009"
+notes = "The paper states in prose that Tamarin proves timely dispute resolution (TimelyP and AuthP) for the seven minimal protocols Pr1-Pr7 (Theorem 1, page 10 of arXiv:2005.03749v2) and the MixVote properties for one voter (Section VI, page 14), pointing to these files; it has no per-lemma table. Each model file starts with the authors' RESULTS list naming every lemma and its result, which gives the per-lemma claims; the README adds that all PR and non-RF mixvote lemmas were proven automatically. Reference: dblp key conf/csfw/BasinRS20 (and CoRR abs/2005.03749) found through a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "AuthP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma AuthP as verified. The paper reports automated Tamarin proofs that protocol Pr6 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR6_ShHm.spthy#L20"
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma functional as verified."
+url = "csf20-disputeResolution/PR6_ShHm.spthy#L19"
+
+[[file]]
+path = "csf20-disputeResolution/PR6_SmHh.spthy"
+
+[file.paper]
+reference = "David A. Basin, Sasa Radomirovic, Lara Schmid: \"Dispute Resolution in Voting\". CSF 2020, pp. 1-16, 2020."
+url = "https://doi.org/10.1109/CSF49147.2020.00009"
+notes = "The paper states in prose that Tamarin proves timely dispute resolution (TimelyP and AuthP) for the seven minimal protocols Pr1-Pr7 (Theorem 1, page 10 of arXiv:2005.03749v2) and the MixVote properties for one voter (Section VI, page 14), pointing to these files; it has no per-lemma table. Each model file starts with the authors' RESULTS list naming every lemma and its result, which gives the per-lemma claims; the README adds that all PR and non-RF mixvote lemmas were proven automatically. Reference: dblp key conf/csfw/BasinRS20 (and CoRR abs/2005.03749) found through a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "TimelyP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma TimelyP as verified. The paper reports automated Tamarin proofs that protocol Pr6 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR6_SmHh.spthy#L20"
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma functional as verified."
+url = "csf20-disputeResolution/PR6_SmHh.spthy#L19"
+
+[[file]]
+path = "csf20-disputeResolution/PR7_ShHh.spthy"
+
+[file.paper]
+reference = "David A. Basin, Sasa Radomirovic, Lara Schmid: \"Dispute Resolution in Voting\". CSF 2020, pp. 1-16, 2020."
+url = "https://doi.org/10.1109/CSF49147.2020.00009"
+notes = "The paper states in prose that Tamarin proves timely dispute resolution (TimelyP and AuthP) for the seven minimal protocols Pr1-Pr7 (Theorem 1, page 10 of arXiv:2005.03749v2) and the MixVote properties for one voter (Section VI, page 14), pointing to these files; it has no per-lemma table. Each model file starts with the authors' RESULTS list naming every lemma and its result, which gives the per-lemma claims; the README adds that all PR and non-RF mixvote lemmas were proven automatically. Reference: dblp key conf/csfw/BasinRS20 (and CoRR abs/2005.03749) found through a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "AuthP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma AuthP as verified. The paper reports automated Tamarin proofs that protocol Pr7 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR7_ShHh.spthy#L27"
+
+[[file.claim]]
+lemma = "TimelyP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma TimelyP as verified. The paper reports automated Tamarin proofs that protocol Pr7 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR7_ShHh.spthy#L26"
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma functional as verified."
+url = "csf20-disputeResolution/PR7_ShHh.spthy#L25"
+
+[[file.claim]]
+lemma = "onlyonce1"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce1 as verified."
+url = "csf20-disputeResolution/PR7_ShHh.spthy#L20"
+
+[[file.claim]]
+lemma = "onlyonce2"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce2 as verified."
+url = "csf20-disputeResolution/PR7_ShHh.spthy#L21"
+
+[[file.claim]]
+lemma = "onlyonce3"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce3 as verified."
+url = "csf20-disputeResolution/PR7_ShHh.spthy#L22"
+
+[[file.claim]]
+lemma = "onlyonce4"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce4 as verified."
+url = "csf20-disputeResolution/PR7_ShHh.spthy#L23"
+
+[[file.claim]]
+lemma = "onlyonce5"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce5 as verified."
+url = "csf20-disputeResolution/PR7_ShHh.spthy#L24"
+
+[[file]]
+path = "csf20-disputeResolution/PR7_ShHm.spthy"
+
+[file.paper]
+reference = "David A. Basin, Sasa Radomirovic, Lara Schmid: \"Dispute Resolution in Voting\". CSF 2020, pp. 1-16, 2020."
+url = "https://doi.org/10.1109/CSF49147.2020.00009"
+notes = "The paper states in prose that Tamarin proves timely dispute resolution (TimelyP and AuthP) for the seven minimal protocols Pr1-Pr7 (Theorem 1, page 10 of arXiv:2005.03749v2) and the MixVote properties for one voter (Section VI, page 14), pointing to these files; it has no per-lemma table. Each model file starts with the authors' RESULTS list naming every lemma and its result, which gives the per-lemma claims; the README adds that all PR and non-RF mixvote lemmas were proven automatically. Reference: dblp key conf/csfw/BasinRS20 (and CoRR abs/2005.03749) found through a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "AuthP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma AuthP as verified. The paper reports automated Tamarin proofs that protocol Pr7 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR7_ShHm.spthy#L23"
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma functional as verified."
+url = "csf20-disputeResolution/PR7_ShHm.spthy#L22"
+
+[[file.claim]]
+lemma = "onlyonce3"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce3 as verified."
+url = "csf20-disputeResolution/PR7_ShHm.spthy#L20"
+
+[[file.claim]]
+lemma = "onlyonce5"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce5 as verified."
+url = "csf20-disputeResolution/PR7_ShHm.spthy#L21"
+
+[[file]]
+path = "csf20-disputeResolution/PR7_SmHh.spthy"
+
+[file.paper]
+reference = "David A. Basin, Sasa Radomirovic, Lara Schmid: \"Dispute Resolution in Voting\". CSF 2020, pp. 1-16, 2020."
+url = "https://doi.org/10.1109/CSF49147.2020.00009"
+notes = "The paper states in prose that Tamarin proves timely dispute resolution (TimelyP and AuthP) for the seven minimal protocols Pr1-Pr7 (Theorem 1, page 10 of arXiv:2005.03749v2) and the MixVote properties for one voter (Section VI, page 14), pointing to these files; it has no per-lemma table. Each model file starts with the authors' RESULTS list naming every lemma and its result, which gives the per-lemma claims; the README adds that all PR and non-RF mixvote lemmas were proven automatically. Reference: dblp key conf/csfw/BasinRS20 (and CoRR abs/2005.03749) found through a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "TimelyP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma TimelyP as verified. The paper reports automated Tamarin proofs that protocol Pr7 achieves timely dispute resolution (TimelyP and AuthP) in its topology."
+url = "csf20-disputeResolution/PR7_SmHh.spthy#L26"
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma functional as verified."
+url = "csf20-disputeResolution/PR7_SmHh.spthy#L25"
+
+[[file.claim]]
+lemma = "onlyonce1"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce1 as verified."
+url = "csf20-disputeResolution/PR7_SmHh.spthy#L20"
+
+[[file.claim]]
+lemma = "onlyonce2"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce2 as verified."
+url = "csf20-disputeResolution/PR7_SmHh.spthy#L21"
+
+[[file.claim]]
+lemma = "onlyonce3"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce3 as verified."
+url = "csf20-disputeResolution/PR7_SmHh.spthy#L22"
+
+[[file.claim]]
+lemma = "onlyonce4"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce4 as verified."
+url = "csf20-disputeResolution/PR7_SmHh.spthy#L23"
+
+[[file.claim]]
+lemma = "onlyonce5"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce5 as verified."
+url = "csf20-disputeResolution/PR7_SmHh.spthy#L24"
+
+[[file]]
+path = "csf20-disputeResolution/mixvote_ShHh.spthy"
+
+[file.paper]
+reference = "David A. Basin, Sasa Radomirovic, Lara Schmid: \"Dispute Resolution in Voting\". CSF 2020, pp. 1-16, 2020."
+url = "https://doi.org/10.1109/CSF49147.2020.00009"
+notes = "The paper states in prose that Tamarin proves timely dispute resolution (TimelyP and AuthP) for the seven minimal protocols Pr1-Pr7 (Theorem 1, page 10 of arXiv:2005.03749v2) and the MixVote properties for one voter (Section VI, page 14), pointing to these files; it has no per-lemma table. Each model file starts with the authors' RESULTS list naming every lemma and its result, which gives the per-lemma claims; the README adds that all PR and non-RF mixvote lemmas were proven automatically. Reference: dblp key conf/csfw/BasinRS20 (and CoRR abs/2005.03749) found through a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "AuthP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma AuthP as verified."
+url = "csf20-disputeResolution/mixvote_ShHh.spthy#L35"
+
+[[file.claim]]
+lemma = "EligVerif"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list says EligVerif was verified with the channel restrictions disabled, which they argue implies it for this model (a superset of its traces satisfies the property)."
+url = "csf20-disputeResolution/mixvote_ShHh.spthy#L42"
+
+[[file.claim]]
+lemma = "TalliedAsRecorded"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma TalliedAsRecorded as verified."
+url = "csf20-disputeResolution/mixvote_ShHh.spthy#L41"
+
+[[file.claim]]
+lemma = "TimelyP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma TimelyP as verified."
+url = "csf20-disputeResolution/mixvote_ShHh.spthy#L34"
+
+[[file.claim]]
+lemma = "Uniqueness"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma Uniqueness as verified."
+url = "csf20-disputeResolution/mixvote_ShHh.spthy#L36"
+
+[[file.claim]]
+lemma = "VoterC"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma VoterC as verified."
+url = "csf20-disputeResolution/mixvote_ShHh.spthy#L33"
+
+[[file.claim]]
+lemma = "ballotsFromVoters"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma ballotsFromVoters as verified."
+url = "csf20-disputeResolution/mixvote_ShHh.spthy#L39"
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma functional as verified."
+url = "csf20-disputeResolution/mixvote_ShHh.spthy#L19"
+
+[[file.claim]]
+lemma = "indivVerif"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma indivVerif as verified."
+url = "csf20-disputeResolution/mixvote_ShHh.spthy#L32"
+
+[[file.claim]]
+lemma = "onlyonce1"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce1 as verified."
+url = "csf20-disputeResolution/mixvote_ShHh.spthy#L21"
+
+[[file.claim]]
+lemma = "onlyonce10"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce10 as verified."
+url = "csf20-disputeResolution/mixvote_ShHh.spthy#L30"
+
+[[file.claim]]
+lemma = "onlyonce2"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce2 as verified."
+url = "csf20-disputeResolution/mixvote_ShHh.spthy#L22"
+
+[[file.claim]]
+lemma = "onlyonce3"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce3 as verified."
+url = "csf20-disputeResolution/mixvote_ShHh.spthy#L23"
+
+[[file.claim]]
+lemma = "onlyonce4"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce4 as verified."
+url = "csf20-disputeResolution/mixvote_ShHh.spthy#L24"
+
+[[file.claim]]
+lemma = "onlyonce5"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce5 as verified."
+url = "csf20-disputeResolution/mixvote_ShHh.spthy#L25"
+
+[[file.claim]]
+lemma = "onlyonce6"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce6 as verified."
+url = "csf20-disputeResolution/mixvote_ShHh.spthy#L26"
+
+[[file.claim]]
+lemma = "onlyonce7"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce7 as verified."
+url = "csf20-disputeResolution/mixvote_ShHh.spthy#L27"
+
+[[file.claim]]
+lemma = "onlyonce8"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce8 as verified."
+url = "csf20-disputeResolution/mixvote_ShHh.spthy#L28"
+
+[[file.claim]]
+lemma = "onlyonce9"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce9 as verified."
+url = "csf20-disputeResolution/mixvote_ShHh.spthy#L29"
+
+[[file.claim]]
+lemma = "secretSskD"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma secretSskD as verified."
+url = "csf20-disputeResolution/mixvote_ShHh.spthy#L38"
+
+[[file]]
+path = "csf20-disputeResolution/mixvote_ShHm.spthy"
+
+[file.paper]
+reference = "David A. Basin, Sasa Radomirovic, Lara Schmid: \"Dispute Resolution in Voting\". CSF 2020, pp. 1-16, 2020."
+url = "https://doi.org/10.1109/CSF49147.2020.00009"
+notes = "The paper states in prose that Tamarin proves timely dispute resolution (TimelyP and AuthP) for the seven minimal protocols Pr1-Pr7 (Theorem 1, page 10 of arXiv:2005.03749v2) and the MixVote properties for one voter (Section VI, page 14), pointing to these files; it has no per-lemma table. Each model file starts with the authors' RESULTS list naming every lemma and its result, which gives the per-lemma claims; the README adds that all PR and non-RF mixvote lemmas were proven automatically. Reference: dblp key conf/csfw/BasinRS20 (and CoRR abs/2005.03749) found through a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "AuthP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma AuthP as verified."
+url = "csf20-disputeResolution/mixvote_ShHm.spthy#L28"
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma functional as verified."
+url = "csf20-disputeResolution/mixvote_ShHm.spthy#L19"
+
+[[file.claim]]
+lemma = "onlyonce10"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce10 as verified."
+url = "csf20-disputeResolution/mixvote_ShHm.spthy#L26"
+
+[[file.claim]]
+lemma = "onlyonce5"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce5 as verified."
+url = "csf20-disputeResolution/mixvote_ShHm.spthy#L21"
+
+[[file.claim]]
+lemma = "onlyonce6"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce6 as verified."
+url = "csf20-disputeResolution/mixvote_ShHm.spthy#L22"
+
+[[file.claim]]
+lemma = "onlyonce7"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce7 as verified."
+url = "csf20-disputeResolution/mixvote_ShHm.spthy#L23"
+
+[[file.claim]]
+lemma = "onlyonce8"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce8 as verified."
+url = "csf20-disputeResolution/mixvote_ShHm.spthy#L24"
+
+[[file.claim]]
+lemma = "onlyonce9"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce9 as verified."
+url = "csf20-disputeResolution/mixvote_ShHm.spthy#L25"
+
+[[file.claim]]
+lemma = "secretSskD"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma secretSskD as verified."
+url = "csf20-disputeResolution/mixvote_ShHm.spthy#L30"
+
+[[file]]
+path = "csf20-disputeResolution/mixvote_SmHh.spthy"
+
+[file.paper]
+reference = "David A. Basin, Sasa Radomirovic, Lara Schmid: \"Dispute Resolution in Voting\". CSF 2020, pp. 1-16, 2020."
+url = "https://doi.org/10.1109/CSF49147.2020.00009"
+notes = "The paper states in prose that Tamarin proves timely dispute resolution (TimelyP and AuthP) for the seven minimal protocols Pr1-Pr7 (Theorem 1, page 10 of arXiv:2005.03749v2) and the MixVote properties for one voter (Section VI, page 14), pointing to these files; it has no per-lemma table. Each model file starts with the authors' RESULTS list naming every lemma and its result, which gives the per-lemma claims; the README adds that all PR and non-RF mixvote lemmas were proven automatically. Reference: dblp key conf/csfw/BasinRS20 (and CoRR abs/2005.03749) found through a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "EligVerif"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list says EligVerif was verified with the channel restrictions disabled, which they argue implies it for this model (a superset of its traces satisfies the property)."
+url = "csf20-disputeResolution/mixvote_SmHh.spthy#L41"
+
+[[file.claim]]
+lemma = "TalliedAsRecorded"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma TalliedAsRecorded as verified."
+url = "csf20-disputeResolution/mixvote_SmHh.spthy#L40"
+
+[[file.claim]]
+lemma = "TimelyP"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma TimelyP as verified."
+url = "csf20-disputeResolution/mixvote_SmHh.spthy#L34"
+
+[[file.claim]]
+lemma = "Uniqueness"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma Uniqueness as verified."
+url = "csf20-disputeResolution/mixvote_SmHh.spthy#L35"
+
+[[file.claim]]
+lemma = "VoterC"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma VoterC as verified."
+url = "csf20-disputeResolution/mixvote_SmHh.spthy#L33"
+
+[[file.claim]]
+lemma = "ballotsFromVoters"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma ballotsFromVoters as verified."
+url = "csf20-disputeResolution/mixvote_SmHh.spthy#L38"
+
+[[file.claim]]
+lemma = "functional"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma functional as verified."
+url = "csf20-disputeResolution/mixvote_SmHh.spthy#L19"
+
+[[file.claim]]
+lemma = "indivVerif"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma indivVerif as verified."
+url = "csf20-disputeResolution/mixvote_SmHh.spthy#L32"
+
+[[file.claim]]
+lemma = "onlyonce1"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce1 as verified."
+url = "csf20-disputeResolution/mixvote_SmHh.spthy#L21"
+
+[[file.claim]]
+lemma = "onlyonce10"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce10 as verified."
+url = "csf20-disputeResolution/mixvote_SmHh.spthy#L30"
+
+[[file.claim]]
+lemma = "onlyonce2"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce2 as verified."
+url = "csf20-disputeResolution/mixvote_SmHh.spthy#L22"
+
+[[file.claim]]
+lemma = "onlyonce3"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce3 as verified."
+url = "csf20-disputeResolution/mixvote_SmHh.spthy#L23"
+
+[[file.claim]]
+lemma = "onlyonce4"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce4 as verified."
+url = "csf20-disputeResolution/mixvote_SmHh.spthy#L24"
+
+[[file.claim]]
+lemma = "onlyonce5"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce5 as verified."
+url = "csf20-disputeResolution/mixvote_SmHh.spthy#L25"
+
+[[file.claim]]
+lemma = "onlyonce6"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce6 as verified."
+url = "csf20-disputeResolution/mixvote_SmHh.spthy#L26"
+
+[[file.claim]]
+lemma = "onlyonce7"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce7 as verified."
+url = "csf20-disputeResolution/mixvote_SmHh.spthy#L27"
+
+[[file.claim]]
+lemma = "onlyonce8"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce8 as verified."
+url = "csf20-disputeResolution/mixvote_SmHh.spthy#L28"
+
+[[file.claim]]
+lemma = "onlyonce9"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma onlyonce9 as verified."
+url = "csf20-disputeResolution/mixvote_SmHh.spthy#L29"
+
+[[file.claim]]
+lemma = "secretSskD"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors' RESULTS list at the top of the file marks lemma secretSskD as verified."
+url = "csf20-disputeResolution/mixvote_SmHh.spthy#L37"

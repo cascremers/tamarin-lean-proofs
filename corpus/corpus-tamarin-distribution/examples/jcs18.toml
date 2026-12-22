@@ -1,0 +1,485 @@
+# Settings for examples/jcs18/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[file]]
+path = "jcs18/ESORICS-symmetric-only/dnp3-amoah-attack.spthy"
+
+[file.paper]
+reference = "Cas Cremers, Martin Dehnel-Wild, Kevin Milner: \"Secure Authentication in the Grid: A Formal Analysis of DNP3: SAv5\". ESORICS 2017 (Part I), LNCS, pp. 389-407, Springer, 2017."
+url = "https://doi.org/10.1007/978-3-319-66402-6_23"
+notes = "The conference version reports AUTH1, AUTH2 and CONF verified for the symmetric-only model (page 14 of the extended version) and discusses the Amoah et al. attack in Section 6 (page 17). Per-lemma claims come from the artifact in ESORICS-symmetric-only/: dnp3-proven.spthy has complete saved proofs for every lemma, and the README calls it the same model as dnp3.spthy."
+
+[[file.claim]]
+lemma = "asdu_agreement_implies_mode_agreement"
+result = "falsified"
+kind = "saved proof"
+evidence = "The saved proof ends in \"SOLVED // trace found\"; the paper's Section 6 reproduces the Amoah et al. attack only in this under-approximated model."
+url = "jcs18/ESORICS-symmetric-only/dnp3-amoah-attack.spthy#L836"
+
+[[file.claim]]
+lemma = "CSQ_Uniqueness"
+result = "verified"
+kind = "saved proof"
+evidence = "The file holds a complete saved proof (induction, no sorry) of CSQ_Uniqueness."
+url = "jcs18/ESORICS-symmetric-only/dnp3-amoah-attack.spthy#L496"
+
+[[file]]
+path = "jcs18/ESORICS-symmetric-only/dnp3-proven.spthy"
+
+[file.paper]
+reference = "Cas Cremers, Martin Dehnel-Wild, Kevin Milner: \"Secure Authentication in the Grid: A Formal Analysis of DNP3: SAv5\". ESORICS 2017 (Part I), LNCS, pp. 389-407, Springer, 2017."
+url = "https://doi.org/10.1007/978-3-319-66402-6_23"
+notes = "The conference version reports AUTH1, AUTH2 and CONF verified for the symmetric-only model (page 14 of the extended version) and discusses the Amoah et al. attack in Section 6 (page 17). Per-lemma claims come from the artifact in ESORICS-symmetric-only/: dnp3-proven.spthy has complete saved proofs for every lemma, and the README calls it the same model as dnp3.spthy."
+
+[[file.claim]]
+lemma = "CSQ_Uniqueness"
+result = "verified"
+kind = "saved proof"
+evidence = "The file holds a complete saved proof of CSQ_Uniqueness (no sorry, no trace found)."
+url = "jcs18/ESORICS-symmetric-only/dnp3-proven.spthy#L812"
+
+[[file.claim]]
+lemma = "asdu_agreement_implies_mode_agreement"
+result = "verified"
+kind = "saved proof"
+evidence = "The file holds a complete saved proof of asdu_agreement_implies_mode_agreement (no sorry, no trace found)."
+url = "jcs18/ESORICS-symmetric-only/dnp3-proven.spthy#L2225"
+
+[[file.claim]]
+lemma = "asdu_aliveness"
+result = "verified"
+kind = "saved proof"
+evidence = "The file holds a complete saved proof of asdu_aliveness (no sorry, no trace found)."
+url = "jcs18/ESORICS-symmetric-only/dnp3-proven.spthy#L5564"
+
+[[file.claim]]
+lemma = "asdu_injective_agreement"
+result = "verified"
+kind = "saved proof"
+evidence = "The file holds a complete saved proof of asdu_injective_agreement (no sorry, no trace found)."
+url = "jcs18/ESORICS-symmetric-only/dnp3-proven.spthy#L7692"
+
+[[file.claim]]
+lemma = "authed_sessions_unique"
+result = "verified"
+kind = "saved proof"
+evidence = "The file holds a complete saved proof of authed_sessions_unique (no sorry, no trace found)."
+url = "jcs18/ESORICS-symmetric-only/dnp3-proven.spthy#L992"
+
+[[file.claim]]
+lemma = "countervalue_uniqueness"
+result = "verified"
+kind = "saved proof"
+evidence = "The file holds a complete saved proof of countervalue_uniqueness (no sorry, no trace found)."
+url = "jcs18/ESORICS-symmetric-only/dnp3-proven.spthy#L700"
+
+[[file.claim]]
+lemma = "sessionkey_secrecy_outst"
+result = "verified"
+kind = "saved proof"
+evidence = "The file holds a complete saved proof of sessionkey_secrecy_outst (no sorry, no trace found)."
+url = "jcs18/ESORICS-symmetric-only/dnp3-proven.spthy#L1930"
+
+[[file.claim]]
+lemma = "sessionkeys_sourced"
+result = "verified"
+kind = "saved proof"
+evidence = "The file holds a complete saved proof of sessionkeys_sourced (no sorry, no trace found)."
+url = "jcs18/ESORICS-symmetric-only/dnp3-proven.spthy#L2101"
+
+[[file.claim]]
+lemma = "update_key_secrecy"
+result = "verified"
+kind = "saved proof"
+evidence = "The file holds a complete saved proof of update_key_secrecy (no sorry, no trace found)."
+url = "jcs18/ESORICS-symmetric-only/dnp3-proven.spthy#L1885"
+
+[[file.claim]]
+lemma = "update_key_sourced"
+result = "verified"
+kind = "saved proof"
+evidence = "The file holds a complete saved proof of update_key_sourced (no sorry, no trace found)."
+url = "jcs18/ESORICS-symmetric-only/dnp3-proven.spthy#L1751"
+
+[[file]]
+path = "jcs18/ESORICS-symmetric-only/dnp3.spthy"
+
+[file.paper]
+reference = "Cas Cremers, Martin Dehnel-Wild, Kevin Milner: \"Secure Authentication in the Grid: A Formal Analysis of DNP3: SAv5\". ESORICS 2017 (Part I), LNCS, pp. 389-407, Springer, 2017."
+url = "https://doi.org/10.1007/978-3-319-66402-6_23"
+notes = "The conference version reports AUTH1, AUTH2 and CONF verified for the symmetric-only model (page 14 of the extended version) and discusses the Amoah et al. attack in Section 6 (page 17). Per-lemma claims come from the artifact in ESORICS-symmetric-only/: dnp3-proven.spthy has complete saved proofs for every lemma, and the README calls it the same model as dnp3.spthy."
+
+[[file.claim]]
+lemma = "CSQ_Uniqueness"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's dnp3-proven.spthy, which the README calls the same symmetric-only model with all proofs saved, holds a complete proof of CSQ_Uniqueness."
+url = "jcs18/ESORICS-symmetric-only/dnp3-proven.spthy#L812"
+
+[[file.claim]]
+lemma = "asdu_agreement_implies_mode_agreement"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's dnp3-proven.spthy, which the README calls the same symmetric-only model with all proofs saved, holds a complete proof of asdu_agreement_implies_mode_agreement."
+url = "jcs18/ESORICS-symmetric-only/dnp3-proven.spthy#L2225"
+
+[[file.claim]]
+lemma = "asdu_aliveness"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's dnp3-proven.spthy, which the README calls the same symmetric-only model with all proofs saved, holds a complete proof of asdu_aliveness."
+url = "jcs18/ESORICS-symmetric-only/dnp3-proven.spthy#L5564"
+
+[[file.claim]]
+lemma = "asdu_injective_agreement"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's dnp3-proven.spthy, which the README calls the same symmetric-only model with all proofs saved, holds a complete proof of asdu_injective_agreement."
+url = "jcs18/ESORICS-symmetric-only/dnp3-proven.spthy#L7692"
+
+[[file.claim]]
+lemma = "authed_sessions_unique"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's dnp3-proven.spthy, which the README calls the same symmetric-only model with all proofs saved, holds a complete proof of authed_sessions_unique."
+url = "jcs18/ESORICS-symmetric-only/dnp3-proven.spthy#L992"
+
+[[file.claim]]
+lemma = "countervalue_uniqueness"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's dnp3-proven.spthy, which the README calls the same symmetric-only model with all proofs saved, holds a complete proof of countervalue_uniqueness."
+url = "jcs18/ESORICS-symmetric-only/dnp3-proven.spthy#L700"
+
+[[file.claim]]
+lemma = "sessionkey_secrecy_outst"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's dnp3-proven.spthy, which the README calls the same symmetric-only model with all proofs saved, holds a complete proof of sessionkey_secrecy_outst."
+url = "jcs18/ESORICS-symmetric-only/dnp3-proven.spthy#L1930"
+
+[[file.claim]]
+lemma = "sessionkeys_sourced"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's dnp3-proven.spthy, which the README calls the same symmetric-only model with all proofs saved, holds a complete proof of sessionkeys_sourced."
+url = "jcs18/ESORICS-symmetric-only/dnp3-proven.spthy#L2101"
+
+[[file.claim]]
+lemma = "update_key_secrecy"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's dnp3-proven.spthy, which the README calls the same symmetric-only model with all proofs saved, holds a complete proof of update_key_secrecy."
+url = "jcs18/ESORICS-symmetric-only/dnp3-proven.spthy#L1885"
+
+[[file.claim]]
+lemma = "update_key_sourced"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's dnp3-proven.spthy, which the README calls the same symmetric-only model with all proofs saved, holds a complete proof of update_key_sourced."
+url = "jcs18/ESORICS-symmetric-only/dnp3-proven.spthy#L1751"
+
+[[file]]
+path = "jcs18/dnp3-amoah-attack.spthy"
+
+[file.paper]
+reference = "Cas Cremers, Martin Dehnel-Wild, Kevin Milner: \"Secure authentication in the grid: A formal analysis of DNP3 SAv5\". Journal of Computer Security 27(2), pp. 203-232, 2019 (online 2018)."
+url = "https://doi.org/10.3233/JCS-181139"
+notes = "Section 4.3 and Table 2 (pages 25-26 of the authors' PDF) report AUTH1, AUTH2 and CONF verified for the asymmetric+symmetric model, but these properties span several lemmas, so per-lemma claims come from the artifact: dnp3-proven.spthy holds complete saved proofs and a summary for the main model, which the README calls the same model as dnp3.spthy and trace-existence.spthy. Section 6 (page 28) explains that the Amoah et al. attack only appears in the under-approximated model dnp3-amoah-attack.spthy, whose saved proof ends in a found trace."
+
+[[file.claim]]
+lemma = "asdu_agreement_implies_mode_agreement"
+result = "falsified"
+kind = "saved proof"
+evidence = "The saved proof ends in \"SOLVED // trace found\"; the paper's Section 6 reproduces the Amoah et al. attack only in this under-approximated model."
+url = "jcs18/dnp3-amoah-attack.spthy#L836"
+
+[[file.claim]]
+lemma = "CSQ_Uniqueness"
+result = "verified"
+kind = "saved proof"
+evidence = "The file holds a complete saved proof (induction, no sorry) of CSQ_Uniqueness."
+url = "jcs18/dnp3-amoah-attack.spthy#L496"
+
+[[file]]
+path = "jcs18/dnp3-proven.spthy"
+
+[file.paper]
+reference = "Cas Cremers, Martin Dehnel-Wild, Kevin Milner: \"Secure authentication in the grid: A formal analysis of DNP3 SAv5\". Journal of Computer Security 27(2), pp. 203-232, 2019 (online 2018)."
+url = "https://doi.org/10.3233/JCS-181139"
+notes = "Section 4.3 and Table 2 (pages 25-26 of the authors' PDF) report AUTH1, AUTH2 and CONF verified for the asymmetric+symmetric model, but these properties span several lemmas, so per-lemma claims come from the artifact: dnp3-proven.spthy holds complete saved proofs and a summary for the main model, which the README calls the same model as dnp3.spthy and trace-existence.spthy. Section 6 (page 28) explains that the Amoah et al. attack only appears in the under-approximated model dnp3-amoah-attack.spthy, whose saved proof ends in a found trace."
+
+[[file.claim]]
+lemma = "CSQ_Uniqueness"
+result = "verified"
+kind = "saved proof"
+evidence = "The file holds a complete saved proof of CSQ_Uniqueness, and its summary lists it as verified."
+url = "jcs18/dnp3-proven.spthy#L18212"
+
+[[file.claim]]
+lemma = "asdu_agreement_implies_mode_agreement"
+result = "verified"
+kind = "saved proof"
+evidence = "The file holds a complete saved proof of asdu_agreement_implies_mode_agreement, and its summary lists it as verified."
+url = "jcs18/dnp3-proven.spthy#L18220"
+
+[[file.claim]]
+lemma = "asdu_aliveness"
+result = "verified"
+kind = "saved proof"
+evidence = "The file holds a complete saved proof of asdu_aliveness, and its summary lists it as verified."
+url = "jcs18/dnp3-proven.spthy#L18221"
+
+[[file.claim]]
+lemma = "asdu_injective_agreement"
+result = "verified"
+kind = "saved proof"
+evidence = "The file holds a complete saved proof of asdu_injective_agreement, and its summary lists it as verified."
+url = "jcs18/dnp3-proven.spthy#L18222"
+
+[[file.claim]]
+lemma = "countervalue_uniqueness"
+result = "verified"
+kind = "saved proof"
+evidence = "The file holds a complete saved proof of countervalue_uniqueness, and its summary lists it as verified."
+url = "jcs18/dnp3-proven.spthy#L18211"
+
+[[file.claim]]
+lemma = "session_key_secrecy"
+result = "verified"
+kind = "saved proof"
+evidence = "The file holds a complete saved proof of session_key_secrecy, and its summary lists it as verified."
+url = "jcs18/dnp3-proven.spthy#L18217"
+
+[[file.claim]]
+lemma = "sessionkeys_sourced"
+result = "verified"
+kind = "saved proof"
+evidence = "The file holds a complete saved proof of sessionkeys_sourced, and its summary lists it as verified."
+url = "jcs18/dnp3-proven.spthy#L18218"
+
+[[file.claim]]
+lemma = "sessions_unique"
+result = "verified"
+kind = "saved proof"
+evidence = "The file holds a complete saved proof of sessions_unique, and its summary lists it as verified."
+url = "jcs18/dnp3-proven.spthy#L18213"
+
+[[file.claim]]
+lemma = "skiup_agreement"
+result = "verified"
+kind = "saved proof"
+evidence = "The file holds a complete saved proof of skiup_agreement, and its summary lists it as verified."
+url = "jcs18/dnp3-proven.spthy#L18219"
+
+[[file.claim]]
+lemma = "update_key_agreement"
+result = "verified"
+kind = "saved proof"
+evidence = "The file holds a complete saved proof of update_key_agreement, and its summary lists it as verified."
+url = "jcs18/dnp3-proven.spthy#L18215"
+
+[[file.claim]]
+lemma = "update_key_secrecy"
+result = "verified"
+kind = "saved proof"
+evidence = "The file holds a complete saved proof of update_key_secrecy, and its summary lists it as verified."
+url = "jcs18/dnp3-proven.spthy#L18216"
+
+[[file.claim]]
+lemma = "update_key_sourced"
+result = "verified"
+kind = "saved proof"
+evidence = "The file holds a complete saved proof of update_key_sourced, and its summary lists it as verified."
+url = "jcs18/dnp3-proven.spthy#L18214"
+
+[[file]]
+path = "jcs18/dnp3.spthy"
+
+[file.paper]
+reference = "Cas Cremers, Martin Dehnel-Wild, Kevin Milner: \"Secure authentication in the grid: A formal analysis of DNP3 SAv5\". Journal of Computer Security 27(2), pp. 203-232, 2019 (online 2018)."
+url = "https://doi.org/10.3233/JCS-181139"
+notes = "Section 4.3 and Table 2 (pages 25-26 of the authors' PDF) report AUTH1, AUTH2 and CONF verified for the asymmetric+symmetric model, but these properties span several lemmas, so per-lemma claims come from the artifact: dnp3-proven.spthy holds complete saved proofs and a summary for the main model, which the README calls the same model as dnp3.spthy and trace-existence.spthy. Section 6 (page 28) explains that the Amoah et al. attack only appears in the under-approximated model dnp3-amoah-attack.spthy, whose saved proof ends in a found trace."
+
+[[file.claim]]
+lemma = "CSQ_Uniqueness"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's dnp3-proven.spthy, which the README calls the same main model with all proofs saved, lists CSQ_Uniqueness as verified."
+url = "jcs18/dnp3-proven.spthy#L18212"
+
+[[file.claim]]
+lemma = "asdu_agreement_implies_mode_agreement"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's dnp3-proven.spthy, which the README calls the same main model with all proofs saved, lists asdu_agreement_implies_mode_agreement as verified."
+url = "jcs18/dnp3-proven.spthy#L18220"
+
+[[file.claim]]
+lemma = "asdu_aliveness"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's dnp3-proven.spthy, which the README calls the same main model with all proofs saved, lists asdu_aliveness as verified."
+url = "jcs18/dnp3-proven.spthy#L18221"
+
+[[file.claim]]
+lemma = "asdu_injective_agreement"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's dnp3-proven.spthy, which the README calls the same main model with all proofs saved, lists asdu_injective_agreement as verified."
+url = "jcs18/dnp3-proven.spthy#L18222"
+
+[[file.claim]]
+lemma = "countervalue_uniqueness"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's dnp3-proven.spthy, which the README calls the same main model with all proofs saved, lists countervalue_uniqueness as verified."
+url = "jcs18/dnp3-proven.spthy#L18211"
+
+[[file.claim]]
+lemma = "session_key_secrecy"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's dnp3-proven.spthy, which the README calls the same main model with all proofs saved, lists session_key_secrecy as verified."
+url = "jcs18/dnp3-proven.spthy#L18217"
+
+[[file.claim]]
+lemma = "sessionkeys_sourced"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's dnp3-proven.spthy, which the README calls the same main model with all proofs saved, lists sessionkeys_sourced as verified."
+url = "jcs18/dnp3-proven.spthy#L18218"
+
+[[file.claim]]
+lemma = "sessions_unique"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's dnp3-proven.spthy, which the README calls the same main model with all proofs saved, lists sessions_unique as verified."
+url = "jcs18/dnp3-proven.spthy#L18213"
+
+[[file.claim]]
+lemma = "skiup_agreement"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's dnp3-proven.spthy, which the README calls the same main model with all proofs saved, lists skiup_agreement as verified."
+url = "jcs18/dnp3-proven.spthy#L18219"
+
+[[file.claim]]
+lemma = "update_key_agreement"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's dnp3-proven.spthy, which the README calls the same main model with all proofs saved, lists update_key_agreement as verified."
+url = "jcs18/dnp3-proven.spthy#L18215"
+
+[[file.claim]]
+lemma = "update_key_secrecy"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's dnp3-proven.spthy, which the README calls the same main model with all proofs saved, lists update_key_secrecy as verified."
+url = "jcs18/dnp3-proven.spthy#L18216"
+
+[[file.claim]]
+lemma = "update_key_sourced"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's dnp3-proven.spthy, which the README calls the same main model with all proofs saved, lists update_key_sourced as verified."
+url = "jcs18/dnp3-proven.spthy#L18214"
+
+[[file]]
+path = "jcs18/trace-existence.spthy"
+
+[file.paper]
+reference = "Cas Cremers, Martin Dehnel-Wild, Kevin Milner: \"Secure authentication in the grid: A formal analysis of DNP3 SAv5\". Journal of Computer Security 27(2), pp. 203-232, 2019 (online 2018)."
+url = "https://doi.org/10.3233/JCS-181139"
+notes = "Section 4.3 and Table 2 (pages 25-26 of the authors' PDF) report AUTH1, AUTH2 and CONF verified for the asymmetric+symmetric model, but these properties span several lemmas, so per-lemma claims come from the artifact: dnp3-proven.spthy holds complete saved proofs and a summary for the main model, which the README calls the same model as dnp3.spthy and trace-existence.spthy. Section 6 (page 28) explains that the Amoah et al. attack only appears in the under-approximated model dnp3-amoah-attack.spthy, whose saved proof ends in a found trace."
+
+[[file.claim]]
+lemma = "CSQ_Uniqueness"
+result = "verified"
+kind = "saved proof"
+evidence = "Only exists_trace is proven in this file; the README calls it the main model plus exists_trace, and the saved proofs of that model (dnp3-proven.spthy) list CSQ_Uniqueness as verified."
+url = "jcs18/dnp3-proven.spthy#L18212"
+
+[[file.claim]]
+lemma = "asdu_agreement_implies_mode_agreement"
+result = "verified"
+kind = "saved proof"
+evidence = "Only exists_trace is proven in this file; the README calls it the main model plus exists_trace, and the saved proofs of that model (dnp3-proven.spthy) list asdu_agreement_implies_mode_agreement as verified."
+url = "jcs18/dnp3-proven.spthy#L18220"
+
+[[file.claim]]
+lemma = "asdu_aliveness"
+result = "verified"
+kind = "saved proof"
+evidence = "Only exists_trace is proven in this file; the README calls it the main model plus exists_trace, and the saved proofs of that model (dnp3-proven.spthy) list asdu_aliveness as verified."
+url = "jcs18/dnp3-proven.spthy#L18221"
+
+[[file.claim]]
+lemma = "asdu_injective_agreement"
+result = "verified"
+kind = "saved proof"
+evidence = "Only exists_trace is proven in this file; the README calls it the main model plus exists_trace, and the saved proofs of that model (dnp3-proven.spthy) list asdu_injective_agreement as verified."
+url = "jcs18/dnp3-proven.spthy#L18222"
+
+[[file.claim]]
+lemma = "countervalue_uniqueness"
+result = "verified"
+kind = "saved proof"
+evidence = "Only exists_trace is proven in this file; the README calls it the main model plus exists_trace, and the saved proofs of that model (dnp3-proven.spthy) list countervalue_uniqueness as verified."
+url = "jcs18/dnp3-proven.spthy#L18211"
+
+[[file.claim]]
+lemma = "session_key_secrecy"
+result = "verified"
+kind = "saved proof"
+evidence = "Only exists_trace is proven in this file; the README calls it the main model plus exists_trace, and the saved proofs of that model (dnp3-proven.spthy) list session_key_secrecy as verified."
+url = "jcs18/dnp3-proven.spthy#L18217"
+
+[[file.claim]]
+lemma = "sessionkeys_sourced"
+result = "verified"
+kind = "saved proof"
+evidence = "Only exists_trace is proven in this file; the README calls it the main model plus exists_trace, and the saved proofs of that model (dnp3-proven.spthy) list sessionkeys_sourced as verified."
+url = "jcs18/dnp3-proven.spthy#L18218"
+
+[[file.claim]]
+lemma = "sessions_unique"
+result = "verified"
+kind = "saved proof"
+evidence = "Only exists_trace is proven in this file; the README calls it the main model plus exists_trace, and the saved proofs of that model (dnp3-proven.spthy) list sessions_unique as verified."
+url = "jcs18/dnp3-proven.spthy#L18213"
+
+[[file.claim]]
+lemma = "skiup_agreement"
+result = "verified"
+kind = "saved proof"
+evidence = "Only exists_trace is proven in this file; the README calls it the main model plus exists_trace, and the saved proofs of that model (dnp3-proven.spthy) list skiup_agreement as verified."
+url = "jcs18/dnp3-proven.spthy#L18219"
+
+[[file.claim]]
+lemma = "update_key_agreement"
+result = "verified"
+kind = "saved proof"
+evidence = "Only exists_trace is proven in this file; the README calls it the main model plus exists_trace, and the saved proofs of that model (dnp3-proven.spthy) list update_key_agreement as verified."
+url = "jcs18/dnp3-proven.spthy#L18215"
+
+[[file.claim]]
+lemma = "update_key_secrecy"
+result = "verified"
+kind = "saved proof"
+evidence = "Only exists_trace is proven in this file; the README calls it the main model plus exists_trace, and the saved proofs of that model (dnp3-proven.spthy) list update_key_secrecy as verified."
+url = "jcs18/dnp3-proven.spthy#L18216"
+
+[[file.claim]]
+lemma = "update_key_sourced"
+result = "verified"
+kind = "saved proof"
+evidence = "Only exists_trace is proven in this file; the README calls it the main model plus exists_trace, and the saved proofs of that model (dnp3-proven.spthy) list update_key_sourced as verified."
+url = "jcs18/dnp3-proven.spthy#L18214"
+
+[[file.claim]]
+lemma = "exists_trace"
+result = "verified"
+kind = "saved proof"
+evidence = "The saved manual proof of exists_trace ends in \"SOLVED // trace found\"; the README calls it a manually proven trace of the honest protocol run."
+url = "jcs18/trace-existence.spthy#L1998"

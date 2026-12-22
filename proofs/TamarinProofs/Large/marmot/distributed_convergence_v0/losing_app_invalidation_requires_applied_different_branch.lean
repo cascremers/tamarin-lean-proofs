@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.Marmot.losing_app_invalidation_requires_applied_different_branch
+
+theorem TamarinProofs.Large.marmot.distributed_convergence_v0.losing_app_invalidation_requires_applied_different_branch.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.losing_app_invalidation_requires_applied_different_branch.deep :=
+  _root_.distributed_convergence_v0.losing_app_invalidation_requires_applied_different_branch.holds

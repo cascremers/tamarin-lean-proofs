@@ -1,0 +1,16 @@
+/- The spthy file from `SAML_signed_norelaystate_weakid_corpus.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+import TamarinDyLean.DyLeanProof
+
+open Tamarin.DSL
+set_option tamarin.corpusLemmas true
+set_option tamarin.flags "INCLUDE_EXECUTABLE,INCLUDE_HELPERS,ONE_AGENT_PER_TYPE,ONE_SESSION_PER_AGENT"
+set_option tamarin.namespaceSuffix "_Executables"
+
+@@SPTHY@@
+#end_spthy
+
+#tamarin_dylean SAML_signed_norelaystate_weakid_Executables.deep as SAML_signed_norelaystate_weakid_Executables.Model
+namespace SAML_signed_norelaystate_weakid_Executables.Model
+#tamarin_model_correspondence
+#tamarin_model_lemmas SAML_signed_norelaystate_weakid_Executables.deep
+end SAML_signed_norelaystate_weakid_Executables.Model

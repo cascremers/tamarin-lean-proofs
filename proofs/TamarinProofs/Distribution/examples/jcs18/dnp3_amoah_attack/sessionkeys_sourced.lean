@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTests.Dnp3AmoahDYProofs
+
+theorem TamarinProofs.Distribution.examples.jcs18.dnp3_amoah_attack.sessionkeys_sourced.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.DNP3_incorrect.deep _root_.DNP3_incorrect.sessionkeys_sourced.deep :=
+  _root_.DNP3_incorrect.sessionkeys_sourced.holds

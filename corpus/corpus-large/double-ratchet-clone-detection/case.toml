@@ -1,0 +1,157 @@
+# See ../../README.md for the case descriptor fields.
+title = "Double Ratchet with clone detection (ACM CCS 2020)"
+
+[source]
+url = "https://github.com/dr-clone-detection/model/blob/c48eaee1a80e355ad05b54b79f076b0182f7a100/model/double_ratchet.spthy"
+# The accompanying LICENSE states the terms for the models distributed here.
+licence = "CC-BY-4.0"
+
+[[file]]
+path = "double_ratchet.spthy"
+sha256 = "696669330510a196e78d616852909fa535c7ebc4e808488a3ae93784c82120e5"
+module = "CorpusLarge.DoubleRatchetCloneDetection.Theory"
+
+[file.paper]
+reference = "Cas Cremers, Jaiden Fairoze, Benjamin Kiesl, Aurora Naska: \"Clone Detection in Secure Messaging: Improving Post-Compromise Security in Practice\", ACM CCS 2020"
+url = "https://doi.org/10.1145/3372297.3423354"
+notes = "Nineteen queries have individual proof files. The CCS paper’s summary explicitly covers all twenty, resolving the remaining honest-receive sanity query. [Supporting source](https://people.cispa.io/cas.cremers/downloads/papers/CFKN2020-messaging_cloning.pdf#page=12)."
+
+[[file.claim]]
+lemma = "can_receive_message"
+result = "verified"
+kind = "author group claim"
+evidence = "Paper explicitly reports automatic verification of all 20 lemmas, including this sanity query."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/CFKN2020-messaging_cloning.pdf#page=12"
+
+[[file.claim]]
+lemma = "step_must_be_preceded_by_associate"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/dr-clone-detection/model/blob/c48eaee1a80e355ad05b54b79f076b0182f7a100/proofs/step_must_be_preceded_by_associate.spthy#L1270"
+
+[[file.claim]]
+lemma = "step_of_non_clone_must_be_preceded_by_start"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/dr-clone-detection/model/blob/c48eaee1a80e355ad05b54b79f076b0182f7a100/proofs/step_of_non_clone_must_be_preceded_by_start.spthy#L1284"
+
+[[file.claim]]
+lemma = "send_of_non_clone_must_be_preceded_by_start"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/dr-clone-detection/model/blob/c48eaee1a80e355ad05b54b79f076b0182f7a100/proofs/send_of_non_clone_must_be_preceded_by_start.spthy#L1297"
+
+[[file.claim]]
+lemma = "steps_from_different_users_implies_user_was_cloned"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/dr-clone-detection/model/blob/c48eaee1a80e355ad05b54b79f076b0182f7a100/proofs/steps_from_different_users_implies_user_was_cloned.spthy#L1315"
+
+[[file.claim]]
+lemma = "chain_step_of_non_clone_must_be_preceded_by_initialize"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/dr-clone-detection/model/blob/c48eaee1a80e355ad05b54b79f076b0182f7a100/proofs/chain_step_of_non_clone_must_be_preceded_by_initialize.spthy#L1343"
+
+[[file.claim]]
+lemma = "initialize_is_unique_for_epoch_key"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/dr-clone-detection/model/blob/c48eaee1a80e355ad05b54b79f076b0182f7a100/proofs/initialize_is_unique_for_epoch_key.spthy#L1366"
+
+[[file.claim]]
+lemma = "initialize_precedes_other_chain_step_for_epoch_key"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/dr-clone-detection/model/blob/c48eaee1a80e355ad05b54b79f076b0182f7a100/proofs/initialize_precedes_other_chain_step_for_epoch_key.spthy#L1387"
+
+[[file.claim]]
+lemma = "honest_user_must_have_current_epoch_key"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/dr-clone-detection/model/blob/c48eaee1a80e355ad05b54b79f076b0182f7a100/proofs/honest_user_must_have_current_epoch_key.spthy#L1410"
+
+[[file.claim]]
+lemma = "chain_step_of_non_clone_must_be_preceded_by_unique_initialize"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/dr-clone-detection/model/blob/c48eaee1a80e355ad05b54b79f076b0182f7a100/proofs/chain_step_of_non_clone_must_be_preceded_by_unique_initialize.spthy#L1442"
+
+[[file.claim]]
+lemma = "sound_clone_detection_epoch_key"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/dr-clone-detection/model/blob/c48eaee1a80e355ad05b54b79f076b0182f7a100/proofs/sound_clone_detection_epoch_key.spthy#L1481"
+
+[[file.claim]]
+lemma = "snd_nr_of_non_clone_increases_monotonically_for_epoch_key"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/dr-clone-detection/model/blob/c48eaee1a80e355ad05b54b79f076b0182f7a100/proofs/snd_nr_of_non_clone_increases_monotonically_for_epoch_key.spthy#L1504"
+
+[[file.claim]]
+lemma = "received_rcv_nr_from_non_clone_increases_monotonically_for_epoch_key"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/dr-clone-detection/model/blob/c48eaee1a80e355ad05b54b79f076b0182f7a100/proofs/received_rcv_nr_from_non_clone_increases_monotonically_for_epoch_key.spthy#L1538"
+
+[[file.claim]]
+lemma = "chain_step_precedes_detect_clone_for_epoch_key"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/dr-clone-detection/model/blob/c48eaee1a80e355ad05b54b79f076b0182f7a100/proofs/chain_step_precedes_detect_clone_for_epoch_key.spthy#L1576"
+
+[[file.claim]]
+lemma = "non_zero_rcv_nr_must_have_been_received"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/dr-clone-detection/model/blob/c48eaee1a80e355ad05b54b79f076b0182f7a100/proofs/non_zero_rcv_nr_must_have_been_received.spthy#L1618"
+
+[[file.claim]]
+lemma = "rcv_nr_from_non_clone_increases_monotonically_for_epoch_key_at_detect"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/dr-clone-detection/model/blob/c48eaee1a80e355ad05b54b79f076b0182f7a100/proofs/rcv_nr_from_non_clone_increases_monotonically_for_epoch_key_at_detect.spthy#L1652"
+
+[[file.claim]]
+lemma = "rcv_nr_from_non_clone_increases_monotonically_for_epoch_key"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/dr-clone-detection/model/blob/c48eaee1a80e355ad05b54b79f076b0182f7a100/proofs/rcv_nr_from_non_clone_increases_monotonically_for_epoch_key.spthy#L3340"
+
+[[file.claim]]
+lemma = "messages_from_different_senders_implies_user_was_cloned"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/dr-clone-detection/model/blob/c48eaee1a80e355ad05b54b79f076b0182f7a100/proofs/messages_from_different_senders_implies_user_was_cloned.spthy#L1722"
+
+[[file.claim]]
+lemma = "sound_clone_detection_message_number"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/dr-clone-detection/model/blob/c48eaee1a80e355ad05b54b79f076b0182f7a100/proofs/sound_clone_detection_message_number.spthy#L1751"
+
+[[file.claim]]
+lemma = "sound_clone_detection"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/dr-clone-detection/model/blob/c48eaee1a80e355ad05b54b79f076b0182f7a100/proofs/sound_clone_detection.spthy#L1886"

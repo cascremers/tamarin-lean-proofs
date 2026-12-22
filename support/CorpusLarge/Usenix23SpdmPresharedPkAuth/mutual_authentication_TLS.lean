@@ -1,0 +1,12 @@
+import CorpusLarge.Usenix23SpdmPresharedPkAuth.mutual_authentication
+
+namespace spdm_pk_auth.mutual_authentication_TLS
+
+theorem proof : spdm_pk_auth.mutual_authentication_TLS := by
+  intro tr adm θ sorted sid hsid tid htid pk1 hp1 peer hpeer secret hs owner ho ltk hl transcript ht role hr i j seen
+  obtain ⟨sid2,hsid2,tid2,htid2,role2,hr2,t,lt,_,running⟩ :=
+    spdm_pk_auth.mutual_authentication.proof tr adm θ sorted sid hsid tid htid pk1 hp1 peer hpeer secret hs owner ho ltk hl transcript ht role hr i j seen
+  exact ⟨sid2,hsid2,tid2,htid2,role2,hr2,t,lt,running⟩
+
+#tamarin_check_axioms proof
+end spdm_pk_auth.mutual_authentication_TLS

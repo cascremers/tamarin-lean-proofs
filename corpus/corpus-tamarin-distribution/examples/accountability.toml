@@ -1,0 +1,116 @@
+# Settings for examples/accountability/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[file]]
+path = "accountability/csf21-acc-unbounded/previous/whodunit.spthy"
+
+[file.paper]
+reference = "Kevin Morio, Robert Künnemann: \"Verifying Accountability for Unbounded Sets of Participants\". IEEE CSF 2021, pp. 1-16, IEEE, 2021."
+url = "https://doi.org/10.1109/CSF51468.2021.00032"
+notes = "Table IV (page 12 of the arXiv full version) gives, per case study from prior work, the verdict of the accountability lemma and the number of generated lemmas; the paper says an accountability lemma holds if Tamarin verifies all generated lemmas. The artifact file whodunit.spthy also ends with a saved Tamarin summary per generated lemma. The masters-thesis-morio models belong to Kevin Morio's master's thesis of the same title, which I could not find online; WhoDunit there is the same model as the paper's, OCSPS there is a SAPIC model while the paper's OCSP Stapling result is for its multiset-rewriting port, so OCSPS gets no claims."
+
+[[file.claim]]
+lemma = "acc_blamed_inj"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's saved summary lists acc_blamed_inj as verified; Table IV of the paper reports WhoDunit (fixed) verified with all 7 generated lemmas."
+url = "accountability/csf21-acc-unbounded/previous/whodunit.spthy#L113"
+
+[[file.claim]]
+lemma = "acc_blamed_min"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's saved summary lists acc_blamed_min as verified; Table IV of the paper reports WhoDunit (fixed) verified with all 7 generated lemmas."
+url = "accountability/csf21-acc-unbounded/previous/whodunit.spthy#L111"
+
+[[file.claim]]
+lemma = "acc_blamed_single"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's saved summary lists acc_blamed_single as verified; Table IV of the paper reports WhoDunit (fixed) verified with all 7 generated lemmas."
+url = "accountability/csf21-acc-unbounded/previous/whodunit.spthy#L114"
+
+[[file.claim]]
+lemma = "acc_blamed_suff"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's saved summary lists acc_blamed_suff as verified; Table IV of the paper reports WhoDunit (fixed) verified with all 7 generated lemmas."
+url = "accountability/csf21-acc-unbounded/previous/whodunit.spthy#L108"
+
+[[file.claim]]
+lemma = "acc_blamed_uniq"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's saved summary lists acc_blamed_uniq as verified; Table IV of the paper reports WhoDunit (fixed) verified with all 7 generated lemmas."
+url = "accountability/csf21-acc-unbounded/previous/whodunit.spthy#L112"
+
+[[file.claim]]
+lemma = "acc_blamed_verif_nonempty"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's saved summary lists acc_blamed_verif_nonempty as verified; Table IV of the paper reports WhoDunit (fixed) verified with all 7 generated lemmas."
+url = "accountability/csf21-acc-unbounded/previous/whodunit.spthy#L110"
+
+[[file.claim]]
+lemma = "acc_verif_empty"
+result = "verified"
+kind = "saved proof"
+evidence = "The artifact's saved summary lists acc_verif_empty as verified; Table IV of the paper reports WhoDunit (fixed) verified with all 7 generated lemmas."
+url = "accountability/csf21-acc-unbounded/previous/whodunit.spthy#L109"
+
+[[file]]
+path = "accountability/masters-thesis-morio/WhoDunit.spthy"
+
+[file.paper]
+reference = "Kevin Morio, Robert Künnemann: \"Verifying Accountability for Unbounded Sets of Participants\". IEEE CSF 2021, pp. 1-16, IEEE, 2021."
+url = "https://doi.org/10.1109/CSF51468.2021.00032"
+notes = "Table IV (page 12 of the arXiv full version) gives, per case study from prior work, the verdict of the accountability lemma and the number of generated lemmas; the paper says an accountability lemma holds if Tamarin verifies all generated lemmas. The artifact file whodunit.spthy also ends with a saved Tamarin summary per generated lemma. The masters-thesis-morio models belong to Kevin Morio's master's thesis of the same title, which I could not find online; WhoDunit there is the same model as the paper's, OCSPS there is a SAPIC model while the paper's OCSP Stapling result is for its multiset-rewriting port, so OCSPS gets no claims."
+
+[[file.claim]]
+lemma = "acc_blamed_inj"
+result = "verified"
+kind = "author group claim"
+evidence = "Table IV reports WhoDunit (fixed) verified, i.e. all 7 lemmas generated from lemma acc; this master's-thesis file is the November 2019 version of the same model, differing from the paper's artifact only in layout and one let binding."
+url = "https://arxiv.org/pdf/2006.12047v2#page=12"
+
+[[file.claim]]
+lemma = "acc_blamed_min"
+result = "verified"
+kind = "author group claim"
+evidence = "Table IV reports WhoDunit (fixed) verified, i.e. all 7 lemmas generated from lemma acc; this master's-thesis file is the November 2019 version of the same model, differing from the paper's artifact only in layout and one let binding."
+url = "https://arxiv.org/pdf/2006.12047v2#page=12"
+
+[[file.claim]]
+lemma = "acc_blamed_single"
+result = "verified"
+kind = "author group claim"
+evidence = "Table IV reports WhoDunit (fixed) verified, i.e. all 7 lemmas generated from lemma acc; this master's-thesis file is the November 2019 version of the same model, differing from the paper's artifact only in layout and one let binding."
+url = "https://arxiv.org/pdf/2006.12047v2#page=12"
+
+[[file.claim]]
+lemma = "acc_blamed_suff"
+result = "verified"
+kind = "author group claim"
+evidence = "Table IV reports WhoDunit (fixed) verified, i.e. all 7 lemmas generated from lemma acc; this master's-thesis file is the November 2019 version of the same model, differing from the paper's artifact only in layout and one let binding."
+url = "https://arxiv.org/pdf/2006.12047v2#page=12"
+
+[[file.claim]]
+lemma = "acc_blamed_uniq"
+result = "verified"
+kind = "author group claim"
+evidence = "Table IV reports WhoDunit (fixed) verified, i.e. all 7 lemmas generated from lemma acc; this master's-thesis file is the November 2019 version of the same model, differing from the paper's artifact only in layout and one let binding."
+url = "https://arxiv.org/pdf/2006.12047v2#page=12"
+
+[[file.claim]]
+lemma = "acc_blamed_verif_nonempty"
+result = "verified"
+kind = "author group claim"
+evidence = "Table IV reports WhoDunit (fixed) verified, i.e. all 7 lemmas generated from lemma acc; this master's-thesis file is the November 2019 version of the same model, differing from the paper's artifact only in layout and one let binding."
+url = "https://arxiv.org/pdf/2006.12047v2#page=12"
+
+[[file.claim]]
+lemma = "acc_verif_empty"
+result = "verified"
+kind = "author group claim"
+evidence = "Table IV reports WhoDunit (fixed) verified, i.e. all 7 lemmas generated from lemma acc; this master's-thesis file is the November 2019 version of the same model, differing from the paper's artifact only in layout and one let binding."
+url = "https://arxiv.org/pdf/2006.12047v2#page=12"

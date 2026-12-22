@@ -1,0 +1,42 @@
+# See ../../README.md for the case descriptor fields.
+title = "SPDM 1.2 composition of all modes, with the mode switch attack (ACM CCS 2025)"
+
+[source]
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/spdm121_mode_switch_attack.spthy"
+licence = "CC-BY-4.0 (Zenodo record 10.5281/zenodo.15497060 of release v1.0.0, whose models are identical; the repository has no licence file)"
+
+[[file]]
+path = "spdm121_mode_switch_attack.spthy"
+sha256 = "2e20d61feacfba2653b17df434d696a6220436affb5e84851b15eea472239b04"
+module = "CorpusLarge.Ccs25SpdmModeSwitchAttack.Theory"
+
+[file.paper]
+reference = "Cas Cremers, Alexander Dax, Aurora Naska: \"Breaking and Provably Restoring Authentication: A Formal Analysis of SPDM 1.2 including Cross-Protocol Attacks\", ACM CCS 2025"
+url = "https://doi.org/10.1145/3719027.3744865"
+notes = "The artifact ([v1.0.1](https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/README.md), the de-anonymized repository of Zenodo record 10.5281/zenodo.15497060; the paper cites the anonymous copy github.com/ComprehensiveSPDM/TamarinSPDMAnalysis, whose model files are byte-identical) reproduces the results with case_studies.sh and gives the expected verdicts as CSV files in baseline/. The README states that both attack lemmas are verified in spdm121_mode_switch_attack.spthy and falsified in spdm121_composition_fix.spthy. case_studies.sh runs this file without flags. The baseline of release v1.0.0 recorded Attack_Responder_Requester_Mode_Switch as False; v1.0.1 corrected it to True, as the README expects."
+
+[[file.claim]]
+lemma = "versiontypes"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 1 (release v1.0.1), without flags."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_mode_switch_attack.spthy.csv#L1"
+
+[[file.claim]]
+lemma = "Attack_Responder_Requester_Mode_Switch"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 2 (release v1.0.1), without flags."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_mode_switch_attack.spthy.csv#L2"
+
+[[file.claim]]
+lemma = "Attack_Session_Mode_Switch"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 3 (release v1.0.1), without flags."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_mode_switch_attack.spthy.csv#L3"
+
+[[skip]]
+file = "spdm121_mode_switch_attack.spthy"
+flags = ["appdata"]
+reason = "not set by case_studies.sh; it adds the application-data phase (eleven rules, four restrictions)"

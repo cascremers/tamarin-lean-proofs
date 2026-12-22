@@ -1,0 +1,36 @@
+name = "tamarin-direct-studies"
+version = "0.1.0"
+defaultTargets = ["DirectExamples"]
+
+[[require]]
+name = "tamarin"
+path = "../.method/tamarin"
+
+# Only follow the compatibility imports reached by the selected proofs.
+# The package containing the DyLean model is deliberately absent.
+[[lean_lib]]
+name = "TamarinDyLean"
+srcDir = "../.method/tamarindylean"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "SemanticStudies"
+srcDir = "../support"
+roots = ["CorpusLarge", "TamarinSemanticsHolds", "TamarinTestsConfig", "TamarinTestsTrace"]
+
+[[lean_lib]]
+name = "TamarinProofs"
+srcDir = "../proofs"
+leanOptions = { autoImplicit = false }
+globs = ["TamarinProofs.+"]
+
+[[lean_lib]]
+name = "DirectExamples"
+srcDir = "../proofs"
+roots = ["TamarinProofs"]
+leanOptions = { autoImplicit = false }
+globs = [
+  "TamarinProofs.Distribution.examples.regression.trace.issue326.+",
+  "TamarinProofs.Large.looping_signal.Signal.Auto_OuterLoopStep",
+  "TamarinProofs.Large.looping_signal_revealing.SignalRevealing.Auto_OuterLoopStep",
+]

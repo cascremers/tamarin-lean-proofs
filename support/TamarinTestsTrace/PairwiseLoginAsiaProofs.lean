@@ -1,0 +1,10 @@
+import TamarinCorpus.examples.asiaccs20_POIDC.POIDC_pairwise
+import TamarinTestsTrace.PairwiseLoginProofCommands
+
+run_cmd PairwiseLoginProofCommands.check false true
+
+namespace POIDC_pairwise
+
+theorem Intent_Consent_and_Correct_Browser_proof : Intent_Consent_and_Correct_Browser := pairwiseLogin
+
+end POIDC_pairwise

@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsTrace.NsskResponderInjectiveProofs
+
+theorem TamarinProofs.Distribution.examples.features.auto_sources.spore.Nssk.injectiveagreement_B.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Nssk.deep _root_.Nssk.injectiveagreement_B.deep :=
+  _root_.Nssk.injectiveagreement_B.holds

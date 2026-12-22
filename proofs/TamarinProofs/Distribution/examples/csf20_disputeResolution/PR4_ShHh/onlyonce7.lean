@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTests.PR4ShHhProofs
+
+theorem TamarinProofs.Distribution.examples.csf20_disputeResolution.PR4_ShHh.onlyonce7.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.PR4_ShHh.deep _root_.PR4_ShHh.onlyonce7.deep :=
+  _root_.PR4_ShHh.onlyonce7.holds

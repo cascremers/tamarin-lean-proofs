@@ -1,0 +1,31 @@
+[[file]]
+path = "thesis-SvenHammann-POIDC/proofs/PROOF_OIDC_CodeFlow_no_ClientSecret.spthy"
+module = "TamarinTestsTrace.ThesisOIDCCodeFlownoClientSecretPrinted"
+
+[[file]]
+path = "thesis-SvenHammann-POIDC/proofs/PROOF_OIDC_CodeFlow_with_ClientSecret.spthy"
+module = "TamarinTestsTrace.ThesisOIDCCodeFlowwithClientSecretPrinted"
+
+[[file]]
+path = "thesis-SvenHammann-POIDC/proofs/PROOF_POIDC_CMB.spthy"
+module = "TamarinTestsTrace.ThesisPOIDCCMBPrinted"
+
+[[file]]
+path = "thesis-SvenHammann-POIDC/proofs/PROOF_POIDC_H.spthy"
+module = "TamarinTestsTrace.ThesisPOIDCHPrinted"
+
+[[file]]
+path = "thesis-SvenHammann-POIDC/proofs/PROOF_POIDC_enc_A.spthy"
+module = "TamarinTestsTrace.ThesisPOIDCencAPrinted"
+
+[[file]]
+path = "thesis-SvenHammann-POIDC/proofs/PROOF_POIDC_enc_U.spthy"
+module = "TamarinTestsTrace.ThesisPOIDCencUPrinted"
+
+[[file]]
+path = "thesis-SvenHammann-POIDC/proofs/PROOF_Pairwise_POIDC_H.spthy"
+module = "TamarinTestsTrace.ThesisPairwisePOIDCHPrinted"
+
+[[file]]
+path = "thesis-SvenHammann-POIDC/proofs/PROOF_Pairwise_POIDC_enc_A.spthy"
+module = "TamarinTestsTrace.ThesisPairwisePOIDCencAPrinted"

@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.Marmot.dropped_proposal_requires_applied_ineligible_branch
+
+theorem TamarinProofs.Large.marmot.distributed_convergence_v0.dropped_proposal_requires_applied_ineligible_branch.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.dropped_proposal_requires_applied_ineligible_branch.deep :=
+  _root_.distributed_convergence_v0.dropped_proposal_requires_applied_ineligible_branch.holds

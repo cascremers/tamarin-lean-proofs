@@ -1,0 +1,16 @@
+SPDX-License-Identifier: CC-BY-4.0
+
+The Tamarin models and saved proof output in the files listed below are
+licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0). This license also covers copies embedded in the Lean sources.
+
+https://creativecommons.org/licenses/by/4.0/
+
+  proof-partial-mutual_secrets.spthy
+
+Attribution
+Cas Cremers, Marko Horvat, Sam Scott, Thyla van der Merwe
+Automated Analysis and Verification of TLS 1.3: 0-RTT, Resumption and
+Delayed Authentication
+IEEE S&P 2016
+https://doi.org/10.1109/SP.2016.35

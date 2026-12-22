@@ -1,0 +1,3 @@
+import TamarinStandaloneTests.SemanticsDSLStandalone
+
+set_option autoImplicit false

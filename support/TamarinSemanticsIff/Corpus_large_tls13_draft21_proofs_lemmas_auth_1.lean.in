@@ -1,0 +1,14 @@
+/- The spthy file from `lemmas_auth.1.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+import TamarinDyLean.DyLeanProof
+
+open Tamarin.DSL
+set_option tamarin.corpusLemmas true
+
+@@SPTHY@@
+#end_spthy
+
+#tamarin_dylean TLS_13_lemmas.deep as TLS_13_lemmas.Model
+namespace TLS_13_lemmas.Model
+#tamarin_model_correspondence
+#tamarin_model_lemmas TLS_13_lemmas.deep
+end TLS_13_lemmas.Model

@@ -1,0 +1,14 @@
+import TamarinCorpus.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs._5G_aka_attack_weakagreement_ue_hss_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev
+import TamarinTests5G.NC_weakagreement_ue_hss_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev_CrossSeafConfProofs
+
+namespace «5G_aka».Replay
+open DY Tamarin
+
+theorem refute_noninjectiveagreement_seaf_ue_kseaf_noRev : ¬ noninjectiveagreement_seaf_ue_kseaf_noRev := by
+  intro valid
+  have holds := (semantics_iff noninjectiveagreement_seaf_ue_kseaf_noRev.deep
+    (by repeat (first | exact List.Mem.head _ | apply List.Mem.tail)) (by decide +kernel)).1
+    valid sCross22 rCross22 linearCross22 restrictionsCross22
+  exact TamarinDyLean.ev_false (actionAt_iff sCross22) (by native_decide) holds
+
+end «5G_aka».Replay

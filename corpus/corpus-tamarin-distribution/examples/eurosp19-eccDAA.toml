@@ -1,0 +1,554 @@
+# Settings for examples/eurosp19-eccDAA/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[file]]
+path = "eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.fixed.spthy"
+
+[file.paper]
+reference = "Jorden Whitefield et al.: \"A Symbolic Analysis of ECC-Based Direct Anonymous Attestation\". EuroS&P 2019"
+url = "https://doi.org/10.1109/EUROSP.2019.00019"
+notes = "Figure 3 (page 9 of the Zenodo PDF) lists every trace lemma by name (G1-G13) with a holds/does-not-hold mark for Model A (fresh J, the main file) and Model B (J = H1(bsn), the .linkability file). The fixed model is only described in Section V-A as verifying the fix; its per-lemma results come from the authors' analyzed: summary appended to the .fixed file and the stored proofs in analysed/ (all committed by the first author with the paper). The stored proofs agree with Figure 3 for every lemma."
+
+[[file.claim]]
+lemma = "aliveness"
+result = "verified"
+kind = "saved proof"
+evidence = "The authors' analyzed: summary appended to this file gives verified; the stored proof in analysed/ agrees. The paper only says the fixed theory verifies the effectiveness of the fix."
+url = "eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.fixed.spthy#L1310"
+
+[[file.claim]]
+lemma = "can_be_deanonymised"
+result = "verified"
+kind = "saved proof"
+evidence = "The authors' analyzed: summary appended to this file gives verified; the stored proof in analysed/ agrees. The paper only says the fixed theory verifies the effectiveness of the fix."
+url = "eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.fixed.spthy#L1317"
+
+[[file.claim]]
+lemma = "functional_correctness"
+result = "verified"
+kind = "saved proof"
+evidence = "The authors' analyzed: summary appended to this file gives verified; the stored proof in analysed/ agrees. The paper only says the fixed theory verifies the effectiveness of the fix."
+url = "eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.fixed.spthy#L1307"
+
+[[file.claim]]
+lemma = "functional_correctness_dishonest_send"
+result = "verified"
+kind = "saved proof"
+evidence = "The authors' analyzed: summary appended to this file gives verified; the stored proof in analysed/ agrees. The paper only says the fixed theory verifies the effectiveness of the fix."
+url = "eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.fixed.spthy#L1308"
+
+[[file.claim]]
+lemma = "functional_correctness_group_verification"
+result = "verified"
+kind = "saved proof"
+evidence = "The authors' analyzed: summary appended to this file gives verified; the stored proof in analysed/ agrees. The paper only says the fixed theory verifies the effectiveness of the fix."
+url = "eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.fixed.spthy#L1309"
+
+[[file.claim]]
+lemma = "i_agreement"
+result = "falsified"
+kind = "saved proof"
+evidence = "The authors' analyzed: summary appended to this file gives falsified (found trace); the stored proof in analysed/ agrees. The paper only says the fixed theory verifies the effectiveness of the fix."
+url = "eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.fixed.spthy#L1315"
+
+[[file.claim]]
+lemma = "ni_agreement"
+result = "verified"
+kind = "saved proof"
+evidence = "The authors' analyzed: summary appended to this file gives verified; the stored proof in analysed/ agrees. The paper only says the fixed theory verifies the effectiveness of the fix."
+url = "eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.fixed.spthy#L1314"
+
+[[file.claim]]
+lemma = "ni_agreement_any_reveal"
+result = "verified"
+kind = "saved proof"
+evidence = "The authors' analyzed: summary appended to this file gives verified; the stored proof in analysed/ agrees. The paper only says the fixed theory verifies the effectiveness of the fix."
+url = "eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.fixed.spthy#L1313"
+
+[[file.claim]]
+lemma = "secrecy_cre"
+result = "verified"
+kind = "saved proof"
+evidence = "The authors' analyzed: summary appended to this file gives verified; the stored proof in analysed/ agrees. The paper only says the fixed theory verifies the effectiveness of the fix."
+url = "eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.fixed.spthy#L1316"
+
+[[file.claim]]
+lemma = "user_controlled_independent_link_tokens"
+result = "verified"
+kind = "saved proof"
+evidence = "The authors' analyzed: summary appended to this file gives verified; the stored proof in analysed/ agrees. The paper only says the fixed theory verifies the effectiveness of the fix."
+url = "eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.fixed.spthy#L1318"
+
+[[file.claim]]
+lemma = "weak_agreement"
+result = "verified"
+kind = "saved proof"
+evidence = "The authors' analyzed: summary appended to this file gives verified; the stored proof in analysed/ agrees. The paper only says the fixed theory verifies the effectiveness of the fix."
+url = "eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.fixed.spthy#L1312"
+
+[[file.claim]]
+lemma = "weak_agreement_any_reveal"
+result = "verified"
+kind = "saved proof"
+evidence = "The authors' analyzed: summary appended to this file gives verified; the stored proof in analysed/ agrees. The paper only says the fixed theory verifies the effectiveness of the fix."
+url = "eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.fixed.spthy#L1311"
+
+[[file]]
+path = "eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.linkability.spthy"
+
+[file.paper]
+reference = "Jorden Whitefield et al.: \"A Symbolic Analysis of ECC-Based Direct Anonymous Attestation\". EuroS&P 2019"
+url = "https://doi.org/10.1109/EUROSP.2019.00019"
+notes = "Figure 3 (page 9 of the Zenodo PDF) lists every trace lemma by name (G1-G13) with a holds/does-not-hold mark for Model A (fresh J, the main file) and Model B (J = H1(bsn), the .linkability file). The fixed model is only described in Section V-A as verifying the fix; its per-lemma results come from the authors' analyzed: summary appended to the .fixed file and the stored proofs in analysed/ (all committed by the first author with the paper). The stored proofs agree with Figure 3 for every lemma."
+
+[[file.claim]]
+lemma = "aliveness"
+result = "verified"
+kind = "published run summary"
+evidence = "Figure 3 reports G4 (aliveness) as holding in Model B (constant basename, J = H1(bsn)); the authors' analyzed: summary in this file and the stored proof in analysed/ agree."
+url = "https://zenodo.org/records/3380004/files/20-A-Symbolic-Analysis-ECC-based-Direct-Anonymous-Attestation.pdf#page=9"
+
+[[file.claim]]
+lemma = "can_be_deanonymised"
+result = "verified"
+kind = "published run summary"
+evidence = "Figure 3 reports G11 (can_be_deanonymised) as holding in Model B (constant basename, J = H1(bsn)); the authors' analyzed: summary in this file and the stored proof in analysed/ agree."
+url = "https://zenodo.org/records/3380004/files/20-A-Symbolic-Analysis-ECC-based-Direct-Anonymous-Attestation.pdf#page=9"
+
+[[file.claim]]
+lemma = "functional_correctness"
+result = "verified"
+kind = "published run summary"
+evidence = "Figure 3 reports G2 (functional_correctness) as holding in Model B (constant basename, J = H1(bsn)); the authors' analyzed: summary in this file and the stored proof in analysed/ agree."
+url = "https://zenodo.org/records/3380004/files/20-A-Symbolic-Analysis-ECC-based-Direct-Anonymous-Attestation.pdf#page=9"
+
+[[file.claim]]
+lemma = "functional_correctness_dishonest_send"
+result = "verified"
+kind = "published run summary"
+evidence = "Figure 3 reports G3 (functional_correctness_dishonest_send) as holding in Model B (constant basename, J = H1(bsn)); the authors' analyzed: summary in this file and the stored proof in analysed/ agree."
+url = "https://zenodo.org/records/3380004/files/20-A-Symbolic-Analysis-ECC-based-Direct-Anonymous-Attestation.pdf#page=9"
+
+[[file.claim]]
+lemma = "functional_correctness_group_verification"
+result = "verified"
+kind = "published run summary"
+evidence = "Figure 3 reports G1 (functional_correctness_group_verification) as holding in Model B (constant basename, J = H1(bsn)); the authors' analyzed: summary in this file and the stored proof in analysed/ agree."
+url = "https://zenodo.org/records/3380004/files/20-A-Symbolic-Analysis-ECC-based-Direct-Anonymous-Attestation.pdf#page=9"
+
+[[file.claim]]
+lemma = "i_agreement"
+result = "falsified"
+kind = "published run summary"
+evidence = "Figure 3 reports G9 (i_agreement) as not holding in Model B (constant basename, J = H1(bsn)); the authors' analyzed: summary in this file and the stored proof in analysed/ agree."
+url = "https://zenodo.org/records/3380004/files/20-A-Symbolic-Analysis-ECC-based-Direct-Anonymous-Attestation.pdf#page=9"
+
+[[file.claim]]
+lemma = "ni_agreement"
+result = "falsified"
+kind = "published run summary"
+evidence = "Figure 3 reports G8 (ni_agreement) as not holding in Model B (constant basename, J = H1(bsn)); the authors' analyzed: summary in this file and the stored proof in analysed/ agree."
+url = "https://zenodo.org/records/3380004/files/20-A-Symbolic-Analysis-ECC-based-Direct-Anonymous-Attestation.pdf#page=9"
+
+[[file.claim]]
+lemma = "ni_agreement_any_reveal"
+result = "verified"
+kind = "published run summary"
+evidence = "Figure 3 reports G7 (ni_agreement_any_reveal) as holding in Model B (constant basename, J = H1(bsn)); the authors' analyzed: summary in this file and the stored proof in analysed/ agree."
+url = "https://zenodo.org/records/3380004/files/20-A-Symbolic-Analysis-ECC-based-Direct-Anonymous-Attestation.pdf#page=9"
+
+[[file.claim]]
+lemma = "secrecy_cre"
+result = "falsified"
+kind = "published run summary"
+evidence = "Figure 3 reports G10 (secrecy_cre) as not holding in Model B (constant basename, J = H1(bsn)); the authors' analyzed: summary in this file and the stored proof in analysed/ agree."
+url = "https://zenodo.org/records/3380004/files/20-A-Symbolic-Analysis-ECC-based-Direct-Anonymous-Attestation.pdf#page=9"
+
+[[file.claim]]
+lemma = "user_controlled_linkability"
+result = "verified"
+kind = "published run summary"
+evidence = "Figure 3 reports G13 (user_controlled_linkability) as holding in Model B (constant basename, J = H1(bsn)); the authors' analyzed: summary in this file and the stored proof in analysed/ agree."
+url = "https://zenodo.org/records/3380004/files/20-A-Symbolic-Analysis-ECC-based-Direct-Anonymous-Attestation.pdf#page=9"
+
+[[file.claim]]
+lemma = "weak_agreement"
+result = "falsified"
+kind = "published run summary"
+evidence = "Figure 3 reports G6 (weak_agreement) as not holding in Model B (constant basename, J = H1(bsn)); the authors' analyzed: summary in this file and the stored proof in analysed/ agree."
+url = "https://zenodo.org/records/3380004/files/20-A-Symbolic-Analysis-ECC-based-Direct-Anonymous-Attestation.pdf#page=9"
+
+[[file.claim]]
+lemma = "weak_agreement_any_reveal"
+result = "verified"
+kind = "published run summary"
+evidence = "Figure 3 reports G5 (weak_agreement_any_reveal) as holding in Model B (constant basename, J = H1(bsn)); the authors' analyzed: summary in this file and the stored proof in analysed/ agree."
+url = "https://zenodo.org/records/3380004/files/20-A-Symbolic-Analysis-ECC-based-Direct-Anonymous-Attestation.pdf#page=9"
+
+[[file]]
+path = "eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.spthy"
+
+[file.paper]
+reference = "Jorden Whitefield et al.: \"A Symbolic Analysis of ECC-Based Direct Anonymous Attestation\". EuroS&P 2019"
+url = "https://doi.org/10.1109/EUROSP.2019.00019"
+notes = "Figure 3 (page 9 of the Zenodo PDF) lists every trace lemma by name (G1-G13) with a holds/does-not-hold mark for Model A (fresh J, the main file) and Model B (J = H1(bsn), the .linkability file). The fixed model is only described in Section V-A as verifying the fix; its per-lemma results come from the authors' analyzed: summary appended to the .fixed file and the stored proofs in analysed/ (all committed by the first author with the paper). The stored proofs agree with Figure 3 for every lemma."
+
+[[file.claim]]
+lemma = "aliveness"
+result = "verified"
+kind = "published run summary"
+evidence = "Figure 3 reports G4 (aliveness) as holding in Model A (basename unset, fresh J); the authors' analyzed: summary in this file and the stored proof in analysed/ agree."
+url = "https://zenodo.org/records/3380004/files/20-A-Symbolic-Analysis-ECC-based-Direct-Anonymous-Attestation.pdf#page=9"
+
+[[file.claim]]
+lemma = "can_be_deanonymised"
+result = "verified"
+kind = "published run summary"
+evidence = "Figure 3 reports G11 (can_be_deanonymised) as holding in Model A (basename unset, fresh J); the authors' analyzed: summary in this file and the stored proof in analysed/ agree."
+url = "https://zenodo.org/records/3380004/files/20-A-Symbolic-Analysis-ECC-based-Direct-Anonymous-Attestation.pdf#page=9"
+
+[[file.claim]]
+lemma = "functional_correctness"
+result = "verified"
+kind = "published run summary"
+evidence = "Figure 3 reports G2 (functional_correctness) as holding in Model A (basename unset, fresh J); the authors' analyzed: summary in this file and the stored proof in analysed/ agree."
+url = "https://zenodo.org/records/3380004/files/20-A-Symbolic-Analysis-ECC-based-Direct-Anonymous-Attestation.pdf#page=9"
+
+[[file.claim]]
+lemma = "functional_correctness_dishonest_send"
+result = "verified"
+kind = "published run summary"
+evidence = "Figure 3 reports G3 (functional_correctness_dishonest_send) as holding in Model A (basename unset, fresh J); the authors' analyzed: summary in this file and the stored proof in analysed/ agree."
+url = "https://zenodo.org/records/3380004/files/20-A-Symbolic-Analysis-ECC-based-Direct-Anonymous-Attestation.pdf#page=9"
+
+[[file.claim]]
+lemma = "functional_correctness_group_verification"
+result = "verified"
+kind = "published run summary"
+evidence = "Figure 3 reports G1 (functional_correctness_group_verification) as holding in Model A (basename unset, fresh J); the authors' analyzed: summary in this file and the stored proof in analysed/ agree."
+url = "https://zenodo.org/records/3380004/files/20-A-Symbolic-Analysis-ECC-based-Direct-Anonymous-Attestation.pdf#page=9"
+
+[[file.claim]]
+lemma = "i_agreement"
+result = "falsified"
+kind = "published run summary"
+evidence = "Figure 3 reports G9 (i_agreement) as not holding in Model A (basename unset, fresh J); the authors' analyzed: summary in this file and the stored proof in analysed/ agree."
+url = "https://zenodo.org/records/3380004/files/20-A-Symbolic-Analysis-ECC-based-Direct-Anonymous-Attestation.pdf#page=9"
+
+[[file.claim]]
+lemma = "ni_agreement"
+result = "falsified"
+kind = "published run summary"
+evidence = "Figure 3 reports G8 (ni_agreement) as not holding in Model A (basename unset, fresh J); the authors' analyzed: summary in this file and the stored proof in analysed/ agree."
+url = "https://zenodo.org/records/3380004/files/20-A-Symbolic-Analysis-ECC-based-Direct-Anonymous-Attestation.pdf#page=9"
+
+[[file.claim]]
+lemma = "ni_agreement_any_reveal"
+result = "verified"
+kind = "published run summary"
+evidence = "Figure 3 reports G7 (ni_agreement_any_reveal) as holding in Model A (basename unset, fresh J); the authors' analyzed: summary in this file and the stored proof in analysed/ agree."
+url = "https://zenodo.org/records/3380004/files/20-A-Symbolic-Analysis-ECC-based-Direct-Anonymous-Attestation.pdf#page=9"
+
+[[file.claim]]
+lemma = "secrecy_cre"
+result = "falsified"
+kind = "published run summary"
+evidence = "Figure 3 reports G10 (secrecy_cre) as not holding in Model A (basename unset, fresh J); the authors' analyzed: summary in this file and the stored proof in analysed/ agree."
+url = "https://zenodo.org/records/3380004/files/20-A-Symbolic-Analysis-ECC-based-Direct-Anonymous-Attestation.pdf#page=9"
+
+[[file.claim]]
+lemma = "user_controlled_independent_link_tokens"
+result = "verified"
+kind = "published run summary"
+evidence = "Figure 3 reports G12 (user_controlled_independent_link_tokens) as holding in Model A (basename unset, fresh J); the authors' analyzed: summary in this file and the stored proof in analysed/ agree."
+url = "https://zenodo.org/records/3380004/files/20-A-Symbolic-Analysis-ECC-based-Direct-Anonymous-Attestation.pdf#page=9"
+
+[[file.claim]]
+lemma = "weak_agreement"
+result = "falsified"
+kind = "published run summary"
+evidence = "Figure 3 reports G6 (weak_agreement) as not holding in Model A (basename unset, fresh J); the authors' analyzed: summary in this file and the stored proof in analysed/ agree."
+url = "https://zenodo.org/records/3380004/files/20-A-Symbolic-Analysis-ECC-based-Direct-Anonymous-Attestation.pdf#page=9"
+
+[[file.claim]]
+lemma = "weak_agreement_any_reveal"
+result = "verified"
+kind = "published run summary"
+evidence = "Figure 3 reports G5 (weak_agreement_any_reveal) as holding in Model A (basename unset, fresh J); the authors' analyzed: summary in this file and the stored proof in analysed/ agree."
+url = "https://zenodo.org/records/3380004/files/20-A-Symbolic-Analysis-ECC-based-Direct-Anonymous-Attestation.pdf#page=9"
+
+[[file]]
+path = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA.analysed.spthy"
+
+[file.paper]
+reference = "Jorden Whitefield et al.: \"A Symbolic Analysis of ECC-Based Direct Anonymous Attestation\". EuroS&P 2019"
+url = "https://doi.org/10.1109/EUROSP.2019.00019"
+notes = "Figure 3 (page 9 of the Zenodo PDF) lists every trace lemma by name (G1-G13) with a holds/does-not-hold mark for Model A (fresh J, the main file) and Model B (J = H1(bsn), the .linkability file). The fixed model is only described in Section V-A as verifying the fix; its per-lemma results come from the authors' analyzed: summary appended to the .fixed file and the stored proofs in analysed/ (all committed by the first author with the paper). The stored proofs agree with Figure 3 for every lemma."
+
+[[file.claim]]
+lemma = "aliveness"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Figure 3 of the paper reports G4 as holding in Model A (basename unset, fresh J)."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA.analysed.spthy#L2562"
+
+[[file.claim]]
+lemma = "can_be_deanonymised"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof finds a witness trace; Figure 3 of the paper reports G11 as holding in Model A (basename unset, fresh J)."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA.analysed.spthy#L3188"
+
+[[file.claim]]
+lemma = "functional_correctness"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof finds a witness trace; Figure 3 of the paper reports G2 as holding in Model A (basename unset, fresh J)."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA.analysed.spthy#L1787"
+
+[[file.claim]]
+lemma = "functional_correctness_dishonest_send"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof finds a witness trace; Figure 3 of the paper reports G3 as holding in Model A (basename unset, fresh J)."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA.analysed.spthy#L2178"
+
+[[file.claim]]
+lemma = "functional_correctness_group_verification"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof finds a witness trace; Figure 3 of the paper reports G1 as holding in Model A (basename unset, fresh J)."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA.analysed.spthy#L2368"
+
+[[file.claim]]
+lemma = "i_agreement"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Figure 3 of the paper reports G9 as not holding in Model A (basename unset, fresh J)."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA.analysed.spthy#L2981"
+
+[[file.claim]]
+lemma = "ni_agreement"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Figure 3 of the paper reports G8 as not holding in Model A (basename unset, fresh J)."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA.analysed.spthy#L2872"
+
+[[file.claim]]
+lemma = "ni_agreement_any_reveal"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Figure 3 of the paper reports G7 as holding in Model A (basename unset, fresh J)."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA.analysed.spthy#L2804"
+
+[[file.claim]]
+lemma = "secrecy_cre"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Figure 3 of the paper reports G10 as not holding in Model A (basename unset, fresh J)."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA.analysed.spthy#L3072"
+
+[[file.claim]]
+lemma = "user_controlled_independent_link_tokens"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Figure 3 of the paper reports G12 as holding in Model A (basename unset, fresh J)."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA.analysed.spthy#L3428"
+
+[[file.claim]]
+lemma = "weak_agreement"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Figure 3 of the paper reports G6 as not holding in Model A (basename unset, fresh J)."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA.analysed.spthy#L2695"
+
+[[file.claim]]
+lemma = "weak_agreement_any_reveal"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Figure 3 of the paper reports G5 as holding in Model A (basename unset, fresh J)."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA.analysed.spthy#L2627"
+
+[[file]]
+path = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_FIXED.analysed.spthy"
+
+[file.paper]
+reference = "Jorden Whitefield et al.: \"A Symbolic Analysis of ECC-Based Direct Anonymous Attestation\". EuroS&P 2019"
+url = "https://doi.org/10.1109/EUROSP.2019.00019"
+notes = "Figure 3 (page 9 of the Zenodo PDF) lists every trace lemma by name (G1-G13) with a holds/does-not-hold mark for Model A (fresh J, the main file) and Model B (J = H1(bsn), the .linkability file). The fixed model is only described in Section V-A as verifying the fix; its per-lemma results come from the authors' analyzed: summary appended to the .fixed file and the stored proofs in analysed/ (all committed by the first author with the paper). The stored proofs agree with Figure 3 for every lemma."
+
+[[file.claim]]
+lemma = "aliveness"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); the paper says the theory with the fix verifies the effectiveness of the change (Section V-A)."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_FIXED.analysed.spthy#L2568"
+
+[[file.claim]]
+lemma = "can_be_deanonymised"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof finds a witness trace; the paper says the theory with the fix verifies the effectiveness of the change (Section V-A)."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_FIXED.analysed.spthy#L4821"
+
+[[file.claim]]
+lemma = "functional_correctness"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof finds a witness trace; the paper says the theory with the fix verifies the effectiveness of the change (Section V-A)."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_FIXED.analysed.spthy#L1789"
+
+[[file.claim]]
+lemma = "functional_correctness_dishonest_send"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof finds a witness trace; the paper says the theory with the fix verifies the effectiveness of the change (Section V-A)."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_FIXED.analysed.spthy#L2182"
+
+[[file.claim]]
+lemma = "functional_correctness_group_verification"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof finds a witness trace; the paper says the theory with the fix verifies the effectiveness of the change (Section V-A)."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_FIXED.analysed.spthy#L2373"
+
+[[file.claim]]
+lemma = "i_agreement"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; the paper says the theory with the fix verifies the effectiveness of the change (Section V-A)."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_FIXED.analysed.spthy#L3877"
+
+[[file.claim]]
+lemma = "ni_agreement"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); the paper says the theory with the fix verifies the effectiveness of the change (Section V-A)."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_FIXED.analysed.spthy#L3323"
+
+[[file.claim]]
+lemma = "ni_agreement_any_reveal"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); the paper says the theory with the fix verifies the effectiveness of the change (Section V-A)."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_FIXED.analysed.spthy#L3255"
+
+[[file.claim]]
+lemma = "secrecy_cre"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); the paper says the theory with the fix verifies the effectiveness of the change (Section V-A)."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_FIXED.analysed.spthy#L3968"
+
+[[file.claim]]
+lemma = "user_controlled_independent_link_tokens"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); the paper says the theory with the fix verifies the effectiveness of the change (Section V-A)."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_FIXED.analysed.spthy#L5062"
+
+[[file.claim]]
+lemma = "weak_agreement"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); the paper says the theory with the fix verifies the effectiveness of the change (Section V-A)."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_FIXED.analysed.spthy#L2701"
+
+[[file.claim]]
+lemma = "weak_agreement_any_reveal"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); the paper says the theory with the fix verifies the effectiveness of the change (Section V-A)."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_FIXED.analysed.spthy#L2633"
+
+[[file]]
+path = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.analysed.spthy"
+
+[file.paper]
+reference = "Jorden Whitefield et al.: \"A Symbolic Analysis of ECC-Based Direct Anonymous Attestation\". EuroS&P 2019"
+url = "https://doi.org/10.1109/EUROSP.2019.00019"
+notes = "Figure 3 (page 9 of the Zenodo PDF) lists every trace lemma by name (G1-G13) with a holds/does-not-hold mark for Model A (fresh J, the main file) and Model B (J = H1(bsn), the .linkability file). The fixed model is only described in Section V-A as verifying the fix; its per-lemma results come from the authors' analyzed: summary appended to the .fixed file and the stored proofs in analysed/ (all committed by the first author with the paper). The stored proofs agree with Figure 3 for every lemma."
+
+[[file.claim]]
+lemma = "aliveness"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Figure 3 of the paper reports G4 as holding in Model B (constant basename, J = H1(bsn))."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.analysed.spthy#L2541"
+
+[[file.claim]]
+lemma = "can_be_deanonymised"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof finds a witness trace; Figure 3 of the paper reports G11 as holding in Model B (constant basename, J = H1(bsn))."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.analysed.spthy#L3167"
+
+[[file.claim]]
+lemma = "functional_correctness"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof finds a witness trace; Figure 3 of the paper reports G2 as holding in Model B (constant basename, J = H1(bsn))."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.analysed.spthy#L1782"
+
+[[file.claim]]
+lemma = "functional_correctness_dishonest_send"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof finds a witness trace; Figure 3 of the paper reports G3 as holding in Model B (constant basename, J = H1(bsn))."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.analysed.spthy#L2180"
+
+[[file.claim]]
+lemma = "functional_correctness_group_verification"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof finds a witness trace; Figure 3 of the paper reports G1 as holding in Model B (constant basename, J = H1(bsn))."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.analysed.spthy#L2358"
+
+[[file.claim]]
+lemma = "i_agreement"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Figure 3 of the paper reports G9 as not holding in Model B (constant basename, J = H1(bsn))."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.analysed.spthy#L2960"
+
+[[file.claim]]
+lemma = "ni_agreement"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Figure 3 of the paper reports G8 as not holding in Model B (constant basename, J = H1(bsn))."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.analysed.spthy#L2851"
+
+[[file.claim]]
+lemma = "ni_agreement_any_reveal"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Figure 3 of the paper reports G7 as holding in Model B (constant basename, J = H1(bsn))."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.analysed.spthy#L2783"
+
+[[file.claim]]
+lemma = "secrecy_cre"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Figure 3 of the paper reports G10 as not holding in Model B (constant basename, J = H1(bsn))."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.analysed.spthy#L3051"
+
+[[file.claim]]
+lemma = "user_controlled_linkability"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Figure 3 of the paper reports G13 as holding in Model B (constant basename, J = H1(bsn))."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.analysed.spthy#L3446"
+
+[[file.claim]]
+lemma = "weak_agreement"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Figure 3 of the paper reports G6 as not holding in Model B (constant basename, J = H1(bsn))."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.analysed.spthy#L2674"
+
+[[file.claim]]
+lemma = "weak_agreement_any_reveal"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Figure 3 of the paper reports G5 as holding in Model B (constant basename, J = H1(bsn))."
+url = "eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.analysed.spthy#L2606"

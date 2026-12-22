@@ -1,0 +1,26 @@
+import TamarinSemanticsHolds.Theory.TamarinTests5G.ACXorAKA
+import TamarinDyLean.Replay.Semantics
+import TamarinTests5G.AkaTrace
+
+#tamarin_dylean «5G_aka».deep as «5G_aka».Replay
+namespace «5G_aka».Replay
+open DY Tamarin
+
+#aka_ac_trace NHonestKeyConf xorr
+
+#tamarin_model_correspondence
+
+theorem restrictions_hold : theoryData.restrictionsHold s27 :=
+  TamarinDyLean.Replay.restrictions _ _ (by native_decide)
+
+theorem executability_honest_semantics :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV theoryData executability_honest.deep := by
+  apply (semantics_iff executability_honest.deep
+    (by repeat (first | exact List.Mem.head _ | apply List.Mem.tail)) (by decide +kernel)).2
+  exact ⟨s27, reachable, linear, restrictions_hold,
+    TamarinDyLean.ev_true (actionAt_iff s27) (by native_decide)⟩
+
+theorem executability_honest_proof : executability_honest :=
+  executability_honest.semantics_iff.1 executability_honest_semantics
+
+end «5G_aka».Replay

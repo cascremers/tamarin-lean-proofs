@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.PcsImpossibility.PROVE_HonestStepBBeforeDynamicStateLossB
+
+theorem TamarinProofs.Large.pcs_impossibility.Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.PROVE_HonestStepBBeforeDynamicStateLossB.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Proposal.deep _root_.Proposal.PROVE_HonestStepBBeforeDynamicStateLossB.deep :=
+  _root_.Proposal.PROVE_HonestStepBBeforeDynamicStateLossB.holds

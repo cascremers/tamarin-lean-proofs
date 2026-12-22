@@ -1,0 +1,16 @@
+SPDX-License-Identifier: CC-BY-4.0
+
+The Tamarin models and saved proof output in the files listed below are
+licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0). This license also covers copies embedded in the Lean sources.
+
+https://creativecommons.org/licenses/by/4.0/
+
+  double_ratchet.spthy
+
+Attribution
+Cas Cremers, Jaiden Fairoze, Benjamin Kiesl, Aurora Naska
+Clone Detection in Secure Messaging: Improving Post-Compromise Security in
+Practice
+ACM CCS 2020
+https://doi.org/10.1145/3372297.3423354

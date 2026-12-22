@@ -1,0 +1,15 @@
+import CorpusLarge.Model5gEapTls.SeafAgreement
+
+namespace «5G_EAP_TLS».Inject_agreement_SEAF_AUSF_Kseaf_noRev
+open Tamarin.Semantics
+
+theorem proof : «5G_EAP_TLS».Inject_agreement_SEAF_AUSF_Kseaf_noRev := by
+  intro tr adm θ _ seaf _ ausf _ key _ i commit
+  obtain ⟨ex,valid,rfl⟩ := adm.1
+  obtain ⟨⟨j,running,lt⟩,unique⟩ := SeafAgreement.agreement valid true (sn := seaf) (au := ausf) (key := key) commit
+  refine Or.inl ⟨j,⟨running,lt⟩,?_⟩
+  rintro ⟨a,_,b,_,u,other,diff⟩
+  exact diff (unique a b u other)
+
+#tamarin_check_axioms proof
+end «5G_EAP_TLS».Inject_agreement_SEAF_AUSF_Kseaf_noRev

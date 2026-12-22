@@ -1,0 +1,17 @@
+/*
+ * Conflicting verdict: Tamarin reports the exists-trace lemma `reachable` falsified
+ * (no trace found), Lean proves it. Tamarin assumes the falsified [reuse] lemma `bad`
+ * also when it searches for a trace (Tamarin issue #454).
+ */
+theory ContraReuseExists
+begin
+
+rule A: [ ] --[ A() ]-> [ ]
+
+lemma bad [reuse]:
+  "All #i. A() @ #i ==> F"
+
+lemma reachable: exists-trace
+  "Ex #i. A() @ #i"
+
+end

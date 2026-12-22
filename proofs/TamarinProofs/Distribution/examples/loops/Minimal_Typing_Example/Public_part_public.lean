@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinReplay.examples.loops.Minimal_Typing_Example.Public_part_public
+
+theorem TamarinProofs.Distribution.examples.loops.Minimal_Typing_Example.Public_part_public.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Minimal_Typing_Example.deep _root_.Minimal_Typing_Example.Public_part_public.deep :=
+  _root_.Minimal_Typing_Example.Public_part_public.holds

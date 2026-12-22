@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinReplay.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Soundproof_EA.entity_authentication_withrestrictedtrace
+
+theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Soundproof_EA.entity_authentication_withrestrictedtrace.fails :
+    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Soundproof_EA.deep _root_.Soundproof_EA.entity_authentication_withrestrictedtrace.deep :=
+  _root_.Soundproof_EA.entity_authentication_withrestrictedtrace.fails

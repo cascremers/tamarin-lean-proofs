@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTests5G.NC_weakagreement_ue_hss_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev_SymHssProofs
+
+theorem TamarinProofs.Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs._5G_aka_attack_weakagreement_ue_hss_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev.secrecy_hss_kseaf_noChanRev_noSupiRev_noSqnRev_noAsyKeyRev.fails :
+    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.«5G_aka».deep _root_.«5G_aka».secrecy_hss_kseaf_noChanRev_noSupiRev_noSqnRev_noAsyKeyRev.deep :=
+  _root_.«5G_aka».secrecy_hss_kseaf_noChanRev_noSupiRev_noSqnRev_noAsyKeyRev.fails

@@ -1,0 +1,3 @@
+import TamarinTestsTrace.IdBasedPrintedIBS4EventOrder
+
+run_cmd IdBasedProofCommands.check "IdBasedIBS4ResponderUniqueness.lean" IBSProofInputs.ibs4ResponderUniqueness

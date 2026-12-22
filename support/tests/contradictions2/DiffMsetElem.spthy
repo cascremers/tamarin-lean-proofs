@@ -1,0 +1,6 @@
+theory DiffMsetElem
+begin
+builtins: multiset
+rule R:
+  [ Fr(~a), Fr(~b) ] --> [ Out(~a ++ ~b), Out(diff(~a, ~b)) ]
+end

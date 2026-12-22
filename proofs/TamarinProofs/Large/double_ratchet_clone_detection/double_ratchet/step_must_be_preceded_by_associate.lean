@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.DoubleRatchetCloneDetection.step_must_be_preceded_by_associate
+
+theorem TamarinProofs.Large.double_ratchet_clone_detection.double_ratchet.step_must_be_preceded_by_associate.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.double_ratchet.deep _root_.double_ratchet.step_must_be_preceded_by_associate.deep :=
+  _root_.double_ratchet.step_must_be_preceded_by_associate.holds

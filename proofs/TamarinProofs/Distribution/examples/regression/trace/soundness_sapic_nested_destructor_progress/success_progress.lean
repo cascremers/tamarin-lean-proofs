@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTests.SapicDNestedDestructorProgressProofs
+
+theorem TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_nested_destructor_progress.success_progress.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessSapicNestedDestructorProgress.deep _root_.SoundnessSapicNestedDestructorProgress.success_progress.deep :=
+  _root_.SoundnessSapicNestedDestructorProgress.success_progress.holds

@@ -1,0 +1,7 @@
+import CorpusLarge.Usenix23SpdmKeyExchangeAuth.SingleRespHandshakePerSessionId
+import CorpusLarge.Usenix23SpdmKeyExchangeAuthUnrestricted.Admissibility
+
+theorem spdm_kex_unrestricted.SingleRespHandshakePerSessionId.proof : spdm_kex_unrestricted.SingleRespHandshakePerSessionId :=
+  spdm_kex_unrestricted.of_fast spdm_kex.SingleRespHandshakePerSessionId.proof
+
+#tamarin_check_axioms spdm_kex_unrestricted.SingleRespHandshakePerSessionId.proof

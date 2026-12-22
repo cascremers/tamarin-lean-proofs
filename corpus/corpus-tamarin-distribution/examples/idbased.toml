@@ -1,0 +1,1255 @@
+# Settings for examples/idbased/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[file]]
+path = "idbased/BP_ABSTRACT_IBE_toyExample.spthy"
+
+[file.paper]
+reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
+url = "https://doi.org/10.1007/978-3-030-19052-1_9"
+notes = "Table 1 (page 19 of the ETH accepted version) gives per protocol version BP-IBS (0)-(4) the results for aliveness, weak, non-injective and injective agreement (initiator/responder), weak secrecy and weak/strong forward secrecy; these map one-to-one to the *NoSignReveal agreement lemmas, secrecy_session_key and the two forward-secrecy lemmas of BP_IBS_k.spthy. The artifact (examples/idbased/proofs/) stores Tamarin proofs of the same models, used for the lemmas the table does not cover (NoAuthReveal aliveness, executability) and for the simplified bad IBS modelling of Section 4.2; the toy-example files carry the authors' [HOLDS]/[FAIL] annotations."
+
+[[file.claim]]
+lemma = "executability_lemma"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma [HOLDS]; the file header says the results are automatic proofs and attacks."
+url = "idbased/BP_ABSTRACT_IBE_toyExample.spthy#L132"
+
+[[file.claim]]
+lemma = "nonInjectiveAgreementChallenge_Initiator_ABcompro"
+result = "falsified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma [FAIL]; the file header says the results are automatic proofs and attacks."
+url = "idbased/BP_ABSTRACT_IBE_toyExample.spthy#L124"
+
+[[file.claim]]
+lemma = "nonInjectiveAgreementChallenge_Initiator_Acompro"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma [HOLDS]; the file header says the results are automatic proofs and attacks."
+url = "idbased/BP_ABSTRACT_IBE_toyExample.spthy#L116"
+
+[[file.claim]]
+lemma = "secrecy_session_key"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma [HOLDS]; the file header says the results are automatic proofs and attacks."
+url = "idbased/BP_ABSTRACT_IBE_toyExample.spthy#L107"
+
+[[file]]
+path = "idbased/BP_ABSTRACT_IBS_toyExample.spthy"
+
+[file.paper]
+reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
+url = "https://doi.org/10.1007/978-3-030-19052-1_9"
+notes = "Table 1 (page 19 of the ETH accepted version) gives per protocol version BP-IBS (0)-(4) the results for aliveness, weak, non-injective and injective agreement (initiator/responder), weak secrecy and weak/strong forward secrecy; these map one-to-one to the *NoSignReveal agreement lemmas, secrecy_session_key and the two forward-secrecy lemmas of BP_IBS_k.spthy. The artifact (examples/idbased/proofs/) stores Tamarin proofs of the same models, used for the lemmas the table does not cover (NoAuthReveal aliveness, executability) and for the simplified bad IBS modelling of Section 4.2; the toy-example files carry the authors' [HOLDS]/[FAIL] annotations."
+
+[[file.claim]]
+lemma = "executability_lemma"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma [HOLDS]; the file header says the results are automatic proofs and attacks."
+url = "idbased/BP_ABSTRACT_IBS_toyExample.spthy#L133"
+
+[[file.claim]]
+lemma = "nonInjectiveAgreementChallenge_Initiator_ABcompro"
+result = "falsified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma [FAIL]; the file header says the results are automatic proofs and attacks."
+url = "idbased/BP_ABSTRACT_IBS_toyExample.spthy#L111"
+
+[[file.claim]]
+lemma = "nonInjectiveAgreementChallenge_Initiator_Acompro"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma [HOLDS]; the file header says the results are automatic proofs and attacks."
+url = "idbased/BP_ABSTRACT_IBS_toyExample.spthy#L103"
+
+[[file.claim]]
+lemma = "nonInjectiveAgreementChallenge_Responder_BAcompro"
+result = "falsified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma [FAIL]; the file header says the results are automatic proofs and attacks."
+url = "idbased/BP_ABSTRACT_IBS_toyExample.spthy#L126"
+
+[[file.claim]]
+lemma = "nonInjectiveAgreementChallenge_Responder_Bcompro"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma [HOLDS]; the file header says the results are automatic proofs and attacks."
+url = "idbased/BP_ABSTRACT_IBS_toyExample.spthy#L118"
+
+[[file]]
+path = "idbased/BP_IBS_0.spthy"
+module = "TamarinTestsTrace.IdBasedIBS0"
+
+[file.paper]
+reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
+url = "https://doi.org/10.1007/978-3-030-19052-1_9"
+notes = "Table 1 (page 19 of the ETH accepted version) gives per protocol version BP-IBS (0)-(4) the results for aliveness, weak, non-injective and injective agreement (initiator/responder), weak secrecy and weak/strong forward secrecy; these map one-to-one to the *NoSignReveal agreement lemmas, secrecy_session_key and the two forward-secrecy lemmas of BP_IBS_k.spthy. The artifact (examples/idbased/proofs/) stores Tamarin proofs of the same models, used for the lemmas the table does not cover (NoAuthReveal aliveness, executability) and for the simplified bad IBS modelling of Section 4.2; the toy-example files carry the authors' [HOLDS]/[FAIL] annotations."
+
+[[file.claim]]
+lemma = "Strong_Forward_Secrecy_key"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 1) on Strong FS for BP-IBS (0); the stored proof BP_IBS_0_full-without-secrecy.spthy leaves this lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "Weak_Forward_Secrecy_key"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 1) on Weak FS for BP-IBS (0); the stored proof BP_IBS_0_full-without-secrecy.spthy leaves this lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "alivenessInitiatorNoAuthReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_0_full-without-secrecy.spthy finds a counterexample trace; footnote 6 of the paper says all authentication properties fail under signing key reveals. The stored file is an export of this model (same rule names and lemma statements)."
+url = "idbased/proofs/BP_IBS_0_full-without-secrecy.spthy#L6801"
+
+[[file.claim]]
+lemma = "alivenessInitiatorNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 1) on Aliveness (initiator) for BP-IBS (0); the stored proof BP_IBS_0_full-without-secrecy.spthy agrees (trace found)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "alivenessResponderNoAuthReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_0_full-without-secrecy.spthy finds a counterexample trace; footnote 6 of the paper says all authentication properties fail under signing key reveals. The stored file is an export of this model (same rule names and lemma statements)."
+url = "idbased/proofs/BP_IBS_0_full-without-secrecy.spthy#L7053"
+
+[[file.claim]]
+lemma = "alivenessResponderNoSignReveal"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports Aliveness (responder) as holding for BP-IBS (0); the stored proof BP_IBS_0_full-without-secrecy.spthy agrees (complete proof)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "executability_lemma"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_0_full-without-secrecy.spthy finds a trace for this exists-trace sanity lemma. The stored file is an export of this model (same rule names and lemma statements)."
+url = "idbased/proofs/BP_IBS_0_full-without-secrecy.spthy#L7315"
+
+[[file.claim]]
+lemma = "injectiveagreementInitiatorNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 1) on I-Agr. (initiator) for BP-IBS (0); the stored proof BP_IBS_0_full-without-secrecy.spthy leaves this lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "injectiveagreementResponderNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 1) on I-Agr. (responder) for BP-IBS (0); the stored proof BP_IBS_0_full-without-secrecy.spthy leaves this lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "noninjectiveagreemenInitiatorNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 1) on NI-Agr. (initiator) for BP-IBS (0); the stored proof BP_IBS_0_full-without-secrecy.spthy leaves this lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "noninjectiveagreemenResponderNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 1) on NI-Agr. (responder) for BP-IBS (0); the stored proof BP_IBS_0_full-without-secrecy.spthy leaves this lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "secrecy_session_key"
+result = "falsified"
+kind = "paper or artifact claim"
+evidence = "Table 1 reports an attack (type 1) on Weak Secrecy for BP-IBS (0); marked with a dagger: derived from the weak agreement attack, not obtained directly with Tamarin (the README also says this attack is not found automatically)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "weakagreementInitiatorNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 1) on Weak Agr. (initiator) for BP-IBS (0); the stored proof BP_IBS_0_full-without-secrecy.spthy leaves this lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "weakagreementResponderNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 1) on Weak Agr. (responder) for BP-IBS (0); the stored proof BP_IBS_0_full-without-secrecy.spthy agrees (trace found)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file]]
+path = "idbased/BP_IBS_1.spthy"
+module = "TamarinTestsTrace.IdBasedIBS1"
+
+[file.paper]
+reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
+url = "https://doi.org/10.1007/978-3-030-19052-1_9"
+notes = "Table 1 (page 19 of the ETH accepted version) gives per protocol version BP-IBS (0)-(4) the results for aliveness, weak, non-injective and injective agreement (initiator/responder), weak secrecy and weak/strong forward secrecy; these map one-to-one to the *NoSignReveal agreement lemmas, secrecy_session_key and the two forward-secrecy lemmas of BP_IBS_k.spthy. The artifact (examples/idbased/proofs/) stores Tamarin proofs of the same models, used for the lemmas the table does not cover (NoAuthReveal aliveness, executability) and for the simplified bad IBS modelling of Section 4.2; the toy-example files carry the authors' [HOLDS]/[FAIL] annotations."
+
+[[file.claim]]
+lemma = "Strong_Forward_Secrecy_key"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 2) on Strong FS for BP-IBS (1); the stored proof BP_IBS_1_full-without-secrecy.spthy leaves this lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "Weak_Forward_Secrecy_key"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 2) on Weak FS for BP-IBS (1); the stored proof BP_IBS_1_full-without-secrecy.spthy agrees (trace found)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "alivenessInitiatorNoAuthReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_1_full-without-secrecy.spthy finds a counterexample trace; footnote 6 of the paper says all authentication properties fail under signing key reveals. The stored file is an export of this model (same rule names and lemma statements)."
+url = "idbased/proofs/BP_IBS_1_full-without-secrecy.spthy#L7011"
+
+[[file.claim]]
+lemma = "alivenessInitiatorNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 2) on Aliveness (initiator) for BP-IBS (1); the stored proof BP_IBS_1_full-without-secrecy.spthy agrees (trace found)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "alivenessResponderNoAuthReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_1_full-without-secrecy.spthy finds a counterexample trace; footnote 6 of the paper says all authentication properties fail under signing key reveals. The stored file is an export of this model (same rule names and lemma statements)."
+url = "idbased/proofs/BP_IBS_1_full-without-secrecy.spthy#L7263"
+
+[[file.claim]]
+lemma = "alivenessResponderNoSignReveal"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports Aliveness (responder) as holding for BP-IBS (1); the stored proof BP_IBS_1_full-without-secrecy.spthy agrees (complete proof)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "executability_lemma"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_1_full-without-secrecy.spthy finds a trace for this exists-trace sanity lemma. The stored file is an export of this model (same rule names and lemma statements)."
+url = "idbased/proofs/BP_IBS_1_full-without-secrecy.spthy#L7525"
+
+[[file.claim]]
+lemma = "injectiveagreementInitiatorNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 2) on I-Agr. (initiator) for BP-IBS (1); the stored proof BP_IBS_1_full-without-secrecy.spthy leaves this lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "injectiveagreementResponderNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 2) on I-Agr. (responder) for BP-IBS (1); the stored proof BP_IBS_1_full-without-secrecy.spthy leaves this lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "noninjectiveagreemenInitiatorNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 2) on NI-Agr. (initiator) for BP-IBS (1); the stored proof BP_IBS_1_full-without-secrecy.spthy leaves this lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "noninjectiveagreemenResponderNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 2) on NI-Agr. (responder) for BP-IBS (1); the stored proof BP_IBS_1_full-without-secrecy.spthy leaves this lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "secrecy_session_key"
+result = "falsified"
+kind = "paper or artifact claim"
+evidence = "Table 1 reports an attack (type 2) on Weak Secrecy for BP-IBS (1); marked with a dagger: derived from the weak agreement attack, not obtained directly with Tamarin (the README also says this attack is not found automatically)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "weakagreementInitiatorNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 2) on Weak Agr. (initiator) for BP-IBS (1); the stored proof BP_IBS_1_full-without-secrecy.spthy leaves this lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "weakagreementResponderNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 2) on Weak Agr. (responder) for BP-IBS (1); the stored proof BP_IBS_1_full-without-secrecy.spthy agrees (trace found)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file]]
+path = "idbased/BP_IBS_2.spthy"
+module = "TamarinTestsTrace.IdBasedIBS2"
+
+[file.paper]
+reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
+url = "https://doi.org/10.1007/978-3-030-19052-1_9"
+notes = "Table 1 (page 19 of the ETH accepted version) gives per protocol version BP-IBS (0)-(4) the results for aliveness, weak, non-injective and injective agreement (initiator/responder), weak secrecy and weak/strong forward secrecy; these map one-to-one to the *NoSignReveal agreement lemmas, secrecy_session_key and the two forward-secrecy lemmas of BP_IBS_k.spthy. The artifact (examples/idbased/proofs/) stores Tamarin proofs of the same models, used for the lemmas the table does not cover (NoAuthReveal aliveness, executability) and for the simplified bad IBS modelling of Section 4.2; the toy-example files carry the authors' [HOLDS]/[FAIL] annotations."
+
+[[file.claim]]
+lemma = "Strong_Forward_Secrecy_key"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 3) on Strong FS for BP-IBS (2); the stored proof BP_IBS_2_Full.spthy agrees (trace found)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "Weak_Forward_Secrecy_key"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 3) on Weak FS for BP-IBS (2); the stored proof BP_IBS_2_Full.spthy agrees (trace found)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "alivenessInitiatorNoAuthReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_2_Full.spthy finds a counterexample trace; footnote 6 of the paper says all authentication properties fail under signing key reveals. The stored file is an export of this model (same rule names and lemma statements)."
+url = "idbased/proofs/BP_IBS_2_Full.spthy#L7353"
+
+[[file.claim]]
+lemma = "alivenessInitiatorNoSignReveal"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports Aliveness (initiator) as holding for BP-IBS (2); the stored proof BP_IBS_2_Full.spthy agrees (complete proof)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "alivenessResponderNoAuthReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_2_Full.spthy finds a counterexample trace; footnote 6 of the paper says all authentication properties fail under signing key reveals. The stored file is an export of this model (same rule names and lemma statements)."
+url = "idbased/proofs/BP_IBS_2_Full.spthy#L7677"
+
+[[file.claim]]
+lemma = "alivenessResponderNoSignReveal"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports Aliveness (responder) as holding for BP-IBS (2); the stored proof BP_IBS_2_Full.spthy agrees (complete proof)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "executability_lemma"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_2_Full.spthy finds a trace for this exists-trace sanity lemma. The stored file is an export of this model (same rule names and lemma statements)."
+url = "idbased/proofs/BP_IBS_2_Full.spthy#L8067"
+
+[[file.claim]]
+lemma = "injectiveagreementInitiatorNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 3) on I-Agr. (initiator) for BP-IBS (2); the stored proof BP_IBS_2_Full.spthy agrees (trace found)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "injectiveagreementResponderNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 3) on I-Agr. (responder) for BP-IBS (2); the stored proof BP_IBS_2_Full.spthy agrees (trace found)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "noninjectiveagreemenInitiatorNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 3) on NI-Agr. (initiator) for BP-IBS (2); the stored proof BP_IBS_2_Full.spthy agrees (trace found)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "noninjectiveagreemenResponderNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 3) on NI-Agr. (responder) for BP-IBS (2); the stored proof BP_IBS_2_Full.spthy agrees (trace found)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "secrecy_session_key"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports Weak Secrecy as holding for BP-IBS (2); the stored proof BP_IBS_2_Full.spthy agrees (complete proof)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "weakagreementInitiatorNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 3) on Weak Agr. (initiator) for BP-IBS (2); the stored proof BP_IBS_2_Full.spthy agrees (trace found)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "weakagreementResponderNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 3) on Weak Agr. (responder) for BP-IBS (2); the stored proof BP_IBS_2_Full.spthy agrees (trace found)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file]]
+path = "idbased/BP_IBS_3.spthy"
+module = "TamarinTestsTrace.IdBasedIBS3"
+
+[file.paper]
+reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
+url = "https://doi.org/10.1007/978-3-030-19052-1_9"
+notes = "Table 1 (page 19 of the ETH accepted version) gives per protocol version BP-IBS (0)-(4) the results for aliveness, weak, non-injective and injective agreement (initiator/responder), weak secrecy and weak/strong forward secrecy; these map one-to-one to the *NoSignReveal agreement lemmas, secrecy_session_key and the two forward-secrecy lemmas of BP_IBS_k.spthy. The artifact (examples/idbased/proofs/) stores Tamarin proofs of the same models, used for the lemmas the table does not cover (NoAuthReveal aliveness, executability) and for the simplified bad IBS modelling of Section 4.2; the toy-example files carry the authors' [HOLDS]/[FAIL] annotations."
+
+[[file.claim]]
+lemma = "Strong_Forward_Secrecy_key"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 4) on Strong FS for BP-IBS (3); the stored proof BP_IBS_3_Full.spthy agrees (trace found)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "Weak_Forward_Secrecy_key"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 4) on Weak FS for BP-IBS (3); the stored proof BP_IBS_3_Full.spthy agrees (trace found)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "alivenessInitiatorNoAuthReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_3_Full.spthy finds a counterexample trace; footnote 6 of the paper says all authentication properties fail under signing key reveals. The stored file is an export of this model (same rule names and lemma statements)."
+url = "idbased/proofs/BP_IBS_3_Full.spthy#L7779"
+
+[[file.claim]]
+lemma = "alivenessInitiatorNoSignReveal"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports Aliveness (initiator) as holding for BP-IBS (3); the stored proof BP_IBS_3_Full.spthy agrees (complete proof)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "alivenessResponderNoAuthReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_3_Full.spthy finds a counterexample trace; footnote 6 of the paper says all authentication properties fail under signing key reveals. The stored file is an export of this model (same rule names and lemma statements)."
+url = "idbased/proofs/BP_IBS_3_Full.spthy#L8727"
+
+[[file.claim]]
+lemma = "alivenessResponderNoSignReveal"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports Aliveness (responder) as holding for BP-IBS (3); the stored proof BP_IBS_3_Full.spthy agrees (complete proof)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "executability_lemma"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_3_Full.spthy finds a trace for this exists-trace sanity lemma. The stored file is an export of this model (same rule names and lemma statements)."
+url = "idbased/proofs/BP_IBS_3_Full.spthy#L9117"
+
+[[file.claim]]
+lemma = "injectiveagreementInitiatorNoSignReveal"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports I-Agr. (initiator) as holding for BP-IBS (3); the stored proof BP_IBS_3_Full.spthy agrees (complete proof)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "injectiveagreementResponderNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 4) on I-Agr. (responder) for BP-IBS (3); the stored proof BP_IBS_3_Full.spthy agrees (trace found)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "noninjectiveagreemenInitiatorNoSignReveal"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports NI-Agr. (initiator) as holding for BP-IBS (3); the stored proof BP_IBS_3_Full.spthy agrees (complete proof)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "noninjectiveagreemenResponderNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 4) on NI-Agr. (responder) for BP-IBS (3); the stored proof BP_IBS_3_Full.spthy agrees (trace found)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "secrecy_session_key"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports Weak Secrecy as holding for BP-IBS (3); the stored proof BP_IBS_3_Full.spthy agrees (complete proof)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "weakagreementInitiatorNoSignReveal"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports Weak Agr. (initiator) as holding for BP-IBS (3); the stored proof BP_IBS_3_Full.spthy agrees (complete proof)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "weakagreementResponderNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 4) on Weak Agr. (responder) for BP-IBS (3); the stored proof BP_IBS_3_Full.spthy agrees (trace found)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file]]
+path = "idbased/BP_IBS_4.spthy"
+module = "TamarinTestsTrace.IdBasedIBS4"
+
+[file.paper]
+reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
+url = "https://doi.org/10.1007/978-3-030-19052-1_9"
+notes = "Table 1 (page 19 of the ETH accepted version) gives per protocol version BP-IBS (0)-(4) the results for aliveness, weak, non-injective and injective agreement (initiator/responder), weak secrecy and weak/strong forward secrecy; these map one-to-one to the *NoSignReveal agreement lemmas, secrecy_session_key and the two forward-secrecy lemmas of BP_IBS_k.spthy. The artifact (examples/idbased/proofs/) stores Tamarin proofs of the same models, used for the lemmas the table does not cover (NoAuthReveal aliveness, executability) and for the simplified bad IBS modelling of Section 4.2; the toy-example files carry the authors' [HOLDS]/[FAIL] annotations."
+
+[[file.claim]]
+lemma = "Strong_Forward_Secrecy_key"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports Strong FS as holding for BP-IBS (4); the stored proof BP_IBS_4_Full.spthy agrees (complete proof)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "Weak_Forward_Secrecy_key"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports Weak FS as holding for BP-IBS (4); the stored proof BP_IBS_4_Full.spthy agrees (complete proof)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "alivenessInitiatorNoAuthReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_4_Full.spthy finds a counterexample trace; footnote 6 of the paper says all authentication properties fail under signing key reveals. The stored file is an export of this model (same rule names and lemma statements)."
+url = "idbased/proofs/BP_IBS_4_Full.spthy#L10300"
+
+[[file.claim]]
+lemma = "alivenessInitiatorNoSignReveal"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports Aliveness (initiator) as holding for BP-IBS (4); the stored proof BP_IBS_4_Full.spthy agrees (complete proof)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "alivenessResponderNoAuthReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_4_Full.spthy finds a counterexample trace; footnote 6 of the paper says all authentication properties fail under signing key reveals. The stored file is an export of this model (same rule names and lemma statements)."
+url = "idbased/proofs/BP_IBS_4_Full.spthy#L11248"
+
+[[file.claim]]
+lemma = "alivenessResponderNoSignReveal"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports Aliveness (responder) as holding for BP-IBS (4); the stored proof BP_IBS_4_Full.spthy agrees (complete proof)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "executability_lemma"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_4_Full.spthy finds a trace for this exists-trace sanity lemma. The stored file is an export of this model (same rule names and lemma statements)."
+url = "idbased/proofs/BP_IBS_4_Full.spthy#L14809"
+
+[[file.claim]]
+lemma = "injectiveagreementInitiatorNoSignReveal"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports I-Agr. (initiator) as holding for BP-IBS (4); the stored proof BP_IBS_4_Full.spthy agrees (complete proof)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "injectiveagreementResponderNoSignReveal"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports I-Agr. (responder) as holding for BP-IBS (4); the stored proof BP_IBS_4_Full.spthy agrees (complete proof)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "noninjectiveagreemenInitiatorNoSignReveal"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports NI-Agr. (initiator) as holding for BP-IBS (4); the stored proof BP_IBS_4_Full.spthy agrees (complete proof)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "noninjectiveagreemenResponderNoSignReveal"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports NI-Agr. (responder) as holding for BP-IBS (4); the stored proof BP_IBS_4_Full.spthy agrees (complete proof)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "secrecy_session_key"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports Weak Secrecy as holding for BP-IBS (4); the stored proof BP_IBS_4_Full.spthy agrees (complete proof)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "weakagreementInitiatorNoSignReveal"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports Weak Agr. (initiator) as holding for BP-IBS (4); the stored proof BP_IBS_4_Full.spthy agrees (complete proof)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "weakagreementResponderNoSignReveal"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports Weak Agr. (responder) as holding for BP-IBS (4); the stored proof BP_IBS_4_Full.spthy agrees (complete proof)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file]]
+path = "idbased/BP_PRECISE_IBE_toyExample.spthy"
+module = "TamarinTestsTrace.IdBasedIbeExample"
+
+[file.paper]
+reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
+url = "https://doi.org/10.1007/978-3-030-19052-1_9"
+notes = "Table 1 (page 19 of the ETH accepted version) gives per protocol version BP-IBS (0)-(4) the results for aliveness, weak, non-injective and injective agreement (initiator/responder), weak secrecy and weak/strong forward secrecy; these map one-to-one to the *NoSignReveal agreement lemmas, secrecy_session_key and the two forward-secrecy lemmas of BP_IBS_k.spthy. The artifact (examples/idbased/proofs/) stores Tamarin proofs of the same models, used for the lemmas the table does not cover (NoAuthReveal aliveness, executability) and for the simplified bad IBS modelling of Section 4.2; the toy-example files carry the authors' [HOLDS]/[FAIL] annotations."
+
+[[file.claim]]
+lemma = "executability_lemma"
+result = "undetermined"
+kind = "author group claim"
+evidence = "Section 4.2 says that for this precise model of Example 2 proofs or counterexamples cannot be computed in reasonable time; the [HOLDS]/[FAIL] comments in the file (status WIP) are expectations, not reported results."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=13"
+
+[[file.claim]]
+lemma = "nonInjectiveAgreementChallenge_Initiator_ABcompro"
+result = "undetermined"
+kind = "author group claim"
+evidence = "Section 4.2 says that for this precise model of Example 2 proofs or counterexamples cannot be computed in reasonable time; the [HOLDS]/[FAIL] comments in the file (status WIP) are expectations, not reported results."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=13"
+
+[[file.claim]]
+lemma = "nonInjectiveAgreementChallenge_Initiator_ABcompro_noInd"
+result = "undetermined"
+kind = "author group claim"
+evidence = "Section 4.2 says that for this precise model of Example 2 proofs or counterexamples cannot be computed in reasonable time; the [HOLDS]/[FAIL] comments in the file (status WIP) are expectations, not reported results."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=13"
+
+[[file.claim]]
+lemma = "nonInjectiveAgreementChallenge_Initiator_Acompro"
+result = "undetermined"
+kind = "author group claim"
+evidence = "Section 4.2 says that for this precise model of Example 2 proofs or counterexamples cannot be computed in reasonable time; the [HOLDS]/[FAIL] comments in the file (status WIP) are expectations, not reported results."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=13"
+
+[[file.claim]]
+lemma = "nonInjectiveAgreementChallenge_Initiator_Acompro_noInd"
+result = "undetermined"
+kind = "author group claim"
+evidence = "Section 4.2 says that for this precise model of Example 2 proofs or counterexamples cannot be computed in reasonable time; the [HOLDS]/[FAIL] comments in the file (status WIP) are expectations, not reported results."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=13"
+
+[[file.claim]]
+lemma = "secrecy_session_key"
+result = "undetermined"
+kind = "author group claim"
+evidence = "Section 4.2 says that for this precise model of Example 2 proofs or counterexamples cannot be computed in reasonable time; the [HOLDS]/[FAIL] comments in the file (status WIP) are expectations, not reported results."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=13"
+
+[[file.claim]]
+lemma = "secrecy_session_key_noInd"
+result = "undetermined"
+kind = "author group claim"
+evidence = "Section 4.2 says that for this precise model of Example 2 proofs or counterexamples cannot be computed in reasonable time; the [HOLDS]/[FAIL] comments in the file (status WIP) are expectations, not reported results."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=13"
+
+[[file]]
+path = "idbased/badIBSmodeling_BPIBS-4-simplified.spthy"
+module = "TamarinTestsTrace.IdBasedIBSSimplified"
+
+[file.paper]
+reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
+url = "https://doi.org/10.1007/978-3-030-19052-1_9"
+notes = "Table 1 (page 19 of the ETH accepted version) gives per protocol version BP-IBS (0)-(4) the results for aliveness, weak, non-injective and injective agreement (initiator/responder), weak secrecy and weak/strong forward secrecy; these map one-to-one to the *NoSignReveal agreement lemmas, secrecy_session_key and the two forward-secrecy lemmas of BP_IBS_k.spthy. The artifact (examples/idbased/proofs/) stores Tamarin proofs of the same models, used for the lemmas the table does not cover (NoAuthReveal aliveness, executability) and for the simplified bad IBS modelling of Section 4.2; the toy-example files carry the authors' [HOLDS]/[FAIL] annotations."
+
+[[file.claim]]
+lemma = "executability_lemma"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof finds a trace for this exists-trace sanity lemma. The stored file is an export of this model (same rule names and lemma statements)."
+url = "idbased/proofs/badIBSmodelingAttackSecrecy_BPIBS-4-simplified.spthy#L54028"
+
+[[file.claim]]
+lemma = "secrecy_session_key"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Section 4.2 of the paper and the README explain it as an attack caused by the flawed simplified IBS modelling. The stored file is an export of this model (same rule names and lemma statements)."
+url = "idbased/proofs/badIBSmodelingAttackSecrecy_BPIBS-4-simplified.spthy#L53659"
+
+[[file]]
+path = "idbased/proofs/BP_IBS_0_full-without-secrecy.spthy"
+module = "TamarinTestsTrace.IdBasedPrintedIBS0"
+
+[file.paper]
+reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
+url = "https://doi.org/10.1007/978-3-030-19052-1_9"
+notes = "Table 1 (page 19 of the ETH accepted version) gives per protocol version BP-IBS (0)-(4) the results for aliveness, weak, non-injective and injective agreement (initiator/responder), weak secrecy and weak/strong forward secrecy; these map one-to-one to the *NoSignReveal agreement lemmas, secrecy_session_key and the two forward-secrecy lemmas of BP_IBS_k.spthy. The artifact (examples/idbased/proofs/) stores Tamarin proofs of the same models, used for the lemmas the table does not cover (NoAuthReveal aliveness, executability) and for the simplified bad IBS modelling of Section 4.2; the toy-example files carry the authors' [HOLDS]/[FAIL] annotations."
+
+[[file.claim]]
+lemma = "Strong_Forward_Secrecy_key"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 1) on Strong FS for BP-IBS (0); this stored proof file leaves the lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "Weak_Forward_Secrecy_key"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 1) on Weak FS for BP-IBS (0); this stored proof file leaves the lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "alivenessInitiatorNoAuthReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_0_full-without-secrecy.spthy finds a counterexample trace; footnote 6 of the paper says all authentication properties fail under signing key reveals."
+url = "idbased/proofs/BP_IBS_0_full-without-secrecy.spthy#L6801"
+
+[[file.claim]]
+lemma = "alivenessInitiatorNoSignReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Table 1 reports an attack (type 1) on Aliveness (initiator) for BP-IBS (0)."
+url = "idbased/proofs/BP_IBS_0_full-without-secrecy.spthy#L6890"
+
+[[file.claim]]
+lemma = "alivenessResponderNoAuthReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_0_full-without-secrecy.spthy finds a counterexample trace; footnote 6 of the paper says all authentication properties fail under signing key reveals."
+url = "idbased/proofs/BP_IBS_0_full-without-secrecy.spthy#L7053"
+
+[[file.claim]]
+lemma = "alivenessResponderNoSignReveal"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Table 1 reports Aliveness (responder) as holding for BP-IBS (0)."
+url = "idbased/proofs/BP_IBS_0_full-without-secrecy.spthy#L7131"
+
+[[file.claim]]
+lemma = "executability_lemma"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_0_full-without-secrecy.spthy finds a trace for this exists-trace sanity lemma."
+url = "idbased/proofs/BP_IBS_0_full-without-secrecy.spthy#L7315"
+
+[[file.claim]]
+lemma = "injectiveagreementInitiatorNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 1) on I-Agr. (initiator) for BP-IBS (0); this stored proof file leaves the lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "injectiveagreementResponderNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 1) on I-Agr. (responder) for BP-IBS (0); this stored proof file leaves the lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "noninjectiveagreemenInitiatorNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 1) on NI-Agr. (initiator) for BP-IBS (0); this stored proof file leaves the lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "noninjectiveagreemenResponderNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 1) on NI-Agr. (responder) for BP-IBS (0); this stored proof file leaves the lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "secrecy_session_key"
+result = "falsified"
+kind = "paper or artifact claim"
+evidence = "Table 1 reports an attack (type 1) on Weak Secrecy for BP-IBS (0); marked with a dagger: derived from the weak agreement attack, not obtained directly with Tamarin (the README also says this attack is not found automatically)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "weakagreementInitiatorNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 1) on Weak Agr. (initiator) for BP-IBS (0); this stored proof file leaves the lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "weakagreementResponderNoSignReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Table 1 reports an attack (type 1) on Weak Agr. (responder) for BP-IBS (0)."
+url = "idbased/proofs/BP_IBS_0_full-without-secrecy.spthy#L7179"
+
+[[file]]
+path = "idbased/proofs/BP_IBS_1_full-without-secrecy.spthy"
+module = "TamarinTestsTrace.IdBasedPrintedIBS1"
+
+[file.paper]
+reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
+url = "https://doi.org/10.1007/978-3-030-19052-1_9"
+notes = "Table 1 (page 19 of the ETH accepted version) gives per protocol version BP-IBS (0)-(4) the results for aliveness, weak, non-injective and injective agreement (initiator/responder), weak secrecy and weak/strong forward secrecy; these map one-to-one to the *NoSignReveal agreement lemmas, secrecy_session_key and the two forward-secrecy lemmas of BP_IBS_k.spthy. The artifact (examples/idbased/proofs/) stores Tamarin proofs of the same models, used for the lemmas the table does not cover (NoAuthReveal aliveness, executability) and for the simplified bad IBS modelling of Section 4.2; the toy-example files carry the authors' [HOLDS]/[FAIL] annotations."
+
+[[file.claim]]
+lemma = "Strong_Forward_Secrecy_key"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 2) on Strong FS for BP-IBS (1); this stored proof file leaves the lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "Weak_Forward_Secrecy_key"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Table 1 reports an attack (type 2) on Weak FS for BP-IBS (1)."
+url = "idbased/proofs/BP_IBS_1_full-without-secrecy.spthy#L6764"
+
+[[file.claim]]
+lemma = "alivenessInitiatorNoAuthReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_1_full-without-secrecy.spthy finds a counterexample trace; footnote 6 of the paper says all authentication properties fail under signing key reveals."
+url = "idbased/proofs/BP_IBS_1_full-without-secrecy.spthy#L7011"
+
+[[file.claim]]
+lemma = "alivenessInitiatorNoSignReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Table 1 reports an attack (type 2) on Aliveness (initiator) for BP-IBS (1)."
+url = "idbased/proofs/BP_IBS_1_full-without-secrecy.spthy#L7100"
+
+[[file.claim]]
+lemma = "alivenessResponderNoAuthReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_1_full-without-secrecy.spthy finds a counterexample trace; footnote 6 of the paper says all authentication properties fail under signing key reveals."
+url = "idbased/proofs/BP_IBS_1_full-without-secrecy.spthy#L7263"
+
+[[file.claim]]
+lemma = "alivenessResponderNoSignReveal"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Table 1 reports Aliveness (responder) as holding for BP-IBS (1)."
+url = "idbased/proofs/BP_IBS_1_full-without-secrecy.spthy#L7341"
+
+[[file.claim]]
+lemma = "executability_lemma"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_1_full-without-secrecy.spthy finds a trace for this exists-trace sanity lemma."
+url = "idbased/proofs/BP_IBS_1_full-without-secrecy.spthy#L7525"
+
+[[file.claim]]
+lemma = "injectiveagreementInitiatorNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 2) on I-Agr. (initiator) for BP-IBS (1); this stored proof file leaves the lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "injectiveagreementResponderNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 2) on I-Agr. (responder) for BP-IBS (1); this stored proof file leaves the lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "noninjectiveagreemenInitiatorNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 2) on NI-Agr. (initiator) for BP-IBS (1); this stored proof file leaves the lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "noninjectiveagreemenResponderNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 2) on NI-Agr. (responder) for BP-IBS (1); this stored proof file leaves the lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "secrecy_session_key"
+result = "falsified"
+kind = "paper or artifact claim"
+evidence = "Table 1 reports an attack (type 2) on Weak Secrecy for BP-IBS (1); marked with a dagger: derived from the weak agreement attack, not obtained directly with Tamarin (the README also says this attack is not found automatically)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "weakagreementInitiatorNoSignReveal"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack (type 2) on Weak Agr. (initiator) for BP-IBS (1); this stored proof file leaves the lemma unproved (by sorry)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099f5-3fe0-4fe8-a644-bd7660f8bd84/content#page=19"
+
+[[file.claim]]
+lemma = "weakagreementResponderNoSignReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Table 1 reports an attack (type 2) on Weak Agr. (responder) for BP-IBS (1)."
+url = "idbased/proofs/BP_IBS_1_full-without-secrecy.spthy#L7389"
+
+[[file]]
+path = "idbased/proofs/BP_IBS_2_Full.spthy"
+module = "TamarinTestsTrace.IdBasedPrintedIBS2"
+
+[file.paper]
+reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
+url = "https://doi.org/10.1007/978-3-030-19052-1_9"
+notes = "Table 1 (page 19 of the ETH accepted version) gives per protocol version BP-IBS (0)-(4) the results for aliveness, weak, non-injective and injective agreement (initiator/responder), weak secrecy and weak/strong forward secrecy; these map one-to-one to the *NoSignReveal agreement lemmas, secrecy_session_key and the two forward-secrecy lemmas of BP_IBS_k.spthy. The artifact (examples/idbased/proofs/) stores Tamarin proofs of the same models, used for the lemmas the table does not cover (NoAuthReveal aliveness, executability) and for the simplified bad IBS modelling of Section 4.2; the toy-example files carry the authors' [HOLDS]/[FAIL] annotations."
+
+[[file.claim]]
+lemma = "Strong_Forward_Secrecy_key"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Table 1 reports an attack (type 3) on Strong FS for BP-IBS (2)."
+url = "idbased/proofs/BP_IBS_2_Full.spthy#L7262"
+
+[[file.claim]]
+lemma = "Weak_Forward_Secrecy_key"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Table 1 reports an attack (type 3) on Weak FS for BP-IBS (2)."
+url = "idbased/proofs/BP_IBS_2_Full.spthy#L7160"
+
+[[file.claim]]
+lemma = "alivenessInitiatorNoAuthReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_2_Full.spthy finds a counterexample trace; footnote 6 of the paper says all authentication properties fail under signing key reveals."
+url = "idbased/proofs/BP_IBS_2_Full.spthy#L7353"
+
+[[file.claim]]
+lemma = "alivenessInitiatorNoSignReveal"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Table 1 reports Aliveness (initiator) as holding for BP-IBS (2)."
+url = "idbased/proofs/BP_IBS_2_Full.spthy#L7401"
+
+[[file.claim]]
+lemma = "alivenessResponderNoAuthReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_2_Full.spthy finds a counterexample trace; footnote 6 of the paper says all authentication properties fail under signing key reveals."
+url = "idbased/proofs/BP_IBS_2_Full.spthy#L7677"
+
+[[file.claim]]
+lemma = "alivenessResponderNoSignReveal"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Table 1 reports Aliveness (responder) as holding for BP-IBS (2)."
+url = "idbased/proofs/BP_IBS_2_Full.spthy#L7747"
+
+[[file.claim]]
+lemma = "executability_lemma"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_2_Full.spthy finds a trace for this exists-trace sanity lemma."
+url = "idbased/proofs/BP_IBS_2_Full.spthy#L8067"
+
+[[file.claim]]
+lemma = "injectiveagreementInitiatorNoSignReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Table 1 reports an attack (type 3) on I-Agr. (initiator) for BP-IBS (2)."
+url = "idbased/proofs/BP_IBS_2_Full.spthy#L7622"
+
+[[file.claim]]
+lemma = "injectiveagreementResponderNoSignReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Table 1 reports an attack (type 3) on I-Agr. (responder) for BP-IBS (2)."
+url = "idbased/proofs/BP_IBS_2_Full.spthy#L7997"
+
+[[file.claim]]
+lemma = "noninjectiveagreemenInitiatorNoSignReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Table 1 reports an attack (type 3) on NI-Agr. (initiator) for BP-IBS (2)."
+url = "idbased/proofs/BP_IBS_2_Full.spthy#L7578"
+
+[[file.claim]]
+lemma = "noninjectiveagreemenResponderNoSignReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Table 1 reports an attack (type 3) on NI-Agr. (responder) for BP-IBS (2)."
+url = "idbased/proofs/BP_IBS_2_Full.spthy#L7938"
+
+[[file.claim]]
+lemma = "secrecy_session_key"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Table 1 reports Weak Secrecy as holding for BP-IBS (2)."
+url = "idbased/proofs/BP_IBS_2_Full.spthy#L6771"
+
+[[file.claim]]
+lemma = "weakagreementInitiatorNoSignReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Table 1 reports an attack (type 3) on Weak Agr. (initiator) for BP-IBS (2)."
+url = "idbased/proofs/BP_IBS_2_Full.spthy#L7534"
+
+[[file.claim]]
+lemma = "weakagreementResponderNoSignReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Table 1 reports an attack (type 3) on Weak Agr. (responder) for BP-IBS (2)."
+url = "idbased/proofs/BP_IBS_2_Full.spthy#L7879"
+
+[[file]]
+path = "idbased/proofs/BP_IBS_3_Full.spthy"
+module = "TamarinTestsTrace.IdBasedPrintedIBS3"
+
+[file.paper]
+reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
+url = "https://doi.org/10.1007/978-3-030-19052-1_9"
+notes = "Table 1 (page 19 of the ETH accepted version) gives per protocol version BP-IBS (0)-(4) the results for aliveness, weak, non-injective and injective agreement (initiator/responder), weak secrecy and weak/strong forward secrecy; these map one-to-one to the *NoSignReveal agreement lemmas, secrecy_session_key and the two forward-secrecy lemmas of BP_IBS_k.spthy. The artifact (examples/idbased/proofs/) stores Tamarin proofs of the same models, used for the lemmas the table does not cover (NoAuthReveal aliveness, executability) and for the simplified bad IBS modelling of Section 4.2; the toy-example files carry the authors' [HOLDS]/[FAIL] annotations."
+
+[[file.claim]]
+lemma = "Strong_Forward_Secrecy_key"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Table 1 reports an attack (type 4) on Strong FS for BP-IBS (3)."
+url = "idbased/proofs/BP_IBS_3_Full.spthy#L7688"
+
+[[file.claim]]
+lemma = "Weak_Forward_Secrecy_key"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Table 1 reports an attack (type 4) on Weak FS for BP-IBS (3)."
+url = "idbased/proofs/BP_IBS_3_Full.spthy#L7586"
+
+[[file.claim]]
+lemma = "alivenessInitiatorNoAuthReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_3_Full.spthy finds a counterexample trace; footnote 6 of the paper says all authentication properties fail under signing key reveals."
+url = "idbased/proofs/BP_IBS_3_Full.spthy#L7779"
+
+[[file.claim]]
+lemma = "alivenessInitiatorNoSignReveal"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Table 1 reports Aliveness (initiator) as holding for BP-IBS (3)."
+url = "idbased/proofs/BP_IBS_3_Full.spthy#L7827"
+
+[[file.claim]]
+lemma = "alivenessResponderNoAuthReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_3_Full.spthy finds a counterexample trace; footnote 6 of the paper says all authentication properties fail under signing key reveals."
+url = "idbased/proofs/BP_IBS_3_Full.spthy#L8727"
+
+[[file.claim]]
+lemma = "alivenessResponderNoSignReveal"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Table 1 reports Aliveness (responder) as holding for BP-IBS (3)."
+url = "idbased/proofs/BP_IBS_3_Full.spthy#L8797"
+
+[[file.claim]]
+lemma = "executability_lemma"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_3_Full.spthy finds a trace for this exists-trace sanity lemma."
+url = "idbased/proofs/BP_IBS_3_Full.spthy#L9117"
+
+[[file.claim]]
+lemma = "injectiveagreementInitiatorNoSignReveal"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Table 1 reports I-Agr. (initiator) as holding for BP-IBS (3)."
+url = "idbased/proofs/BP_IBS_3_Full.spthy#L8224"
+
+[[file.claim]]
+lemma = "injectiveagreementResponderNoSignReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Table 1 reports an attack (type 4) on I-Agr. (responder) for BP-IBS (3)."
+url = "idbased/proofs/BP_IBS_3_Full.spthy#L9047"
+
+[[file.claim]]
+lemma = "noninjectiveagreemenInitiatorNoSignReveal"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Table 1 reports NI-Agr. (initiator) as holding for BP-IBS (3)."
+url = "idbased/proofs/BP_IBS_3_Full.spthy#L8092"
+
+[[file.claim]]
+lemma = "noninjectiveagreemenResponderNoSignReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Table 1 reports an attack (type 4) on NI-Agr. (responder) for BP-IBS (3)."
+url = "idbased/proofs/BP_IBS_3_Full.spthy#L8988"
+
+[[file.claim]]
+lemma = "secrecy_session_key"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Table 1 reports Weak Secrecy as holding for BP-IBS (3)."
+url = "idbased/proofs/BP_IBS_3_Full.spthy#L7197"
+
+[[file.claim]]
+lemma = "weakagreementInitiatorNoSignReveal"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Table 1 reports Weak Agr. (initiator) as holding for BP-IBS (3)."
+url = "idbased/proofs/BP_IBS_3_Full.spthy#L7960"
+
+[[file.claim]]
+lemma = "weakagreementResponderNoSignReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Table 1 reports an attack (type 4) on Weak Agr. (responder) for BP-IBS (3)."
+url = "idbased/proofs/BP_IBS_3_Full.spthy#L8929"
+
+[[file]]
+path = "idbased/proofs/BP_IBS_4_Full.spthy"
+module = "TamarinTestsTrace.IdBasedPrintedIBS4"
+
+[file.paper]
+reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
+url = "https://doi.org/10.1007/978-3-030-19052-1_9"
+notes = "Table 1 (page 19 of the ETH accepted version) gives per protocol version BP-IBS (0)-(4) the results for aliveness, weak, non-injective and injective agreement (initiator/responder), weak secrecy and weak/strong forward secrecy; these map one-to-one to the *NoSignReveal agreement lemmas, secrecy_session_key and the two forward-secrecy lemmas of BP_IBS_k.spthy. The artifact (examples/idbased/proofs/) stores Tamarin proofs of the same models, used for the lemmas the table does not cover (NoAuthReveal aliveness, executability) and for the simplified bad IBS modelling of Section 4.2; the toy-example files carry the authors' [HOLDS]/[FAIL] annotations."
+
+[[file.claim]]
+lemma = "Strong_Forward_Secrecy_key"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Table 1 reports Strong FS as holding for BP-IBS (4)."
+url = "idbased/proofs/BP_IBS_4_Full.spthy#L9421"
+
+[[file.claim]]
+lemma = "Weak_Forward_Secrecy_key"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Table 1 reports Weak FS as holding for BP-IBS (4)."
+url = "idbased/proofs/BP_IBS_4_Full.spthy#L7590"
+
+[[file.claim]]
+lemma = "alivenessInitiatorNoAuthReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_4_Full.spthy finds a counterexample trace; footnote 6 of the paper says all authentication properties fail under signing key reveals."
+url = "idbased/proofs/BP_IBS_4_Full.spthy#L10300"
+
+[[file.claim]]
+lemma = "alivenessInitiatorNoSignReveal"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Table 1 reports Aliveness (initiator) as holding for BP-IBS (4)."
+url = "idbased/proofs/BP_IBS_4_Full.spthy#L10348"
+
+[[file.claim]]
+lemma = "alivenessResponderNoAuthReveal"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_4_Full.spthy finds a counterexample trace; footnote 6 of the paper says all authentication properties fail under signing key reveals."
+url = "idbased/proofs/BP_IBS_4_Full.spthy#L11248"
+
+[[file.claim]]
+lemma = "alivenessResponderNoSignReveal"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Table 1 reports Aliveness (responder) as holding for BP-IBS (4)."
+url = "idbased/proofs/BP_IBS_4_Full.spthy#L11305"
+
+[[file.claim]]
+lemma = "executability_lemma"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof BP_IBS_4_Full.spthy finds a trace for this exists-trace sanity lemma."
+url = "idbased/proofs/BP_IBS_4_Full.spthy#L14809"
+
+[[file.claim]]
+lemma = "injectiveagreementInitiatorNoSignReveal"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Table 1 reports I-Agr. (initiator) as holding for BP-IBS (4)."
+url = "idbased/proofs/BP_IBS_4_Full.spthy#L10745"
+
+[[file.claim]]
+lemma = "injectiveagreementResponderNoSignReveal"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Table 1 reports I-Agr. (responder) as holding for BP-IBS (4)."
+url = "idbased/proofs/BP_IBS_4_Full.spthy#L11924"
+
+[[file.claim]]
+lemma = "noninjectiveagreemenInitiatorNoSignReveal"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Table 1 reports NI-Agr. (initiator) as holding for BP-IBS (4)."
+url = "idbased/proofs/BP_IBS_4_Full.spthy#L10613"
+
+[[file.claim]]
+lemma = "noninjectiveagreemenResponderNoSignReveal"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Table 1 reports NI-Agr. (responder) as holding for BP-IBS (4)."
+url = "idbased/proofs/BP_IBS_4_Full.spthy#L11568"
+
+[[file.claim]]
+lemma = "secrecy_session_key"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Table 1 reports Weak Secrecy as holding for BP-IBS (4)."
+url = "idbased/proofs/BP_IBS_4_Full.spthy#L7201"
+
+[[file.claim]]
+lemma = "weakagreementInitiatorNoSignReveal"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Table 1 reports Weak Agr. (initiator) as holding for BP-IBS (4)."
+url = "idbased/proofs/BP_IBS_4_Full.spthy#L10481"
+
+[[file.claim]]
+lemma = "weakagreementResponderNoSignReveal"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof is complete (no sorry, no trace); Table 1 reports Weak Agr. (responder) as holding for BP-IBS (4)."
+url = "idbased/proofs/BP_IBS_4_Full.spthy#L11437"
+
+[[file]]
+path = "idbased/proofs/badIBSmodelingAttackSecrecy_BPIBS-4-simplified.spthy"
+module = "TamarinTestsTrace.IdBasedPrintedIBSSimplified"
+
+[file.paper]
+reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
+url = "https://doi.org/10.1007/978-3-030-19052-1_9"
+notes = "Table 1 (page 19 of the ETH accepted version) gives per protocol version BP-IBS (0)-(4) the results for aliveness, weak, non-injective and injective agreement (initiator/responder), weak secrecy and weak/strong forward secrecy; these map one-to-one to the *NoSignReveal agreement lemmas, secrecy_session_key and the two forward-secrecy lemmas of BP_IBS_k.spthy. The artifact (examples/idbased/proofs/) stores Tamarin proofs of the same models, used for the lemmas the table does not cover (NoAuthReveal aliveness, executability) and for the simplified bad IBS modelling of Section 4.2; the toy-example files carry the authors' [HOLDS]/[FAIL] annotations."
+
+[[file.claim]]
+lemma = "executability_lemma"
+result = "verified"
+kind = "saved proof"
+evidence = "Stored proof finds a trace for this exists-trace sanity lemma."
+url = "idbased/proofs/badIBSmodelingAttackSecrecy_BPIBS-4-simplified.spthy#L54028"
+
+[[file.claim]]
+lemma = "secrecy_session_key"
+result = "falsified"
+kind = "saved proof"
+evidence = "Stored proof finds a counterexample trace; Section 4.2 of the paper and the README explain it as an attack caused by the flawed simplified IBS modelling."
+url = "idbased/proofs/badIBSmodelingAttackSecrecy_BPIBS-4-simplified.spthy#L53659"

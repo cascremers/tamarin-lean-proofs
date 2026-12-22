@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsAlt.SapicFChannels4Proofs
+
+theorem TamarinProofs.Distribution.examples.sapic.fast.basic.channels4.secret.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ChannelsTestOne.deep _root_.ChannelsTestOne.secret.deep :=
+  _root_.ChannelsTestOne.secret.holds

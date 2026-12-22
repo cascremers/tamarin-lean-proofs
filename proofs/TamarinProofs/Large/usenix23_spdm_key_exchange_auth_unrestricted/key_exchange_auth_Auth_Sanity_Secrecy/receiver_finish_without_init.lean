@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.Usenix23SpdmKeyExchangeAuthUnrestricted.receiver_finish_without_init
+
+theorem TamarinProofs.Large.usenix23_spdm_key_exchange_auth_unrestricted.key_exchange_auth_Auth_Sanity_Secrecy.receiver_finish_without_init.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.spdm_kex_unrestricted.deep _root_.spdm_kex_unrestricted.receiver_finish_without_init.deep :=
+  _root_.spdm_kex_unrestricted.receiver_finish_without_init.holds

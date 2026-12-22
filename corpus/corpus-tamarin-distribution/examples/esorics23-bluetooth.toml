@@ -1,0 +1,2029 @@
+# Settings for examples/esorics23-bluetooth/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[skip]]
+file = "esorics23-bluetooth/models/ble.spthy"
+flags = ["InitECDHUnpatched", "LowEntropyKeysize", "NoLowEntropyLegacy", "NoLowEntropySecure", "NoMalleableC1", "RespECDHUnpatched"]
+reason = "optional cryptographic weakness/patch configuration modifiers in esorics23-bluetooth/README.md (applied on top of the 169 default pairing configurations)"
+
+[[skip]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+flags = ["InitECDHUnpatched", "NoLowEntropyLegacy", "NoLowEntropySecure", "RespECDHUnpatched", "RespLegPEio"]
+reason = "optional cryptographic weakness/patch configuration modifiers in esorics23-bluetooth/README.md (plus commented-out TODO example RespLegPEio at line 249)"
+
+[[skip]]
+file = "esorics23-bluetooth/models/mesh.spthy"
+flags = ["*"]
+reason = "The equations failed the confluence check (equationsCheckC), and Tamarin timed out after 300 seconds. Lean elaborated the trace propositions for all 64 published Mesh configurations in a separate check."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWLegJW"
+module = "TamarinTestsConfig.BluetoothBleLegJWLegJW"
+flags = ["InitLeg", "InitLegJW", "RespLeg", "RespLegJW", "LegJWLegJW"]
+doc = "Published BLE LegJWLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWLegPEi"
+module = "TamarinTestsConfig.BluetoothBleLegJWLegPEi"
+flags = ["InitLeg", "InitLegJW", "RespLeg", "RespLegPE", "RespLegPEi", "LegJWLegPEi"]
+doc = "Published BLE LegJWLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWLegPEo"
+module = "TamarinTestsConfig.BluetoothBleLegJWLegPEo"
+flags = ["InitLeg", "InitLegJW", "RespLeg", "RespLegPE", "RespLegPEo", "LegJWLegPEo"]
+doc = "Published BLE LegJWLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWLegPEio"
+module = "TamarinTestsConfig.BluetoothBleLegJWLegPEio"
+flags = ["InitLeg", "InitLegJW", "RespLeg", "RespLegPE", "RespLegPEio", "LegJWLegPEio"]
+doc = "Published BLE LegJWLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWLegOOB"
+module = "TamarinTestsConfig.BluetoothBleLegJWLegOOB"
+flags = ["InitLeg", "InitLegJW", "RespLeg", "RespLegOOB", "LegJWLegOOB"]
+doc = "Published BLE LegJWLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiLegJW"
+module = "TamarinTestsConfig.BluetoothBleLegPEiLegJW"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespLeg", "RespLegJW", "LegPEiLegJW", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BLE LegPEiLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiLegPEi"
+module = "TamarinTestsConfig.BluetoothBleLegPEiLegPEi"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespLeg", "RespLegPE", "RespLegPEi", "LegPEiLegPEi", "InputInput"]
+doc = "Published BLE LegPEiLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiLegPEo"
+module = "TamarinTestsConfig.BluetoothBleLegPEiLegPEo"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespLeg", "RespLegPE", "RespLegPEo", "LegPEiLegPEo", "InputOutput"]
+doc = "Published BLE LegPEiLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiLegPEio"
+module = "TamarinTestsConfig.BluetoothBleLegPEiLegPEio"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespLeg", "RespLegPE", "RespLegPEio", "LegPEiLegPEio", "InputInout"]
+doc = "Published BLE LegPEiLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiLegOOB"
+module = "TamarinTestsConfig.BluetoothBleLegPEiLegOOB"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespLeg", "RespLegOOB", "LegPEiLegOOB", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BLE LegPEiLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoLegJW"
+module = "TamarinTestsConfig.BluetoothBleLegPEoLegJW"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespLeg", "RespLegJW", "LegPEoLegJW", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE LegPEoLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoLegPEi"
+module = "TamarinTestsConfig.BluetoothBleLegPEoLegPEi"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespLeg", "RespLegPE", "RespLegPEi", "LegPEoLegPEi", "OutputInput"]
+doc = "Published BLE LegPEoLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoLegPEo"
+module = "TamarinTestsConfig.BluetoothBleLegPEoLegPEo"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespLeg", "RespLegPE", "RespLegPEo", "LegPEoLegPEo", "OutputOutput"]
+doc = "Published BLE LegPEoLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoLegPEio"
+module = "TamarinTestsConfig.BluetoothBleLegPEoLegPEio"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespLeg", "RespLegPE", "RespLegPEio", "LegPEoLegPEio", "OutputInout"]
+doc = "Published BLE LegPEoLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoLegOOB"
+module = "TamarinTestsConfig.BluetoothBleLegPEoLegOOB"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespLeg", "RespLegOOB", "LegPEoLegOOB", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE LegPEoLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioLegJW"
+module = "TamarinTestsConfig.BluetoothBleLegPEioLegJW"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespLeg", "RespLegJW", "LegPEioLegJW", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BLE LegPEioLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioLegPEi"
+module = "TamarinTestsConfig.BluetoothBleLegPEioLegPEi"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespLeg", "RespLegPE", "RespLegPEi", "LegPEioLegPEi", "InoutInput"]
+doc = "Published BLE LegPEioLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioLegPEo"
+module = "TamarinTestsConfig.BluetoothBleLegPEioLegPEo"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespLeg", "RespLegPE", "RespLegPEo", "LegPEioLegPEo", "InoutOutput"]
+doc = "Published BLE LegPEioLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioLegPEio"
+module = "TamarinTestsConfig.BluetoothBleLegPEioLegPEio"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespLeg", "RespLegPE", "RespLegPEio", "LegPEioLegPEio", "InoutInout"]
+doc = "Published BLE LegPEioLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioLegOOB"
+module = "TamarinTestsConfig.BluetoothBleLegPEioLegOOB"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespLeg", "RespLegOOB", "LegPEioLegOOB", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BLE LegPEioLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBLegJW"
+module = "TamarinTestsConfig.BluetoothBleLegOOBLegJW"
+flags = ["InitLeg", "InitLegOOB", "RespLeg", "RespLegJW", "LegOOBLegJW"]
+doc = "Published BLE LegOOBLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBLegPEi"
+module = "TamarinTestsConfig.BluetoothBleLegOOBLegPEi"
+flags = ["InitLeg", "InitLegOOB", "RespLeg", "RespLegPE", "RespLegPEi", "LegOOBLegPEi"]
+doc = "Published BLE LegOOBLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBLegPEo"
+module = "TamarinTestsConfig.BluetoothBleLegOOBLegPEo"
+flags = ["InitLeg", "InitLegOOB", "RespLeg", "RespLegPE", "RespLegPEo", "LegOOBLegPEo"]
+doc = "Published BLE LegOOBLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBLegPEio"
+module = "TamarinTestsConfig.BluetoothBleLegOOBLegPEio"
+flags = ["InitLeg", "InitLegOOB", "RespLeg", "RespLegPE", "RespLegPEio", "LegOOBLegPEio"]
+doc = "Published BLE LegOOBLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBLegOOB"
+module = "TamarinTestsConfig.BluetoothBleLegOOBLegOOB"
+flags = ["InitLeg", "InitLegOOB", "RespLeg", "RespLegOOB", "LegOOBLegOOB"]
+doc = "Published BLE LegOOBLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWSecJW"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecJW", "SecJWSecJW"]
+doc = "Published BLE SecJWSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWSecPEi"
+module = "TamarinTestsConfig.BluetoothBleSecJWSecPEi"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecPE", "RespSecPEi", "SecJWSecPEi"]
+doc = "Published BLE SecJWSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWSecPEo"
+module = "TamarinTestsConfig.BluetoothBleSecJWSecPEo"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecPE", "RespSecPEo", "SecJWSecPEo"]
+doc = "Published BLE SecJWSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWSecPEio"
+module = "TamarinTestsConfig.BluetoothBleSecJWSecPEio"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecPE", "RespSecPEio", "SecJWSecPEio"]
+doc = "Published BLE SecJWSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWSecNC"
+module = "TamarinTestsConfig.BluetoothBleSecJWSecNC"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecNC", "SecJWSecNC"]
+doc = "Published BLE SecJWSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWSecOOBi"
+module = "TamarinTestsConfig.BluetoothBleSecJWSecOOBi"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecOOB", "RespSecOOBi", "SecJWSecOOBi"]
+doc = "Published BLE SecJWSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWSecOOBo"
+module = "TamarinTestsConfig.BluetoothBleSecJWSecOOBo"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecOOB", "RespSecOOBo", "SecJWSecOOBo"]
+doc = "Published BLE SecJWSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWSecOOBio"
+module = "TamarinTestsConfig.BluetoothBleSecJWSecOOBio"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecOOB", "RespSecOOBio", "SecJWSecOOBio"]
+doc = "Published BLE SecJWSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiSecJW"
+module = "TamarinTestsConfig.BluetoothBleSecPEiSecJW"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecJW", "SecPEiSecJW", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BLE SecPEiSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiSecPEi"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecPE", "RespSecPEi", "SecPEiSecPEi", "InputInput"]
+doc = "Published BLE SecPEiSecPEi configuration in esorics23-bluetooth/README.md."
+module = "TamarinTestsConfig.BluetoothBleSecPEiSecPEi"
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiSecPEo"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecPE", "RespSecPEo", "SecPEiSecPEo", "InputOutput"]
+doc = "Published BLE SecPEiSecPEo configuration in esorics23-bluetooth/README.md."
+module = "TamarinTestsConfig.BluetoothBleSecPEiSecPEo"
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiSecPEio"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecPE", "RespSecPEio", "SecPEiSecPEio", "InputInout"]
+doc = "Published BLE SecPEiSecPEio configuration in esorics23-bluetooth/README.md."
+module = "TamarinTestsConfig.BluetoothBleSecPEiSecPEio"
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiSecNC"
+module = "TamarinTestsConfig.BluetoothBleSecPEiSecNC"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecNC", "SecPEiSecNC", "InputOutput"]
+doc = "Published BLE SecPEiSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiSecOOBi"
+module = "TamarinTestsConfig.BluetoothBleSecPEiSecOOBi"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecOOB", "RespSecOOBi", "SecPEiSecOOBi", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BLE SecPEiSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiSecOOBo"
+module = "TamarinTestsConfig.BluetoothBleSecPEiSecOOBo"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecOOB", "RespSecOOBo", "SecPEiSecOOBo", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BLE SecPEiSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiSecOOBio"
+module = "TamarinTestsConfig.BluetoothBleSecPEiSecOOBio"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecOOB", "RespSecOOBio", "SecPEiSecOOBio", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BLE SecPEiSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoSecJW"
+module = "TamarinTestsConfig.BluetoothBleSecPEoSecJW"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecJW", "SecPEoSecJW", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE SecPEoSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoSecPEi"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecPE", "RespSecPEi", "SecPEoSecPEi", "OutputInput"]
+doc = "Published BLE SecPEoSecPEi configuration in esorics23-bluetooth/README.md."
+module = "TamarinTestsConfig.BluetoothBleSecPEoSecPEi"
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoSecPEo"
+module = "TamarinTestsConfig.BluetoothBleSecPEoSecPEo"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecPE", "RespSecPEo", "SecPEoSecPEo", "OutputOutput"]
+doc = "Published BLE SecPEoSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoSecPEio"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecPE", "RespSecPEio", "SecPEoSecPEio", "OutputInout"]
+doc = "Published BLE SecPEoSecPEio configuration in esorics23-bluetooth/README.md."
+module = "TamarinTestsConfig.BluetoothBleSecPEoSecPEio"
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoSecNC"
+module = "TamarinTestsConfig.BluetoothBleSecPEoSecNC"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecNC", "SecPEoSecNC", "OutputOutput"]
+doc = "Published BLE SecPEoSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoSecOOBi"
+module = "TamarinTestsConfig.BluetoothBleSecPEoSecOOBi"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecOOB", "RespSecOOBi", "SecPEoSecOOBi", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE SecPEoSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoSecOOBo"
+module = "TamarinTestsConfig.BluetoothBleSecPEoSecOOBo"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecOOB", "RespSecOOBo", "SecPEoSecOOBo", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE SecPEoSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoSecOOBio"
+module = "TamarinTestsConfig.BluetoothBleSecPEoSecOOBio"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecOOB", "RespSecOOBio", "SecPEoSecOOBio", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE SecPEoSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioSecJW"
+module = "TamarinTestsConfig.BluetoothBleSecPEioSecJW"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecJW", "SecPEioSecJW", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BLE SecPEioSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioSecPEi"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecPE", "RespSecPEi", "SecPEioSecPEi", "InoutInput"]
+doc = "Published BLE SecPEioSecPEi configuration in esorics23-bluetooth/README.md."
+module = "TamarinTestsConfig.BluetoothBleSecPEioSecPEi"
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioSecPEo"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecPE", "RespSecPEo", "SecPEioSecPEo", "InoutOutput"]
+doc = "Published BLE SecPEioSecPEo configuration in esorics23-bluetooth/README.md."
+module = "TamarinTestsConfig.BluetoothBleSecPEioSecPEo"
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioSecPEio"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecPE", "RespSecPEio", "SecPEioSecPEio", "InoutInout"]
+doc = "Published BLE SecPEioSecPEio configuration in esorics23-bluetooth/README.md."
+module = "TamarinTestsConfig.BluetoothBleSecPEioSecPEio"
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioSecNC"
+module = "TamarinTestsConfig.BluetoothBleSecPEioSecNC"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecNC", "SecPEioSecNC", "InoutOutput"]
+doc = "Published BLE SecPEioSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioSecOOBi"
+module = "TamarinTestsConfig.BluetoothBleSecPEioSecOOBi"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecOOB", "RespSecOOBi", "SecPEioSecOOBi", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BLE SecPEioSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioSecOOBo"
+module = "TamarinTestsConfig.BluetoothBleSecPEioSecOOBo"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecOOB", "RespSecOOBo", "SecPEioSecOOBo", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BLE SecPEioSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioSecOOBio"
+module = "TamarinTestsConfig.BluetoothBleSecPEioSecOOBio"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecOOB", "RespSecOOBio", "SecPEioSecOOBio", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BLE SecPEioSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCSecJW"
+module = "TamarinTestsConfig.BluetoothBleSecNCSecJW"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecJW", "SecNCSecJW", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE SecNCSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCSecPEi"
+module = "TamarinTestsConfig.BluetoothBleSecNCSecPEi"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecPE", "RespSecPEi", "SecNCSecPEi", "OutputInput"]
+doc = "Published BLE SecNCSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCSecPEo"
+module = "TamarinTestsConfig.BluetoothBleSecNCSecPEo"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecPE", "RespSecPEo", "SecNCSecPEo", "OutputOutput"]
+doc = "Published BLE SecNCSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCSecPEio"
+module = "TamarinTestsConfig.BluetoothBleSecNCSecPEio"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecPE", "RespSecPEio", "SecNCSecPEio", "OutputInout"]
+doc = "Published BLE SecNCSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCSecNC"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecNC", "SecNCSecNC", "OutputOutput"]
+doc = "Published BLE SecNCSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCSecOOBi"
+module = "TamarinTestsConfig.BluetoothBleSecNCSecOOBi"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecOOB", "RespSecOOBi", "SecNCSecOOBi", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE SecNCSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCSecOOBo"
+module = "TamarinTestsConfig.BluetoothBleSecNCSecOOBo"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecOOB", "RespSecOOBo", "SecNCSecOOBo", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE SecNCSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCSecOOBio"
+module = "TamarinTestsConfig.BluetoothBleSecNCSecOOBio"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecOOB", "RespSecOOBio", "SecNCSecOOBio", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE SecNCSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiSecJW"
+module = "TamarinTestsConfig.BluetoothBleSecOOBiSecJW"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecJW", "SecOOBiSecJW"]
+doc = "Published BLE SecOOBiSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiSecPEi"
+module = "TamarinTestsConfig.BluetoothBleSecOOBiSecPEi"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecPE", "RespSecPEi", "SecOOBiSecPEi"]
+doc = "Published BLE SecOOBiSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiSecPEo"
+module = "TamarinTestsConfig.BluetoothBleSecOOBiSecPEo"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecPE", "RespSecPEo", "SecOOBiSecPEo"]
+doc = "Published BLE SecOOBiSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiSecPEio"
+module = "TamarinTestsConfig.BluetoothBleSecOOBiSecPEio"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecPE", "RespSecPEio", "SecOOBiSecPEio"]
+doc = "Published BLE SecOOBiSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiSecNC"
+module = "TamarinTestsConfig.BluetoothBleSecOOBiSecNC"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecNC", "SecOOBiSecNC"]
+doc = "Published BLE SecOOBiSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiSecOOBi"
+module = "TamarinTestsConfig.BluetoothBleSecOOBiSecOOBi"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecOOB", "RespSecOOBi", "SecOOBiSecOOBi"]
+doc = "Published BLE SecOOBiSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiSecOOBo"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecOOB", "RespSecOOBo", "SecOOBiSecOOBo"]
+doc = "Published BLE SecOOBiSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiSecOOBio"
+module = "TamarinTestsConfig.BluetoothBleSecOOBiSecOOBio"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecOOB", "RespSecOOBio", "SecOOBiSecOOBio"]
+doc = "Published BLE SecOOBiSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoSecJW"
+module = "TamarinTestsConfig.BluetoothBleSecOOBoSecJW"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecJW", "SecOOBoSecJW"]
+doc = "Published BLE SecOOBoSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoSecPEi"
+module = "TamarinTestsConfig.BluetoothBleSecOOBoSecPEi"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecPE", "RespSecPEi", "SecOOBoSecPEi"]
+doc = "Published BLE SecOOBoSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoSecPEo"
+module = "TamarinTestsConfig.BluetoothBleSecOOBoSecPEo"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecPE", "RespSecPEo", "SecOOBoSecPEo"]
+doc = "Published BLE SecOOBoSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoSecPEio"
+module = "TamarinTestsConfig.BluetoothBleSecOOBoSecPEio"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecPE", "RespSecPEio", "SecOOBoSecPEio"]
+doc = "Published BLE SecOOBoSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoSecNC"
+module = "TamarinTestsConfig.BluetoothBleSecOOBoSecNC"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecNC", "SecOOBoSecNC"]
+doc = "Published BLE SecOOBoSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoSecOOBi"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecOOB", "RespSecOOBi", "SecOOBoSecOOBi"]
+doc = "Published BLE SecOOBoSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoSecOOBo"
+module = "TamarinTestsConfig.BluetoothBleSecOOBoSecOOBo"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecOOB", "RespSecOOBo", "SecOOBoSecOOBo"]
+doc = "Published BLE SecOOBoSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoSecOOBio"
+module = "TamarinTestsConfig.BluetoothBleSecOOBoSecOOBio"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecOOB", "RespSecOOBio", "SecOOBoSecOOBio"]
+doc = "Published BLE SecOOBoSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioSecJW"
+module = "TamarinTestsConfig.BluetoothBleSecOOBioSecJW"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecJW", "SecOOBioSecJW"]
+doc = "Published BLE SecOOBioSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioSecPEi"
+module = "TamarinTestsConfig.BluetoothBleSecOOBioSecPEi"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecPE", "RespSecPEi", "SecOOBioSecPEi"]
+doc = "Published BLE SecOOBioSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioSecPEo"
+module = "TamarinTestsConfig.BluetoothBleSecOOBioSecPEo"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecPE", "RespSecPEo", "SecOOBioSecPEo"]
+doc = "Published BLE SecOOBioSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioSecPEio"
+module = "TamarinTestsConfig.BluetoothBleSecOOBioSecPEio"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecPE", "RespSecPEio", "SecOOBioSecPEio"]
+doc = "Published BLE SecOOBioSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioSecNC"
+module = "TamarinTestsConfig.BluetoothBleSecOOBioSecNC"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecNC", "SecOOBioSecNC"]
+doc = "Published BLE SecOOBioSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioSecOOBi"
+module = "TamarinTestsConfig.BluetoothBleSecOOBioSecOOBi"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecOOB", "RespSecOOBi", "SecOOBioSecOOBi"]
+doc = "Published BLE SecOOBioSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioSecOOBo"
+module = "TamarinTestsConfig.BluetoothBleSecOOBioSecOOBo"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecOOB", "RespSecOOBo", "SecOOBioSecOOBo"]
+doc = "Published BLE SecOOBioSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioSecOOBio"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecOOB", "RespSecOOBio", "SecOOBioSecOOBio"]
+doc = "Published BLE SecOOBioSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWSecJW"
+module = "TamarinTestsConfig.BluetoothBleLegJWSecJW"
+flags = ["InitLeg", "InitLegJW", "RespSec", "RespSecJW", "LegJWSecJW"]
+doc = "Published BLE LegJWSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWSecPEi"
+module = "TamarinTestsConfig.BluetoothBleLegJWSecPEi"
+flags = ["InitLeg", "InitLegJW", "RespSec", "RespSecPE", "RespSecPEi", "LegJWSecPEi"]
+doc = "Published BLE LegJWSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWSecPEo"
+module = "TamarinTestsConfig.BluetoothBleLegJWSecPEo"
+flags = ["InitLeg", "InitLegJW", "RespSec", "RespSecPE", "RespSecPEo", "LegJWSecPEo"]
+doc = "Published BLE LegJWSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWSecPEio"
+module = "TamarinTestsConfig.BluetoothBleLegJWSecPEio"
+flags = ["InitLeg", "InitLegJW", "RespSec", "RespSecPE", "RespSecPEio", "LegJWSecPEio"]
+doc = "Published BLE LegJWSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWSecNC"
+module = "TamarinTestsConfig.BluetoothBleLegJWSecNC"
+flags = ["InitLeg", "InitLegJW", "RespSec", "RespSecNC", "LegJWSecNC"]
+doc = "Published BLE LegJWSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWSecOOBi"
+module = "TamarinTestsConfig.BluetoothBleLegJWSecOOBi"
+flags = ["InitLeg", "InitLegJW", "RespSec", "RespSecOOB", "RespSecOOBi", "LegJWSecOOBi"]
+doc = "Published BLE LegJWSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWSecOOBo"
+module = "TamarinTestsConfig.BluetoothBleLegJWSecOOBo"
+flags = ["InitLeg", "InitLegJW", "RespSec", "RespSecOOB", "RespSecOOBo", "LegJWSecOOBo"]
+doc = "Published BLE LegJWSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWSecOOBio"
+module = "TamarinTestsConfig.BluetoothBleLegJWSecOOBio"
+flags = ["InitLeg", "InitLegJW", "RespSec", "RespSecOOB", "RespSecOOBio", "LegJWSecOOBio"]
+doc = "Published BLE LegJWSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiSecJW"
+module = "TamarinTestsConfig.BluetoothBleLegPEiSecJW"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespSec", "RespSecJW", "LegPEiSecJW", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BLE LegPEiSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiSecPEi"
+module = "TamarinTestsConfig.BluetoothBleLegPEiSecPEi"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespSec", "RespSecPE", "RespSecPEi", "LegPEiSecPEi", "InputInput"]
+doc = "Published BLE LegPEiSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiSecPEo"
+module = "TamarinTestsConfig.BluetoothBleLegPEiSecPEo"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespSec", "RespSecPE", "RespSecPEo", "LegPEiSecPEo", "InputOutput"]
+doc = "Published BLE LegPEiSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiSecPEio"
+module = "TamarinTestsConfig.BluetoothBleLegPEiSecPEio"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespSec", "RespSecPE", "RespSecPEio", "LegPEiSecPEio", "InputInout"]
+doc = "Published BLE LegPEiSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiSecNC"
+module = "TamarinTestsConfig.BluetoothBleLegPEiSecNC"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespSec", "RespSecNC", "LegPEiSecNC", "InputOutput"]
+doc = "Published BLE LegPEiSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiSecOOBi"
+module = "TamarinTestsConfig.BluetoothBleLegPEiSecOOBi"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespSec", "RespSecOOB", "RespSecOOBi", "LegPEiSecOOBi", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BLE LegPEiSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiSecOOBo"
+module = "TamarinTestsConfig.BluetoothBleLegPEiSecOOBo"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespSec", "RespSecOOB", "RespSecOOBo", "LegPEiSecOOBo", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BLE LegPEiSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiSecOOBio"
+module = "TamarinTestsConfig.BluetoothBleLegPEiSecOOBio"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespSec", "RespSecOOB", "RespSecOOBio", "LegPEiSecOOBio", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BLE LegPEiSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoSecJW"
+module = "TamarinTestsConfig.BluetoothBleLegPEoSecJW"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespSec", "RespSecJW", "LegPEoSecJW", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE LegPEoSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoSecPEi"
+module = "TamarinTestsConfig.BluetoothBleLegPEoSecPEi"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespSec", "RespSecPE", "RespSecPEi", "LegPEoSecPEi", "OutputInput"]
+doc = "Published BLE LegPEoSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoSecPEo"
+module = "TamarinTestsConfig.BluetoothBleLegPEoSecPEo"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespSec", "RespSecPE", "RespSecPEo", "LegPEoSecPEo", "OutputOutput"]
+doc = "Published BLE LegPEoSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoSecPEio"
+module = "TamarinTestsConfig.BluetoothBleLegPEoSecPEio"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespSec", "RespSecPE", "RespSecPEio", "LegPEoSecPEio", "OutputInout"]
+doc = "Published BLE LegPEoSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoSecNC"
+module = "TamarinTestsConfig.BluetoothBleLegPEoSecNC"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespSec", "RespSecNC", "LegPEoSecNC", "OutputOutput"]
+doc = "Published BLE LegPEoSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoSecOOBi"
+module = "TamarinTestsConfig.BluetoothBleLegPEoSecOOBi"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespSec", "RespSecOOB", "RespSecOOBi", "LegPEoSecOOBi", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE LegPEoSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoSecOOBo"
+module = "TamarinTestsConfig.BluetoothBleLegPEoSecOOBo"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespSec", "RespSecOOB", "RespSecOOBo", "LegPEoSecOOBo", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE LegPEoSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoSecOOBio"
+module = "TamarinTestsConfig.BluetoothBleLegPEoSecOOBio"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespSec", "RespSecOOB", "RespSecOOBio", "LegPEoSecOOBio", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE LegPEoSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioSecJW"
+module = "TamarinTestsConfig.BluetoothBleLegPEioSecJW"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespSec", "RespSecJW", "LegPEioSecJW", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BLE LegPEioSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioSecPEi"
+module = "TamarinTestsConfig.BluetoothBleLegPEioSecPEi"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespSec", "RespSecPE", "RespSecPEi", "LegPEioSecPEi", "InoutInput"]
+doc = "Published BLE LegPEioSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioSecPEo"
+module = "TamarinTestsConfig.BluetoothBleLegPEioSecPEo"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespSec", "RespSecPE", "RespSecPEo", "LegPEioSecPEo", "InoutOutput"]
+doc = "Published BLE LegPEioSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioSecPEio"
+module = "TamarinTestsConfig.BluetoothBleLegPEioSecPEio"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespSec", "RespSecPE", "RespSecPEio", "LegPEioSecPEio", "InoutInout"]
+doc = "Published BLE LegPEioSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioSecNC"
+module = "TamarinTestsConfig.BluetoothBleLegPEioSecNC"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespSec", "RespSecNC", "LegPEioSecNC", "InoutOutput"]
+doc = "Published BLE LegPEioSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioSecOOBi"
+module = "TamarinTestsConfig.BluetoothBleLegPEioSecOOBi"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespSec", "RespSecOOB", "RespSecOOBi", "LegPEioSecOOBi", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BLE LegPEioSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioSecOOBo"
+module = "TamarinTestsConfig.BluetoothBleLegPEioSecOOBo"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespSec", "RespSecOOB", "RespSecOOBo", "LegPEioSecOOBo", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BLE LegPEioSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioSecOOBio"
+module = "TamarinTestsConfig.BluetoothBleLegPEioSecOOBio"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespSec", "RespSecOOB", "RespSecOOBio", "LegPEioSecOOBio", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BLE LegPEioSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBSecJW"
+module = "TamarinTestsConfig.BluetoothBleLegOOBSecJW"
+flags = ["InitLeg", "InitLegOOB", "RespSec", "RespSecJW", "LegOOBSecJW"]
+doc = "Published BLE LegOOBSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBSecPEi"
+module = "TamarinTestsConfig.BluetoothBleLegOOBSecPEi"
+flags = ["InitLeg", "InitLegOOB", "RespSec", "RespSecPE", "RespSecPEi", "LegOOBSecPEi"]
+doc = "Published BLE LegOOBSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBSecPEo"
+module = "TamarinTestsConfig.BluetoothBleLegOOBSecPEo"
+flags = ["InitLeg", "InitLegOOB", "RespSec", "RespSecPE", "RespSecPEo", "LegOOBSecPEo"]
+doc = "Published BLE LegOOBSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBSecPEio"
+module = "TamarinTestsConfig.BluetoothBleLegOOBSecPEio"
+flags = ["InitLeg", "InitLegOOB", "RespSec", "RespSecPE", "RespSecPEio", "LegOOBSecPEio"]
+doc = "Published BLE LegOOBSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBSecNC"
+module = "TamarinTestsConfig.BluetoothBleLegOOBSecNC"
+flags = ["InitLeg", "InitLegOOB", "RespSec", "RespSecNC", "LegOOBSecNC"]
+doc = "Published BLE LegOOBSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBSecOOBi"
+module = "TamarinTestsConfig.BluetoothBleLegOOBSecOOBi"
+flags = ["InitLeg", "InitLegOOB", "RespSec", "RespSecOOB", "RespSecOOBi", "LegOOBSecOOBi"]
+doc = "Published BLE LegOOBSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBSecOOBo"
+module = "TamarinTestsConfig.BluetoothBleLegOOBSecOOBo"
+flags = ["InitLeg", "InitLegOOB", "RespSec", "RespSecOOB", "RespSecOOBo", "LegOOBSecOOBo"]
+doc = "Published BLE LegOOBSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBSecOOBio"
+module = "TamarinTestsConfig.BluetoothBleLegOOBSecOOBio"
+flags = ["InitLeg", "InitLegOOB", "RespSec", "RespSecOOB", "RespSecOOBio", "LegOOBSecOOBio"]
+doc = "Published BLE LegOOBSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWLegJW"
+module = "TamarinTestsConfig.BluetoothBleSecJWLegJW"
+flags = ["InitSec", "InitSecJW", "RespLeg", "RespLegJW", "SecJWLegJW"]
+doc = "Published BLE SecJWLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWLegPEi"
+module = "TamarinTestsConfig.BluetoothBleSecJWLegPEi"
+flags = ["InitSec", "InitSecJW", "RespLeg", "RespLegPE", "RespLegPEi", "SecJWLegPEi"]
+doc = "Published BLE SecJWLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWLegPEo"
+module = "TamarinTestsConfig.BluetoothBleSecJWLegPEo"
+flags = ["InitSec", "InitSecJW", "RespLeg", "RespLegPE", "RespLegPEo", "SecJWLegPEo"]
+doc = "Published BLE SecJWLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWLegPEio"
+module = "TamarinTestsConfig.BluetoothBleSecJWLegPEio"
+flags = ["InitSec", "InitSecJW", "RespLeg", "RespLegPE", "RespLegPEio", "SecJWLegPEio"]
+doc = "Published BLE SecJWLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWLegOOB"
+module = "TamarinTestsConfig.BluetoothBleSecJWLegOOB"
+flags = ["InitSec", "InitSecJW", "RespLeg", "RespLegOOB", "SecJWLegOOB"]
+doc = "Published BLE SecJWLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiLegJW"
+module = "TamarinTestsConfig.BluetoothBleSecPEiLegJW"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespLeg", "RespLegJW", "SecPEiLegJW", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BLE SecPEiLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiLegPEi"
+module = "TamarinTestsConfig.BluetoothBleSecPEiLegPEi"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespLeg", "RespLegPE", "RespLegPEi", "SecPEiLegPEi", "InputInput"]
+doc = "Published BLE SecPEiLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiLegPEo"
+module = "TamarinTestsConfig.BluetoothBleSecPEiLegPEo"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespLeg", "RespLegPE", "RespLegPEo", "SecPEiLegPEo", "InputOutput"]
+doc = "Published BLE SecPEiLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiLegPEio"
+module = "TamarinTestsConfig.BluetoothBleSecPEiLegPEio"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespLeg", "RespLegPE", "RespLegPEio", "SecPEiLegPEio", "InputInout"]
+doc = "Published BLE SecPEiLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiLegOOB"
+module = "TamarinTestsConfig.BluetoothBleSecPEiLegOOB"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespLeg", "RespLegOOB", "SecPEiLegOOB", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BLE SecPEiLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoLegJW"
+module = "TamarinTestsConfig.BluetoothBleSecPEoLegJW"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespLeg", "RespLegJW", "SecPEoLegJW", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE SecPEoLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoLegPEi"
+module = "TamarinTestsConfig.BluetoothBleSecPEoLegPEi"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespLeg", "RespLegPE", "RespLegPEi", "SecPEoLegPEi", "OutputInput"]
+doc = "Published BLE SecPEoLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoLegPEo"
+module = "TamarinTestsConfig.BluetoothBleSecPEoLegPEo"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespLeg", "RespLegPE", "RespLegPEo", "SecPEoLegPEo", "OutputOutput"]
+doc = "Published BLE SecPEoLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoLegPEio"
+module = "TamarinTestsConfig.BluetoothBleSecPEoLegPEio"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespLeg", "RespLegPE", "RespLegPEio", "SecPEoLegPEio", "OutputInout"]
+doc = "Published BLE SecPEoLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoLegOOB"
+module = "TamarinTestsConfig.BluetoothBleSecPEoLegOOB"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespLeg", "RespLegOOB", "SecPEoLegOOB", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE SecPEoLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioLegJW"
+module = "TamarinTestsConfig.BluetoothBleSecPEioLegJW"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespLeg", "RespLegJW", "SecPEioLegJW", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BLE SecPEioLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioLegPEi"
+module = "TamarinTestsConfig.BluetoothBleSecPEioLegPEi"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespLeg", "RespLegPE", "RespLegPEi", "SecPEioLegPEi", "InoutInput"]
+doc = "Published BLE SecPEioLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioLegPEo"
+module = "TamarinTestsConfig.BluetoothBleSecPEioLegPEo"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespLeg", "RespLegPE", "RespLegPEo", "SecPEioLegPEo", "InoutOutput"]
+doc = "Published BLE SecPEioLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioLegPEio"
+module = "TamarinTestsConfig.BluetoothBleSecPEioLegPEio"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespLeg", "RespLegPE", "RespLegPEio", "SecPEioLegPEio", "InoutInout"]
+doc = "Published BLE SecPEioLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioLegOOB"
+module = "TamarinTestsConfig.BluetoothBleSecPEioLegOOB"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespLeg", "RespLegOOB", "SecPEioLegOOB", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BLE SecPEioLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCLegJW"
+module = "TamarinTestsConfig.BluetoothBleSecNCLegJW"
+flags = ["InitSec", "InitSecNC", "RespLeg", "RespLegJW", "SecNCLegJW", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE SecNCLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCLegPEi"
+module = "TamarinTestsConfig.BluetoothBleSecNCLegPEi"
+flags = ["InitSec", "InitSecNC", "RespLeg", "RespLegPE", "RespLegPEi", "SecNCLegPEi", "OutputInput"]
+doc = "Published BLE SecNCLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCLegPEo"
+module = "TamarinTestsConfig.BluetoothBleSecNCLegPEo"
+flags = ["InitSec", "InitSecNC", "RespLeg", "RespLegPE", "RespLegPEo", "SecNCLegPEo", "OutputOutput"]
+doc = "Published BLE SecNCLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCLegPEio"
+module = "TamarinTestsConfig.BluetoothBleSecNCLegPEio"
+flags = ["InitSec", "InitSecNC", "RespLeg", "RespLegPE", "RespLegPEio", "SecNCLegPEio", "OutputInout"]
+doc = "Published BLE SecNCLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCLegOOB"
+module = "TamarinTestsConfig.BluetoothBleSecNCLegOOB"
+flags = ["InitSec", "InitSecNC", "RespLeg", "RespLegOOB", "SecNCLegOOB", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE SecNCLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiLegJW"
+module = "TamarinTestsConfig.BluetoothBleSecOOBiLegJW"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespLeg", "RespLegJW", "SecOOBiLegJW"]
+doc = "Published BLE SecOOBiLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiLegPEi"
+module = "TamarinTestsConfig.BluetoothBleSecOOBiLegPEi"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespLeg", "RespLegPE", "RespLegPEi", "SecOOBiLegPEi"]
+doc = "Published BLE SecOOBiLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiLegPEo"
+module = "TamarinTestsConfig.BluetoothBleSecOOBiLegPEo"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespLeg", "RespLegPE", "RespLegPEo", "SecOOBiLegPEo"]
+doc = "Published BLE SecOOBiLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiLegPEio"
+module = "TamarinTestsConfig.BluetoothBleSecOOBiLegPEio"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespLeg", "RespLegPE", "RespLegPEio", "SecOOBiLegPEio"]
+doc = "Published BLE SecOOBiLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiLegOOB"
+module = "TamarinTestsConfig.BluetoothBleSecOOBiLegOOB"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespLeg", "RespLegOOB", "SecOOBiLegOOB"]
+doc = "Published BLE SecOOBiLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoLegJW"
+module = "TamarinTestsConfig.BluetoothBleSecOOBoLegJW"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespLeg", "RespLegJW", "SecOOBoLegJW"]
+doc = "Published BLE SecOOBoLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoLegPEi"
+module = "TamarinTestsConfig.BluetoothBleSecOOBoLegPEi"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespLeg", "RespLegPE", "RespLegPEi", "SecOOBoLegPEi"]
+doc = "Published BLE SecOOBoLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoLegPEo"
+module = "TamarinTestsConfig.BluetoothBleSecOOBoLegPEo"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespLeg", "RespLegPE", "RespLegPEo", "SecOOBoLegPEo"]
+doc = "Published BLE SecOOBoLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoLegPEio"
+module = "TamarinTestsConfig.BluetoothBleSecOOBoLegPEio"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespLeg", "RespLegPE", "RespLegPEio", "SecOOBoLegPEio"]
+doc = "Published BLE SecOOBoLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoLegOOB"
+module = "TamarinTestsConfig.BluetoothBleSecOOBoLegOOB"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespLeg", "RespLegOOB", "SecOOBoLegOOB"]
+doc = "Published BLE SecOOBoLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioLegJW"
+module = "TamarinTestsConfig.BluetoothBleSecOOBioLegJW"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespLeg", "RespLegJW", "SecOOBioLegJW"]
+doc = "Published BLE SecOOBioLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioLegPEi"
+module = "TamarinTestsConfig.BluetoothBleSecOOBioLegPEi"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespLeg", "RespLegPE", "RespLegPEi", "SecOOBioLegPEi"]
+doc = "Published BLE SecOOBioLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioLegPEo"
+module = "TamarinTestsConfig.BluetoothBleSecOOBioLegPEo"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespLeg", "RespLegPE", "RespLegPEo", "SecOOBioLegPEo"]
+doc = "Published BLE SecOOBioLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioLegPEio"
+module = "TamarinTestsConfig.BluetoothBleSecOOBioLegPEio"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespLeg", "RespLegPE", "RespLegPEio", "SecOOBioLegPEio"]
+doc = "Published BLE SecOOBioLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioLegOOB"
+module = "TamarinTestsConfig.BluetoothBleSecOOBioLegOOB"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespLeg", "RespLegOOB", "SecOOBioLegOOB"]
+doc = "Published BLE SecOOBioLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINiLegPINi"
+flags = ["InitLeg", "InitLegPINi", "RespLeg", "RespLegPINi", "LegPINiLegPINi", "InputInput"]
+doc = "Published BREDR LegPINiLegPINi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINiLegPINo"
+flags = ["InitLeg", "InitLegPINi", "RespLeg", "RespLegPINo", "LegPINiLegPINo", "InputOutput"]
+doc = "Published BREDR LegPINiLegPINo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINiLegPINio"
+flags = ["InitLeg", "InitLegPINi", "RespLeg", "RespLegPINio", "LegPINiLegPINio", "InputInout"]
+doc = "Published BREDR LegPINiLegPINio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINoLegPINi"
+flags = ["InitLeg", "InitLegPINo", "RespLeg", "RespLegPINi", "LegPINoLegPINi", "OutputInput"]
+doc = "Published BREDR LegPINoLegPINi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINoLegPINo"
+module = "TamarinTestsConfig.BluetoothBredrLegPINoLegPINo"
+flags = ["InitLeg", "InitLegPINo", "RespLeg", "RespLegPINo", "LegPINoLegPINo", "OutputOutput"]
+doc = "Published BREDR LegPINoLegPINo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINoLegPINio"
+flags = ["InitLeg", "InitLegPINo", "RespLeg", "RespLegPINio", "LegPINoLegPINio", "OutputInout"]
+doc = "Published BREDR LegPINoLegPINio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINioLegPINi"
+flags = ["InitLeg", "InitLegPINio", "RespLeg", "RespLegPINi", "LegPINioLegPINi", "InoutInput"]
+doc = "Published BREDR LegPINioLegPINi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINioLegPINo"
+flags = ["InitLeg", "InitLegPINio", "RespLeg", "RespLegPINo", "LegPINioLegPINo", "InoutOutput"]
+doc = "Published BREDR LegPINioLegPINo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINioLegPINio"
+flags = ["InitLeg", "InitLegPINio", "RespLeg", "RespLegPINio", "LegPINioLegPINio", "InoutInout"]
+doc = "Published BREDR LegPINioLegPINio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecJWSecJW"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecJW", "SecJWSecJW"]
+doc = "Published BREDR SecJWSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecJWSecPEi"
+module = "TamarinTestsConfig.BluetoothBredrSecJWSecPEi"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecPE", "RespSecPEi", "SecJWSecPEi"]
+doc = "Published BREDR SecJWSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecJWSecPEo"
+module = "TamarinTestsConfig.BluetoothBredrSecJWSecPEo"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecPE", "RespSecPEo", "SecJWSecPEo"]
+doc = "Published BREDR SecJWSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecJWSecPEio"
+module = "TamarinTestsConfig.BluetoothBredrSecJWSecPEio"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecPE", "RespSecPEio", "SecJWSecPEio"]
+doc = "Published BREDR SecJWSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecJWSecNC"
+module = "TamarinTestsConfig.BluetoothBredrSecJWSecNC"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecNC", "SecJWSecNC"]
+doc = "Published BREDR SecJWSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecJWSecOOBi"
+module = "TamarinTestsConfig.BluetoothBredrSecJWSecOOBi"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecOOB", "RespSecOOBi", "SecJWSecOOBi"]
+doc = "Published BREDR SecJWSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecJWSecOOBo"
+module = "TamarinTestsConfig.BluetoothBredrSecJWSecOOBo"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecOOB", "RespSecOOBo", "SecJWSecOOBo"]
+doc = "Published BREDR SecJWSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecJWSecOOBio"
+module = "TamarinTestsConfig.BluetoothBredrSecJWSecOOBio"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecOOB", "RespSecOOBio", "SecJWSecOOBio"]
+doc = "Published BREDR SecJWSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEiSecJW"
+module = "TamarinTestsConfig.BluetoothBredrSecPEiSecJW"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecJW", "SecPEiSecJW", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BREDR SecPEiSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEiSecPEi"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecPE", "RespSecPEi", "SecPEiSecPEi", "InputInput"]
+doc = "Published BREDR SecPEiSecPEi configuration in esorics23-bluetooth/README.md."
+module = "TamarinTestsConfig.BluetoothBredrSecPEiSecPEi"
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEiSecPEo"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecPE", "RespSecPEo", "SecPEiSecPEo", "InputOutput"]
+doc = "Published BREDR SecPEiSecPEo configuration in esorics23-bluetooth/README.md."
+module = "TamarinTestsConfig.BluetoothBredrSecPEiSecPEo"
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEiSecPEio"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecPE", "RespSecPEio", "SecPEiSecPEio", "InputInout"]
+doc = "Published BREDR SecPEiSecPEio configuration in esorics23-bluetooth/README.md."
+module = "TamarinTestsConfig.BluetoothBredrSecPEiSecPEio"
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEiSecNC"
+module = "TamarinTestsConfig.BluetoothBredrSecPEiSecNC"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecNC", "SecPEiSecNC", "InputOutput"]
+doc = "Published BREDR SecPEiSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEiSecOOBi"
+module = "TamarinTestsConfig.BluetoothBredrSecPEiSecOOBi"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecOOB", "RespSecOOBi", "SecPEiSecOOBi", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BREDR SecPEiSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEiSecOOBo"
+module = "TamarinTestsConfig.BluetoothBredrSecPEiSecOOBo"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecOOB", "RespSecOOBo", "SecPEiSecOOBo", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BREDR SecPEiSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEiSecOOBio"
+module = "TamarinTestsConfig.BluetoothBredrSecPEiSecOOBio"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecOOB", "RespSecOOBio", "SecPEiSecOOBio", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BREDR SecPEiSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEoSecJW"
+module = "TamarinTestsConfig.BluetoothBredrSecPEoSecJW"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecJW", "SecPEoSecJW", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BREDR SecPEoSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEoSecPEi"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecPE", "RespSecPEi", "SecPEoSecPEi", "OutputInput"]
+doc = "Published BREDR SecPEoSecPEi configuration in esorics23-bluetooth/README.md."
+module = "TamarinTestsConfig.BluetoothBredrSecPEoSecPEi"
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEoSecPEo"
+module = "TamarinTestsConfig.BluetoothBredrSecPEoSecPEo"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecPE", "RespSecPEo", "SecPEoSecPEo", "OutputOutput"]
+doc = "Published BREDR SecPEoSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEoSecPEio"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecPE", "RespSecPEio", "SecPEoSecPEio", "OutputInout"]
+doc = "Published BREDR SecPEoSecPEio configuration in esorics23-bluetooth/README.md."
+module = "TamarinTestsConfig.BluetoothBredrSecPEoSecPEio"
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEoSecNC"
+module = "TamarinTestsConfig.BluetoothBredrSecPEoSecNC"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecNC", "SecPEoSecNC", "OutputOutput"]
+doc = "Published BREDR SecPEoSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEoSecOOBi"
+module = "TamarinTestsConfig.BluetoothBredrSecPEoSecOOBi"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecOOB", "RespSecOOBi", "SecPEoSecOOBi", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BREDR SecPEoSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEoSecOOBo"
+module = "TamarinTestsConfig.BluetoothBredrSecPEoSecOOBo"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecOOB", "RespSecOOBo", "SecPEoSecOOBo", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BREDR SecPEoSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEoSecOOBio"
+module = "TamarinTestsConfig.BluetoothBredrSecPEoSecOOBio"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecOOB", "RespSecOOBio", "SecPEoSecOOBio", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BREDR SecPEoSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEioSecJW"
+module = "TamarinTestsConfig.BluetoothBredrSecPEioSecJW"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecJW", "SecPEioSecJW", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BREDR SecPEioSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEioSecPEi"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecPE", "RespSecPEi", "SecPEioSecPEi", "InoutInput"]
+doc = "Published BREDR SecPEioSecPEi configuration in esorics23-bluetooth/README.md."
+module = "TamarinTestsConfig.BluetoothBredrSecPEioSecPEi"
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEioSecPEo"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecPE", "RespSecPEo", "SecPEioSecPEo", "InoutOutput"]
+doc = "Published BREDR SecPEioSecPEo configuration in esorics23-bluetooth/README.md."
+module = "TamarinTestsConfig.BluetoothBredrSecPEioSecPEo"
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEioSecPEio"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecPE", "RespSecPEio", "SecPEioSecPEio", "InoutInout"]
+doc = "Published BREDR SecPEioSecPEio configuration in esorics23-bluetooth/README.md."
+module = "TamarinTestsConfig.BluetoothBredrSecPEioSecPEio"
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEioSecNC"
+module = "TamarinTestsConfig.BluetoothBredrSecPEioSecNC"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecNC", "SecPEioSecNC", "InoutOutput"]
+doc = "Published BREDR SecPEioSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEioSecOOBi"
+module = "TamarinTestsConfig.BluetoothBredrSecPEioSecOOBi"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecOOB", "RespSecOOBi", "SecPEioSecOOBi", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BREDR SecPEioSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEioSecOOBo"
+module = "TamarinTestsConfig.BluetoothBredrSecPEioSecOOBo"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecOOB", "RespSecOOBo", "SecPEioSecOOBo", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BREDR SecPEioSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEioSecOOBio"
+module = "TamarinTestsConfig.BluetoothBredrSecPEioSecOOBio"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecOOB", "RespSecOOBio", "SecPEioSecOOBio", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BREDR SecPEioSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecNCSecJW"
+module = "TamarinTestsConfig.BluetoothBredrSecNCSecJW"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecJW", "SecNCSecJW", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BREDR SecNCSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecNCSecPEi"
+module = "TamarinTestsConfig.BluetoothBredrSecNCSecPEi"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecPE", "RespSecPEi", "SecNCSecPEi", "OutputInput"]
+doc = "Published BREDR SecNCSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecNCSecPEo"
+module = "TamarinTestsConfig.BluetoothBredrSecNCSecPEo"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecPE", "RespSecPEo", "SecNCSecPEo", "OutputOutput"]
+doc = "Published BREDR SecNCSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecNCSecPEio"
+module = "TamarinTestsConfig.BluetoothBredrSecNCSecPEio"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecPE", "RespSecPEio", "SecNCSecPEio", "OutputInout"]
+doc = "Published BREDR SecNCSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecNCSecNC"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecNC", "SecNCSecNC", "OutputOutput"]
+doc = "Published BREDR SecNCSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecNCSecOOBi"
+module = "TamarinTestsConfig.BluetoothBredrSecNCSecOOBi"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecOOB", "RespSecOOBi", "SecNCSecOOBi", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BREDR SecNCSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecNCSecOOBo"
+module = "TamarinTestsConfig.BluetoothBredrSecNCSecOOBo"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecOOB", "RespSecOOBo", "SecNCSecOOBo", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BREDR SecNCSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecNCSecOOBio"
+module = "TamarinTestsConfig.BluetoothBredrSecNCSecOOBio"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecOOB", "RespSecOOBio", "SecNCSecOOBio", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BREDR SecNCSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBiSecJW"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBiSecJW"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecJW", "SecOOBiSecJW"]
+doc = "Published BREDR SecOOBiSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBiSecPEi"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBiSecPEi"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecPE", "RespSecPEi", "SecOOBiSecPEi"]
+doc = "Published BREDR SecOOBiSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBiSecPEo"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBiSecPEo"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecPE", "RespSecPEo", "SecOOBiSecPEo"]
+doc = "Published BREDR SecOOBiSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBiSecPEio"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBiSecPEio"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecPE", "RespSecPEio", "SecOOBiSecPEio"]
+doc = "Published BREDR SecOOBiSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBiSecNC"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBiSecNC"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecNC", "SecOOBiSecNC"]
+doc = "Published BREDR SecOOBiSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBiSecOOBi"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBiSecOOBi"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecOOB", "RespSecOOBi", "SecOOBiSecOOBi"]
+doc = "Published BREDR SecOOBiSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBiSecOOBo"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecOOB", "RespSecOOBo", "SecOOBiSecOOBo"]
+doc = "Published BREDR SecOOBiSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBiSecOOBio"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBiSecOOBio"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecOOB", "RespSecOOBio", "SecOOBiSecOOBio"]
+doc = "Published BREDR SecOOBiSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBoSecJW"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBoSecJW"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecJW", "SecOOBoSecJW"]
+doc = "Published BREDR SecOOBoSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBoSecPEi"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBoSecPEi"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecPE", "RespSecPEi", "SecOOBoSecPEi"]
+doc = "Published BREDR SecOOBoSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBoSecPEo"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBoSecPEo"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecPE", "RespSecPEo", "SecOOBoSecPEo"]
+doc = "Published BREDR SecOOBoSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBoSecPEio"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBoSecPEio"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecPE", "RespSecPEio", "SecOOBoSecPEio"]
+doc = "Published BREDR SecOOBoSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBoSecNC"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBoSecNC"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecNC", "SecOOBoSecNC"]
+doc = "Published BREDR SecOOBoSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBoSecOOBi"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecOOB", "RespSecOOBi", "SecOOBoSecOOBi"]
+doc = "Published BREDR SecOOBoSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBoSecOOBo"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBoSecOOBo"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecOOB", "RespSecOOBo", "SecOOBoSecOOBo"]
+doc = "Published BREDR SecOOBoSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBoSecOOBio"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBoSecOOBio"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecOOB", "RespSecOOBio", "SecOOBoSecOOBio"]
+doc = "Published BREDR SecOOBoSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBioSecJW"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBioSecJW"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecJW", "SecOOBioSecJW"]
+doc = "Published BREDR SecOOBioSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBioSecPEi"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBioSecPEi"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecPE", "RespSecPEi", "SecOOBioSecPEi"]
+doc = "Published BREDR SecOOBioSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBioSecPEo"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBioSecPEo"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecPE", "RespSecPEo", "SecOOBioSecPEo"]
+doc = "Published BREDR SecOOBioSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBioSecPEio"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBioSecPEio"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecPE", "RespSecPEio", "SecOOBioSecPEio"]
+doc = "Published BREDR SecOOBioSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBioSecNC"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBioSecNC"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecNC", "SecOOBioSecNC"]
+doc = "Published BREDR SecOOBioSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBioSecOOBi"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBioSecOOBi"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecOOB", "RespSecOOBi", "SecOOBioSecOOBi"]
+doc = "Published BREDR SecOOBioSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBioSecOOBo"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBioSecOOBo"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecOOB", "RespSecOOBo", "SecOOBioSecOOBo"]
+doc = "Published BREDR SecOOBioSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBioSecOOBio"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecOOB", "RespSecOOBio", "SecOOBioSecOOBio"]
+doc = "Published BREDR SecOOBioSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINiSecJW"
+module = "TamarinTestsConfig.BluetoothBredrLegPINiSecJW"
+flags = ["InitLeg", "InitLegPINi", "RespSec", "RespSecJW", "LegPINiSecJW", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BREDR LegPINiSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINiSecPEi"
+module = "TamarinTestsConfig.BluetoothBredrLegPINiSecPEi"
+flags = ["InitLeg", "InitLegPINi", "RespSec", "RespSecPE", "RespSecPEi", "LegPINiSecPEi", "InputInput"]
+doc = "Published BREDR LegPINiSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINiSecPEo"
+module = "TamarinTestsConfig.BluetoothBredrLegPINiSecPEo"
+flags = ["InitLeg", "InitLegPINi", "RespSec", "RespSecPE", "RespSecPEo", "LegPINiSecPEo", "InputOutput"]
+doc = "Published BREDR LegPINiSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINiSecPEio"
+module = "TamarinTestsConfig.BluetoothBredrLegPINiSecPEio"
+flags = ["InitLeg", "InitLegPINi", "RespSec", "RespSecPE", "RespSecPEio", "LegPINiSecPEio", "InputInout"]
+doc = "Published BREDR LegPINiSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINiSecNC"
+module = "TamarinTestsConfig.BluetoothBredrLegPINiSecNC"
+flags = ["InitLeg", "InitLegPINi", "RespSec", "RespSecNC", "LegPINiSecNC", "InputOutput"]
+doc = "Published BREDR LegPINiSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINiSecOOBi"
+module = "TamarinTestsConfig.BluetoothBredrLegPINiSecOOBi"
+flags = ["InitLeg", "InitLegPINi", "RespSec", "RespSecOOB", "RespSecOOBi", "LegPINiSecOOBi", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BREDR LegPINiSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINiSecOOBo"
+module = "TamarinTestsConfig.BluetoothBredrLegPINiSecOOBo"
+flags = ["InitLeg", "InitLegPINi", "RespSec", "RespSecOOB", "RespSecOOBo", "LegPINiSecOOBo", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BREDR LegPINiSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINiSecOOBio"
+module = "TamarinTestsConfig.BluetoothBredrLegPINiSecOOBio"
+flags = ["InitLeg", "InitLegPINi", "RespSec", "RespSecOOB", "RespSecOOBio", "LegPINiSecOOBio", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BREDR LegPINiSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINoSecJW"
+module = "TamarinTestsConfig.BluetoothBredrLegPINoSecJW"
+flags = ["InitLeg", "InitLegPINo", "RespSec", "RespSecJW", "LegPINoSecJW", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BREDR LegPINoSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINoSecPEi"
+module = "TamarinTestsConfig.BluetoothBredrLegPINoSecPEi"
+flags = ["InitLeg", "InitLegPINo", "RespSec", "RespSecPE", "RespSecPEi", "LegPINoSecPEi", "OutputInput"]
+doc = "Published BREDR LegPINoSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINoSecPEo"
+module = "TamarinTestsConfig.BluetoothBredrLegPINoSecPEo"
+flags = ["InitLeg", "InitLegPINo", "RespSec", "RespSecPE", "RespSecPEo", "LegPINoSecPEo", "OutputOutput"]
+doc = "Published BREDR LegPINoSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINoSecPEio"
+module = "TamarinTestsConfig.BluetoothBredrLegPINoSecPEio"
+flags = ["InitLeg", "InitLegPINo", "RespSec", "RespSecPE", "RespSecPEio", "LegPINoSecPEio", "OutputInout"]
+doc = "Published BREDR LegPINoSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINoSecNC"
+module = "TamarinTestsConfig.BluetoothBredrLegPINoSecNC"
+flags = ["InitLeg", "InitLegPINo", "RespSec", "RespSecNC", "LegPINoSecNC", "OutputOutput"]
+doc = "Published BREDR LegPINoSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINoSecOOBi"
+module = "TamarinTestsConfig.BluetoothBredrLegPINoSecOOBi"
+flags = ["InitLeg", "InitLegPINo", "RespSec", "RespSecOOB", "RespSecOOBi", "LegPINoSecOOBi", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BREDR LegPINoSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINoSecOOBo"
+module = "TamarinTestsConfig.BluetoothBredrLegPINoSecOOBo"
+flags = ["InitLeg", "InitLegPINo", "RespSec", "RespSecOOB", "RespSecOOBo", "LegPINoSecOOBo", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BREDR LegPINoSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINoSecOOBio"
+module = "TamarinTestsConfig.BluetoothBredrLegPINoSecOOBio"
+flags = ["InitLeg", "InitLegPINo", "RespSec", "RespSecOOB", "RespSecOOBio", "LegPINoSecOOBio", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BREDR LegPINoSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINioSecJW"
+module = "TamarinTestsConfig.BluetoothBredrLegPINioSecJW"
+flags = ["InitLeg", "InitLegPINio", "RespSec", "RespSecJW", "LegPINioSecJW", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BREDR LegPINioSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINioSecPEi"
+module = "TamarinTestsConfig.BluetoothBredrLegPINioSecPEi"
+flags = ["InitLeg", "InitLegPINio", "RespSec", "RespSecPE", "RespSecPEi", "LegPINioSecPEi", "InoutInput"]
+doc = "Published BREDR LegPINioSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINioSecPEo"
+module = "TamarinTestsConfig.BluetoothBredrLegPINioSecPEo"
+flags = ["InitLeg", "InitLegPINio", "RespSec", "RespSecPE", "RespSecPEo", "LegPINioSecPEo", "InoutOutput"]
+doc = "Published BREDR LegPINioSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINioSecPEio"
+module = "TamarinTestsConfig.BluetoothBredrLegPINioSecPEio"
+flags = ["InitLeg", "InitLegPINio", "RespSec", "RespSecPE", "RespSecPEio", "LegPINioSecPEio", "InoutInout"]
+doc = "Published BREDR LegPINioSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINioSecNC"
+module = "TamarinTestsConfig.BluetoothBredrLegPINioSecNC"
+flags = ["InitLeg", "InitLegPINio", "RespSec", "RespSecNC", "LegPINioSecNC", "InoutOutput"]
+doc = "Published BREDR LegPINioSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINioSecOOBi"
+module = "TamarinTestsConfig.BluetoothBredrLegPINioSecOOBi"
+flags = ["InitLeg", "InitLegPINio", "RespSec", "RespSecOOB", "RespSecOOBi", "LegPINioSecOOBi", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BREDR LegPINioSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINioSecOOBo"
+module = "TamarinTestsConfig.BluetoothBredrLegPINioSecOOBo"
+flags = ["InitLeg", "InitLegPINio", "RespSec", "RespSecOOB", "RespSecOOBo", "LegPINioSecOOBo", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BREDR LegPINioSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINioSecOOBio"
+module = "TamarinTestsConfig.BluetoothBredrLegPINioSecOOBio"
+flags = ["InitLeg", "InitLegPINio", "RespSec", "RespSecOOB", "RespSecOOBio", "LegPINioSecOOBio", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BREDR LegPINioSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecJWLegPINi"
+module = "TamarinTestsConfig.BluetoothBredrSecJWLegPINi"
+flags = ["InitSec", "InitSecJW", "RespLeg", "RespLegPINi", "SecJWLegPINi"]
+doc = "Published BREDR SecJWLegPINi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecJWLegPINo"
+module = "TamarinTestsConfig.BluetoothBredrSecJWLegPINo"
+flags = ["InitSec", "InitSecJW", "RespLeg", "RespLegPINo", "SecJWLegPINo"]
+doc = "Published BREDR SecJWLegPINo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecJWLegPINio"
+module = "TamarinTestsConfig.BluetoothBredrSecJWLegPINio"
+flags = ["InitSec", "InitSecJW", "RespLeg", "RespLegPINio", "SecJWLegPINio"]
+doc = "Published BREDR SecJWLegPINio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEiLegPINi"
+module = "TamarinTestsConfig.BluetoothBredrSecPEiLegPINi"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespLeg", "RespLegPINi", "SecPEiLegPINi", "InputInput"]
+doc = "Published BREDR SecPEiLegPINi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEiLegPINo"
+module = "TamarinTestsConfig.BluetoothBredrSecPEiLegPINo"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespLeg", "RespLegPINo", "SecPEiLegPINo", "InputOutput"]
+doc = "Published BREDR SecPEiLegPINo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEiLegPINio"
+module = "TamarinTestsConfig.BluetoothBredrSecPEiLegPINio"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespLeg", "RespLegPINio", "SecPEiLegPINio", "InputInout"]
+doc = "Published BREDR SecPEiLegPINio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEoLegPINi"
+module = "TamarinTestsConfig.BluetoothBredrSecPEoLegPINi"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespLeg", "RespLegPINi", "SecPEoLegPINi", "OutputInput"]
+doc = "Published BREDR SecPEoLegPINi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEoLegPINo"
+module = "TamarinTestsConfig.BluetoothBredrSecPEoLegPINo"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespLeg", "RespLegPINo", "SecPEoLegPINo", "OutputOutput"]
+doc = "Published BREDR SecPEoLegPINo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEoLegPINio"
+module = "TamarinTestsConfig.BluetoothBredrSecPEoLegPINio"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespLeg", "RespLegPINio", "SecPEoLegPINio", "OutputInout"]
+doc = "Published BREDR SecPEoLegPINio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEioLegPINi"
+module = "TamarinTestsConfig.BluetoothBredrSecPEioLegPINi"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespLeg", "RespLegPINi", "SecPEioLegPINi", "InoutInput"]
+doc = "Published BREDR SecPEioLegPINi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEioLegPINo"
+module = "TamarinTestsConfig.BluetoothBredrSecPEioLegPINo"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespLeg", "RespLegPINo", "SecPEioLegPINo", "InoutOutput"]
+doc = "Published BREDR SecPEioLegPINo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEioLegPINio"
+module = "TamarinTestsConfig.BluetoothBredrSecPEioLegPINio"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespLeg", "RespLegPINio", "SecPEioLegPINio", "InoutInout"]
+doc = "Published BREDR SecPEioLegPINio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecNCLegPINi"
+module = "TamarinTestsConfig.BluetoothBredrSecNCLegPINi"
+flags = ["InitSec", "InitSecNC", "RespLeg", "RespLegPINi", "SecNCLegPINi", "OutputInput"]
+doc = "Published BREDR SecNCLegPINi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecNCLegPINo"
+module = "TamarinTestsConfig.BluetoothBredrSecNCLegPINo"
+flags = ["InitSec", "InitSecNC", "RespLeg", "RespLegPINo", "SecNCLegPINo", "OutputOutput"]
+doc = "Published BREDR SecNCLegPINo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecNCLegPINio"
+module = "TamarinTestsConfig.BluetoothBredrSecNCLegPINio"
+flags = ["InitSec", "InitSecNC", "RespLeg", "RespLegPINio", "SecNCLegPINio", "OutputInout"]
+doc = "Published BREDR SecNCLegPINio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBiLegPINi"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBiLegPINi"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespLeg", "RespLegPINi", "SecOOBiLegPINi"]
+doc = "Published BREDR SecOOBiLegPINi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBiLegPINo"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBiLegPINo"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespLeg", "RespLegPINo", "SecOOBiLegPINo"]
+doc = "Published BREDR SecOOBiLegPINo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBiLegPINio"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBiLegPINio"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespLeg", "RespLegPINio", "SecOOBiLegPINio"]
+doc = "Published BREDR SecOOBiLegPINio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBoLegPINi"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBoLegPINi"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespLeg", "RespLegPINi", "SecOOBoLegPINi"]
+doc = "Published BREDR SecOOBoLegPINi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBoLegPINo"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBoLegPINo"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespLeg", "RespLegPINo", "SecOOBoLegPINo"]
+doc = "Published BREDR SecOOBoLegPINo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBoLegPINio"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBoLegPINio"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespLeg", "RespLegPINio", "SecOOBoLegPINio"]
+doc = "Published BREDR SecOOBoLegPINio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBioLegPINi"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBioLegPINi"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespLeg", "RespLegPINi", "SecOOBioLegPINi"]
+doc = "Published BREDR SecOOBioLegPINi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBioLegPINo"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBioLegPINo"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespLeg", "RespLegPINo", "SecOOBioLegPINo"]
+doc = "Published BREDR SecOOBioLegPINo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBioLegPINio"
+module = "TamarinTestsConfig.BluetoothBredrSecOOBioLegPINio"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespLeg", "RespLegPINio", "SecOOBioLegPINio"]
+doc = "Published BREDR SecOOBioLegPINio configuration in esorics23-bluetooth/README.md."

@@ -1,0 +1,11 @@
+theory DiffDestrProj
+begin
+
+functions: f/2 [destructor], g/1
+equations:
+    f(y, g(x)) = y
+
+rule out:
+  [ Fr(~x) ] --> [ Out(diff(~x, g(~x))) ]
+
+end

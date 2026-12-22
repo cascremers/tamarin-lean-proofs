@@ -1,0 +1,68 @@
+# Settings for examples/classic/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[file]]
+path = "classic/NSLPK3.spthy"
+
+[file.paper]
+reference = "Simon Meier: \"Advancing automated security protocol verification\". PhD thesis, ETH Zurich, 2013"
+url = "https://doi.org/10.3929/ethz-a-009790675"
+notes = "Table 9.1 (Section 9.3.1, PDF page 160, printed page 147) reports Tamarin results for NSPK3, NSLPK3 and the TLS handshake, each row covering the properties \"secrecy, inj. agree\"; the three files are Meier's 2012 models of exactly these benchmarks (NSLPK3 and NSPK3 with a type assertion, now the [sources] lemma \"types\", TLS without one, as the table says). Each property was matched to the file's single secrecy lemma and its single injective_agree lemma. The NSPK3 row says \"attack\" for both properties together without saying which fails, so its two lemmas are undetermined. NSLPK3_untagged and the session_key_setup_possible sanity lemmas are not reported anywhere, so they have no claims."
+
+[[file.claim]]
+lemma = "nonce_secrecy"
+result = "verified"
+kind = "published run summary"
+evidence = "Thesis Table 9.1 row 2, NSLPK3 [Low96], properties \"secrecy, inj. agree\": result \"proof\" (1.5 s, with type assertion)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=160"
+
+[[file.claim]]
+lemma = "injective_agree"
+result = "verified"
+kind = "published run summary"
+evidence = "Thesis Table 9.1 row 2, NSLPK3 [Low96], properties \"secrecy, inj. agree\": result \"proof\" (1.5 s, with type assertion)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=160"
+
+[[file]]
+path = "classic/NSPK3.spthy"
+
+[file.paper]
+reference = "Simon Meier: \"Advancing automated security protocol verification\". PhD thesis, ETH Zurich, 2013"
+url = "https://doi.org/10.3929/ethz-a-009790675"
+notes = "Table 9.1 (Section 9.3.1, PDF page 160, printed page 147) reports Tamarin results for NSPK3, NSLPK3 and the TLS handshake, each row covering the properties \"secrecy, inj. agree\"; the three files are Meier's 2012 models of exactly these benchmarks (NSLPK3 and NSPK3 with a type assertion, now the [sources] lemma \"types\", TLS without one, as the table says). Each property was matched to the file's single secrecy lemma and its single injective_agree lemma. The NSPK3 row says \"attack\" for both properties together without saying which fails, so its two lemmas are undetermined. NSLPK3_untagged and the session_key_setup_possible sanity lemmas are not reported anywhere, so they have no claims."
+
+[[file.claim]]
+lemma = "nonce_secrecy"
+result = "undetermined"
+kind = "published run summary"
+evidence = "Thesis Table 9.1 row 1 reports \"attack\" for NSPK3 with properties \"secrecy, inj. agree\" together; it does not say whether secrecy itself fails."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=160"
+
+[[file.claim]]
+lemma = "injective_agree"
+result = "undetermined"
+kind = "published run summary"
+evidence = "Thesis Table 9.1 row 1 reports \"attack\" for NSPK3 with properties \"secrecy, inj. agree\" together; it does not say whether injective agreement itself fails."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=160"
+
+[[file]]
+path = "classic/TLS_Handshake.spthy"
+
+[file.paper]
+reference = "Simon Meier: \"Advancing automated security protocol verification\". PhD thesis, ETH Zurich, 2013"
+url = "https://doi.org/10.3929/ethz-a-009790675"
+notes = "Table 9.1 (Section 9.3.1, PDF page 160, printed page 147) reports Tamarin results for NSPK3, NSLPK3 and the TLS handshake, each row covering the properties \"secrecy, inj. agree\"; the three files are Meier's 2012 models of exactly these benchmarks (NSLPK3 and NSPK3 with a type assertion, now the [sources] lemma \"types\", TLS without one, as the table says). Each property was matched to the file's single secrecy lemma and its single injective_agree lemma. The NSPK3 row says \"attack\" for both properties together without saying which fails, so its two lemmas are undetermined. NSLPK3_untagged and the session_key_setup_possible sanity lemmas are not reported anywhere, so they have no claims."
+
+[[file.claim]]
+lemma = "session_key_secrecy"
+result = "verified"
+kind = "published run summary"
+evidence = "Thesis Table 9.1 row 3, TLS handshake [Pau99], properties \"secrecy, inj. agree\": result \"proof\" (2.6 s, no type assertion); the file was later lightly edited (axiom renamed to restriction)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=160"
+
+[[file.claim]]
+lemma = "injective_agree"
+result = "verified"
+kind = "published run summary"
+evidence = "Thesis Table 9.1 row 3, TLS handshake [Pau99], properties \"secrecy, inj. agree\": result \"proof\" (2.6 s, no type assertion)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=160"

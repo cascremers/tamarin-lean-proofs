@@ -1,0 +1,183 @@
+# See ../../README.md for the case descriptor fields.
+title = "SPDM 1.2 key exchange with pre-shared symmetric keys, reflection excluded (USENIX Security 2023)"
+
+[source]
+url = "https://github.com/AnalysisSPDM/FormalModel/blob/f7da86820ab23d6e04695fac54b71e761158646e/preshared_psk_auth.spthy"
+# The accompanying LICENSE states the terms for the models distributed here.
+licence = "CC-BY-4.0"
+
+[[file]]
+path = "preshared_psk_auth.spthy"
+sha256 = "f164e9ca1d03645148d0f2411a01d7cab3afed138243f14fbd7b109317bc58e5"
+plain = false
+
+[[variant]]
+file = "preshared_psk_auth.spthy"
+flags = ["Auth", "Sanity", "Secrecy"]
+doc = "the published recipe (case_studies.tamjson): Auth, Secrecy and Sanity add only lemmas"
+namespace = "spdm_psk_auth"
+module = "CorpusLarge.Usenix23SpdmPresharedPskAuth.Theory"
+
+[variant.paper]
+reference = "Cas Cremers, Alexander Dax, Aurora Naska: \"Formal Analysis of SPDM: Security Protocol and Data Model version 1.2\", USENIX Security 2023"
+url = "https://www.usenix.org/conference/usenixsecurity23/presentation/cremers-spdm"
+notes = "The authors' USENIX submission archive records one result per lemma in a CSV under `TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/` at commit 99bccedf of the companion SPDM-analysis repository, which requires repository access. Its copy of the model file has the same SHA-256 as the public artifact's, unless stated otherwise. The public paper summarizes the analysis in [Table 1](https://www.usenix.org/system/files/usenixsecurity23-cremers-spdm.pdf#page=15). The published recipe is [case_studies.tamjson](https://github.com/AnalysisSPDM/FormalModel/blob/f7da86820ab23d6e04695fac54b71e761158646e/case_studies.tamjson), which lacks a comma after `\"preshared_pk_fs.spthy\"` and is therefore not valid JSON; the archive's copy has the comma. The archive ran the file with Auth, Secrecy and Sanity, as the recipe says."
+
+[[variant.claim]]
+lemma = "versiontypes"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 1, with the flags Auth, Secrecy and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_psk_auth.spthy.csv#L1"
+
+[[variant.claim]]
+lemma = "IVCATranscriptType"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 2, with the flags Auth, Secrecy and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_psk_auth.spthy.csv#L2"
+
+[[variant.claim]]
+lemma = "RVCATranscriptType"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 3, with the flags Auth, Secrecy and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_psk_auth.spthy.csv#L3"
+
+[[variant.claim]]
+lemma = "IKETranscriptType"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 4, with the flags Auth, Secrecy and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_psk_auth.spthy.csv#L4"
+
+[[variant.claim]]
+lemma = "RKETranscriptType"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 5, with the flags Auth, Secrecy and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_psk_auth.spthy.csv#L5"
+
+[[variant.claim]]
+lemma = "UniqueThreadsInit"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 6, with the flags Auth, Secrecy and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_psk_auth.spthy.csv#L6"
+
+[[variant.claim]]
+lemma = "UniqueThreadsResp"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 7, with the flags Auth, Secrecy and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_psk_auth.spthy.csv#L7"
+
+[[variant.claim]]
+lemma = "SingleRespHandshakePerSessionId"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 8, with the flags Auth, Secrecy and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_psk_auth.spthy.csv#L8"
+
+[[variant.claim]]
+lemma = "SingleInitHandshakePerSessionId"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 9, with the flags Auth, Secrecy and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_psk_auth.spthy.csv#L9"
+
+[[variant.claim]]
+lemma = "secret_major_init_side"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 10, with the flags Auth, Secrecy and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_psk_auth.spthy.csv#L10"
+
+[[variant.claim]]
+lemma = "secret_major_resp_side"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 11, with the flags Auth, Secrecy and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_psk_auth.spthy.csv#L11"
+
+[[variant.claim]]
+lemma = "mutual_authentication_weak"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 12, with the flags Auth, Secrecy and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_psk_auth.spthy.csv#L12"
+
+[[variant.claim]]
+lemma = "mutual_authentication"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 13, with the flags Auth, Secrecy and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_psk_auth.spthy.csv#L13"
+
+[[variant.claim]]
+lemma = "can_reach_VCA_init"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 14, with the flags Auth, Secrecy and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_psk_auth.spthy.csv#L14"
+
+[[variant.claim]]
+lemma = "can_reach_VCA_resp"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 15, with the flags Auth, Secrecy and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_psk_auth.spthy.csv#L15"
+
+[[variant.claim]]
+lemma = "can_reach_ke_req_init"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 16, with the flags Auth, Secrecy and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_psk_auth.spthy.csv#L16"
+
+[[variant.claim]]
+lemma = "can_reach_ke_rec_init"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 17, with the flags Auth, Secrecy and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_psk_auth.spthy.csv#L17"
+
+[[variant.claim]]
+lemma = "can_reach_ke_rec_init2"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 18, with the flags Auth, Secrecy and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_psk_auth.spthy.csv#L18"
+
+[[variant.claim]]
+lemma = "can_reach_ke_resp"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 19, with the flags Auth, Secrecy and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_psk_auth.spthy.csv#L19"
+
+[[variant.claim]]
+lemma = "can_reach_ke_resp2"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 20, with the flags Auth, Secrecy and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_psk_auth.spthy.csv#L20"
+
+[[variant.claim]]
+lemma = "can_reach_end_mutualAuth_resp"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 21, with the flags Auth, Secrecy and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_psk_auth.spthy.csv#L21"
+
+[[variant.claim]]
+lemma = "can_reach_end_mutualAuth_init"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 22, with the flags Auth, Secrecy and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_psk_auth.spthy.csv#L22"
+
+[[skip]]
+file = "preshared_psk_auth.spthy"
+flags = ["fast"]
+reason = "not set by the published recipe (case_studies.tamjson); it adds the two restrictions ResUniqueThreadsInit and ResUniqueThreadsResp"

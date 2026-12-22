@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsTrace.StrReachable3Proofs
+
+theorem TamarinProofs.Distribution.examples.sp14.STR_executable2_executable3_executable4_executable5_secure.key_reachable_3.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.STR_executable2_executable3_executable4_executable5_secure.deep _root_.STR_executable2_executable3_executable4_executable5_secure.key_reachable_3.deep :=
+  _root_.STR_executable2_executable3_executable4_executable5_secure.key_reachable_3.holds

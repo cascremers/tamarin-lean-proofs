@@ -1,0 +1,17 @@
+import TamarinCorpus.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_LocalAuth_NoCopyIAD_OnlinePIN_Low
+import TamarinTestsTrace.CardLocalRelayProofCommands
+
+set_option linter.unusedSimpArgs false in
+run_cmd CardLocalProofCommands.check "C8_LocalAuth_NoCopyIAD_OnlinePIN_Low"
+
+set_option linter.unusedSimpArgs false in
+run_cmd CardLocalRelayProofCommands.check "C8_LocalAuth_NoCopyIAD_OnlinePIN_Low"
+
+namespace C8_LocalAuth_NoCopyIAD_OnlinePIN_Low
+
+theorem relay_resistance_proof : relay_resistance := by
+  intro tr adm θ ht pan _ challenge _ response _ u check
+  obtain ⟨ex,ok,rfl⟩ := adm.1
+  exact LocalPayment.CardAuthentication.localRelayPhases ok adm θ ht check
+
+end C8_LocalAuth_NoCopyIAD_OnlinePIN_Low

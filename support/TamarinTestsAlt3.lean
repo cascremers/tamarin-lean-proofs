@@ -1,0 +1,22 @@
+/-
+  A further library of test theories whose names repeat those of the other test libraries (never
+  imported together with them).
+-/
+import TamarinTestsAlt3.XorLAK06StateExecutability
+import TamarinTestsAlt3.XorLAK06StateExecutabilityProofs
+import TamarinTestsAlt3.ACXorCRxor
+import TamarinTestsAlt3.ACXorCRxorProofs
+import TamarinTestsAlt3.SemanticsIffACCRxor
+import TamarinTestsAlt3.ACXorCH07
+import TamarinTestsAlt3.ACXorCH07Proofs
+import TamarinTestsAlt3.BeyondJCS12NoSL
+import TamarinTestsAlt3.BeyondJCS12NoSLProofs
+import TamarinTestsAlt3.BeyondACXorOTYT06
+import TamarinTestsAlt3.BeyondACXorOTYT06Proofs
+import TamarinTestsAlt3.BeyondSapicGjmTimelinessA
+import TamarinTestsAlt3.BeyondSapicGjmTimelinessAKit
+import TamarinTestsAlt3.BeyondSapicGjmTimelinessAProofs
+import TamarinTestsAlt3.BeyondAletheaVotingphaseMalS
+import TamarinTestsAlt3.BeyondAletheaVotingphaseMalSAutoSrcProofs
+import TamarinTestsAlt3.BeyondAletheaVotingphaseMalSAbstain
+import TamarinTestsAlt3.BeyondAletheaVotingphaseMalSAbstainAutoSrcProofs

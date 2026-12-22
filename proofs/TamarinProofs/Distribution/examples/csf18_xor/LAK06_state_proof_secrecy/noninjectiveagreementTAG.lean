@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsTrace.PrintedSecrecyStateLAK06TagAgreementProofs
+
+theorem TamarinProofs.Distribution.examples.csf18_xor.LAK06_state_proof_secrecy.noninjectiveagreementTAG.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.LAK06_state_proof_secrecy.deep _root_.LAK06_state_proof_secrecy.noninjectiveagreementTAG.deep :=
+  _root_.LAK06_state_proof_secrecy.noninjectiveagreementTAG.holds

@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.Usenix23SpdmPresharedPkAuth.secret_major_init_side_honest
+
+theorem TamarinProofs.Large.usenix23_spdm_preshared_pk_auth.preshared_pk_auth_Auth_Sanity.secret_major_init_side_honest.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.spdm_pk_auth.deep _root_.spdm_pk_auth.secret_major_init_side_honest.deep :=
+  _root_.spdm_pk_auth.secret_major_init_side_honest.holds

@@ -1,0 +1,119 @@
+# Settings for examples/post17/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[file]]
+path = "post17/chaum_unforgeability.spthy"
+
+[file.paper]
+reference = "Jannik Dreier, Charles Duménil, Steve Kremer, Ralf Sasse: \"Beyond Subterm-Convergent Equational Theories in Automated Verification of Stateful Protocols\". POST 2017, pp. 117-140, 2017."
+url = "https://doi.org/10.1007/978-3-662-54455-6_6"
+notes = "Table 1 (Section 4.5, page 21 of the extended HAL version) gives one result per protocol and property; Unforgeability, Eligibility, Session matching and Key secrecy each match the single property lemma of the trace-property files. The files also carry saved Tamarin summaries (from when they lived in examples/features/equational_theories), used for the executability and sources lemmas. The equivalence results of Table 1 belong to the diff files, which are not in the lemma list. Reference: dblp record conf/post/DreierDKS17 found through a web search (the dblp API is behind a bot check); DOI from Crossref and the HAL copy (hal-01430490v2).."
+
+[[file.claim]]
+lemma = "exec"
+result = "verified"
+kind = "saved proof"
+evidence = "The saved summary in the file reports exec (exists-trace) verified (5 steps)."
+url = "post17/chaum_unforgeability.spthy#L112"
+
+[[file.claim]]
+lemma = "unforgeability"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports Chaum unforgeability as Verified (0.2s, 10 steps); the saved summary in the file agrees."
+url = "https://inria.hal.science/hal-01430490v2/document#page=21"
+
+[[file]]
+path = "post17/denning_sacco_symmetric_cbc.spthy"
+
+[file.paper]
+reference = "Jannik Dreier, Charles Duménil, Steve Kremer, Ralf Sasse: \"Beyond Subterm-Convergent Equational Theories in Automated Verification of Stateful Protocols\". POST 2017, pp. 117-140, 2017."
+url = "https://doi.org/10.1007/978-3-662-54455-6_6"
+notes = "Table 1 (Section 4.5, page 21 of the extended HAL version) gives one result per protocol and property; Unforgeability, Eligibility, Session matching and Key secrecy each match the single property lemma of the trace-property files. The files also carry saved Tamarin summaries (from when they lived in examples/features/equational_theories), used for the executability and sources lemmas. The equivalence results of Table 1 belong to the diff files, which are not in the lemma list. Reference: dblp record conf/post/DreierDKS17 found through a web search (the dblp API is behind a bot check); DOI from Crossref and the HAL copy (hal-01430490v2).."
+
+[[file.claim]]
+lemma = "executable"
+result = "verified"
+kind = "saved proof"
+evidence = "The saved summary in the file reports executable (exists-trace) verified (8 steps)."
+url = "post17/denning_sacco_symmetric_cbc.spthy#L76"
+
+[[file.claim]]
+lemma = "sessionsmatch"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack on Denning-Sacco session matching (0.3s, 4 steps); the file's comment and saved summary agree."
+url = "https://inria.hal.science/hal-01430490v2/document#page=21"
+
+[[file]]
+path = "post17/foo_eligibility.spthy"
+
+[file.paper]
+reference = "Jannik Dreier, Charles Duménil, Steve Kremer, Ralf Sasse: \"Beyond Subterm-Convergent Equational Theories in Automated Verification of Stateful Protocols\". POST 2017, pp. 117-140, 2017."
+url = "https://doi.org/10.1007/978-3-662-54455-6_6"
+notes = "Table 1 (Section 4.5, page 21 of the extended HAL version) gives one result per protocol and property; Unforgeability, Eligibility, Session matching and Key secrecy each match the single property lemma of the trace-property files. The files also carry saved Tamarin summaries (from when they lived in examples/features/equational_theories), used for the executability and sources lemmas. The equivalence results of Table 1 belong to the diff files, which are not in the lemma list. Reference: dblp record conf/post/DreierDKS17 found through a web search (the dblp API is behind a bot check); DOI from Crossref and the HAL copy (hal-01430490v2).."
+
+[[file.claim]]
+lemma = "types"
+result = "verified"
+kind = "saved proof"
+evidence = "The saved summary in the file reports the sources lemma types verified (32 steps)."
+url = "post17/foo_eligibility.spthy#L129"
+
+[[file.claim]]
+lemma = "exec"
+result = "verified"
+kind = "saved proof"
+evidence = "The saved summary in the file reports exec (exists-trace) verified (9 steps)."
+url = "post17/foo_eligibility.spthy#L130"
+
+[[file.claim]]
+lemma = "eligibility"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports FOO eligibility as Verified (10.3s, 9 steps); the saved summary in the file agrees."
+url = "https://inria.hal.science/hal-01430490v2/document#page=21"
+
+[[file]]
+path = "post17/needham_schroeder_symmetric_cbc.spthy"
+
+[file.paper]
+reference = "Jannik Dreier, Charles Duménil, Steve Kremer, Ralf Sasse: \"Beyond Subterm-Convergent Equational Theories in Automated Verification of Stateful Protocols\". POST 2017, pp. 117-140, 2017."
+url = "https://doi.org/10.1007/978-3-662-54455-6_6"
+notes = "Table 1 (Section 4.5, page 21 of the extended HAL version) gives one result per protocol and property; Unforgeability, Eligibility, Session matching and Key secrecy each match the single property lemma of the trace-property files. The files also carry saved Tamarin summaries (from when they lived in examples/features/equational_theories), used for the executability and sources lemmas. The equivalence results of Table 1 belong to the diff files, which are not in the lemma list. Reference: dblp record conf/post/DreierDKS17 found through a web search (the dblp API is behind a bot check); DOI from Crossref and the HAL copy (hal-01430490v2).."
+
+[[file.claim]]
+lemma = "secrecy"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table 1 reports an attack on Needham-Schroeder key secrecy (24.0s, 8 steps); the file's comment and saved summary agree."
+url = "https://inria.hal.science/hal-01430490v2/document#page=21"
+
+[[file]]
+path = "post17/okamoto_eligibility.spthy"
+
+[file.paper]
+reference = "Jannik Dreier, Charles Duménil, Steve Kremer, Ralf Sasse: \"Beyond Subterm-Convergent Equational Theories in Automated Verification of Stateful Protocols\". POST 2017, pp. 117-140, 2017."
+url = "https://doi.org/10.1007/978-3-662-54455-6_6"
+notes = "Table 1 (Section 4.5, page 21 of the extended HAL version) gives one result per protocol and property; Unforgeability, Eligibility, Session matching and Key secrecy each match the single property lemma of the trace-property files. The files also carry saved Tamarin summaries (from when they lived in examples/features/equational_theories), used for the executability and sources lemmas. The equivalence results of Table 1 belong to the diff files, which are not in the lemma list. Reference: dblp record conf/post/DreierDKS17 found through a web search (the dblp API is behind a bot check); DOI from Crossref and the HAL copy (hal-01430490v2).."
+
+[[file.claim]]
+lemma = "types"
+result = "verified"
+kind = "saved proof"
+evidence = "The saved summary in the file reports the sources lemma types verified (16 steps)."
+url = "post17/okamoto_eligibility.spthy#L121"
+
+[[file.claim]]
+lemma = "exec"
+result = "verified"
+kind = "saved proof"
+evidence = "The saved summary in the file reports exec (exists-trace) verified (6 steps)."
+url = "post17/okamoto_eligibility.spthy#L122"
+
+[[file.claim]]
+lemma = "eligibility"
+result = "verified"
+kind = "published run summary"
+evidence = "Table 1 reports Okamoto eligibility as Verified (8.4s, 5 steps); the saved summary in the file agrees."
+url = "https://inria.hal.science/hal-01430490v2/document#page=21"

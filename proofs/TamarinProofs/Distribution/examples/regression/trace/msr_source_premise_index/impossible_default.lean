@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTests.RegMsrSourcePremiseIndexProofs
+
+theorem TamarinProofs.Distribution.examples.regression.trace.msr_source_premise_index.impossible_default.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SourcePremiseIndex.deep _root_.SourcePremiseIndex.impossible_default.deep :=
+  _root_.SourcePremiseIndex.impossible_default.holds

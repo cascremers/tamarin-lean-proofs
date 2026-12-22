@@ -1,0 +1,16 @@
+import CorpusLarge.Model5gEapTls.SubscriberSecrecy
+
+namespace «5G_EAP_TLS».secret_supi_SEAF_noRev
+open Tamarin.Semantics «5G_EAP_TLS».Channel «5G_EAP_TLS».Subscriber
+
+theorem proof : «5G_EAP_TLS».secret_supi_SEAF_noRev := by
+  intro tr adm θ _ n built i seen
+  by_cases known : ∃ j, tr.actionOccursAt (row "K" [cls n]) j
+  · obtain ⟨j,h⟩ := known
+    obtain ⟨t,reveal⟩ := revealOfKnowledge adm.1 (Registration.Secret_supiSEAFConf adm.1 seen) h
+    have honest := Theory.coaction_prefix adm.1 "Secret_supiSEAFConf" "Honest" 1 (by decide +kernel) seen
+    exact Or.inr ⟨n,built,t,reveal,honest⟩
+  · exact Or.inl known
+
+#tamarin_check_axioms proof
+end «5G_EAP_TLS».secret_supi_SEAF_noRev

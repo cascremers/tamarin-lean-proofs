@@ -1,0 +1,64 @@
+AES-GCM-GHASH   leanprover/lean4:v4.37.0-rc1
+From the proof collection root after ./setup.sh, proof="$PWD/corpus/corpus-new-equational/AES-GCM-GHASH/Proof.lean" && (cd .method/tamarin && lake env lean "$proof")
+No flags. Exit 0. Embedded Ghash.spthy matches byte for byte.
+SHA256 Ghash.spthy 40ce9dd6935ce0b76728153824715bfb01ecaa8c3bbcc36dd60cc243c7a03db7
+SHA256 Proof.lean 3da38c702668efaeac36f2db3c3885f6ee9b0121c6e9a2fc5cd67edc5a5f090e
+
+sentBeforeErasure proves sentUpdate (all traces)
+orderedUpdate proves updateOrder (all traces)
+installedBeforeWrite proves installation (all traces)
+nonceUnique proves uniqueNonce (all traces)
+protects proves recordSecrecy (all traces)
+keys proves erasedKey (all traces)
+privacy proves forwardSecrecy (all traces)
+protectsKey proves hashSecrecy (all traces)
+validTag proves tagOrigin (all traces)
+integrity proves origin (all traces)
+reuseNeeded proves sharedNonce (all traces)
+singleUse proves once (all traces)
+inOrder proves recordOrder (all traces)
+rotation proves executable (exists trace)
+canDeliver proves delivery (exists trace)
+publicDelivery proves publicBlocks (exists trace)
+updated proves updatedDelivery (exists trace)
+forged proves forbiddenAttack (exists trace)
+
+Proof.lean:41:2: warning: the equation `fieldXor(fieldXor(a, b), c) = fieldXor(a, fieldXor(b, c))` is not subterm-convergent; Tamarin warns about it unless the equations are marked `[convergent]` (D143)
+Proof.lean:42:2: warning: the equation `fieldXor(a, b) = fieldXor(b, a)` is not subterm-convergent; Tamarin warns about it unless the equations are marked `[convergent]` (D143)
+Proof.lean:47:2: warning: the equation `mul(h, fieldXor(a, b)) = fieldXor(mul(h, a), mul(h, b))` is not subterm-convergent; Tamarin warns about it unless the equations are marked `[convergent]` (D143)
+Proof.lean:51:2: warning: the equation `toField(fieldXor(a, b)) = fieldXor(toField(a), toField(b))` is not subterm-convergent; Tamarin warns about it unless the equations are marked `[convergent]` (D143)
+'Ghash.respects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.network' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.cursors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.nonceUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.readPosition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.installedBeforeWrite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.keyLeak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.protectsKey' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.chunkSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.calculation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.twoBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.threeTags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.Record.respects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.Record.network' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.protects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.privacy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.Record.knownTag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.Record.authenticate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.sentBeforeErasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.checkedSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.readOrigin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.orderedUpdate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.inOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.validTag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.integrity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.singleUse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.reuseNeeded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.different' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.canDeliver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.publicDelivery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.UpdateTrace.isRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.updated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghash.forged' depends on axioms: [propext, Classical.choice, Quot.sound]

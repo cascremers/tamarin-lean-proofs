@@ -1,0 +1,7 @@
+theory DiffRestrBoth
+begin
+rule A:
+  [ Fr(~n) ] --[ Ev(diff('c', ~n)) ]-> [ Out('a') ]
+restriction onceEach:
+  "All y #i #j. Ev(y)@i & Ev(y)@j ==> #i = #j"
+end

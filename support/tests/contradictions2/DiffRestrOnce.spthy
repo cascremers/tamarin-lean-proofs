@@ -1,0 +1,10 @@
+theory DiffRestrOnce
+begin
+
+rule A:
+  [ ] --[ EvA() ]-> [ Out('a') ]
+
+restriction once [right]:
+  "All #i #j. EvA()@i & EvA()@j ==> #i = #j"
+
+end

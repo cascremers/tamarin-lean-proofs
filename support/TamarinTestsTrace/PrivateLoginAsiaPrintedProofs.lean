@@ -1,0 +1,10 @@
+import TamarinTestsTrace.AsiaCCS20POIDCPrinted
+import TamarinTestsTrace.PrivateLoginProofCommands
+
+run_cmd PrivateLoginProofCommands.check true false
+
+namespace POIDC
+
+theorem Intent_Consent_and_Correct_Browser_proof : Intent_Consent_and_Correct_Browser := privateLogin
+
+end POIDC

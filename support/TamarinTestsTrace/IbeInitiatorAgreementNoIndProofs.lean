@@ -1,0 +1,11 @@
+import TamarinTestsTrace.IdBasedIbeExample
+import TamarinTestsTrace.IbeInitiatorAgreementProofs
+
+namespace BP_PRECISE_IBE_toyExample
+open Tamarin.Semantics PreciseIBE
+set_option maxHeartbeats 6000000
+set_option maxRecDepth 8192
+
+theorem nonInjectiveAgreementChallenge_Initiator_Acompro_noInd_proof : nonInjectiveAgreementChallenge_Initiator_Acompro_noInd := nonInjectiveAgreementChallenge_Initiator_Acompro_proof
+
+end BP_PRECISE_IBE_toyExample

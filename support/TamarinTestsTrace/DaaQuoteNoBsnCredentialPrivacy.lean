@@ -1,0 +1,12 @@
+import TamarinTestsTrace.DaaQuoteNoBsnHostInjectiveAgreementProofs
+import TamarinTestsTrace.DaaCredentialPrivacyCommands
+import TamarinDyLean.ProtocolProofs.AllocationSlots
+
+namespace TPM_DAA_JoinQuote_with_fix_noBSN.CredentialPrivacy
+open Tamarin.Semantics JoinBase JoinSecurity
+set_option maxHeartbeats 15000000
+set_option maxRecDepth 8192
+
+run_cmd DaaJoinAgreementCommands.Privacy.foundation .quote
+
+end TPM_DAA_JoinQuote_with_fix_noBSN.CredentialPrivacy

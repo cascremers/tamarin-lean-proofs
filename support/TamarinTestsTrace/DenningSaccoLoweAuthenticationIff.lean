@@ -1,0 +1,5 @@
+import TamarinTestsTrace.DenningSaccoLoweAuthentication
+
+namespace DenningSaccoLoweAuth
+#tamarin_semantics_iff
+end DenningSaccoLoweAuth

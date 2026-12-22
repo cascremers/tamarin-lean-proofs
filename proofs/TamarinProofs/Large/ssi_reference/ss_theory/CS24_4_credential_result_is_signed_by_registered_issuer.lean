@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.SsiReference.CS24_4_credential_result_is_signed_by_registered_issuer
+
+theorem TamarinProofs.Large.ssi_reference.ss_theory.CS24_4_credential_result_is_signed_by_registered_issuer.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.CS24_4_credential_result_is_signed_by_registered_issuer.deep :=
+  _root_.Reference_SSI.CS24_4_credential_result_is_signed_by_registered_issuer.holds

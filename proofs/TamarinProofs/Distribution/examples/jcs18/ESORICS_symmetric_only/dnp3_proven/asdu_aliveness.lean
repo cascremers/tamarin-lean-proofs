@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsTrace.Dnp3SymmetricPrintedAsduAlivenessProofs
+
+theorem TamarinProofs.Distribution.examples.jcs18.ESORICS_symmetric_only.dnp3_proven.asdu_aliveness.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.DNP3_proven.deep _root_.DNP3_proven.asdu_aliveness.deep :=
+  _root_.DNP3_proven.asdu_aliveness.holds

@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinReplay.examples.regression.trace.soundness_sapic_destructor_generated_binders.no_lock_success
+
+theorem TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_destructor_generated_binders.no_lock_success.fails :
+    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessSapicDestructorGeneratedBinders.deep _root_.SoundnessSapicDestructorGeneratedBinders.no_lock_success.deep :=
+  _root_.SoundnessSapicDestructorGeneratedBinders.no_lock_success.fails

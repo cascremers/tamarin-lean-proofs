@@ -1,0 +1,19 @@
+/*
+ * A theory with 150 actions (D160): `Action.ofSemantics?` is a chain of 150 nested `if`s, which
+ * exceeds Lean's default recursion depth 512 (the SPDM 1.2.1 models have 143 and 147).
+ */
+theory ManyActions
+begin
+
+rule R:
+  [ In(x) ]
+  --[ A1(x), A2(x), A3(x), A4(x), A5(x), A6(x), A7(x), A8(x), A9(x), A10(x), A11(x), A12(x), A13(x), A14(x), A15(x), A16(x), A17(x), A18(x), A19(x), A20(x), A21(x), A22(x), A23(x), A24(x), A25(x), A26(x), A27(x), A28(x), A29(x), A30(x), A31(x), A32(x), A33(x), A34(x), A35(x), A36(x), A37(x), A38(x), A39(x), A40(x), A41(x), A42(x), A43(x), A44(x), A45(x), A46(x), A47(x), A48(x), A49(x), A50(x), A51(x), A52(x), A53(x), A54(x), A55(x), A56(x), A57(x), A58(x), A59(x), A60(x), A61(x), A62(x), A63(x), A64(x), A65(x), A66(x), A67(x), A68(x), A69(x), A70(x), A71(x), A72(x), A73(x), A74(x), A75(x), A76(x), A77(x), A78(x), A79(x), A80(x), A81(x), A82(x), A83(x), A84(x), A85(x), A86(x), A87(x), A88(x), A89(x), A90(x), A91(x), A92(x), A93(x), A94(x), A95(x), A96(x), A97(x), A98(x), A99(x), A100(x), A101(x), A102(x), A103(x), A104(x), A105(x), A106(x), A107(x), A108(x), A109(x), A110(x), A111(x), A112(x), A113(x), A114(x), A115(x), A116(x), A117(x), A118(x), A119(x), A120(x), A121(x), A122(x), A123(x), A124(x), A125(x), A126(x), A127(x), A128(x), A129(x), A130(x), A131(x), A132(x), A133(x), A134(x), A135(x), A136(x), A137(x), A138(x), A139(x), A140(x), A141(x), A142(x), A143(x), A144(x), A145(x), A146(x), A147(x), A148(x), A149(x), A150(x) ]->
+  [ ]
+
+lemma first_and_last:
+  "All x #i. A1(x) @ #i ==> A150(x) @ #i"
+
+lemma reachable: exists-trace
+  "Ex x #i. A1(x) @ #i"
+
+end

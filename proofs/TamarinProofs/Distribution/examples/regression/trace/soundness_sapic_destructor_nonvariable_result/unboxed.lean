@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinReplay.examples.regression.trace.soundness_sapic_destructor_nonvariable_result.unboxed
+
+theorem TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_destructor_nonvariable_result.unboxed.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessSapicDestructorNonvariableResult.deep _root_.SoundnessSapicDestructorNonvariableResult.unboxed.deep :=
+  _root_.SoundnessSapicDestructorNonvariableResult.unboxed.holds

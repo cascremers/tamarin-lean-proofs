@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsTrace.DaaSignNoBsnHostAliveProofs
+
+theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.oracle_auth_aliveness_host_very_weak.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinSign_withFix_NoBSN.deep _root_.TPM_DAA_JoinSign_withFix_NoBSN.oracle_auth_aliveness_host_very_weak.deep :=
+  _root_.TPM_DAA_JoinSign_withFix_NoBSN.oracle_auth_aliveness_host_very_weak.holds

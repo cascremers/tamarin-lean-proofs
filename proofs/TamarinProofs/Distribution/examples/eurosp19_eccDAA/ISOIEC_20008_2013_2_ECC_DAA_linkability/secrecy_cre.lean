@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinReplay.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA_linkability.secrecy_cre
+
+theorem TamarinProofs.Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA_linkability.secrecy_cre.fails :
+    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.deep _root_.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.secrecy_cre.deep :=
+  _root_.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.secrecy_cre.fails

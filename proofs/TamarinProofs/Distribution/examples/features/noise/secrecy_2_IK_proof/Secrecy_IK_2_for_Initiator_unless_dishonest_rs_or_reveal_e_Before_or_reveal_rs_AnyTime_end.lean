@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsTrace.NoiseIKPrinted_Initiator_Drs_ReB_RrsAProofs
+
+theorem TamarinProofs.Distribution.examples.features.noise.secrecy_2_IK_proof.Secrecy_IK_2_for_Initiator_unless_dishonest_rs_or_reveal_e_Before_or_reveal_rs_AnyTime_end.fails :
+    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.secrecy_2_IK.deep _root_.secrecy_2_IK.Secrecy_IK_2_for_Initiator_unless_dishonest_rs_or_reveal_e_Before_or_reveal_rs_AnyTime_end.deep :=
+  _root_.secrecy_2_IK.Secrecy_IK_2_for_Initiator_unless_dishonest_rs_or_reveal_e_Before_or_reveal_rs_AnyTime_end.fails

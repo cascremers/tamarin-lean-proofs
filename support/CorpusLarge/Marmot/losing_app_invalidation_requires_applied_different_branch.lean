@@ -1,0 +1,60 @@
+import CorpusLarge.Marmot.Arguments
+import TamarinDyLean.ProtocolProofs.PremiseArguments
+import TamarinDyLean.Replay.Kernel
+
+namespace distributed_convergence_v0
+open Tamarin.Semantics CausalPredecessor
+
+theorem losing_app_invalidation_requires_applied_different_branch.proof : losing_app_invalidation_requires_applied_different_branch := by
+  intro tr admissible θ _ run _ app _ losing _ time_i occurrence
+  let cls := Msg.cls (FreshValue := FV) (PublicConstant := PV) distributed_convergence_v0.deep.sig.equations
+  obtain ⟨entry, emitter, σ, firing, eqn⟩ := Theory.emitter_of_occurs admissible.1 occurrence
+  change entry ∈ [(distributed_convergence_v0.deep.rules[58], distributed_convergence_v0.deep.rules[58].actions[0])] at emitter
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at emitter
+  rcases emitter with rfl
+  · let rule_app_msg := σ ⟨"app", .msg⟩
+    let rule_client_msg := σ ⟨"client", .msg⟩
+    let rule_losing_msg := σ ⟨"losing", .msg⟩
+    let rule_run_msg := σ ⟨"run", .msg⟩
+    let rule_selected_msg := σ ⟨"selected", .msg⟩
+    have keyEq := congrArg Fact.args eqn
+    change [cls rule_run_msg, cls rule_app_msg, cls rule_losing_msg, cls (.pub "losing_branch".toUTF8)] = [cls run, cls app, cls losing, cls (.pub "losing_branch".toUTF8)] at keyEq
+    simp only [List.cons.injEq, and_true] at keyEq
+    obtain ⟨prior0, xs0, built0, ⟨action0, keys0⟩, before0⟩ :=
+      premiseArguments distributed_convergence_v0.deep ⟨"AppDecryptsOnBranch", false, [.arg 0, .arg 1, .arg 2]⟩ ⟨"AppDecryptsOnBranchState", true, [.arg 0, .arg 1, .arg 2]⟩
+        [⟨"AppDecryptsOnBranchState", true, [.arg 0, .arg 1, .arg 2]⟩] 3
+        (by decide +kernel) (by decide +kernel) (by intro enabled; contradiction)
+        admissible.1 firing distributed_convergence_v0.deep.rules[58].premises[2] (List.getElem_mem (l := distributed_convergence_v0.deep.rules[58].premises) (n := 2) (by decide))
+        (List.getElem_mem (n := 0) (by decide)) (k := [cls rule_run_msg, cls rule_app_msg, cls rule_losing_msg]) (by first | rfl | simp only [cls, Msg.cls_app, List.map_cons, List.map_nil]; rfl)
+    change some [cls (xs0 0), cls (xs0 1), cls (xs0 2)] = some [cls rule_run_msg, cls rule_app_msg, cls rule_losing_msg] at keys0
+    simp only [Option.some.injEq, List.cons.injEq, and_true] at keys0
+    change tr.actionOccursAt ⟨"AppDecryptsOnBranch", false, [cls (xs0 0), cls (xs0 1), cls (xs0 2)]⟩ prior0 at action0
+    obtain ⟨prior1, xs1, built1, ⟨action1, keys1⟩, before1⟩ :=
+      premiseArguments distributed_convergence_v0.deep ⟨"AppliedCanonicalBranch", false, [.arg 0, .arg 2]⟩ ⟨"AppliedCanonicalBranchState", true, [.arg 0, .arg 2]⟩
+        [⟨"AppliedCanonicalBranchState", true, [.arg 0, .arg 2]⟩] 3
+        (by decide +kernel) (by decide +kernel) (by intro enabled; contradiction)
+        admissible.1 firing distributed_convergence_v0.deep.rules[58].premises[1] (List.getElem_mem (l := distributed_convergence_v0.deep.rules[58].premises) (n := 1) (by decide))
+        (List.getElem_mem (n := 0) (by decide)) (k := [cls rule_run_msg, cls rule_selected_msg]) (by first | rfl | simp only [cls, Msg.cls_app, List.map_cons, List.map_nil]; rfl)
+    change some [cls (xs1 0), cls (xs1 2)] = some [cls rule_run_msg, cls rule_selected_msg] at keys1
+    simp only [Option.some.injEq, List.cons.injEq, and_true] at keys1
+    change tr.actionOccursAt ⟨"AppliedCanonicalBranch", false, [cls (xs1 0), cls (xs1 1), cls (xs1 2)]⟩ prior1 at action1
+    obtain ⟨prior2, xs2, built2, ⟨action2, keys2⟩, before2⟩ :=
+      premiseArguments distributed_convergence_v0.deep ⟨"BranchDifferent", false, [.arg 0, .arg 1, .arg 2]⟩ ⟨"BranchDifferentState", true, [.arg 0, .arg 1, .arg 2]⟩
+        [⟨"BranchDifferentState", true, [.arg 0, .arg 1, .arg 2]⟩] 3
+        (by decide +kernel) (by decide +kernel) (by intro enabled; contradiction)
+        admissible.1 firing distributed_convergence_v0.deep.rules[58].premises[3] (List.getElem_mem (l := distributed_convergence_v0.deep.rules[58].premises) (n := 3) (by decide))
+        (List.getElem_mem (n := 0) (by decide)) (k := [cls rule_run_msg, cls rule_losing_msg, cls rule_selected_msg]) (by first | rfl | simp only [cls, Msg.cls_app, List.map_cons, List.map_nil]; rfl)
+    change some [cls (xs2 0), cls (xs2 1), cls (xs2 2)] = some [cls rule_run_msg, cls rule_losing_msg, cls rule_selected_msg] at keys2
+    simp only [Option.some.injEq, List.cons.injEq, and_true] at keys2
+    change tr.actionOccursAt ⟨"BranchDifferent", false, [cls (xs2 0), cls (xs2 1), cls (xs2 2)]⟩ prior2 at action2
+    refine ⟨(xs1 1), built1 1, rule_selected_msg, distributed_convergence_v0.deep.built_term (by intro h; contradiction) firing.sorted (.var ⟨"selected", .msg⟩) (by decide), prior1, prior0, prior2, ?_, ?_, ?_, ?_⟩
+    · change tr.actionOccursAt ⟨"AppliedCanonicalBranch", false, [cls run, cls (xs1 1), cls rule_selected_msg]⟩ prior1
+      grind
+    · change tr.actionOccursAt ⟨"AppDecryptsOnBranch", false, [cls run, cls app, cls losing]⟩ prior0
+      grind
+    · change tr.actionOccursAt ⟨"BranchDifferent", false, [cls run, cls losing, cls rule_selected_msg]⟩ prior2
+      grind
+    · exact before1
+
+#tamarin_check_axioms losing_app_invalidation_requires_applied_different_branch.proof
+end distributed_convergence_v0

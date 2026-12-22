@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsConfig.BluetoothBleSecOOBioLegPEioFunctionalProofs
+
+theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.ble_SecOOBioLegPEio.secOOBio_legPEio_functional.fails :
+    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothLowEnergyPairing_SecOOBioLegPEio.deep _root_.BluetoothLowEnergyPairing_SecOOBioLegPEio.secOOBio_legPEio_functional.deep :=
+  _root_.BluetoothLowEnergyPairing_SecOOBioLegPEio.secOOBio_legPEio_functional.fails

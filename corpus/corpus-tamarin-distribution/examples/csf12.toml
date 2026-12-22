@@ -1,0 +1,378 @@
+# Settings for examples/csf12/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[file]]
+path = "csf12/Artificial.spthy"
+
+[file.paper]
+reference = "Simon Meier: \"Advancing automated security protocol verification\". PhD thesis, ETH Zurich, 2013"
+url = "https://doi.org/10.3929/ethz-a-009790675"
+notes = "Artificial.spthy says it is the example protocol P_Ex2 of this thesis. Figure 9.1 (PDF page 151, printed page 138) shows the same theory with Tamarin's output and analysis summary for its three lemmas. The CSF'12 paper (Example 7) only proves the weaker formula without 'j < i', so it is not used for these claims."
+
+[[file.claim]]
+lemma = "Characterize_Fin"
+result = "verified"
+kind = "published run summary"
+evidence = "Thesis Figure 9.1 prints the Tamarin summary \"Fin_reachable (exists-trace): verified (5 steps)\"; the lemma has the same formula under another name, and the thesis model names the reveal rule Reveal instead of Reveal_key."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=151"
+
+[[file.claim]]
+lemma = "Fin_unique"
+result = "verified"
+kind = "published run summary"
+evidence = "Thesis Figure 9.1 prints the Tamarin summary \"Fin_unique (all-traces): verified (8 steps)\" for the same protocol and formula."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=151"
+
+[[file.claim]]
+lemma = "Keys_must_be_revealed"
+result = "verified"
+kind = "published run summary"
+evidence = "Thesis Figure 9.1 prints the proof and the summary \"Keys_must_be_revealed (all-traces): verified (5 steps)\" for the same protocol and formula."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=151"
+
+[[file]]
+path = "csf12/DH2_original.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt, Simon Meier, Cas Cremers, David A. Basin: \"Automated Analysis of Diffie-Hellman Protocols and Advanced Security Properties\". CSF 2012"
+url = "https://doi.org/10.1109/CSF.2012.25"
+notes = "Table I (author PDF page 15) gives one result per protocol and security model; each row was matched to the file whose header names that protocol and property. Rows for single-lemma files and 'proof' rows give per-lemma claims; 'attack' rows on files with separate initiator and responder lemmas cannot be assigned to one lemma and are recorded as undetermined. Schmidt's PhD thesis (ETH Zurich 2012, Table 3.1) repeats the same results. KEA_plus, KEA_plus_AdvKey(-fix), KEA_plus_KCI_hwPFS, KEA_plus_KCI_multiplePK, KEA_plus_eCK, KEA_plus_hwPFS, UM_eCK and UM_eCK_noKCI have no row in Table I and no result comments, so they get no claims."
+
+[[file.claim]]
+lemma = "KAS_key_secrecy"
+result = "verified"
+kind = "published run summary"
+evidence = "Table I (Results of case studies) reports \"DH2, weakened eCK: proof\"; this is the file's only security lemma."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file]]
+path = "csf12/JKL_TS1_2004_KI.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt, Simon Meier, Cas Cremers, David A. Basin: \"Automated Analysis of Diffie-Hellman Protocols and Advanced Security Properties\". CSF 2012"
+url = "https://doi.org/10.1109/CSF.2012.25"
+notes = "Table I (author PDF page 15) gives one result per protocol and security model; each row was matched to the file whose header names that protocol and property. Rows for single-lemma files and 'proof' rows give per-lemma claims; 'attack' rows on files with separate initiator and responder lemmas cannot be assigned to one lemma and are recorded as undetermined. Schmidt's PhD thesis (ETH Zurich 2012, Table 3.1) repeats the same results. KEA_plus, KEA_plus_AdvKey(-fix), KEA_plus_KCI_hwPFS, KEA_plus_KCI_multiplePK, KEA_plus_eCK, KEA_plus_hwPFS, UM_eCK and UM_eCK_noKCI have no row in Table I and no result comments, so they get no claims."
+
+[[file.claim]]
+lemma = "JKL2008_1_initiator_key"
+result = "undetermined"
+kind = "published run summary"
+evidence = "Table I (Results of case studies) reports \"TS1-2004, KI: UKS-attack\" for the model without saying whether the initiator or the responder lemma (or both) fails."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file.claim]]
+lemma = "JKL2008_1_responder_key"
+result = "undetermined"
+kind = "published run summary"
+evidence = "Table I (Results of case studies) reports \"TS1-2004, KI: UKS-attack\" for the model without saying whether the initiator or the responder lemma (or both) fails."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file]]
+path = "csf12/JKL_TS1_2008_KI.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt, Simon Meier, Cas Cremers, David A. Basin: \"Automated Analysis of Diffie-Hellman Protocols and Advanced Security Properties\". CSF 2012"
+url = "https://doi.org/10.1109/CSF.2012.25"
+notes = "Table I (author PDF page 15) gives one result per protocol and security model; each row was matched to the file whose header names that protocol and property. Rows for single-lemma files and 'proof' rows give per-lemma claims; 'attack' rows on files with separate initiator and responder lemmas cannot be assigned to one lemma and are recorded as undetermined. Schmidt's PhD thesis (ETH Zurich 2012, Table 3.1) repeats the same results. KEA_plus, KEA_plus_AdvKey(-fix), KEA_plus_KCI_hwPFS, KEA_plus_KCI_multiplePK, KEA_plus_eCK, KEA_plus_hwPFS, UM_eCK and UM_eCK_noKCI have no row in Table I and no result comments, so they get no claims."
+
+[[file.claim]]
+lemma = "JKL2008_1_initiator_key"
+result = "verified"
+kind = "author group claim"
+evidence = "Table I (Results of case studies) reports \"TS1-2008, KI: proof\" for the model; a proof of the model covers both the initiator and the responder lemma."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file.claim]]
+lemma = "JKL2008_1_responder_key"
+result = "verified"
+kind = "author group claim"
+evidence = "Table I (Results of case studies) reports \"TS1-2008, KI: proof\" for the model; a proof of the model covers both the initiator and the responder lemma."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file]]
+path = "csf12/JKL_TS2_2004_KI_wPFS.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt, Simon Meier, Cas Cremers, David A. Basin: \"Automated Analysis of Diffie-Hellman Protocols and Advanced Security Properties\". CSF 2012"
+url = "https://doi.org/10.1109/CSF.2012.25"
+notes = "Table I (author PDF page 15) gives one result per protocol and security model; each row was matched to the file whose header names that protocol and property. Rows for single-lemma files and 'proof' rows give per-lemma claims; 'attack' rows on files with separate initiator and responder lemmas cannot be assigned to one lemma and are recorded as undetermined. Schmidt's PhD thesis (ETH Zurich 2012, Table 3.1) repeats the same results. KEA_plus, KEA_plus_AdvKey(-fix), KEA_plus_KCI_hwPFS, KEA_plus_KCI_multiplePK, KEA_plus_eCK, KEA_plus_hwPFS, UM_eCK and UM_eCK_noKCI have no row in Table I and no result comments, so they get no claims."
+
+[[file.claim]]
+lemma = "JKL2008_2_initiator_key"
+result = "undetermined"
+kind = "published run summary"
+evidence = "Table I (Results of case studies) reports \"TS2-2004, KI+wPFS: attack on wPFS\" for the model without saying whether the initiator or the responder lemma (or both) fails."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file.claim]]
+lemma = "JKL2008_2_responder_key"
+result = "undetermined"
+kind = "published run summary"
+evidence = "Table I (Results of case studies) reports \"TS2-2004, KI+wPFS: attack on wPFS\" for the model without saying whether the initiator or the responder lemma (or both) fails."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file]]
+path = "csf12/JKL_TS2_2008_KI_wPFS.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt, Simon Meier, Cas Cremers, David A. Basin: \"Automated Analysis of Diffie-Hellman Protocols and Advanced Security Properties\". CSF 2012"
+url = "https://doi.org/10.1109/CSF.2012.25"
+notes = "Table I (author PDF page 15) gives one result per protocol and security model; each row was matched to the file whose header names that protocol and property. Rows for single-lemma files and 'proof' rows give per-lemma claims; 'attack' rows on files with separate initiator and responder lemmas cannot be assigned to one lemma and are recorded as undetermined. Schmidt's PhD thesis (ETH Zurich 2012, Table 3.1) repeats the same results. KEA_plus, KEA_plus_AdvKey(-fix), KEA_plus_KCI_hwPFS, KEA_plus_KCI_multiplePK, KEA_plus_eCK, KEA_plus_hwPFS, UM_eCK and UM_eCK_noKCI have no row in Table I and no result comments, so they get no claims."
+
+[[file.claim]]
+lemma = "JKL2008_2_initiator_key"
+result = "verified"
+kind = "author group claim"
+evidence = "Table I (Results of case studies) reports \"TS2-2008, KI+wPFS: proof\" for the model; a proof of the model covers both the initiator and the responder lemma."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file.claim]]
+lemma = "JKL2008_2_responder_key"
+result = "verified"
+kind = "author group claim"
+evidence = "Table I (Results of case studies) reports \"TS2-2008, KI+wPFS: proof\" for the model; a proof of the model covers both the initiator and the responder lemma."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file]]
+path = "csf12/KAS1.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt, Simon Meier, Cas Cremers, David A. Basin: \"Automated Analysis of Diffie-Hellman Protocols and Advanced Security Properties\". CSF 2012"
+url = "https://doi.org/10.1109/CSF.2012.25"
+notes = "Table I (author PDF page 15) gives one result per protocol and security model; each row was matched to the file whose header names that protocol and property. Rows for single-lemma files and 'proof' rows give per-lemma claims; 'attack' rows on files with separate initiator and responder lemmas cannot be assigned to one lemma and are recorded as undetermined. Schmidt's PhD thesis (ETH Zurich 2012, Table 3.1) repeats the same results. KEA_plus, KEA_plus_AdvKey(-fix), KEA_plus_KCI_hwPFS, KEA_plus_KCI_multiplePK, KEA_plus_eCK, KEA_plus_hwPFS, UM_eCK and UM_eCK_noKCI have no row in Table I and no result comments, so they get no claims."
+
+[[file.claim]]
+lemma = "KAS1_key_secrecy"
+result = "verified"
+kind = "published run summary"
+evidence = "Table I (Results of case studies) reports \"KAS1, KI+KCI: proof\"; this is the file's only security lemma."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file]]
+path = "csf12/KAS2_eCK.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt, Simon Meier, Cas Cremers, David A. Basin: \"Automated Analysis of Diffie-Hellman Protocols and Advanced Security Properties\". CSF 2012"
+url = "https://doi.org/10.1109/CSF.2012.25"
+notes = "Table I (author PDF page 15) gives one result per protocol and security model; each row was matched to the file whose header names that protocol and property. Rows for single-lemma files and 'proof' rows give per-lemma claims; 'attack' rows on files with separate initiator and responder lemmas cannot be assigned to one lemma and are recorded as undetermined. Schmidt's PhD thesis (ETH Zurich 2012, Table 3.1) repeats the same results. KEA_plus, KEA_plus_AdvKey(-fix), KEA_plus_KCI_hwPFS, KEA_plus_KCI_multiplePK, KEA_plus_eCK, KEA_plus_hwPFS, UM_eCK and UM_eCK_noKCI have no row in Table I and no result comments, so they get no claims."
+
+[[file.claim]]
+lemma = "eCK_key_secrecy"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table I (Results of case studies) reports \"KAS2, eCK: attack\"; this is the file's only security lemma."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file]]
+path = "csf12/KAS2_original.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt, Simon Meier, Cas Cremers, David A. Basin: \"Automated Analysis of Diffie-Hellman Protocols and Advanced Security Properties\". CSF 2012"
+url = "https://doi.org/10.1109/CSF.2012.25"
+notes = "Table I (author PDF page 15) gives one result per protocol and security model; each row was matched to the file whose header names that protocol and property. Rows for single-lemma files and 'proof' rows give per-lemma claims; 'attack' rows on files with separate initiator and responder lemmas cannot be assigned to one lemma and are recorded as undetermined. Schmidt's PhD thesis (ETH Zurich 2012, Table 3.1) repeats the same results. KEA_plus, KEA_plus_AdvKey(-fix), KEA_plus_KCI_hwPFS, KEA_plus_KCI_multiplePK, KEA_plus_eCK, KEA_plus_hwPFS, UM_eCK and UM_eCK_noKCI have no row in Table I and no result comments, so they get no claims."
+
+[[file.claim]]
+lemma = "KAS_key_secrecy"
+result = "verified"
+kind = "published run summary"
+evidence = "Table I (Results of case studies) reports \"KAS2, weakened eCK: proof\"; this is the file's only security lemma."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file]]
+path = "csf12/KEA_plus_KI_KCI.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt, Simon Meier, Cas Cremers, David A. Basin: \"Automated Analysis of Diffie-Hellman Protocols and Advanced Security Properties\". CSF 2012"
+url = "https://doi.org/10.1109/CSF.2012.25"
+notes = "Table I (author PDF page 15) gives one result per protocol and security model; each row was matched to the file whose header names that protocol and property. Rows for single-lemma files and 'proof' rows give per-lemma claims; 'attack' rows on files with separate initiator and responder lemmas cannot be assigned to one lemma and are recorded as undetermined. Schmidt's PhD thesis (ETH Zurich 2012, Table 3.1) repeats the same results. KEA_plus, KEA_plus_AdvKey(-fix), KEA_plus_KCI_hwPFS, KEA_plus_KCI_multiplePK, KEA_plus_eCK, KEA_plus_hwPFS, UM_eCK and UM_eCK_noKCI have no row in Table I and no result comments, so they get no claims."
+
+[[file.claim]]
+lemma = "keaplus_initiator_key"
+result = "verified"
+kind = "author group claim"
+evidence = "Table I (Results of case studies) reports \"KEA+, KI+KCI: proof\" (the file whose header names the property KI, KCI) for the model; a proof of the model covers both the initiator and the responder lemma."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file.claim]]
+lemma = "keaplus_responder_key"
+result = "verified"
+kind = "author group claim"
+evidence = "Table I (Results of case studies) reports \"KEA+, KI+KCI: proof\" (the file whose header names the property KI, KCI) for the model; a proof of the model covers both the initiator and the responder lemma."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file]]
+path = "csf12/KEA_plus_KI_KCI_wPFS.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt, Simon Meier, Cas Cremers, David A. Basin: \"Automated Analysis of Diffie-Hellman Protocols and Advanced Security Properties\". CSF 2012"
+url = "https://doi.org/10.1109/CSF.2012.25"
+notes = "Table I (author PDF page 15) gives one result per protocol and security model; each row was matched to the file whose header names that protocol and property. Rows for single-lemma files and 'proof' rows give per-lemma claims; 'attack' rows on files with separate initiator and responder lemmas cannot be assigned to one lemma and are recorded as undetermined. Schmidt's PhD thesis (ETH Zurich 2012, Table 3.1) repeats the same results. KEA_plus, KEA_plus_AdvKey(-fix), KEA_plus_KCI_hwPFS, KEA_plus_KCI_multiplePK, KEA_plus_eCK, KEA_plus_hwPFS, UM_eCK and UM_eCK_noKCI have no row in Table I and no result comments, so they get no claims."
+
+[[file.claim]]
+lemma = "keaplus_initiator_key"
+result = "undetermined"
+kind = "published run summary"
+evidence = "Table I (Results of case studies) reports \"KEA+, KI+KCI+wPFS: attack\" for the model without saying whether the initiator or the responder lemma (or both) fails."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file.claim]]
+lemma = "keaplus_responder_key"
+result = "undetermined"
+kind = "published run summary"
+evidence = "Table I (Results of case studies) reports \"KEA+, KI+KCI+wPFS: attack\" for the model without saying whether the initiator or the responder lemma (or both) fails."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file]]
+path = "csf12/NAXOS_eCK.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt, Simon Meier, Cas Cremers, David A. Basin: \"Automated Analysis of Diffie-Hellman Protocols and Advanced Security Properties\". CSF 2012"
+url = "https://doi.org/10.1109/CSF.2012.25"
+notes = "Table I (author PDF page 15) gives one result per protocol and security model; each row was matched to the file whose header names that protocol and property. Rows for single-lemma files and 'proof' rows give per-lemma claims; 'attack' rows on files with separate initiator and responder lemmas cannot be assigned to one lemma and are recorded as undetermined. Schmidt's PhD thesis (ETH Zurich 2012, Table 3.1) repeats the same results. KEA_plus, KEA_plus_AdvKey(-fix), KEA_plus_KCI_hwPFS, KEA_plus_KCI_multiplePK, KEA_plus_eCK, KEA_plus_hwPFS, UM_eCK and UM_eCK_noKCI have no row in Table I and no result comments, so they get no claims."
+
+[[file.claim]]
+lemma = "eCK_key_secrecy"
+result = "verified"
+kind = "published run summary"
+evidence = "Table I (Results of case studies) reports \"NAXOS, eCK: proof\" (5.2 s); this is the file's eCK secrecy lemma."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file]]
+path = "csf12/NAXOS_eCK_PFS.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt, Simon Meier, Cas Cremers, David A. Basin: \"Automated Analysis of Diffie-Hellman Protocols and Advanced Security Properties\". CSF 2012"
+url = "https://doi.org/10.1109/CSF.2012.25"
+notes = "Table I (author PDF page 15) gives one result per protocol and security model; each row was matched to the file whose header names that protocol and property. Rows for single-lemma files and 'proof' rows give per-lemma claims; 'attack' rows on files with separate initiator and responder lemmas cannot be assigned to one lemma and are recorded as undetermined. Schmidt's PhD thesis (ETH Zurich 2012, Table 3.1) repeats the same results. KEA_plus, KEA_plus_AdvKey(-fix), KEA_plus_KCI_hwPFS, KEA_plus_KCI_multiplePK, KEA_plus_eCK, KEA_plus_hwPFS, UM_eCK and UM_eCK_noKCI have no row in Table I and no result comments, so they get no claims."
+
+[[file.claim]]
+lemma = "eCK_PFS_key_secrecy"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table I (Results of case studies) reports \"NAXOS, eCK+PFS: attack on PFS\"; this is the file's PFS secrecy lemma."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file]]
+path = "csf12/STS_MAC.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt, Simon Meier, Cas Cremers, David A. Basin: \"Automated Analysis of Diffie-Hellman Protocols and Advanced Security Properties\". CSF 2012"
+url = "https://doi.org/10.1109/CSF.2012.25"
+notes = "Table I (author PDF page 15) gives one result per protocol and security model; each row was matched to the file whose header names that protocol and property. Rows for single-lemma files and 'proof' rows give per-lemma claims; 'attack' rows on files with separate initiator and responder lemmas cannot be assigned to one lemma and are recorded as undetermined. Schmidt's PhD thesis (ETH Zurich 2012, Table 3.1) repeats the same results. KEA_plus, KEA_plus_AdvKey(-fix), KEA_plus_KCI_hwPFS, KEA_plus_KCI_multiplePK, KEA_plus_eCK, KEA_plus_hwPFS, UM_eCK and UM_eCK_noKCI have no row in Table I and no result comments, so they get no claims."
+
+[[file.claim]]
+lemma = "KI_Perfect_Forward_Secrecy_I"
+result = "undetermined"
+kind = "published run summary"
+evidence = "Table I (Results of case studies) reports \"STS-MAC, KI, reg-PK: UKS-attack\" for the model without saying whether the initiator or the responder lemma (or both) fails."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file.claim]]
+lemma = "KI_Perfect_Forward_Secrecy_R"
+result = "undetermined"
+kind = "published run summary"
+evidence = "Table I (Results of case studies) reports \"STS-MAC, KI, reg-PK: UKS-attack\" for the model without saying whether the initiator or the responder lemma (or both) fails."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file]]
+path = "csf12/STS_MAC_fix1.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt, Simon Meier, Cas Cremers, David A. Basin: \"Automated Analysis of Diffie-Hellman Protocols and Advanced Security Properties\". CSF 2012"
+url = "https://doi.org/10.1109/CSF.2012.25"
+notes = "Table I (author PDF page 15) gives one result per protocol and security model; each row was matched to the file whose header names that protocol and property. Rows for single-lemma files and 'proof' rows give per-lemma claims; 'attack' rows on files with separate initiator and responder lemmas cannot be assigned to one lemma and are recorded as undetermined. Schmidt's PhD thesis (ETH Zurich 2012, Table 3.1) repeats the same results. KEA_plus, KEA_plus_AdvKey(-fix), KEA_plus_KCI_hwPFS, KEA_plus_KCI_multiplePK, KEA_plus_eCK, KEA_plus_hwPFS, UM_eCK and UM_eCK_noKCI have no row in Table I and no result comments, so they get no claims."
+
+[[file.claim]]
+lemma = "KI_Perfect_Forward_Secrecy_I"
+result = "verified"
+kind = "author group claim"
+evidence = "Table I (Results of case studies) reports \"STS-MAC-fix1, KI, reg-PK (with PoP): proof\" for the model; a proof of the model covers both the initiator and the responder lemma."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file.claim]]
+lemma = "KI_Perfect_Forward_Secrecy_R"
+result = "verified"
+kind = "author group claim"
+evidence = "Table I (Results of case studies) reports \"STS-MAC-fix1, KI, reg-PK (with PoP): proof\" for the model; a proof of the model covers both the initiator and the responder lemma."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file]]
+path = "csf12/STS_MAC_fix2.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt, Simon Meier, Cas Cremers, David A. Basin: \"Automated Analysis of Diffie-Hellman Protocols and Advanced Security Properties\". CSF 2012"
+url = "https://doi.org/10.1109/CSF.2012.25"
+notes = "Table I (author PDF page 15) gives one result per protocol and security model; each row was matched to the file whose header names that protocol and property. Rows for single-lemma files and 'proof' rows give per-lemma claims; 'attack' rows on files with separate initiator and responder lemmas cannot be assigned to one lemma and are recorded as undetermined. Schmidt's PhD thesis (ETH Zurich 2012, Table 3.1) repeats the same results. KEA_plus, KEA_plus_AdvKey(-fix), KEA_plus_KCI_hwPFS, KEA_plus_KCI_multiplePK, KEA_plus_eCK, KEA_plus_hwPFS, UM_eCK and UM_eCK_noKCI have no row in Table I and no result comments, so they get no claims."
+
+[[file.claim]]
+lemma = "KI_Perfect_Forward_Secrecy_I"
+result = "verified"
+kind = "author group claim"
+evidence = "Table I (Results of case studies) reports \"STS-MAC-fix2, KI, reg-PK: proof\" for the model; a proof of the model covers both the initiator and the responder lemma."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file.claim]]
+lemma = "KI_Perfect_Forward_Secrecy_R"
+result = "verified"
+kind = "author group claim"
+evidence = "Table I (Results of case studies) reports \"STS-MAC-fix2, KI, reg-PK: proof\" for the model; a proof of the model covers both the initiator and the responder lemma."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file]]
+path = "csf12/SignedDH_PFS.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt, Simon Meier, Cas Cremers, David A. Basin: \"Automated Analysis of Diffie-Hellman Protocols and Advanced Security Properties\". CSF 2012"
+url = "https://doi.org/10.1109/CSF.2012.25"
+notes = "Table I (author PDF page 15) gives one result per protocol and security model; each row was matched to the file whose header names that protocol and property. Rows for single-lemma files and 'proof' rows give per-lemma claims; 'attack' rows on files with separate initiator and responder lemmas cannot be assigned to one lemma and are recorded as undetermined. Schmidt's PhD thesis (ETH Zurich 2012, Table 3.1) repeats the same results. KEA_plus, KEA_plus_AdvKey(-fix), KEA_plus_KCI_hwPFS, KEA_plus_KCI_multiplePK, KEA_plus_eCK, KEA_plus_hwPFS, UM_eCK and UM_eCK_noKCI have no row in Table I and no result comments, so they get no claims."
+
+[[file.claim]]
+lemma = "Perfect_Forward_Secrecy"
+result = "verified"
+kind = "published run summary"
+evidence = "Table I (Results of case studies) reports \"SIG-DH, PFS: proof\"; this is the file's only lemma."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file]]
+path = "csf12/UM_PFS.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt, Simon Meier, Cas Cremers, David A. Basin: \"Automated Analysis of Diffie-Hellman Protocols and Advanced Security Properties\". CSF 2012"
+url = "https://doi.org/10.1109/CSF.2012.25"
+notes = "Table I (author PDF page 15) gives one result per protocol and security model; each row was matched to the file whose header names that protocol and property. Rows for single-lemma files and 'proof' rows give per-lemma claims; 'attack' rows on files with separate initiator and responder lemmas cannot be assigned to one lemma and are recorded as undetermined. Schmidt's PhD thesis (ETH Zurich 2012, Table 3.1) repeats the same results. KEA_plus, KEA_plus_AdvKey(-fix), KEA_plus_KCI_hwPFS, KEA_plus_KCI_multiplePK, KEA_plus_eCK, KEA_plus_hwPFS, UM_eCK and UM_eCK_noKCI have no row in Table I and no result comments, so they get no claims."
+
+[[file.claim]]
+lemma = "wPFS_initiator_key"
+result = "undetermined"
+kind = "published run summary"
+evidence = "Table I (Results of case studies) reports \"UM, PFS: attack\" for the model without saying whether the initiator or the responder lemma (or both) fails."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file.claim]]
+lemma = "wPFS_responder_key"
+result = "undetermined"
+kind = "published run summary"
+evidence = "Table I (Results of case studies) reports \"UM, PFS: attack\" for the model without saying whether the initiator or the responder lemma (or both) fails."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file]]
+path = "csf12/UM_wPFS.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt, Simon Meier, Cas Cremers, David A. Basin: \"Automated Analysis of Diffie-Hellman Protocols and Advanced Security Properties\". CSF 2012"
+url = "https://doi.org/10.1109/CSF.2012.25"
+notes = "Table I (author PDF page 15) gives one result per protocol and security model; each row was matched to the file whose header names that protocol and property. Rows for single-lemma files and 'proof' rows give per-lemma claims; 'attack' rows on files with separate initiator and responder lemmas cannot be assigned to one lemma and are recorded as undetermined. Schmidt's PhD thesis (ETH Zurich 2012, Table 3.1) repeats the same results. KEA_plus, KEA_plus_AdvKey(-fix), KEA_plus_KCI_hwPFS, KEA_plus_KCI_multiplePK, KEA_plus_eCK, KEA_plus_hwPFS, UM_eCK and UM_eCK_noKCI have no row in Table I and no result comments, so they get no claims."
+
+[[file.claim]]
+lemma = "wPFS_initiator_key"
+result = "verified"
+kind = "author group claim"
+evidence = "Table I (Results of case studies) reports \"UM, wPFS: proof\" for the model; a proof of the model covers both the initiator and the responder lemma."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file.claim]]
+lemma = "wPFS_responder_key"
+result = "verified"
+kind = "author group claim"
+evidence = "Table I (Results of case studies) reports \"UM, wPFS: proof\" for the model; a proof of the model covers both the initiator and the responder lemma."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"

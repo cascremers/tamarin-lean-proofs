@@ -1,0 +1,17 @@
+/*
+  The `Token` toy theory of the design document (§4.1).
+  In Tamarin, `UseOnce` holds and `UseTwice` fails, because `Token` is linear.
+*/
+theory Token begin
+
+rule Init: [ Fr(~i) ] --[ Init(~i) ]-> [ Token(~i) ]
+
+rule Use: [ Token(i) ] --[ Use(i) ]-> [ ]
+
+lemma UseOnce:
+  "All i #a #b. Use(i) @ #a & Use(i) @ #b ==> #a = #b"
+
+lemma UseTwice: exists-trace
+  "Ex i #a #b. Use(i) @ #a & Use(i) @ #b & not (#a = #b)"
+
+end

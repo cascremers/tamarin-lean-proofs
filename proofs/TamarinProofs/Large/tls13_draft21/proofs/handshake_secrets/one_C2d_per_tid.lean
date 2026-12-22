@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.Tls13Draft21.HandshakeSecretsProofs
+
+theorem TamarinProofs.Large.tls13_draft21.proofs.handshake_secrets.one_C2d_per_tid.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TLS_13_secret_helpers.deep _root_.TLS_13_secret_helpers.one_C2d_per_tid.deep :=
+  _root_.TLS_13_secret_helpers.one_C2d_per_tid.holds

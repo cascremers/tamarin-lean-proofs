@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTests.JKLTS12008KIProofs
+
+theorem TamarinProofs.Distribution.examples.csf12.JKL_TS1_2008_KI.JKL2008_1_responder_key.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.JKL_TS1_2008_KI.deep _root_.JKL_TS1_2008_KI.JKL2008_1_responder_key.deep :=
+  _root_.JKL_TS1_2008_KI.JKL2008_1_responder_key.holds

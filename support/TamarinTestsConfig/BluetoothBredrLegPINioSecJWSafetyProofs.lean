@@ -1,0 +1,32 @@
+import TamarinTestsConfig.BluetoothBredrLegPINioSecJW
+import TamarinTestsConfig.BluetoothSafetyProofs
+
+namespace BluetoothClassicPairing_LegPINioSecJW
+
+/-- Each rule producing one of these names requires another name in the list. -/
+private def missing : List String :=
+  [ "InitiatorFinishedLegPairing",
+    "InitClaimantAuth2",
+    "InitVerifierSendAuth2",
+    "InitVerifierAuth1",
+    "InitClaimantAuth1",
+    "InitBeginAuth",
+    "InitFinishedKeyDerivation",
+    "InitSendCompRand",
+    "InitDoLegPairing",
+    "InitUserProceed",
+    "RespTriggerUserInteraction" ]
+
+private theorem closedMissing : Bluetooth.Functionality.closed deep missing = true := by
+  decide +kernel
+
+theorem legPINio_secJW_auth_init_proof : legPINio_secJW_auth_init :=
+  Bluetooth.Safety.of_closed deep missing closedMissing legPINio_secJW_auth_init.deep rfl (by decide +kernel)
+
+theorem legPINio_secJW_weaksecret_init_proof : legPINio_secJW_weaksecret_init :=
+  Bluetooth.Safety.of_closed deep missing closedMissing legPINio_secJW_weaksecret_init.deep rfl (by decide +kernel)
+
+theorem legPINio_secJW_double_impersonation_proof : legPINio_secJW_double_impersonation :=
+  Bluetooth.Safety.of_closed deep missing closedMissing legPINio_secJW_double_impersonation.deep rfl (by decide +kernel)
+
+end BluetoothClassicPairing_LegPINioSecJW

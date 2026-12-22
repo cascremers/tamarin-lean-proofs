@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsTrace.IdBasedPrintedIBSSimplifiedAttackProofs
+
+theorem TamarinProofs.Distribution.examples.idbased.proofs.badIBSmodelingAttackSecrecy_BPIBS_4_simplified.noninjectiveagreemenInitiatorNoSignReveal.fails :
+    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BP_IBS_BPIBS_4_simplified__BPIBS_v15_simplified_4002.deep _root_.BP_IBS_BPIBS_4_simplified__BPIBS_v15_simplified_4002.noninjectiveagreemenInitiatorNoSignReveal.deep :=
+  _root_.BP_IBS_BPIBS_4_simplified__BPIBS_v15_simplified_4002.noninjectiveagreemenInitiatorNoSignReveal.fails

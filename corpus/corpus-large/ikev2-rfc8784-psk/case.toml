@@ -1,0 +1,331 @@
+# See ../../README.md for the case descriptor fields.
+title = "IKEv2 with RFC 8784 post-quantum pre-shared keys"
+
+[source]
+url = "https://github.com/sophie-arqit/ikev2-rfc8784-tamarin-analysis/blob/80efc82bdd541cf446627f34f30777485b7d4354/IKEv2-PSK_main.spthy"
+licence = "none stated"
+
+[[file]]
+path = "IKEv2-PSK_main.spthy"
+sha256 = "d4aa1380f76831125cfafe2ea28fa3745f7e1f5cde188c6df874a675ef0dcfe8"
+module = "CorpusLarge.Ikev2Rfc8784Psk.Theory"
+
+[file.paper]
+reference = "Sophie Stevens, Paul D. Rowe, Emily Gray: \"Formal verification of the post-quantum security properties of IKEv2 PPK (RFC 8784) using the Tamarin Prover and CPSA\" (venue not found)"
+url = "https://github.com/sophie-arqit/ikev2-rfc8784-tamarin-analysis/tree/80efc82bdd541cf446627f34f30777485b7d4354"
+notes = "The main PSK model contains its Tamarin summary in the source comments. The table uses the lemma name and quantifier from that summary. Reference: from the upstream README only. The article named in the repository readme is on neither dblp nor eprint; dblp has only the single-author ePrint 2023/1753 (Sophie Stevens, \"... using the Tamarin Prover\", withdrawn 2023-11-27), whose note links this repository and whose title CITATION.cff uses."
+
+[[file.claim]]
+lemma = "secrecy_IR_keys_SK_d"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L32"
+
+[[file.claim]]
+lemma = "secrecy_IR_keys_SK_ai"
+result = "falsified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L33"
+
+[[file.claim]]
+lemma = "secrecy_IR_keys_SK_ar"
+result = "falsified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L34"
+
+[[file.claim]]
+lemma = "secrecy_IR_keys_SK_ei"
+result = "falsified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L35"
+
+[[file.claim]]
+lemma = "secrecy_IR_keys_SK_er"
+result = "falsified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L36"
+
+[[file.claim]]
+lemma = "secrecy_IR_keys_SK_pi"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L37"
+
+[[file.claim]]
+lemma = "secrecy_IR_keys_SK_pr"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L38"
+
+[[file.claim]]
+lemma = "secrecy_IR_new_keys_SK_d"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L39"
+
+[[file.claim]]
+lemma = "secrecy_IR_new_keys_SK_ai"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L40"
+
+[[file.claim]]
+lemma = "secrecy_IR_new_keys_SK_ar"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L41"
+
+[[file.claim]]
+lemma = "secrecy_IR_new_keys_SK_ei"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L42"
+
+[[file.claim]]
+lemma = "secrecy_IR_new_keys_SK_er"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L43"
+
+[[file.claim]]
+lemma = "IKE_SA_existence"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "IKEv2-PSK_main.spthy#L44"
+
+[[file.claim]]
+lemma = "IKE_SA_aliveness"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L45"
+
+[[file.claim]]
+lemma = "IKE_SA_weak_agreement_I"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L46"
+
+[[file.claim]]
+lemma = "IKE_SA_weak_agreement_R"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L47"
+
+[[file.claim]]
+lemma = "IKE_SA_non_injective_agreement_I"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L48"
+
+[[file.claim]]
+lemma = "IKE_SA_non_injective_agreement_R"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L49"
+
+[[file.claim]]
+lemma = "IKE_SA_injective_agreement_I"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L50"
+
+[[file.claim]]
+lemma = "IKE_SA_injective_agreement_I_v2"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L51"
+
+[[file.claim]]
+lemma = "IKE_SA_injective_agreement_R"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L52"
+
+[[file.claim]]
+lemma = "IKE_SA_injective_agreement_R_v2"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L53"
+
+[[file.claim]]
+lemma = "InitialChild_existence"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "IKEv2-PSK_main.spthy#L54"
+
+[[file.claim]]
+lemma = "InitialChild_aliveness_I"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L55"
+
+[[file.claim]]
+lemma = "InitialChild_aliveness_R"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L56"
+
+[[file.claim]]
+lemma = "InitialChild_weak_agreement_I"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L57"
+
+[[file.claim]]
+lemma = "InitialChild_weak_agreement_R"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L58"
+
+[[file.claim]]
+lemma = "Initial_child_non_injective_agreement_I_partial"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L59"
+
+[[file.claim]]
+lemma = "Initial_child_non_injective_agreement_R_partial"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L60"
+
+[[file.claim]]
+lemma = "Initial_child_non_injective_agreement_I_counterexample"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "IKEv2-PSK_main.spthy#L61"
+
+[[file.claim]]
+lemma = "Initial_child_non_injective_agreement_R_counterexample"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "IKEv2-PSK_main.spthy#L62"
+
+[[file.claim]]
+lemma = "Initial_child_injective_agreement_I_partial"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L63"
+
+[[file.claim]]
+lemma = "Initial_child_injective_agreement_R_partial"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L64"
+
+[[file.claim]]
+lemma = "Rekey_exists"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "IKEv2-PSK_main.spthy#L65"
+
+[[file.claim]]
+lemma = "Rekey_aliveness_I"
+result = "falsified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L66"
+
+[[file.claim]]
+lemma = "Rekey_aliveness_R"
+result = "falsified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L67"
+
+[[file.claim]]
+lemma = "CreateChild_exists"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "IKEv2-PSK_main.spthy#L68"
+
+[[file.claim]]
+lemma = "CreateChild_aliveness_I_aux"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L69"
+
+[[file.claim]]
+lemma = "CreateChild_aliveness_I_simple"
+result = "falsified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L70"
+
+[[file.claim]]
+lemma = "CreateChild_aliveness_R_simple_Contrapositive"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "IKEv2-PSK_main.spthy#L71"
+
+[[file.claim]]
+lemma = "CreateChild_aliveness_R_simple_Contrapositive_alt"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "IKEv2-PSK_main.spthy#L72"
+
+[[file.claim]]
+lemma = "RekeyChild_aliveness_I"
+result = "falsified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L73"
+
+[[file.claim]]
+lemma = "RekeyChild_aliveness_I_v2"
+result = "falsified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L74"
+
+[[file.claim]]
+lemma = "RekeyChild_weak_agreement_I"
+result = "falsified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L75"
+
+[[file.claim]]
+lemma = "RekeyChild_weak_agreement_R"
+result = "falsified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "IKEv2-PSK_main.spthy#L76"

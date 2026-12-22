@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.SamlSso.sec_IdP_SP_Weak_Agreement
+
+theorem TamarinProofs.Large.saml_sso.SAML_signed_norelaystate_weakid_corpus_SPIdP.sec_IdP_SP_Weak_Agreement.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SAML_signed_norelaystate_weakid_SPIdP.deep _root_.SAML_signed_norelaystate_weakid_SPIdP.sec_IdP_SP_Weak_Agreement.deep :=
+  _root_.SAML_signed_norelaystate_weakid_SPIdP.sec_IdP_SP_Weak_Agreement.holds

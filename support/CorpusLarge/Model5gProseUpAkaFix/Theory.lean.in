@@ -1,0 +1,8 @@
+/- The spthy file from `5G_ProSe_UP_AKA_fix.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+import Tamarin.DSL
+
+open Tamarin.DSL
+set_option tamarin.corpusLemmas true
+
+@@SPTHY@@
+#end_spthy

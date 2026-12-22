@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.Marmot.syncing_outbound_is_never_published_directly
+
+theorem TamarinProofs.Large.marmot.distributed_convergence_v0.syncing_outbound_is_never_published_directly.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.syncing_outbound_is_never_published_directly.deep :=
+  _root_.distributed_convergence_v0.syncing_outbound_is_never_published_directly.holds

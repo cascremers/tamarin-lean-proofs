@@ -1,0 +1,32 @@
+/*
+ * Conflicting verdicts with a user-defined AC symbol (Tamarin 1.13, CSF'26): the theory
+ * ContraXor of the first scan with the exclusive or declared by the user (as in
+ * examples/csf26-ac). With Tamarin's default options (its NDC check on), Tamarin reports
+ * both exists-trace lemmas verified and falsifies queried_first, with the same "trace" as
+ * for the builtin xor; with --no-ndc (the pipeline's option for AC symbols) it does not
+ * terminate. No trace satisfies either exists-trace lemma, and queried_first holds: only
+ * Resp outputs mention a key k, as xorr(x, k) for an x the attacker sent before.
+ */
+theory ContraXorUD
+begin
+
+functions: xorr/2 [AC], zeroo/0
+equations:
+    xorr(xorr(x, y), x) = y,
+    xorr(x, x) = zeroo,
+    xorr(x, zeroo) = x
+
+rule Gen: [ Fr(~k) ] --[ Key(~k) ]-> [ !Ltk(~k) ]
+
+rule Resp: [ !Ltk(k), In(x) ] --[ Resp(x, k) ]-> [ Out(xorr(x, k)) ]
+
+lemma learn_without_query: exists-trace
+  "Ex k #i #j. Key(k) @ #i & K(k) @ #j & not (Ex y #l. Resp(y, k) @ #l)"
+
+lemma learn_with_only_self_queries: exists-trace
+  "Ex k #i #j. Key(k) @ #i & K(k) @ #j & (All y #l. Resp(y, k) @ #l ==> y = k)"
+
+lemma queried_first:
+  "All k #i #j. Key(k) @ #i & K(k) @ #j ==> Ex y #l. Resp(y, k) @ #l & #l < #j & not (y = k)"
+
+end

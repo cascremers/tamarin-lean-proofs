@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.Model5gEapTls.secret_supi_UE_noRev_without_ac
+
+theorem TamarinProofs.Large._5g_eap_tls.pk_ausf_source.secret_supi_UE_noRev_without_ac.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.«5G_EAP_TLS».deep _root_.«5G_EAP_TLS».secret_supi_UE_noRev_without_ac.deep :=
+  _root_.«5G_EAP_TLS».secret_supi_UE_noRev_without_ac.holds

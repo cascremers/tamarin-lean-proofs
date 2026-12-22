@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsTrace.DaaSignBsnHostAgreementProofs
+
+theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_BSN.oracle_auth_non_injective_agreement_host_issuer.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinSign_withFix_BSN.deep _root_.TPM_DAA_JoinSign_withFix_BSN.oracle_auth_non_injective_agreement_host_issuer.deep :=
+  _root_.TPM_DAA_JoinSign_withFix_BSN.oracle_auth_non_injective_agreement_host_issuer.holds

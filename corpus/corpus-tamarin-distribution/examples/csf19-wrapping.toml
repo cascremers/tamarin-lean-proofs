@@ -1,0 +1,74 @@
+# Settings for examples/csf19-wrapping/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[file]]
+path = "csf19-wrapping/gcm.spthy"
+
+[file.paper]
+reference = "Alexander Dax, Robert Künnemann, Sven Tangermann, Michael Backes: \"How to wrap it up - A formally verified proposal for the use of authenticated wrapping in PKCS#11\". CSF 2019, pp. 62-77, 2019."
+url = "https://doi.org/10.1109/CSF.2019.00012"
+notes = "Table II (page 9 of the published version) lists each lemma of the GCM model with proof steps and time, all shown automatically; Table III (page 11) does the same for SIV mode. Lemma names in the tables are short forms (counter mono, uniqueness IV, key usage, key level handle); the step counts match the saved summaries at the end of both files, which makes the match unambiguous. The lemmas origin and Key_IntegrityAndConfidentiality are also reported verified but are not in the lemma list. Reference: dblp record conf/csfw/DaxKT019 found through a web search (the dblp API is behind a bot check); DOI from Crossref; also IACR ePrint 2019/462.."
+
+[[file.claim]]
+lemma = "Counter_Monotonicity"
+result = "verified"
+kind = "published run summary"
+evidence = "Table II lists lemma 'counter mono' as proven automatically (1880 steps) for the GCM-based policy; the file's saved summary for gcm.spthy (line 330) agrees."
+url = "https://www.alexanderdax.org/assets/Wrap/Wrap.pdf#page=9"
+
+[[file.claim]]
+lemma = "IV_Uniqueness"
+result = "verified"
+kind = "published run summary"
+evidence = "Table II lists lemma 'uniqueness IV' as proven automatically (8 steps) for the GCM-based policy; the file's saved summary for gcm.spthy (line 331) agrees."
+url = "https://www.alexanderdax.org/assets/Wrap/Wrap.pdf#page=9"
+
+[[file.claim]]
+lemma = "Key_UsageImpliesInitialization"
+result = "verified"
+kind = "published run summary"
+evidence = "Table II lists lemma 'key usage' as proven automatically (78 steps) for the GCM-based policy; the file's saved summary for gcm.spthy (line 332) agrees."
+url = "https://www.alexanderdax.org/assets/Wrap/Wrap.pdf#page=9"
+
+[[file.claim]]
+lemma = "Key_UniqueLevelandHandle"
+result = "verified"
+kind = "published run summary"
+evidence = "Table II lists lemma 'key level handle' as proven automatically (170 steps) for the GCM-based policy; the file's saved summary for gcm.spthy (line 334) agrees."
+url = "https://www.alexanderdax.org/assets/Wrap/Wrap.pdf#page=9"
+
+[[file]]
+path = "csf19-wrapping/siv.spthy"
+
+[file.paper]
+reference = "Alexander Dax, Robert Künnemann, Sven Tangermann, Michael Backes: \"How to wrap it up - A formally verified proposal for the use of authenticated wrapping in PKCS#11\". CSF 2019, pp. 62-77, 2019."
+url = "https://doi.org/10.1109/CSF.2019.00012"
+notes = "Table II (page 9 of the published version) lists each lemma of the GCM model with proof steps and time, all shown automatically; Table III (page 11) does the same for SIV mode. Lemma names in the tables are short forms (counter mono, uniqueness IV, key usage, key level handle); the step counts match the saved summaries at the end of both files, which makes the match unambiguous. The lemmas origin and Key_IntegrityAndConfidentiality are also reported verified but are not in the lemma list. Reference: dblp record conf/csfw/DaxKT019 found through a web search (the dblp API is behind a bot check); DOI from Crossref; also IACR ePrint 2019/462.."
+
+[[file.claim]]
+lemma = "Counter_Monotonicity"
+result = "verified"
+kind = "published run summary"
+evidence = "Table III (SIV mode) lists lemma 'counter mono' as verified (1880 steps); the file's saved summary for siv.spthy (line 337) agrees."
+url = "https://www.alexanderdax.org/assets/Wrap/Wrap.pdf#page=11"
+
+[[file.claim]]
+lemma = "IV_Uniqueness"
+result = "verified"
+kind = "published run summary"
+evidence = "Table III (SIV mode) lists lemma 'uniqueness IV' as verified (8 steps); the file's saved summary for siv.spthy (line 338) agrees."
+url = "https://www.alexanderdax.org/assets/Wrap/Wrap.pdf#page=11"
+
+[[file.claim]]
+lemma = "Key_UsageImpliesInitialization"
+result = "verified"
+kind = "published run summary"
+evidence = "Table III (SIV mode) lists lemma 'key usage' as verified (86 steps); the file's saved summary for siv.spthy (line 339) agrees."
+url = "https://www.alexanderdax.org/assets/Wrap/Wrap.pdf#page=11"
+
+[[file.claim]]
+lemma = "Key_UniqueLevelandHandle"
+result = "verified"
+kind = "published run summary"
+evidence = "Table III (SIV mode) lists lemma 'key level handle' as verified (170 steps); the file's saved summary for siv.spthy (line 341) agrees."
+url = "https://www.alexanderdax.org/assets/Wrap/Wrap.pdf#page=11"

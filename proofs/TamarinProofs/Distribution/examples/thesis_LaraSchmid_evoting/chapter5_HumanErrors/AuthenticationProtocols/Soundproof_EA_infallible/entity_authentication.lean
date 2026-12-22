@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinReplay.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Soundproof_EA_infallible.entity_authentication
+
+theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Soundproof_EA_infallible.entity_authentication.fails :
+    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Soundproof_EA_infallible.deep _root_.Soundproof_EA_infallible.entity_authentication.deep :=
+  _root_.Soundproof_EA_infallible.entity_authentication.fails

@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsTrace.PrintedTagStateLAK06TagAgreementProofs
+
+theorem TamarinProofs.Distribution.examples.csf18_xor.LAK06_state_proof_nonInjectiveAgreementTag.noninjectiveagreementTAG.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.LAK06_state_proof_niagreeTag.deep _root_.LAK06_state_proof_niagreeTag.noninjectiveagreementTAG.deep :=
+  _root_.LAK06_state_proof_niagreeTag.noninjectiveagreementTAG.holds

@@ -1,0 +1,9 @@
+import CorpusLarge.SsiReference.CS24_4_credential_result_is_signed_by_registered_issuer
+
+namespace Reference_SSI
+
+theorem CS36_1_issuer_is_authorized_before_credential_issuance.proof : CS36_1_issuer_is_authorized_before_credential_issuance :=
+  CS24_4_credential_result_is_signed_by_registered_issuer.proof
+
+#tamarin_check_axioms CS36_1_issuer_is_authorized_before_credential_issuance.proof
+end Reference_SSI

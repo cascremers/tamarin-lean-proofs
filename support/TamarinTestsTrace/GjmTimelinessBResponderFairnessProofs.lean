@@ -1,0 +1,12 @@
+import TamarinTestsAlt2.SapicGjmTimelinessB
+import TamarinTestsTrace.GjmTimelinessBInitiatorFairnessProofs
+import TamarinSemanticsHolds.TamarinTestsTrace.GjmResponderTimelinessProofs
+import TamarinTestsTrace.GjmMarkedResponderFairnessCommands
+
+run_cmd GjmMarkedResponderFairnessCommands.check
+
+namespace GJMLocks
+
+theorem fullfairnessB_proof : fullfairnessB := responderFairness
+
+end GJMLocks

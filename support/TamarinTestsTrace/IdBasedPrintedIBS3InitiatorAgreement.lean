@@ -1,0 +1,4 @@
+import TamarinTestsTrace.IdBasedPrintedIBS3Origin
+import TamarinTestsTrace.IdBasedProofCommands
+
+run_cmd IdBasedProofCommands.inTheory "BP_IBS_3" "IdBasedIBS4InitiatorAgreement.lean" IBSProofInputs.ibs4InitiatorAgreement

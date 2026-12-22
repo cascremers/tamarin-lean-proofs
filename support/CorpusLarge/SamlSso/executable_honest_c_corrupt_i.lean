@@ -1,0 +1,20 @@
+import CorpusLarge.SamlSso.ConfiguredIdentityProvider
+
+namespace SAML_signed_norelaystate_weakid.executable_honest_c_corrupt_i
+open Tamarin.Semantics GroundExecution ConfiguredIdentityProvider
+set_option maxRecDepth 32768
+
+private abbrev T := SAML_signed_norelaystate_weakid_Executables.deep
+
+theorem proof : SAML_signed_norelaystate_weakid.executable_honest_c_corrupt_i := by
+  refine ⟨actionsTrace witness, admissible, ?_⟩
+  intro θ _
+  let client : Value T.sig := .pub "Client"
+  let service : Value T.sig := .pub "Service"
+  let idp : Value T.sig := .pub "Identity"
+  exact ⟨client.term, client.built, service.term, service.built, idp.term, idp.built, 129, 12, 8,
+    ⟨⟨⟨129, rfl, ⟨by decide, by decide⟩, (.head _)⟩, ⟨12, rfl, ⟨by decide, by decide⟩, (.head _)⟩⟩, ⟨8, rfl, ⟨by decide, by decide⟩, (.head _)⟩⟩⟩
+
+#tamarin_check_axioms proof
+
+end SAML_signed_norelaystate_weakid.executable_honest_c_corrupt_i

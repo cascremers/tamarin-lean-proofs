@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinReplay.examples.regression.trace.soundness_manual_variants_complete.annotated_variant_reachable
+
+theorem TamarinProofs.Distribution.examples.regression.trace.soundness_manual_variants_complete.annotated_variant_reachable.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessManualVariantsComplete.deep _root_.SoundnessManualVariantsComplete.annotated_variant_reachable.deep :=
+  _root_.SoundnessManualVariantsComplete.annotated_variant_reachable.holds

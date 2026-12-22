@@ -1,0 +1,7 @@
+import CorpusLarge.Usenix23SpdmKeyExchangeAuth.can_endsession
+import CorpusLarge.Usenix23SpdmKeyExchangeAuthUnrestricted.Admissibility
+
+theorem spdm_kex_unrestricted.can_endsession.proof : spdm_kex_unrestricted.can_endsession :=
+  spdm_kex_unrestricted.of_fast spdm_kex.can_endsession.proof
+
+#tamarin_check_axioms spdm_kex_unrestricted.can_endsession.proof

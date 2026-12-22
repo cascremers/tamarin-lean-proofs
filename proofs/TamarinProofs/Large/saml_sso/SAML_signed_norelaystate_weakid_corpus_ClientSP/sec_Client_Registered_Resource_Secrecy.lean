@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.SamlSso.sec_Client_Registered_Resource_Secrecy
+
+theorem TamarinProofs.Large.saml_sso.SAML_signed_norelaystate_weakid_corpus_ClientSP.sec_Client_Registered_Resource_Secrecy.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SAML_signed_norelaystate_weakid_ClientSP.deep _root_.SAML_signed_norelaystate_weakid_ClientSP.sec_Client_Registered_Resource_Secrecy.deep :=
+  _root_.SAML_signed_norelaystate_weakid_ClientSP.sec_Client_Registered_Resource_Secrecy.holds

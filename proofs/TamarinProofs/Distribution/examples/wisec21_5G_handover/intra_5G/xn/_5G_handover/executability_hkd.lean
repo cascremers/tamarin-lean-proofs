@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsTrace.HandoverXnHkdProofs
+
+theorem TamarinProofs.Distribution.examples.wisec21_5G_handover.intra_5G.xn._5G_handover.executability_hkd.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.«5G_xn_handover».deep _root_.«5G_xn_handover».executability_hkd.deep :=
+  _root_.«5G_xn_handover».executability_hkd.holds

@@ -1,0 +1,11 @@
+import TamarinTestsTrace.DaaQuoteBsnJoinPlatform
+import TamarinTestsTrace.DaaJoinRuleCommands
+
+namespace TPM_DAA_JoinQuote_with_fix_BSN.JoinSecurity
+open Tamarin.Semantics JoinBase
+set_option maxHeartbeats 15000000
+set_option maxRecDepth 8192
+
+run_cmd DaaJoinAgreementCommands.preservationProof .quoteBsn false
+
+end TPM_DAA_JoinQuote_with_fix_BSN.JoinSecurity

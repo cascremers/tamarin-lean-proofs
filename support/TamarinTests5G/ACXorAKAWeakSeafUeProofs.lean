@@ -1,0 +1,22 @@
+/-
+  `weakagreement_seaf_ue_noKeyRev_noChanRev` for
+  `examples/csf26-ac/ccs18-5G-xor-UD/5G-AKA-nonBindingChannel/5G_AKA.spthy`.
+-/
+import TamarinTests5G.ACXorAKA
+import TamarinTests5G.ACXorAKAExportHelpers
+
+open DY Tamarin
+open Tamarin.Notation
+
+namespace «5G_aka»
+
+open AE
+
+theorem weakagreement_seaf_ue_noKeyRev_noChanRev_proof : weakagreement_seaf_ue_noKeyRev_noChanRev := by
+  intro tr h _ _ a b t i hi
+  obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h
+  rcases commit_seafUe hinv (.inl rfl) hi with ⟨-, h1⟩ | h2
+  · exact .inl (.inl h1)
+  · exact or_assoc.mpr (.inr h2)
+
+end «5G_aka»

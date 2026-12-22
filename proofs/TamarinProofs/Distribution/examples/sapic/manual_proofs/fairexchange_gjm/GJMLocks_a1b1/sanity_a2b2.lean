@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsTrace.GjmA1b1SanityA2B2Proofs
+
+theorem TamarinProofs.Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_a1b1.sanity_a2b2.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.GJMLocks.deep _root_.GJMLocks.sanity_a2b2.deep :=
+  _root_.GJMLocks.sanity_a2b2.holds

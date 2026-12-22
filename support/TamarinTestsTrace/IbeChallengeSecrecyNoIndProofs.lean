@@ -1,0 +1,11 @@
+import TamarinTestsTrace.IdBasedIbeExample
+import TamarinTestsTrace.IbeChallengeSecrecyProofs
+
+namespace BP_PRECISE_IBE_toyExample
+open Tamarin.Semantics PreciseIBE
+set_option maxHeartbeats 6000000
+set_option maxRecDepth 8192
+
+theorem secrecy_session_key_noInd_proof : secrecy_session_key_noInd := secrecy_session_key_proof
+
+end BP_PRECISE_IBE_toyExample

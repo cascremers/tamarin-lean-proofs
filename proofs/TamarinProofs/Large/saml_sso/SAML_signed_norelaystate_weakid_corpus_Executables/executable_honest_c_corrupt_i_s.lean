@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.SamlSso.executable_honest_c_corrupt_i_s
+
+theorem TamarinProofs.Large.saml_sso.SAML_signed_norelaystate_weakid_corpus_Executables.executable_honest_c_corrupt_i_s.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SAML_signed_norelaystate_weakid_Executables.deep _root_.SAML_signed_norelaystate_weakid_Executables.executable_honest_c_corrupt_i_s.deep :=
+  _root_.SAML_signed_norelaystate_weakid_Executables.executable_honest_c_corrupt_i_s.holds

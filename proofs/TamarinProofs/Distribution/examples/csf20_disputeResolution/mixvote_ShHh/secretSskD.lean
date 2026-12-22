@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTests.MixvoteShHhBallotProofs
+
+theorem TamarinProofs.Distribution.examples.csf20_disputeResolution.mixvote_ShHh.secretSskD.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.mixvote_ShHh.deep _root_.mixvote_ShHh.secretSskD.deep :=
+  _root_.mixvote_ShHh.secretSskD.holds

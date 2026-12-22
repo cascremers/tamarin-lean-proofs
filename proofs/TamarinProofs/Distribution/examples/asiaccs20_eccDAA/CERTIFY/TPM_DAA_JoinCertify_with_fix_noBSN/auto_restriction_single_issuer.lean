@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsTrace.DaaCertifyNoBsnIssuerProofs
+
+theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.CERTIFY.TPM_DAA_JoinCertify_with_fix_noBSN.auto_restriction_single_issuer.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinCertify_with_fix_noBSN.deep _root_.TPM_DAA_JoinCertify_with_fix_noBSN.auto_restriction_single_issuer.deep :=
+  _root_.TPM_DAA_JoinCertify_with_fix_noBSN.auto_restriction_single_issuer.holds

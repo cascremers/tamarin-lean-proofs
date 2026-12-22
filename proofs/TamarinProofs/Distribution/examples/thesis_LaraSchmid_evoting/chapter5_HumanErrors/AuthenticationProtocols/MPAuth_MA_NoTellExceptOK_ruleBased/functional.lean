@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsConfig.MPAuthMANoTellExceptOKRuleBasedProofs
+
+theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.MPAuth_MA_NoTellExceptOK_ruleBased.functional.fails :
+    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.MPAuth_MA_NoTellExceptOK_ruleBased.deep _root_.MPAuth_MA_NoTellExceptOK_ruleBased.functional.deep :=
+  _root_.MPAuth_MA_NoTellExceptOK_ruleBased.functional.fails

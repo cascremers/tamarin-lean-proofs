@@ -1,0 +1,11 @@
+theory DiffEqShape
+begin
+
+functions: f/1, g/1
+equations:
+    f(g(g(x))) = g(x)
+
+rule out:
+  [ Fr(~x) ] --> [ Out(diff(~x, g(~x))) ]
+
+end

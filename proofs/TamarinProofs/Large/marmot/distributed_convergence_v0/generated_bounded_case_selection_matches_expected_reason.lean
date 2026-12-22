@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.Marmot.generated_bounded_case_selection_matches_expected_reason
+
+theorem TamarinProofs.Large.marmot.distributed_convergence_v0.generated_bounded_case_selection_matches_expected_reason.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.generated_bounded_case_selection_matches_expected_reason.deep :=
+  _root_.distributed_convergence_v0.generated_bounded_case_selection_matches_expected_reason.holds

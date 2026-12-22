@@ -1,0 +1,3 @@
+import TamarinTestsTrace.IdBasedPrintedIBS3Origin
+
+run_cmd IdBasedProofCommands.check "IdBasedIBS3ResponderOrigin.lean" IBSProofInputs.ibs3ResponderOrigin

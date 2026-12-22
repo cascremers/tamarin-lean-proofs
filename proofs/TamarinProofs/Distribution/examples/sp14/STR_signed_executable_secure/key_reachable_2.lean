@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinReplay.examples.sp14.STR_signed_executable_secure.key_reachable_2
+
+theorem TamarinProofs.Distribution.examples.sp14.STR_signed_executable_secure.key_reachable_2.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.STR_signed_executable_secure.deep _root_.STR_signed_executable_secure.key_reachable_2.deep :=
+  _root_.STR_signed_executable_secure.key_reachable_2.holds

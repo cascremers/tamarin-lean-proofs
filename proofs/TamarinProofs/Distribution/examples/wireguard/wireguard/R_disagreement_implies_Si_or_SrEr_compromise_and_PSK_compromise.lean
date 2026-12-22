@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsAlt2.WireguardSecrecyProofs
+
+theorem TamarinProofs.Distribution.examples.wireguard.wireguard.R_disagreement_implies_Si_or_SrEr_compromise_and_PSK_compromise.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.WireGuard.deep _root_.WireGuard.R_disagreement_implies_Si_or_SrEr_compromise_and_PSK_compromise.deep :=
+  _root_.WireGuard.R_disagreement_implies_Si_or_SrEr_compromise_and_PSK_compromise.holds

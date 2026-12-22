@@ -1,0 +1,22 @@
+import TamarinTestsConfig.BluetoothBredrSecPEoSecJW
+import TamarinTestsConfig.BluetoothFunctionalityProofs
+
+namespace BluetoothClassicPairing_SecPEoSecJW
+
+/-- The chosen modes cannot produce the required InitiatorFinishedSecPairing event. -/
+theorem secPEo_secJW_functional_refutation : ¬ secPEo_secJW_functional :=
+  Bluetooth.Functionality.incompatible deep secPEo_secJW_functional.deep
+    [ "InitiatorFinishedSecPairing",
+      "InitEndedDHKeyCheck",
+      "InitSendDHKeyCheck",
+      "InitEndedStep2",
+      "InitSecPESendRandom2",
+      "InitSecPESendConfirm2",
+      "InitSecPEEndPart1",
+      "InitSecPESendRandom1",
+      "InitSecPESendConfirm1",
+      "InitUserProceed",
+      "RespTriggerUserInteraction" ]
+    rfl (by decide +kernel) (by decide +kernel)
+
+end BluetoothClassicPairing_SecPEoSecJW

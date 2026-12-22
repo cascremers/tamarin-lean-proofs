@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTests5G.ACXorAKABindFixDesyncProofs
+
+theorem TamarinProofs.Distribution.examples.csf26_ac.ccs18_5G_xor_UD._5G_AKA_bindingChannel._5G_AKA_fix.executability_desync.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.«5G_aka_fix».deep _root_.«5G_aka_fix».executability_desync.deep :=
+  _root_.«5G_aka_fix».executability_desync.holds

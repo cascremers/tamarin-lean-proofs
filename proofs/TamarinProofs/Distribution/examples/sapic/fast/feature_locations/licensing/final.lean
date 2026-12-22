@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTests.SapicLocLicensingProofs
+
+theorem TamarinProofs.Distribution.examples.sapic.fast.feature_locations.licensing.final.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.licensing.deep _root_.licensing.final.deep :=
+  _root_.licensing.final.holds

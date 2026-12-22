@@ -1,0 +1,15 @@
+title = "Apple iMessage PQ3 with Kevin Milner’s proof automation"
+
+[source]
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/246694934d7e2a608fb804d3e0ce661d84609f00/model.spthy"
+licence = "MIT"
+fetch = true
+
+[[file]]
+path = "model.spthy"
+sha256 = "76a3a236604163eea5ef0e83d6e82519bf34e4f38078f4ea2a3239f352c8bdcd"
+plain = false
+
+[[skip]]
+file = "model.spthy"
+reason = "Input for the separate certificate experiment. The frozen proof index uses the original imessage-pq3 model."

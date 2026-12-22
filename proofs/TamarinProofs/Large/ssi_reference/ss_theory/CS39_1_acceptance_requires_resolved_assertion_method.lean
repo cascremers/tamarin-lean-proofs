@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.SsiReference.CS39_1_acceptance_requires_resolved_assertion_method
+
+theorem TamarinProofs.Large.ssi_reference.ss_theory.CS39_1_acceptance_requires_resolved_assertion_method.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.CS39_1_acceptance_requires_resolved_assertion_method.deep :=
+  _root_.Reference_SSI.CS39_1_acceptance_requires_resolved_assertion_method.holds

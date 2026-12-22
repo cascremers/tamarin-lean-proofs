@@ -1,0 +1,19 @@
+SPDX-License-Identifier: CC-BY-4.0
+
+The Tamarin models and saved proof output in the files listed below are
+licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0). This license also covers copies embedded in the Lean sources.
+
+https://creativecommons.org/licenses/by/4.0/
+
+  spdm121_mode_switch_attack.spthy
+
+Attribution
+Cas Cremers, Alexander Dax, Aurora Naska
+Breaking and Provably Restoring Authentication: A Formal Analysis of SPDM
+1.2 including Cross-Protocol Attacks
+ACM CCS 2025
+https://doi.org/10.1145/3719027.3744865
+
+Model release
+https://doi.org/10.5281/zenodo.15497060

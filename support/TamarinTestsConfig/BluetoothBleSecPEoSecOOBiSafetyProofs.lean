@@ -1,0 +1,46 @@
+import TamarinTestsConfig.BluetoothBleSecPEoSecOOBi
+import TamarinTestsConfig.BluetoothSafetyProofs
+
+namespace BluetoothLowEnergyPairing_SecPEoSecOOBi
+
+/-- Each rule producing one of these names requires another name in the list. -/
+private def missing : List String :=
+  [ "InitiatorFinishedSecPairing",
+    "ResponderFinishedSecPairing",
+    "InitSecExpectKeysize",
+    "RespSecExpectKeysize",
+    "InitEndedDHKeyCheck",
+    "RespEndedDHKeyCheck",
+    "InitSendDHKeyCheck",
+    "RespEndedStep2",
+    "InitEndedStep2",
+    "RespDoneSecOOBexchange",
+    "InitSecPESendRandom2",
+    "RespWaitOOBOutput",
+    "InitOOBchannel",
+    "InitSecPESendConfirm2",
+    "InitSecPEEndPart1",
+    "InitSecPESendRandom1",
+    "InitSecPESendConfirm1",
+    "InitUserProceed",
+    "RespTriggerUserInteraction" ]
+
+private theorem closedMissing : Bluetooth.Functionality.closed deep missing = true := by
+  decide +kernel
+
+theorem secPEo_secOOBi_auth_init_proof : secPEo_secOOBi_auth_init :=
+  Bluetooth.Safety.of_closed deep missing closedMissing secPEo_secOOBi_auth_init.deep rfl (by decide +kernel)
+
+theorem secPEo_secOOBi_auth_resp_proof : secPEo_secOOBi_auth_resp :=
+  Bluetooth.Safety.of_closed deep missing closedMissing secPEo_secOOBi_auth_resp.deep rfl (by decide +kernel)
+
+theorem secPEo_secOOBi_weaksecret_init_proof : secPEo_secOOBi_weaksecret_init :=
+  Bluetooth.Safety.of_closed deep missing closedMissing secPEo_secOOBi_weaksecret_init.deep rfl (by decide +kernel)
+
+theorem secPEo_secOOBi_weaksecret_resp_proof : secPEo_secOOBi_weaksecret_resp :=
+  Bluetooth.Safety.of_closed deep missing closedMissing secPEo_secOOBi_weaksecret_resp.deep rfl (by decide +kernel)
+
+theorem secPEo_secOOBi_double_impersonation_proof : secPEo_secOOBi_double_impersonation :=
+  Bluetooth.Safety.of_closed deep missing closedMissing secPEo_secOOBi_double_impersonation.deep rfl (by decide +kernel)
+
+end BluetoothLowEnergyPairing_SecPEoSecOOBi

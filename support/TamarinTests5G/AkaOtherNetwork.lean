@@ -1,0 +1,90 @@
+import TamarinTests5G.AkaSuffix
+
+namespace AkaSuffix
+
+/-- Two sessions with distinct network identifiers. Check each secrecy assertion on the same restricted trace. -/
+def stepsOtherNetwork := r#"
+def bsOther1 : TamarinDyLean.Replay.Bindings := [(⟨"idSN", .fresh⟩, .fresh 78)]
+def iOther1 : transition.Input := ⟨.rule ⟨4, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bsOther1, [])⟩
+def sOther1 : ExecTrace := runStep transition s27 iOther1
+theorem rOther1 : sOther1.Reachable transition := reachable_step r27 iOther1 (TamarinDyLean.Replay.wf sig «5G_aka».init_servNet.deep bsOther1 (by native_decide) (by native_decide))
+def iOther2 : transition.Input := ⟨.isend, (.app "union" [.pub "1", .pub "1"] : GTerm).eval sig⟩
+def sOther2 : ExecTrace := runStep transition sOther1 iOther2
+theorem rOther2 : sOther2.Reachable transition := reachable_step rOther1 iOther2 (Deriv.sound sig sOther1 (.app "union" [.pub "1", .pub "1"]) _ (by native_decide))
+def bsOther3 : TamarinDyLean.Replay.Bindings := [(⟨"R", .fresh⟩, .fresh 84), (⟨"idHN", .fresh⟩, .fresh 7), (⟨"k", .fresh⟩, .fresh 13), (⟨"sqn_root", .fresh⟩, .fresh 14), (⟨"supi", .fresh⟩, .fresh 12), (⟨"tid", .fresh⟩, .fresh 85), (⟨"pk_HN", .msg⟩, .app "pk" [.fresh 6])]
+def iOther3 : transition.Input := ⟨.rule ⟨12, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bsOther3, [16, 10])⟩
+def sOther3 : ExecTrace := runStep transition sOther2 iOther3
+theorem rOther3 : sOther3.Reachable transition := reachable_step rOther2 iOther3 (TamarinDyLean.Replay.wf sig «5G_aka».ue_send_attachReq.deep bsOther3 (by native_decide) (by native_decide))
+def iOther4 : transition.Input := ⟨.isend, (.app "pair" [.app "aenc" [.app "pair" [.fresh 12, .fresh 84], .app "pk" [.fresh 6]], .fresh 7] : GTerm).eval sig⟩
+def sOther4 : ExecTrace := runStep transition sOther3 iOther4
+theorem rOther4 : sOther4.Reachable transition := reachable_step rOther3 iOther4 (Deriv.sound sig sOther3 (.app "pair" [.app "fst" [.sent 88], .app "fst" [.sent 11]]) _ (by native_decide))
+def bsOther5 : TamarinDyLean.Replay.Bindings := [(⟨"idSN", .fresh⟩, .fresh 78), (⟨"tid", .fresh⟩, .fresh 91), (⟨"SNID", .msg⟩, .app "pair" [.pub "5G", .fresh 78]), (⟨"conc_supi", .msg⟩, .app "aenc" [.app "pair" [.fresh 12, .fresh 84], .app "pk" [.fresh 6]]), (⟨"idHN", .msg⟩, .fresh 7)]
+def iOther5 : transition.Input := ⟨.rule ⟨13, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bsOther5, [80, 90])⟩
+def sOther5 : ExecTrace := runStep transition sOther4 iOther5
+theorem rOther5 : sOther5.Reachable transition := reachable_step rOther4 iOther5 (TamarinDyLean.Replay.wf sig «5G_aka».seaf_receive_attachReq_send_air.deep bsOther5 (by native_decide) (by native_decide))
+def bsOther6 : TamarinDyLean.Replay.Bindings := [(⟨"A", .msg⟩, .fresh 78), (⟨"B", .msg⟩, .fresh 7), (⟨"m", .msg⟩, .app "pair" [.pub "air", .app "pair" [.app "pair" [.app "aenc" [.app "pair" [.fresh 12, .fresh 84], .app "pk" [.fresh 6]], .fresh 7], .app "pair" [.pub "5G", .fresh 78]]])]
+def iOther6 : transition.Input := ⟨.rule ⟨0, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bsOther6, [94])⟩
+def sOther6 : ExecTrace := runStep transition sOther5 iOther6
+theorem rOther6 : sOther6.Reachable transition := reachable_step rOther5 iOther6 (TamarinDyLean.Replay.wf sig «5G_aka».send_secure.deep bsOther6 (by native_decide) (by native_decide))
+def bsOther7 : TamarinDyLean.Replay.Bindings := [(⟨"A", .msg⟩, .fresh 78), (⟨"B", .msg⟩, .fresh 7), (⟨"m", .msg⟩, .app "pair" [.pub "air", .app "pair" [.app "pair" [.app "aenc" [.app "pair" [.fresh 12, .fresh 84], .app "pk" [.fresh 6]], .fresh 7], .app "pair" [.pub "5G", .fresh 78]]])]
+def iOther7 : transition.Input := ⟨.rule ⟨1, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bsOther7, [96])⟩
+def sOther7 : ExecTrace := runStep transition sOther6 iOther7
+theorem rOther7 : sOther7.Reachable transition := reachable_step rOther6 iOther7 (TamarinDyLean.Replay.wf sig «5G_aka».receive_secure.deep bsOther7 (by native_decide) (by native_decide))
+def bsOther8 : TamarinDyLean.Replay.Bindings := [(⟨"R", .fresh⟩, .fresh 84), (⟨"RAND", .fresh⟩, .fresh 99), (⟨"idHN", .fresh⟩, .fresh 7), (⟨"k", .fresh⟩, .fresh 13), (⟨"sk_HN", .fresh⟩, .fresh 6), (⟨"sqn_root", .fresh⟩, .fresh 14), (⟨"supi", .fresh⟩, .fresh 12), (⟨"tid", .fresh⟩, .fresh 100), (⟨"SqnHSS", .msg⟩, .app "union" [.fresh 14, .app "union" [.pub "1", .pub "1"]]), (⟨"count", .msg⟩, .app "union" [.pub "1", .pub "1"]), (⟨"idSN", .msg⟩, .fresh 78)]
+def iOther8 : transition.Input := ⟨.rule ⟨14, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bsOther8, [9, 98, 16, 38, 83])⟩
+def sOther8 : ExecTrace := runStep transition sOther7 iOther8
+theorem rOther8 : sOther8.Reachable transition := reachable_step rOther7 iOther8 (TamarinDyLean.Replay.wf sig «5G_aka».hss_receive_air_send_aia.deep bsOther8 (by native_decide) (by native_decide))
+def bsOther9 : TamarinDyLean.Replay.Bindings := [(⟨"A", .msg⟩, .fresh 7), (⟨"B", .msg⟩, .fresh 78), (⟨"m", .msg⟩, .app "pair" [.pub "aia", .app "pair" [.fresh 99, .app "pair" [.app "SHA256" [.app "KDF" [.app "pair" [.app "f3" [.fresh 13, .fresh 99], .app "f4" [.fresh 13, .fresh 99]], .app "pair" [.app "pair" [.pub "5G", .fresh 78], .app "pair" [.app "f2" [.fresh 13, .fresh 99], .fresh 99]]], .fresh 99], .app "pair" [.app "KDF" [.app "KDF" [.app "pair" [.app "f3" [.fresh 13, .fresh 99], .app "f4" [.fresh 13, .fresh 99]], .app "pair" [.app "pair" [.pub "5G", .fresh 78], .app "xor" [.app "f5" [.fresh 13, .fresh 99], .app "union" [.fresh 14, .app "union" [.app "union" [.pub "1", .pub "1"], .pub "1"]]]]], .app "pair" [.pub "5G", .fresh 78]], .app "pair" [.app "xor" [.app "f5" [.fresh 13, .fresh 99], .app "union" [.fresh 14, .app "union" [.app "union" [.pub "1", .pub "1"], .pub "1"]]], .app "f1" [.fresh 13, .app "pair" [.app "union" [.fresh 14, .app "union" [.app "union" [.pub "1", .pub "1"], .pub "1"]], .fresh 99]]]]]]])]
+def iOther9 : transition.Input := ⟨.rule ⟨0, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bsOther9, [104])⟩
+def sOther9 : ExecTrace := runStep transition sOther8 iOther9
+theorem rOther9 : sOther9.Reachable transition := reachable_step rOther8 iOther9 (TamarinDyLean.Replay.wf sig «5G_aka».send_secure.deep bsOther9 (by native_decide) (by native_decide))
+def bsOther10 : TamarinDyLean.Replay.Bindings := [(⟨"A", .msg⟩, .fresh 7), (⟨"B", .msg⟩, .fresh 78), (⟨"m", .msg⟩, .app "pair" [.pub "aia", .app "pair" [.fresh 99, .app "pair" [.app "SHA256" [.app "KDF" [.app "pair" [.app "f3" [.fresh 13, .fresh 99], .app "f4" [.fresh 13, .fresh 99]], .app "pair" [.app "pair" [.pub "5G", .fresh 78], .app "pair" [.app "f2" [.fresh 13, .fresh 99], .fresh 99]]], .fresh 99], .app "pair" [.app "KDF" [.app "KDF" [.app "pair" [.app "f3" [.fresh 13, .fresh 99], .app "f4" [.fresh 13, .fresh 99]], .app "pair" [.app "pair" [.pub "5G", .fresh 78], .app "xor" [.app "f5" [.fresh 13, .fresh 99], .app "union" [.fresh 14, .app "union" [.app "union" [.pub "1", .pub "1"], .pub "1"]]]]], .app "pair" [.pub "5G", .fresh 78]], .app "pair" [.app "xor" [.app "f5" [.fresh 13, .fresh 99], .app "union" [.fresh 14, .app "union" [.app "union" [.pub "1", .pub "1"], .pub "1"]]], .app "f1" [.fresh 13, .app "pair" [.app "union" [.fresh 14, .app "union" [.app "union" [.pub "1", .pub "1"], .pub "1"]], .fresh 99]]]]]]])]
+def iOther10 : transition.Input := ⟨.rule ⟨1, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bsOther10, [106])⟩
+def sOther10 : ExecTrace := runStep transition sOther9 iOther10
+theorem rOther10 : sOther10.Reachable transition := reachable_step rOther9 iOther10 (TamarinDyLean.Replay.wf sig «5G_aka».receive_secure.deep bsOther10 (by native_decide) (by native_decide))
+def bsOther11 : TamarinDyLean.Replay.Bindings := [(⟨"idSN", .fresh⟩, .fresh 78), (⟨"tid", .fresh⟩, .fresh 91), (⟨"AUTN", .msg⟩, .app "pair" [.app "xor" [.app "f5" [.fresh 13, .fresh 99], .app "union" [.fresh 14, .app "union" [.app "union" [.pub "1", .pub "1"], .pub "1"]]], .app "f1" [.fresh 13, .app "pair" [.app "union" [.fresh 14, .app "union" [.app "union" [.pub "1", .pub "1"], .pub "1"]], .fresh 99]]]), (⟨"HXRES_star", .msg⟩, .app "SHA256" [.app "KDF" [.app "pair" [.app "f3" [.fresh 13, .fresh 99], .app "f4" [.fresh 13, .fresh 99]], .app "pair" [.app "pair" [.pub "5G", .fresh 78], .app "pair" [.app "f2" [.fresh 13, .fresh 99], .fresh 99]]], .fresh 99]), (⟨"K_seaf", .msg⟩, .app "KDF" [.app "KDF" [.app "pair" [.app "f3" [.fresh 13, .fresh 99], .app "f4" [.fresh 13, .fresh 99]], .app "pair" [.app "pair" [.pub "5G", .fresh 78], .app "xor" [.app "f5" [.fresh 13, .fresh 99], .app "union" [.fresh 14, .app "union" [.app "union" [.pub "1", .pub "1"], .pub "1"]]]]], .app "pair" [.pub "5G", .fresh 78]]), (⟨"RAND", .msg⟩, .fresh 99), (⟨"SNID", .msg⟩, .app "pair" [.pub "5G", .fresh 78]), (⟨"conc_supi", .msg⟩, .app "aenc" [.app "pair" [.fresh 12, .fresh 84], .app "pk" [.fresh 6]]), (⟨"idHN", .msg⟩, .fresh 7)]
+def iOther11 : transition.Input := ⟨.rule ⟨15, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bsOther11, [93, 108])⟩
+def sOther11 : ExecTrace := runStep transition sOther10 iOther11
+theorem rOther11 : sOther11.Reachable transition := reachable_step rOther10 iOther11 (TamarinDyLean.Replay.wf sig «5G_aka».seaf_receive_aia_send_authReq.deep bsOther11 (by native_decide) (by native_decide))
+def iOther12 : transition.Input := ⟨.isend, (.app "pair" [.fresh 99, .app "pair" [.app "pair" [.app "xor" [.app "f5" [.fresh 13, .fresh 99], .app "union" [.fresh 14, .app "union" [.app "union" [.pub "1", .pub "1"], .pub "1"]]], .app "f1" [.fresh 13, .app "pair" [.app "union" [.fresh 14, .app "union" [.app "union" [.pub "1", .pub "1"], .pub "1"]], .fresh 99]]], .app "pair" [.pub "5G", .fresh 78]]] : GTerm).eval sig⟩
+def sOther12 : ExecTrace := runStep transition sOther11 iOther12
+theorem rOther12 : sOther12.Reachable transition := reachable_step rOther11 iOther12 (Deriv.sound sig sOther11 (.app "pair" [.app "fst" [.sent 111], .app "pair" [.app "pair" [.app "fst" [.app "fst" [.app "snd" [.sent 111]]], .app "snd" [.app "fst" [.app "snd" [.sent 111]]]], .app "pair" [.pub "5G", .app "snd" [.sent 81]]]]) _ (by native_decide))
+def bsOther13 : TamarinDyLean.Replay.Bindings := [(⟨"idHN", .fresh⟩, .fresh 7), (⟨"k", .fresh⟩, .fresh 13), (⟨"sqn_root", .fresh⟩, .fresh 14), (⟨"supi", .fresh⟩, .fresh 12), (⟨"tid", .fresh⟩, .fresh 85), (⟨"RAND", .msg⟩, .fresh 99), (⟨"SqnUE", .msg⟩, .app "union" [.fresh 14, .app "union" [.pub "1", .pub "1"]]), (⟨"count", .msg⟩, .app "union" [.pub "1", .pub "1"]), (⟨"dif", .msg⟩, .pub "1"), (⟨"idSN", .msg⟩, .fresh 78)]
+def iOther13 : transition.Input := ⟨.rule ⟨16, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bsOther13, [87, 51, 113])⟩
+def sOther13 : ExecTrace := runStep transition sOther12 iOther13
+theorem rOther13 : sOther13.Reachable transition := reachable_step rOther12 iOther13 (TamarinDyLean.Replay.wf sig «5G_aka».ue_receive_authReq_freshness_success_send_authResp.deep bsOther13 (by native_decide) (by native_decide))
+def iOther14 : transition.Input := ⟨.isend, (.app "KDF" [.app "pair" [.app "f3" [.fresh 13, .fresh 99], .app "f4" [.fresh 13, .fresh 99]], .app "pair" [.app "pair" [.pub "5G", .fresh 78], .app "pair" [.app "f2" [.fresh 13, .fresh 99], .fresh 99]]] : GTerm).eval sig⟩
+def sOther14 : ExecTrace := runStep transition sOther13 iOther14
+theorem rOther14 : sOther14.Reachable transition := reachable_step rOther13 iOther14 (Deriv.sound sig sOther13 (.sent 117) _ (by native_decide))
+def bsOther15 : TamarinDyLean.Replay.Bindings := [(⟨"idSN", .fresh⟩, .fresh 78), (⟨"tid", .fresh⟩, .fresh 91), (⟨"K_seaf", .msg⟩, .app "KDF" [.app "KDF" [.app "pair" [.app "f3" [.fresh 13, .fresh 99], .app "f4" [.fresh 13, .fresh 99]], .app "pair" [.app "pair" [.pub "5G", .fresh 78], .app "xor" [.app "f5" [.fresh 13, .fresh 99], .app "union" [.fresh 14, .app "union" [.app "union" [.pub "1", .pub "1"], .pub "1"]]]]], .app "pair" [.pub "5G", .fresh 78]]), (⟨"RAND", .msg⟩, .fresh 99), (⟨"RES_star", .msg⟩, .app "KDF" [.app "pair" [.app "f3" [.fresh 13, .fresh 99], .app "f4" [.fresh 13, .fresh 99]], .app "pair" [.app "pair" [.pub "5G", .fresh 78], .app "pair" [.app "f2" [.fresh 13, .fresh 99], .fresh 99]]]), (⟨"SNID", .msg⟩, .app "pair" [.pub "5G", .fresh 78]), (⟨"conc_supi", .msg⟩, .app "aenc" [.app "pair" [.fresh 12, .fresh 84], .app "pk" [.fresh 6]]), (⟨"idHN", .msg⟩, .fresh 7)]
+def iOther15 : transition.Input := ⟨.rule ⟨18, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bsOther15, [110, 119])⟩
+def sOther15 : ExecTrace := runStep transition sOther14 iOther15
+theorem rOther15 : sOther15.Reachable transition := reachable_step rOther14 iOther15 (TamarinDyLean.Replay.wf sig «5G_aka».seaf_receive_authResp_send_ac.deep bsOther15 (by native_decide) (by native_decide))
+def bsOther16 : TamarinDyLean.Replay.Bindings := [(⟨"A", .msg⟩, .fresh 78), (⟨"B", .msg⟩, .fresh 7), (⟨"m", .msg⟩, .app "pair" [.pub "ac", .app "pair" [.app "KDF" [.app "pair" [.app "f3" [.fresh 13, .fresh 99], .app "f4" [.fresh 13, .fresh 99]], .app "pair" [.app "pair" [.pub "5G", .fresh 78], .app "pair" [.app "f2" [.fresh 13, .fresh 99], .fresh 99]]], .app "pair" [.app "pair" [.app "aenc" [.app "pair" [.fresh 12, .fresh 84], .app "pk" [.fresh 6]], .fresh 7], .app "pair" [.pub "5G", .fresh 78]]]])]
+def iOther16 : transition.Input := ⟨.rule ⟨0, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bsOther16, [122])⟩
+def sOther16 : ExecTrace := runStep transition sOther15 iOther16
+theorem rOther16 : sOther16.Reachable transition := reachable_step rOther15 iOther16 (TamarinDyLean.Replay.wf sig «5G_aka».send_secure.deep bsOther16 (by native_decide) (by native_decide))
+def bsOther17 : TamarinDyLean.Replay.Bindings := [(⟨"A", .msg⟩, .fresh 78), (⟨"B", .msg⟩, .fresh 7), (⟨"m", .msg⟩, .app "pair" [.pub "ac", .app "pair" [.app "KDF" [.app "pair" [.app "f3" [.fresh 13, .fresh 99], .app "f4" [.fresh 13, .fresh 99]], .app "pair" [.app "pair" [.pub "5G", .fresh 78], .app "pair" [.app "f2" [.fresh 13, .fresh 99], .fresh 99]]], .app "pair" [.app "pair" [.app "aenc" [.app "pair" [.fresh 12, .fresh 84], .app "pk" [.fresh 6]], .fresh 7], .app "pair" [.pub "5G", .fresh 78]]]])]
+def iOther17 : transition.Input := ⟨.rule ⟨1, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bsOther17, [124])⟩
+def sOther17 : ExecTrace := runStep transition sOther16 iOther17
+theorem rOther17 : sOther17.Reachable transition := reachable_step rOther16 iOther17 (TamarinDyLean.Replay.wf sig «5G_aka».receive_secure.deep bsOther17 (by native_decide) (by native_decide))
+def bsOther18 : TamarinDyLean.Replay.Bindings := [(⟨"RAND", .fresh⟩, .fresh 99), (⟨"idHN", .fresh⟩, .fresh 7), (⟨"k", .fresh⟩, .fresh 13), (⟨"sk_HN", .fresh⟩, .fresh 6), (⟨"sqn_root", .fresh⟩, .fresh 14), (⟨"supi", .fresh⟩, .fresh 12), (⟨"tid", .fresh⟩, .fresh 100), (⟨"Sqn", .msg⟩, .app "union" [.fresh 14, .app "union" [.app "union" [.pub "1", .pub "1"], .pub "1"]]), (⟨"XRES_star", .msg⟩, .app "KDF" [.app "pair" [.app "f3" [.fresh 13, .fresh 99], .app "f4" [.fresh 13, .fresh 99]], .app "pair" [.app "pair" [.pub "5G", .fresh 78], .app "pair" [.app "f2" [.fresh 13, .fresh 99], .fresh 99]]]), (⟨"idSN", .msg⟩, .fresh 78), (⟨"suci", .msg⟩, .app "pair" [.app "aenc" [.app "pair" [.fresh 12, .fresh 84], .app "pk" [.fresh 6]], .fresh 7])]
+def iOther18 : transition.Input := ⟨.rule ⟨20, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bsOther18, [102, 126])⟩
+def sOther18 : ExecTrace := runStep transition sOther17 iOther18
+theorem rOther18 : sOther18.Reachable transition := reachable_step rOther17 iOther18 (TamarinDyLean.Replay.wf sig «5G_aka».hss_receive_ac_send_aca.deep bsOther18 (by native_decide) (by native_decide))
+def bsOther19 : TamarinDyLean.Replay.Bindings := [(⟨"A", .msg⟩, .fresh 7), (⟨"B", .msg⟩, .fresh 78), (⟨"m", .msg⟩, .app "pair" [.pub "aca", .app "pair" [.pub "confirm", .fresh 12]])]
+def iOther19 : transition.Input := ⟨.rule ⟨0, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bsOther19, [128])⟩
+def sOther19 : ExecTrace := runStep transition sOther18 iOther19
+theorem rOther19 : sOther19.Reachable transition := reachable_step rOther18 iOther19 (TamarinDyLean.Replay.wf sig «5G_aka».send_secure.deep bsOther19 (by native_decide) (by native_decide))
+def bsOther20 : TamarinDyLean.Replay.Bindings := [(⟨"A", .msg⟩, .fresh 7), (⟨"B", .msg⟩, .fresh 78), (⟨"m", .msg⟩, .app "pair" [.pub "aca", .app "pair" [.pub "confirm", .fresh 12]])]
+def iOther20 : transition.Input := ⟨.rule ⟨3, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bsOther20, [130])⟩
+def sOther20 : ExecTrace := runStep transition sOther19 iOther20
+theorem rOther20 : sOther20.Reachable transition := reachable_step rOther19 iOther20 (TamarinDyLean.Replay.wf sig «5G_aka».secureChannel_compromised_out.deep bsOther20 (by native_decide) (by native_decide))
+def iOther21 : transition.Input := ⟨.isend, (.fresh 12 : GTerm).eval sig⟩
+def sOther21 : ExecTrace := runStep transition sOther20 iOther21
+theorem rOther21 : sOther21.Reachable transition := reachable_step rOther20 iOther21 (Deriv.sound sig sOther20 (.app "snd" [.app "snd" [.sent 132]]) _ (by native_decide))
+theorem linearOther21 : Linear TamarinDyLean.DFact sOther21 := linear_of_nodup sOther21 (by native_decide)
+theorem restrictionsOther21 : theoryData.restrictionsHold sOther21 := TamarinDyLean.Replay.restrictions _ _ (by native_decide)
+"#
+
+end AkaSuffix

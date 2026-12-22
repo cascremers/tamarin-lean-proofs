@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsConfig.BluetoothBleSecPEiSecPEioFunctionalProofs
+
+theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.ble_SecPEiSecPEio.secPEi_secPEio_functional.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothLowEnergyPairing_SecPEiSecPEio.deep _root_.BluetoothLowEnergyPairing_SecPEiSecPEio.secPEi_secPEio_functional.deep :=
+  _root_.BluetoothLowEnergyPairing_SecPEiSecPEio.secPEi_secPEio_functional.holds

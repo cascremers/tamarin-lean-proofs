@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinReplay.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_ShHh_untrained.functional
+
+theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_ShHh_untrained.functional.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.aletheaD_vot_HE_ShHh_untrained.deep _root_.aletheaD_vot_HE_ShHh_untrained.functional.deep :=
+  _root_.aletheaD_vot_HE_ShHh_untrained.functional.holds

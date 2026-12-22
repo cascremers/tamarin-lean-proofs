@@ -1,0 +1,31 @@
+[[file]]
+path = "csf26-ac/fast/KCL07.spthy"
+module = "TamarinTestsTrace.Csf26KCL07"
+
+[[file]]
+path = "csf26-ac/fast/NSLPK3xor.spthy"
+module = "TamarinTestsTrace.Csf26NSLPK3xor"
+
+[[file]]
+path = "csf26-ac/fast/chaum_offline_anonymity.spthy"
+module = "TamarinTestsTrace.Csf26ChaumOfflineAnonymity"
+
+[[file]]
+path = "csf26-ac/jcs19-xor-UD/LAK06_state.spthy"
+module = "TamarinTestsTrace.Csf26LAK06state"
+
+[[file]]
+path = "csf26-ac/jcs19-xor-UD/LD07.spthy"
+module = "TamarinTestsTrace.Csf26LD07"
+
+[[file]]
+path = "csf26-ac/jcs19-xor-UD/OTYT06.spthy"
+module = "TamarinTestsTrace.Csf26OTYT06"
+
+[[file]]
+path = "csf26-ac/multiset-UD/csf18-alethea/alethea_selectionphase_malS.spthy"
+module = "TamarinTestsTrace.ACAletheaSelectionMalS"
+
+[[file]]
+path = "csf26-ac/toy_voting_system/toy_voting_system_not_diff.spthy"
+module = "TamarinTestsTrace.ToyVotingSystem"

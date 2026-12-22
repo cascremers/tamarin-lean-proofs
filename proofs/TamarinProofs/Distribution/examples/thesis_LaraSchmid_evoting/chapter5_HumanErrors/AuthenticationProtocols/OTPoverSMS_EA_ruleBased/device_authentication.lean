@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsConfig.OTPoverSMSEARuleBasedProofs
+
+theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.OTPoverSMS_EA_ruleBased.device_authentication.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.OTPoverSMS_EA_ruleBased.deep _root_.OTPoverSMS_EA_ruleBased.device_authentication.deep :=
+  _root_.OTPoverSMS_EA_ruleBased.device_authentication.holds

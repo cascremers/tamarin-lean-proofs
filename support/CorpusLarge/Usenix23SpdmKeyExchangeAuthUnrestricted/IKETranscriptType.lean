@@ -1,0 +1,7 @@
+import CorpusLarge.Usenix23SpdmKeyExchangeAuth.IKETranscriptType
+import CorpusLarge.Usenix23SpdmKeyExchangeAuthUnrestricted.Admissibility
+
+theorem spdm_kex_unrestricted.IKETranscriptType.proof : spdm_kex_unrestricted.IKETranscriptType :=
+  spdm_kex_unrestricted.of_fast spdm_kex.IKETranscriptType.proof
+
+#tamarin_check_axioms spdm_kex_unrestricted.IKETranscriptType.proof

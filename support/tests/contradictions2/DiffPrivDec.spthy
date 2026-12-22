@@ -1,0 +1,37 @@
+/* 
+STATUS: Tamarin says equivalence holds whereas an equality can be observed on the right (and not on the left) 
+between the output x and mysenc(mysdec(x))
+*/
+
+theory DiffPrivDec
+begin
+
+functions: mysenc/1, mysdec/1[private]
+equations: mysdec(mysenc(x)) = x
+
+
+/*************************************
+PROTOCOL
+*************************************/
+
+rule Init:
+  [ Fr(~n) ]
+  --[Once()]->
+  [ Out(diff(~n,mysenc(~n)))]
+
+rule Sdec:
+[In(x)] --[Oncebis()]-> [Out(mysdec(x))]
+
+// When this rule is added, Tamarin finds the expected attack.
+/*
+rule Senc:
+[In(x)] --[]-> [Out(mysenc(x))]
+*/
+
+restriction once:
+  "All #i #j. Once()@i & Once()@j ==> #i = #j"
+
+restriction oncebis:
+  "All #i #j. Oncebis()@i & Oncebis()@j ==> #i = #j"
+
+end

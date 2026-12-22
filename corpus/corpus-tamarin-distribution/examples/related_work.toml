@@ -1,0 +1,239 @@
+# Settings for examples/related_work/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[file]]
+path = "related_work/SAPIC_K_POST15/pkcs11-templates.spthy"
+module = "TamarinTestsTrace.Post15Pkcs11Templates"
+
+[[file]]
+path = "related_work/AIF_Moedersheim_CCS10/Keyserver.spthy"
+
+[file.paper]
+reference = "Simon Meier: \"Advancing automated security protocol verification\", PhD thesis, ETH Zurich, 2013"
+url = "https://doi.org/10.3929/ethz-a-009790675"
+notes = "Table 9.2 (p. 161) and Section 9.3.2 (pp. 162-163) report Tamarin's results for these models of related work: Security Device and Contract Signing [ARR11], Keyserver [Mod10a], Exclusive Secrets and Envelope [DKRS11], all verified. The text names each problem's main property and its invariants, which match the lemmas one to one; the reachability lemmas are covered by the statement that every problem includes an honest-execution sanity check. The Envelope file has the reboot rule commented out, i.e. it is Problem 9 (no reboot)."
+
+[[file.claim]]
+lemma = "Knows_Honest_Key_imp_Revoked"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Problem 6 (keyserver): Tamarin verifies in 0.2 s that all keys of honest clients known to the adversary were revoked beforehand."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=162"
+
+[[file]]
+path = "related_work/StatVerif_ARR_CSF11/StatVerif_GM_Contract_Signing.spthy"
+
+[file.paper]
+reference = "Simon Meier: \"Advancing automated security protocol verification\", PhD thesis, ETH Zurich, 2013"
+url = "https://doi.org/10.3929/ethz-a-009790675"
+notes = "Table 9.2 (p. 161) and Section 9.3.2 (pp. 162-163) report Tamarin's results for these models of related work: Security Device and Contract Signing [ARR11], Keyserver [Mod10a], Exclusive Secrets and Envelope [DKRS11], all verified. The text names each problem's main property and its invariants, which match the lemmas one to one; the reachability lemmas are covered by the statement that every problem includes an honest-execution sanity check. The Envelope file has the reboot rule commented out, i.e. it is Problem 9 (no reboot)."
+
+[[file.claim]]
+lemma = "aborted_and_resolved_exclusive"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Problem 5: Tamarin proves the fairness property (no contract is both aborted and resolved) in 0.5 s."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=162"
+
+[[file.claim]]
+lemma = "aborted_contract_reachable"
+result = "verified"
+kind = "author group claim"
+evidence = "The thesis states that all verification problems include sanity checks proving the existence of an honest execution."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=161"
+
+[[file.claim]]
+lemma = "resolved1_contract_reachable"
+result = "verified"
+kind = "author group claim"
+evidence = "The thesis states that all verification problems include sanity checks proving the existence of an honest execution."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=161"
+
+[[file.claim]]
+lemma = "resolved2_contract_reachable"
+result = "verified"
+kind = "author group claim"
+evidence = "The thesis states that all verification problems include sanity checks proving the existence of an honest execution."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=161"
+
+[[file]]
+path = "related_work/StatVerif_ARR_CSF11/StatVerif_Security_Device.spthy"
+
+[file.paper]
+reference = "Simon Meier: \"Advancing automated security protocol verification\", PhD thesis, ETH Zurich, 2013"
+url = "https://doi.org/10.3929/ethz-a-009790675"
+notes = "Table 9.2 (p. 161) and Section 9.3.2 (pp. 162-163) report Tamarin's results for these models of related work: Security Device and Contract Signing [ARR11], Keyserver [Mod10a], Exclusive Secrets and Envelope [DKRS11], all verified. The text names each problem's main property and its invariants, which match the lemmas one to one; the reachability lemmas are covered by the statement that every problem includes an honest-execution sanity check. The Envelope file has the reboot rule commented out, i.e. it is Problem 9 (no reboot)."
+
+[[file.claim]]
+lemma = "secrecy"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Problem 4 verifies the exclusivity property of the security device (0.4 s, one type assertion)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=162"
+
+[[file.claim]]
+lemma = "reachability_left"
+result = "verified"
+kind = "author group claim"
+evidence = "The thesis states that all verification problems include sanity checks proving the existence of an honest execution."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=161"
+
+[[file.claim]]
+lemma = "reachability_right"
+result = "verified"
+kind = "author group claim"
+evidence = "The thesis states that all verification problems include sanity checks proving the existence of an honest execution."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=161"
+
+[[file]]
+path = "related_work/TPM_DKRS_CSF11/Envelope.spthy"
+
+[file.paper]
+reference = "Simon Meier: \"Advancing automated security protocol verification\", PhD thesis, ETH Zurich, 2013"
+url = "https://doi.org/10.3929/ethz-a-009790675"
+notes = "Table 9.2 (p. 161) and Section 9.3.2 (pp. 162-163) report Tamarin's results for these models of related work: Security Device and Contract Signing [ARR11], Keyserver [Mod10a], Exclusive Secrets and Envelope [DKRS11], all verified. The text names each problem's main property and its invariants, which match the lemmas one to one; the reachability lemmas are covered by the statement that every problem includes an honest-execution sanity check. The Envelope file has the reboot rule commented out, i.e. it is Problem 9 (no reboot)."
+
+[[file.claim]]
+lemma = "Secret_and_Denied_exclusive"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Problem 9 (Envelope without reboot): Tamarin verifies the property in 19.6 s using two invariants; the file also keeps a commented 28-step manual proof."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=163"
+
+[[file.claim]]
+lemma = "PCR_Write_charn"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Problems 8 and 9 are verified using two invariants adapted from Problem 7; this is the PCR-write invariant (the other is the sources lemma)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=163"
+
+[[file]]
+path = "related_work/TPM_DKRS_CSF11/TPM_Exclusive_Secrets.spthy"
+
+[file.paper]
+reference = "Simon Meier: \"Advancing automated security protocol verification\", PhD thesis, ETH Zurich, 2013"
+url = "https://doi.org/10.3929/ethz-a-009790675"
+notes = "Table 9.2 (p. 161) and Section 9.3.2 (pp. 162-163) report Tamarin's results for these models of related work: Security Device and Contract Signing [ARR11], Keyserver [Mod10a], Exclusive Secrets and Envelope [DKRS11], all verified. The text names each problem's main property and its invariants, which match the lemmas one to one; the reachability lemmas are covered by the statement that every problem includes an honest-execution sanity check. The Envelope file has the reboot rule commented out, i.e. it is Problem 9 (no reboot)."
+
+[[file.claim]]
+lemma = "exclusive_secrets"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Problem 7: Tamarin verifies the exclusivity property and its two invariants in 1.6 s."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=163"
+
+[[file.claim]]
+lemma = "Unbind_PCR_charn"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Problem 7: the second of the two proven invariants characterizes the TPM state changes during unbinding."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=163"
+
+[[file.claim]]
+lemma = "left_reachable"
+result = "verified"
+kind = "author group claim"
+evidence = "The thesis states that all verification problems include sanity checks proving the existence of an honest execution."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=161"
+
+[[file.claim]]
+lemma = "right_reachable"
+result = "verified"
+kind = "author group claim"
+evidence = "The thesis states that all verification problems include sanity checks proving the existence of an honest execution."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=161"
+
+[[file]]
+path = "related_work/YubiSecure_KS_STM12/Yubikey.spthy"
+
+[file.paper]
+reference = "Robert Künnemann: \"Foundations for analyzing security APIs in the symbolic and computational model\", PhD thesis, École normale supérieure de Cachan, 2014"
+url = "https://theses.hal.science/tel-00942459"
+notes = "Chapter 4 extends Robert Künnemann, Graham Steel: \"YubiSecure? Formal Security Analysis Results for the Yubikey and YubiHSM\", STM 2012 (LNCS 7783, 2013, https://doi.org/10.1007/978-3-642-38004-4_17, verified on dblp), the paper the directory is named after; its PDF could not be retrieved, so the thesis is cited. Section 4.1.2 (pp. 72-73) states that Tamarin proves the absence of replay attacks, injective correspondence and that a login invalidates smaller counters, automatically, for the multiset model (Listing 17); Section 4.3.4 (p. 82) states that all results were also derived with the successor-based model (Listing 19). Appendix listings 18-20 show helper lemmas with partial proofs ending in 'sorry', which are reported as undetermined."
+
+[[file.claim]]
+lemma = "no_replay"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Section 4.3.4: with the successor-based counter model (Listing 19) all results of the chapter, including absence of replay attacks, were also derived."
+url = "https://theses.hal.science/tel-00942459/file/Kunnemann2014.pdf#page=82"
+
+[[file.claim]]
+lemma = "injective_correspondance"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Section 4.3.4: with the successor-based counter model all results, including injective correspondence, were also derived."
+url = "https://theses.hal.science/tel-00942459/file/Kunnemann2014.pdf#page=82"
+
+[[file.claim]]
+lemma = "Login_invalidates_smaller_counters"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Section 4.3.4: with the successor-based counter model all results, including login invalidating smaller counters, were also derived."
+url = "https://theses.hal.science/tel-00942459/file/Kunnemann2014.pdf#page=82"
+
+[[file.claim]]
+lemma = "slightly_weaker_invariant"
+result = "undetermined"
+kind = "saved proof"
+evidence = "The saved proof of this invariant, in the file and in the thesis Listing 19, has branches closed by sorry."
+url = "related_work/YubiSecure_KS_STM12/Yubikey.spthy#L140"
+
+[[file]]
+path = "related_work/YubiSecure_KS_STM12/Yubikey_and_YubiHSM.spthy"
+
+[file.paper]
+reference = "Robert Künnemann: \"Foundations for analyzing security APIs in the symbolic and computational model\", PhD thesis, École normale supérieure de Cachan, 2014"
+url = "https://theses.hal.science/tel-00942459"
+notes = "Chapter 4 extends Robert Künnemann, Graham Steel: \"YubiSecure? Formal Security Analysis Results for the Yubikey and YubiHSM\", STM 2012 (LNCS 7783, 2013, https://doi.org/10.1007/978-3-642-38004-4_17, verified on dblp), the paper the directory is named after; its PDF could not be retrieved, so the thesis is cited. Section 4.1.2 (pp. 72-73) states that Tamarin proves the absence of replay attacks, injective correspondence and that a login invalidates smaller counters, automatically, for the multiset model (Listing 17); Section 4.3.4 (p. 82) states that all results were also derived with the successor-based model (Listing 19). Appendix listings 18-20 show helper lemmas with partial proofs ending in 'sorry', which are reported as undetermined."
+
+[[file.claim]]
+lemma = "one_count_foreach_login"
+result = "undetermined"
+kind = "author result annotation"
+evidence = "The authors note that this lemma cannot be proven at the moment; its saved proof ends in sorry branches."
+url = "related_work/YubiSecure_KS_STM12/Yubikey_and_YubiHSM.spthy#L262"
+
+[[file]]
+path = "related_work/YubiSecure_KS_STM12/Yubikey_and_YubiHSM_multiset.spthy"
+
+[file.paper]
+reference = "Robert Künnemann: \"Foundations for analyzing security APIs in the symbolic and computational model\", PhD thesis, École normale supérieure de Cachan, 2014"
+url = "https://theses.hal.science/tel-00942459"
+notes = "Chapter 4 extends Robert Künnemann, Graham Steel: \"YubiSecure? Formal Security Analysis Results for the Yubikey and YubiHSM\", STM 2012 (LNCS 7783, 2013, https://doi.org/10.1007/978-3-642-38004-4_17, verified on dblp), the paper the directory is named after; its PDF could not be retrieved, so the thesis is cited. Section 4.1.2 (pp. 72-73) states that Tamarin proves the absence of replay attacks, injective correspondence and that a login invalidates smaller counters, automatically, for the multiset model (Listing 17); Section 4.3.4 (p. 82) states that all results were also derived with the successor-based model (Listing 19). Appendix listings 18-20 show helper lemmas with partial proofs ending in 'sorry', which are reported as undetermined."
+
+[[file.claim]]
+lemma = "slightly_weaker_invariant"
+result = "undetermined"
+kind = "saved proof"
+evidence = "The saved proof of this invariant, in the file and in the thesis Listing 18, has branches closed by sorry."
+url = "related_work/YubiSecure_KS_STM12/Yubikey_and_YubiHSM_multiset.spthy#L217"
+
+[[file]]
+path = "related_work/YubiSecure_KS_STM12/Yubikey_multiset.spthy"
+
+[file.paper]
+reference = "Robert Künnemann: \"Foundations for analyzing security APIs in the symbolic and computational model\", PhD thesis, École normale supérieure de Cachan, 2014"
+url = "https://theses.hal.science/tel-00942459"
+notes = "Chapter 4 extends Robert Künnemann, Graham Steel: \"YubiSecure? Formal Security Analysis Results for the Yubikey and YubiHSM\", STM 2012 (LNCS 7783, 2013, https://doi.org/10.1007/978-3-642-38004-4_17, verified on dblp), the paper the directory is named after; its PDF could not be retrieved, so the thesis is cited. Section 4.1.2 (pp. 72-73) states that Tamarin proves the absence of replay attacks, injective correspondence and that a login invalidates smaller counters, automatically, for the multiset model (Listing 17); Section 4.3.4 (p. 82) states that all results were also derived with the successor-based model (Listing 19). Appendix listings 18-20 show helper lemmas with partial proofs ending in 'sorry', which are reported as undetermined."
+
+[[file.claim]]
+lemma = "no_replay"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Section 4.1.2: Tamarin proves the absence of replay attacks completely automatically (multiset counter model)."
+url = "https://theses.hal.science/tel-00942459/file/Kunnemann2014.pdf#page=72"
+
+[[file.claim]]
+lemma = "injective_correspondance"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Section 4.1.2: Tamarin proves injective correspondence between button press and login completely automatically."
+url = "https://theses.hal.science/tel-00942459/file/Kunnemann2014.pdf#page=72"
+
+[[file.claim]]
+lemma = "Login_invalidates_smaller_counters"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Section 4.1.2: Tamarin proves that a successful login invalidates OTPs with smaller counters completely automatically."
+url = "https://theses.hal.science/tel-00942459/file/Kunnemann2014.pdf#page=72"

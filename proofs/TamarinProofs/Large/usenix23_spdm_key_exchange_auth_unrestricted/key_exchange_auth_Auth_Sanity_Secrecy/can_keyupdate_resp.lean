@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.Usenix23SpdmKeyExchangeAuthUnrestricted.can_keyupdate_resp
+
+theorem TamarinProofs.Large.usenix23_spdm_key_exchange_auth_unrestricted.key_exchange_auth_Auth_Sanity_Secrecy.can_keyupdate_resp.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.spdm_kex_unrestricted.deep _root_.spdm_kex_unrestricted.can_keyupdate_resp.deep :=
+  _root_.spdm_kex_unrestricted.can_keyupdate_resp.holds

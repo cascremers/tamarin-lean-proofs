@@ -1,0 +1,38 @@
+# Settings for files directly under examples/ in the Tamarin distribution.
+# See ../README.md for the case descriptor fields.
+
+[[file]]
+path = "examples/Tutorial.spthy"
+
+[file.paper]
+reference = "The Tamarin Team: \"Tamarin Prover Manual: Security Protocol Analysis in the Symbolic Model\" (online manual, sources in manual/src of the Tamarin repository)"
+url = "https://tamarin-prover.com/manual"
+notes = "The manual's first example (manual/src/003_example.md, lines 529-541) prints Tamarin's summary for manual/code/FirstExample.spthy, which was created in 2016 from this tutorial (commit b05e2805 \"Tutorial -> FirstExample\"). The four lemmas have the same names and formulas; the tutorial's model additionally tags the request with '1' and checks it with an Eq restriction. The tutorial's own comments (lines 58-60) say the client's key secrecy can be proven. Reference: documentation, not a dblp publication; text read at the pinned commit of the Tamarin checkout."
+
+[[file.claim]]
+lemma = "Client_session_key_secrecy"
+result = "verified"
+kind = "published run summary"
+evidence = "The manual prints \"Client_session_key_secrecy (all-traces): verified (5 steps)\" for FirstExample.spthy, the later version of this file with the same lemma; the tutorial itself says this secrecy can be proven (line 59)."
+url = "manual/src/003_example.md#L536-L541"
+
+[[file.claim]]
+lemma = "Client_auth"
+result = "verified"
+kind = "published run summary"
+evidence = "The manual prints \"Client_auth (all-traces): verified (11 steps)\" for FirstExample.spthy, the later version of this file with the same lemma."
+url = "manual/src/003_example.md#L536-L541"
+
+[[file.claim]]
+lemma = "Client_auth_injective"
+result = "verified"
+kind = "published run summary"
+evidence = "The manual prints \"Client_auth_injective (all-traces): verified (15 steps)\" for FirstExample.spthy, the later version of this file with the same lemma."
+url = "manual/src/003_example.md#L536-L541"
+
+[[file.claim]]
+lemma = "Client_session_key_honest_setup"
+result = "verified"
+kind = "published run summary"
+evidence = "The manual prints \"Client_session_key_honest_setup (exists-trace): verified (5 steps)\" for FirstExample.spthy, the later version of this file with the same lemma."
+url = "manual/src/003_example.md#L536-L541"

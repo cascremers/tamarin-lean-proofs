@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinReplay.corpus_large.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.Correctness_Samsung_NoAuthAiP_Retail_Low_Auth
+
+theorem TamarinProofs.Large.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.Correctness_Samsung_NoAuthAiP_Retail_Low_Auth.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Visa_PinPlasticAppleSamsung.deep _root_.Visa_PinPlasticAppleSamsung.Correctness_Samsung_NoAuthAiP_Retail_Low_Auth.deep :=
+  _root_.Visa_PinPlasticAppleSamsung.Correctness_Samsung_NoAuthAiP_Retail_Low_Auth.holds

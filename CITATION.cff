@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use these case studies or proofs, please cite the accompanying paper."
+type: software
+title: "Tamarin case studies and proofs in Lean"
+authors:
+  - given-names: Cas
+    family-names: Cremers
+    orcid: "https://orcid.org/0000-0003-0322-2293"
+  - given-names: Kevin
+    family-names: Milner
+    orcid: "https://orcid.org/0000-0002-6328-611X"
+  - given-names: Théophile
+    family-names: Wallez
+    orcid: "https://orcid.org/0009-0007-0547-129X"
+repository-code: "https://github.com/cascremers/tamarin-lean-proofs"
+license: CC-BY-4.0
+preferred-citation:
+  type: report
+  title: >-
+    Formal Semantics for the Tamarin Prover's Language in Lean,
+    enabling Effective Proof Methods and Tamarin Proof Certification
+  authors:
+    - given-names: Cas
+      family-names: Cremers
+      orcid: "https://orcid.org/0000-0003-0322-2293"
+    - given-names: Kevin
+      family-names: Milner
+      orcid: "https://orcid.org/0000-0002-6328-611X"
+    - given-names: Théophile
+      family-names: Wallez
+      orcid: "https://orcid.org/0009-0007-0547-129X"
+  institution:
+    name: Cryptology ePrint Archive
+  number: "2026/3385"
+  year: 2026
+  url: "https://eprint.iacr.org/2026/3385"

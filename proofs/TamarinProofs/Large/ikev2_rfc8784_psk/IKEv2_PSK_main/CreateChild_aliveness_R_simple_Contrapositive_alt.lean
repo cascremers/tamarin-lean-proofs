@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.Ikev2Rfc8784Psk.CreateChild_aliveness_R_simple_Contrapositive_alt
+
+theorem TamarinProofs.Large.ikev2_rfc8784_psk.IKEv2_PSK_main.CreateChild_aliveness_R_simple_Contrapositive_alt.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.IKEv2PSK_main.deep _root_.IKEv2PSK_main.CreateChild_aliveness_R_simple_Contrapositive_alt.deep :=
+  _root_.IKEv2PSK_main.CreateChild_aliveness_R_simple_Contrapositive_alt.holds

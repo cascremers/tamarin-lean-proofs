@@ -1,0 +1,216 @@
+# Settings for examples/csf17/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[file]]
+path = "csf17/commitment-protocol.spthy"
+
+[file.paper]
+reference = "Kevin Milner, Cas Cremers, Jiangshan Yu, Mark Ryan: \"Automatically Detecting the Misuse of Secrets: Foundations, Design Principles, and Applications\". IEEE CSF 2017, pp. 203-216, IEEE, 2017."
+url = "https://doi.org/10.1109/CSF.2017.21"
+notes = "Section 4 of the full version (author postprint on ORBilu, pages 11-15) lists, per protocol, the detection properties verified with Tamarin, and says Tamarin proves the manually formulated invariants (reusable lemmas) automatically. Named properties were matched to detect_sound (soundness), unmatching_implies_detect_* (detection guarantee for past sessions / when W is uncompromised) and matching_detects_later_misuse (detection guarantee after an uncompromised session); [reuse] lemmas get the group claim. Commitment property 2 does not clearly match one lemma, and trace-existence and correct_dolevyao lemmas are not mentioned, so they get no claims."
+
+[[file.claim]]
+lemma = "detect_sound"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Property 1 (soundness: a detection event implies compromise) of the commitment protocol is reported as verified with Tamarin."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=14"
+
+[[file.claim]]
+lemma = "matching_detects_later_misuse"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Property 3 (detection guarantee after an uncompromised session) of the commitment protocol is reported as verified with Tamarin."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=14"
+
+[[file.claim]]
+lemma = "commit_unique"
+result = "verified"
+kind = "author group claim"
+evidence = "The paper says Tamarin automatically proves the manually formulated invariants (reusable lemmas) of its models; this is a [reuse] lemma."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=11"
+
+[[file.claim]]
+lemma = "token_compromise_source"
+result = "verified"
+kind = "author group claim"
+evidence = "The paper says Tamarin automatically proves the manually formulated invariants (reusable lemmas) of its models; this is a [reuse] lemma."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=11"
+
+[[file.claim]]
+lemma = "force_nonce_ordering"
+result = "verified"
+kind = "author group claim"
+evidence = "The paper says Tamarin automatically proves the manually formulated invariants (reusable lemmas) of its models; this is a [reuse] lemma."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=11"
+
+[[file.claim]]
+lemma = "sent_commit_implies_generated"
+result = "verified"
+kind = "author group claim"
+evidence = "The paper says Tamarin automatically proves the manually formulated invariants (reusable lemmas) of its models; this is a [reuse] lemma."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=11"
+
+[[file.claim]]
+lemma = "sessions_injective"
+result = "verified"
+kind = "author group claim"
+evidence = "The paper says Tamarin automatically proves the manually formulated invariants (reusable lemmas) of its models; this is a [reuse] lemma."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=11"
+
+[[file]]
+path = "csf17/counter-protocol.spthy"
+
+[file.paper]
+reference = "Kevin Milner, Cas Cremers, Jiangshan Yu, Mark Ryan: \"Automatically Detecting the Misuse of Secrets: Foundations, Design Principles, and Applications\". IEEE CSF 2017, pp. 203-216, IEEE, 2017."
+url = "https://doi.org/10.1109/CSF.2017.21"
+notes = "Section 4 of the full version (author postprint on ORBilu, pages 11-15) lists, per protocol, the detection properties verified with Tamarin, and says Tamarin proves the manually formulated invariants (reusable lemmas) automatically. Named properties were matched to detect_sound (soundness), unmatching_implies_detect_* (detection guarantee for past sessions / when W is uncompromised) and matching_detects_later_misuse (detection guarantee after an uncompromised session); [reuse] lemmas get the group claim. Commitment property 2 does not clearly match one lemma, and trace-existence and correct_dolevyao lemmas are not mentioned, so they get no claims."
+
+[[file.claim]]
+lemma = "detect_sound"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Property 1 (soundness) of the counter protocol, in the variant where detection implies compromise of sk(I) or sk(R), is reported as verified with Tamarin."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=11"
+
+[[file.claim]]
+lemma = "unmatching_implies_detect_with_R_uncompromised"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Property 2 (detection guarantee for past sessions if sk(R) cannot be compromised) of the counter protocol is reported as verified with Tamarin."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=12"
+
+[[file.claim]]
+lemma = "count_unique"
+result = "verified"
+kind = "author group claim"
+evidence = "The paper says Tamarin automatically proves the manually formulated invariants (reusable lemmas) of its models; this is a [reuse] lemma."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=11"
+
+[[file.claim]]
+lemma = "nonces_unique"
+result = "verified"
+kind = "author group claim"
+evidence = "The paper says Tamarin automatically proves the manually formulated invariants (reusable lemmas) of its models; this is a [reuse] lemma."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=11"
+
+[[file.claim]]
+lemma = "force_nonce_ordering"
+result = "verified"
+kind = "author group claim"
+evidence = "The paper says Tamarin automatically proves the manually formulated invariants (reusable lemmas) of its models; this is a [reuse] lemma."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=11"
+
+[[file.claim]]
+lemma = "injectivity"
+result = "verified"
+kind = "author group claim"
+evidence = "The paper says Tamarin automatically proves the manually formulated invariants (reusable lemmas) of its models; this is a [reuse] lemma."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=11"
+
+[[file]]
+path = "csf17/iso-iec9798-modified.spthy"
+
+[file.paper]
+reference = "Kevin Milner, Cas Cremers, Jiangshan Yu, Mark Ryan: \"Automatically Detecting the Misuse of Secrets: Foundations, Design Principles, and Applications\". IEEE CSF 2017, pp. 203-216, IEEE, 2017."
+url = "https://doi.org/10.1109/CSF.2017.21"
+notes = "Section 4 of the full version (author postprint on ORBilu, pages 11-15) lists, per protocol, the detection properties verified with Tamarin, and says Tamarin proves the manually formulated invariants (reusable lemmas) automatically. Named properties were matched to detect_sound (soundness), unmatching_implies_detect_* (detection guarantee for past sessions / when W is uncompromised) and matching_detects_later_misuse (detection guarantee after an uncompromised session); [reuse] lemmas get the group claim. Commitment property 2 does not clearly match one lemma, and trace-existence and correct_dolevyao lemmas are not mentioned, so they get no claims."
+
+[[file.claim]]
+lemma = "detect_sound"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "The modified ISO-IEC 9798-3-3 protocol is said to achieve the commitment protocol's detection properties, verified with Tamarin; this is the soundness property."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=15"
+
+[[file.claim]]
+lemma = "matching_detects_later_misuse"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "The modified ISO-IEC 9798-3-3 protocol is said to achieve the commitment protocol's detection properties, verified with Tamarin; this is the guarantee after an uncompromised session."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=15"
+
+[[file.claim]]
+lemma = "commit_unique"
+result = "verified"
+kind = "author group claim"
+evidence = "The paper says Tamarin automatically proves the manually formulated invariants (reusable lemmas) of its models; this is a [reuse] lemma."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=11"
+
+[[file.claim]]
+lemma = "token_compromise_source"
+result = "verified"
+kind = "author group claim"
+evidence = "The paper says Tamarin automatically proves the manually formulated invariants (reusable lemmas) of its models; this is a [reuse] lemma."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=11"
+
+[[file.claim]]
+lemma = "force_nonce_ordering"
+result = "verified"
+kind = "author group claim"
+evidence = "The paper says Tamarin automatically proves the manually formulated invariants (reusable lemmas) of its models; this is a [reuse] lemma."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=11"
+
+[[file.claim]]
+lemma = "sent_commit_implies_generated"
+result = "verified"
+kind = "author group claim"
+evidence = "The paper says Tamarin automatically proves the manually formulated invariants (reusable lemmas) of its models; this is a [reuse] lemma."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=11"
+
+[[file.claim]]
+lemma = "sessions_injective"
+result = "verified"
+kind = "author group claim"
+evidence = "The paper says Tamarin automatically proves the manually formulated invariants (reusable lemmas) of its models; this is a [reuse] lemma."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=11"
+
+[[file]]
+path = "csf17/keylessssl-modified.spthy"
+
+[file.paper]
+reference = "Kevin Milner, Cas Cremers, Jiangshan Yu, Mark Ryan: \"Automatically Detecting the Misuse of Secrets: Foundations, Design Principles, and Applications\". IEEE CSF 2017, pp. 203-216, IEEE, 2017."
+url = "https://doi.org/10.1109/CSF.2017.21"
+notes = "Section 4 of the full version (author postprint on ORBilu, pages 11-15) lists, per protocol, the detection properties verified with Tamarin, and says Tamarin proves the manually formulated invariants (reusable lemmas) automatically. Named properties were matched to detect_sound (soundness), unmatching_implies_detect_* (detection guarantee for past sessions / when W is uncompromised) and matching_detects_later_misuse (detection guarantee after an uncompromised session); [reuse] lemmas get the group claim. Commitment property 2 does not clearly match one lemma, and trace-existence and correct_dolevyao lemmas are not mentioned, so they get no claims."
+
+[[file.claim]]
+lemma = "detect_sound"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "The modified Keyless SSL protocol is said to satisfy soundness, with symbolic verification provided in the authors' models."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=13"
+
+[[file.claim]]
+lemma = "unmatching_implies_detect_with_W_uncompromised"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "The modified Keyless SSL protocol is said to satisfy a detection guarantee when W is uncompromised, with symbolic verification provided in the authors' models."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=13"
+
+[[file.claim]]
+lemma = "count_unique"
+result = "verified"
+kind = "author group claim"
+evidence = "The paper says Tamarin automatically proves the manually formulated invariants (reusable lemmas) of its models; this is a [reuse] lemma."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=11"
+
+[[file.claim]]
+lemma = "nonces_unique"
+result = "verified"
+kind = "author group claim"
+evidence = "The paper says Tamarin automatically proves the manually formulated invariants (reusable lemmas) of its models; this is a [reuse] lemma."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=11"
+
+[[file.claim]]
+lemma = "force_nonce_ordering"
+result = "verified"
+kind = "author group claim"
+evidence = "The paper says Tamarin automatically proves the manually formulated invariants (reusable lemmas) of its models; this is a [reuse] lemma."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=11"
+
+[[file.claim]]
+lemma = "injectivity"
+result = "verified"
+kind = "author group claim"
+evidence = "The paper says Tamarin automatically proves the manually formulated invariants (reusable lemmas) of its models; this is a [reuse] lemma."
+url = "https://orbilu.uni.lu/bitstream/10993/32513/1/CSF.pdf#page=11"

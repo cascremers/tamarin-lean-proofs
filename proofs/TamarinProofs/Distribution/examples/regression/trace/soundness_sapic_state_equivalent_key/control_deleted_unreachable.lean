@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTests.SapicRStateEquivalentKeyProofs
+
+theorem TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_state_equivalent_key.control_deleted_unreachable.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessSapicStateEquivalentKey.deep _root_.SoundnessSapicStateEquivalentKey.control_deleted_unreachable.deep :=
+  _root_.SoundnessSapicStateEquivalentKey.control_deleted_unreachable.holds

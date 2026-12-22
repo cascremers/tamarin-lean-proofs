@@ -1,0 +1,364 @@
+# See ../../README.md for the case descriptor fields.
+title = "Matter CASE session establishment"
+
+[source]
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/models/case.spthy"
+licence = "none stated"
+
+[[file]]
+path = "case.spthy"
+sha256 = "da0e753fd1bbedb897a4f1d8f259e920ae13e2e6391386bc3e19b42cb9cb68ad"
+plain = false
+
+[[variant]]
+file = "case.spthy"
+flags = ["LKGT"]
+doc = "README: LKGT adds the clock model"
+namespace = "MatterCASE"
+module = "CorpusLarge.MatterCase.Theory"
+
+[variant.paper]
+reference = "Matter_Case by Nodoame05; no publication found (README: artefact for the SCIS 2027 presentation \"Matter CASEプロトコルにおける鍵漏洩条件の網羅的検証と安全境界の特定\", authors not stated)"
+url = "https://github.com/Nodoame05/Matter_Case/tree/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f"
+notes = "The manifest enables LKGT. SEARCH_EXP only adds restrictions. A trace found with both flags is therefore a witness in the LKGT-only model, for either a verified existential or a falsified universal claim. Accurate-clock runs and unsuccessful searches under extra restrictions do not supply LKGT verdicts. [Supporting source](https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/scripts/run.sh). Reference: from the upstream README only. SCIS (Japanese Symposium on Cryptography and Information Security) is not indexed by dblp and the 2027 meeting is upcoming; title roughly: exhaustive verification of key-compromise conditions and identification of security boundaries in the Matter CASE protocol."
+
+[[variant.claim]]
+lemma = "case_finished"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L2"
+
+[[variant.claim]]
+lemma = "case_finished_sigmafinished"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L3"
+
+[[variant.claim]]
+lemma = "boundary_eph_I"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L4"
+
+[[variant.claim]]
+lemma = "boundary_eph_R"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L5"
+
+[[variant.claim]]
+lemma = "boundary_destId"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L6"
+
+[[variant.claim]]
+lemma = "attack_destId_IPK"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L7"
+
+[[variant.claim]]
+lemma = "boundary_SS_I"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L8"
+
+[[variant.claim]]
+lemma = "boundary_SS_R"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L9"
+
+[[variant.claim]]
+lemma = "attack_SS_I_iEph"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L10"
+
+[[variant.claim]]
+lemma = "attack_SS_I_rEph"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L11"
+
+[[variant.claim]]
+lemma = "attack_SS_I_IPK_peerNOsK"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L12"
+
+[[variant.claim]]
+lemma = "attack_SS_R_iEph"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L13"
+
+[[variant.claim]]
+lemma = "attack_SS_R_rEph"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L14"
+
+[[variant.claim]]
+lemma = "attack_SS_R_IPK_peerNOsK"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L15"
+
+[[variant.claim]]
+lemma = "boundary_sk_I"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L16"
+
+[[variant.claim]]
+lemma = "boundary_sk_R"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L17"
+
+[[variant.claim]]
+lemma = "attack_sk_I_IPK_peerNOsK"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L18"
+
+[[variant.claim]]
+lemma = "attack_sk_I_IPK_iEph"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L19"
+
+[[variant.claim]]
+lemma = "attack_sk_I_IPK_rEph"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L20"
+
+[[variant.claim]]
+lemma = "attack_sk_R_IPK_peerNOsK"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L21"
+
+[[variant.claim]]
+lemma = "attack_sk_R_IPK_iEph"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L22"
+
+[[variant.claim]]
+lemma = "attack_sk_R_IPK_rEph"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L23"
+
+[[variant.claim]]
+lemma = "forward_secrecy_sk_I"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L24"
+
+[[variant.claim]]
+lemma = "forward_secrecy_sk_R"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L25"
+
+[[variant.claim]]
+lemma = "forward_secrecy_SS_I"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L26"
+
+[[variant.claim]]
+lemma = "forward_secrecy_SS_R"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L27"
+
+[[variant.claim]]
+lemma = "boundary_auth_I_R"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L28"
+
+[[variant.claim]]
+lemma = "boundary_auth_R_I"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L29"
+
+[[variant.claim]]
+lemma = "attack_auth_I_R_IPK_peerNOsK"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L30"
+
+[[variant.claim]]
+lemma = "attack_auth_I_R_IPK_iEph"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L31"
+
+[[variant.claim]]
+lemma = "attack_auth_I_R_IPK_rEph"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L32"
+
+[[variant.claim]]
+lemma = "attack_auth_R_I_IPK_peerNOsK"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L33"
+
+[[variant.claim]]
+lemma = "attack_auth_R_I_IPK_iEph"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L34"
+
+[[variant.claim]]
+lemma = "attack_auth_R_I_IPK_rEph"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Report uses the accurate-clock variant. Corpus enables LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L35"
+
+[[variant.claim]]
+lemma = "expiry_executable"
+result = "verified"
+kind = "witness under extra restrictions"
+evidence = "LKGT + SEARCH_EXP produced a witness that also satisfies the corpus restrictions."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L48"
+
+[[variant.claim]]
+lemma = "no_commit_after_peer_expiry_I"
+result = "falsified"
+kind = "witness under extra restrictions"
+evidence = "LKGT + SEARCH_EXP produced a witness that also satisfies the corpus restrictions."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L49"
+
+[[variant.claim]]
+lemma = "no_commit_after_peer_expiry_R"
+result = "falsified"
+kind = "witness under extra restrictions"
+evidence = "LKGT + SEARCH_EXP produced a witness that also satisfies the corpus restrictions."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L50"
+
+[[variant.claim]]
+lemma = "no_commit_after_own_expiry_I"
+result = "falsified"
+kind = "witness under extra restrictions"
+evidence = "LKGT + SEARCH_EXP produced a witness that also satisfies the corpus restrictions."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L51"
+
+[[variant.claim]]
+lemma = "auth_I_R_leak_after_expiry_harmless"
+result = "falsified"
+kind = "witness under extra restrictions"
+evidence = "LKGT + SEARCH_EXP produced a witness that also satisfies the corpus restrictions."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L52"
+
+[[variant.claim]]
+lemma = "auth_R_I_leak_after_expiry_harmless"
+result = "undetermined"
+kind = "reported timeout"
+evidence = "LKGT-only search timed out after 1801 seconds."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L53"
+
+[[variant.claim]]
+lemma = "sk_I_leak_after_expiry_harmless"
+result = "falsified"
+kind = "witness under extra restrictions"
+evidence = "LKGT + SEARCH_EXP produced a witness that also satisfies the corpus restrictions."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L54"
+
+[[variant.claim]]
+lemma = "sk_R_leak_after_expiry_harmless"
+result = "falsified"
+kind = "witness under extra restrictions"
+evidence = "LKGT + SEARCH_EXP produced a witness that also satisfies the corpus restrictions."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L55"
+
+[[variant.claim]]
+lemma = "attack_expired_key_I_R"
+result = "verified"
+kind = "witness under extra restrictions"
+evidence = "LKGT + SEARCH_EXP produced a witness that also satisfies the corpus restrictions."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L56"
+
+[[variant.claim]]
+lemma = "attack_expired_key_R_I"
+result = "verified"
+kind = "witness under extra restrictions"
+evidence = "LKGT + SEARCH_EXP produced a witness that also satisfies the corpus restrictions."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L57"
+
+[[variant.claim]]
+lemma = "attack_expired_key_sk_I"
+result = "verified"
+kind = "witness under extra restrictions"
+evidence = "LKGT + SEARCH_EXP produced a witness that also satisfies the corpus restrictions."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L58"
+
+[[variant.claim]]
+lemma = "attack_expired_key_sk_R"
+result = "verified"
+kind = "witness under extra restrictions"
+evidence = "LKGT + SEARCH_EXP produced a witness that also satisfies the corpus restrictions."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L59"
+
+[[variant.claim]]
+lemma = "lkgt_safe_after_clock_catchup_R"
+result = "verified"
+kind = "published run summary"
+evidence = "LKGT-only result."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L60"
+
+[[variant.claim]]
+lemma = "lkgt_safe_after_clock_catchup_I"
+result = "verified"
+kind = "published run summary"
+evidence = "LKGT-only result."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L61"
+
+[[skip]]
+file = "case.spthy"
+flags = ["SEARCH", "SEARCH_EXP"]
+reason = "two alternative sets of restrictions that the file's comments reserve for exists-trace lemmas; a trace found with them is a trace of the LKGT reading (the claims' witnesses)"

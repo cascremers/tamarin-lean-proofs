@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.SsiReference.ST1_issued_credential_binds_issuer_holder_and_type
+
+theorem TamarinProofs.Large.ssi_reference.ss_theory.ST1_issued_credential_binds_issuer_holder_and_type.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.ST1_issued_credential_binds_issuer_holder_and_type.deep :=
+  _root_.Reference_SSI.ST1_issued_credential_binds_issuer_holder_and_type.holds

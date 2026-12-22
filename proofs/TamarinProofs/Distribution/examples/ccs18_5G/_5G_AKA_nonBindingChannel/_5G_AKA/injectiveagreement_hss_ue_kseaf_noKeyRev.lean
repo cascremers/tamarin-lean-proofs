@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTests5G.AKALabelProofs
+
+theorem TamarinProofs.Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA.injectiveagreement_hss_ue_kseaf_noKeyRev.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.«5G_aka».deep _root_.«5G_aka».injectiveagreement_hss_ue_kseaf_noKeyRev.deep :=
+  _root_.«5G_aka».injectiveagreement_hss_ue_kseaf_noKeyRev.holds

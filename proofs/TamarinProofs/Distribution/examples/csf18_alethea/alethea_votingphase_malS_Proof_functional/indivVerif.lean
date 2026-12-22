@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTests.AletheaVotMalSPFProofs
+
+theorem TamarinProofs.Distribution.examples.csf18_alethea.alethea_votingphase_malS_Proof_functional.indivVerif.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.alethea_votingphase_malS_Proof_functional.deep _root_.alethea_votingphase_malS_Proof_functional.indivVerif.deep :=
+  _root_.alethea_votingphase_malS_Proof_functional.indivVerif.holds

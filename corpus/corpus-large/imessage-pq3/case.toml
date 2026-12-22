@@ -1,0 +1,240 @@
+# See ../../README.md for the case descriptor fields.
+title = "Apple iMessage PQ3"
+
+[source]
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/model.spthy"
+licence = "MIT"
+
+[[file]]
+path = "model.spthy"
+sha256 = "c446d4f182db6d716f4424613d00aa570821eabc0cf7af5a21ee8ec003705cb7"
+module = "CorpusLarge.ImessagePq3.Theory"
+
+[file.paper]
+reference = "Felix Linker, Ralf Sasse, David A. Basin: \"A Formal Analysis of Apple's iMessage PQ3 Protocol\", USENIX Security 2025"
+url = "https://www.usenix.org/conference/usenixsecurity25/presentation/linker"
+notes = "The final USENIX paper counts 32 lemmas. The matching artifact separates saved manual proofs, automatic proofs, and one expensive automatic proof. Earlier PQ3 publications describe a different stage of the analysis. [Supporting source](https://www.usenix.org/system/files/usenixsecurity25-linker.pdf#page=15)."
+
+[[file.claim]]
+lemma = "Auto_ChainKeySources"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"
+
+[[file.claim]]
+lemma = "ExecutabilityPublicKeyRatchetSomeNewKEMSS"
+result = "verified"
+kind = "saved proof"
+evidence = "Saved manual proof."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/proofs/ExecutabilityPublicKeyRatchetSomeNewKEMSS.spthy"
+
+[[file.claim]]
+lemma = "ExecutabilityPublicKeyRatchetNoNewKEMSS"
+result = "verified"
+kind = "saved proof"
+evidence = "Saved manual proof."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/proofs/ExecutabilityPublicKeyRatchetNoNewKEMSS.spthy"
+
+[[file.claim]]
+lemma = "Auto_SessionStart"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"
+
+[[file.claim]]
+lemma = "Auto_SessionStartUnique"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"
+
+[[file.claim]]
+lemma = "Auto_ECDHSkOrigin"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"
+
+[[file.claim]]
+lemma = "Auto_RootKeyConnectionSend"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"
+
+[[file.claim]]
+lemma = "Auto_RootKeyConnectionReceive"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"
+
+[[file.claim]]
+lemma = "Auto_RootKeyMonotonicity"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"
+
+[[file.claim]]
+lemma = "Auto_ChainKeyMonotonicity"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"
+
+[[file.claim]]
+lemma = "Auto_RootKeyConnectionInjectivity"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"
+
+[[file.claim]]
+lemma = "Auto_MkCkRelation"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"
+
+[[file.claim]]
+lemma = "Auto_CkRkRelation"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"
+
+[[file.claim]]
+lemma = "ECDHSSCompromise"
+result = "verified"
+kind = "saved proof"
+evidence = "Saved manual proof."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/proofs/ECDHSSCompromise.spthy"
+
+[[file.claim]]
+lemma = "Auto_MyKemKeyOrigin"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"
+
+[[file.claim]]
+lemma = "Auto_MaybeNewKemKeyOrigin"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"
+
+[[file.claim]]
+lemma = "Auto_TheirKemKeyOrigin"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"
+
+[[file.claim]]
+lemma = "Auto_KemSSOrigin"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"
+
+[[file.claim]]
+lemma = "Auto_KemKeyOriginEncap"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"
+
+[[file.claim]]
+lemma = "Auto_KemKeyOriginDecap"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"
+
+[[file.claim]]
+lemma = "RkFixesKEMSS"
+result = "verified"
+kind = "saved proof"
+evidence = "Saved manual proof."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/proofs/RkFixesKEMSS.spthy"
+
+[[file.claim]]
+lemma = "Auto_RkFixesEcdhSS"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"
+
+[[file.claim]]
+lemma = "KemSSCompromise"
+result = "verified"
+kind = "saved proof"
+evidence = "Saved manual proof."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/proofs/KemSSCompromise.spthy"
+
+[[file.claim]]
+lemma = "CkCompromise"
+result = "verified"
+kind = "saved proof"
+evidence = "Saved manual proof."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/proofs/CkCompromise.spthy"
+
+[[file.claim]]
+lemma = "Auto_RkFormat"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"
+
+[[file.claim]]
+lemma = "Auto_RkSecretCompromiseECDH"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"
+
+[[file.claim]]
+lemma = "Expensive_Auto_RkSecretCompromiseKemSS"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"
+
+[[file.claim]]
+lemma = "Auto_ChainKeyMonotonicity2"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"
+
+[[file.claim]]
+lemma = "Auto_MkCompromise"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"
+
+[[file.claim]]
+lemma = "Auto_Secrecy"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"
+
+[[file.claim]]
+lemma = "Auto_NoninjectiveAgreement"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"
+
+[[file.claim]]
+lemma = "Auto_InjectiveMessageReceived"
+result = "verified"
+kind = "author group claim"
+evidence = "Author proof inventory and the paper’s 32-lemma analysis (§5.5.2)."
+url = "https://github.com/tamarin-pq3/tamarin-pq3/blob/a33afa6f959b46683400416002415b154eb6f973/README.md#L39-L56"

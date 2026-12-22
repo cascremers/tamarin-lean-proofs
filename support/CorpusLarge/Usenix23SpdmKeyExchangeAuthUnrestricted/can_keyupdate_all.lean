@@ -1,0 +1,7 @@
+import CorpusLarge.Usenix23SpdmKeyExchangeAuth.can_keyupdate_all
+import CorpusLarge.Usenix23SpdmKeyExchangeAuthUnrestricted.Admissibility
+
+theorem spdm_kex_unrestricted.can_keyupdate_all.proof : spdm_kex_unrestricted.can_keyupdate_all :=
+  spdm_kex_unrestricted.of_fast spdm_kex.can_keyupdate_all.proof
+
+#tamarin_check_axioms spdm_kex_unrestricted.can_keyupdate_all.proof

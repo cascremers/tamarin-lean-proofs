@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.Marmot.no_conflicting_better_for_same_run
+
+theorem TamarinProofs.Large.marmot.distributed_convergence_v0.no_conflicting_better_for_same_run.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.no_conflicting_better_for_same_run.deep :=
+  _root_.distributed_convergence_v0.no_conflicting_better_for_same_run.holds

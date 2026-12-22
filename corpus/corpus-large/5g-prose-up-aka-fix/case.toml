@@ -1,0 +1,618 @@
+# See ../../README.md for the case descriptor fields.
+title = "5G ProSe user-plane AKA for UE-to-network relays, fix (same paper)"
+
+[source]
+url = "https://github.com/leonardtudorache/An-Evidence-Based-Taxonomy-of-Security-Properties-with-Modeling-Patterns-for-ProVerif-and-Tamarin/blob/268c65b3c686c6a4a1eabd61596cd7cffd3da495/Papers/A%20Formal%20Analysis%20of%205%C2%A0G%20ProSe%20AKA%20Protocols%20for%20U2N%20Relay%20Communication/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy"
+licence = "none stated"
+
+[[file]]
+path = "5G_ProSe_UP_AKA_fix.spthy"
+sha256 = "11a134c530f142f2aa2f69b450b1f11d0cdf827634da27211e85d16e3cc19041"
+module = "CorpusLarge.Model5gProseUpAkaFix.Theory"
+
+[file.paper]
+reference = "Xiongpeng Ren et al.: \"A Formal Analysis of 5G ProSe AKA Protocols for U2N Relay Communication\", IEEE TDSC 2025"
+url = "https://doi.org/10.1109/TDSC.2024.3522895"
+notes = "The repository identifies this as the UP model with the proposed fixes. As in CP fix 2, the evidence column distinguishes an explicit proof annotation from an inference based on the authors’ timing and attack conventions. [Supporting source](https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/README.md#L7-L33)."
+
+[[file.claim]]
+lemma = "dummy"
+result = "undetermined"
+kind = "no attributable verdict"
+evidence = "Declaration without an individual proof or result annotation."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L740"
+
+[[file.claim]]
+lemma = "src_1"
+result = "undetermined"
+kind = "no attributable verdict"
+evidence = "Declaration without an individual proof or result annotation."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L747"
+
+[[file.claim]]
+lemma = "src_2"
+result = "undetermined"
+kind = "no attributable verdict"
+evidence = "Declaration without an individual proof or result annotation."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L752"
+
+[[file.claim]]
+lemma = "src_3"
+result = "undetermined"
+kind = "no attributable verdict"
+evidence = "Declaration without an individual proof or result annotation."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L757"
+
+[[file.claim]]
+lemma = "src_4"
+result = "undetermined"
+kind = "no attributable verdict"
+evidence = "Declaration without an individual proof or result annotation."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L763"
+
+[[file.claim]]
+lemma = "sqn_ue_invariance"
+result = "verified"
+kind = "author result annotation"
+evidence = "Author labels this an automatic proof."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L769"
+
+[[file.claim]]
+lemma = "sqn_HN_invariance"
+result = "verified"
+kind = "author result annotation"
+evidence = "Author labels this an automatic proof."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L775"
+
+[[file.claim]]
+lemma = "sqn_ue_src"
+result = "verified"
+kind = "author result annotation"
+evidence = "Author labels this an automatic proof."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L785"
+
+[[file.claim]]
+lemma = "sqn_HN_src"
+result = "verified"
+kind = "author result annotation"
+evidence = "Author labels this an automatic proof."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L793"
+
+[[file.claim]]
+lemma = "sqn_ue_nodecrease"
+result = "verified"
+kind = "author result annotation"
+evidence = "Author labels this an automatic proof."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L799"
+
+[[file.claim]]
+lemma = "sqn_ue_unique"
+result = "verified"
+kind = "author result annotation"
+evidence = "Author labels this an automatic proof."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L818"
+
+[[file.claim]]
+lemma = "executability_honest"
+result = "verified"
+kind = "author result annotation"
+evidence = "Author labels this an automatic proof."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L828"
+
+[[file.claim]]
+lemma = "executability_honest_HN"
+result = "verified"
+kind = "author result annotation"
+evidence = "Author labels this an automatic proof."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L849"
+
+[[file.claim]]
+lemma = "executability_desync"
+result = "verified"
+kind = "author result annotation"
+evidence = "Author labels this an automatic proof."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L871"
+
+[[file.claim]]
+lemma = "executability_resync"
+result = "verified"
+kind = "author result annotation"
+evidence = "Author labels this an automatic proof."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L896"
+
+[[file.claim]]
+lemma = "executability_resync_HN"
+result = "verified"
+kind = "author result annotation"
+evidence = "Author labels this an automatic proof."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L939"
+
+[[file.claim]]
+lemma = "secrecy_remote_K_relay_sess_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L986"
+
+[[file.claim]]
+lemma = "secrecy_remote_K_relay_enc_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L996"
+
+[[file.claim]]
+lemma = "secrecy_remote_K_relay_int_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1006"
+
+[[file.claim]]
+lemma = "secrecy_remote_UP_PRUK_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1017"
+
+[[file.claim]]
+lemma = "secrecy_remote_UP_PRUK_ID_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1027"
+
+[[file.claim]]
+lemma = "secrecy_remote_SUPI_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1037"
+
+[[file.claim]]
+lemma = "secrecy_remote_RSC_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noDiscoveryKeyRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1047"
+
+[[file.claim]]
+lemma = "secrecy_remote_K_NRp_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1060"
+
+[[file.claim]]
+lemma = "secrecy_relay_K_relay_sess_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1074"
+
+[[file.claim]]
+lemma = "secrecy_relay_K_relay_enc_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1084"
+
+[[file.claim]]
+lemma = "secrecy_relay_K_relay_int_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1094"
+
+[[file.claim]]
+lemma = "secrecy_relay_UP_PRUK_ID_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1104"
+
+[[file.claim]]
+lemma = "secrecy_relay_RSC_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noDiscoveryKeyRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1114"
+
+[[file.claim]]
+lemma = "secrecy_relay_K_NRp_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1127"
+
+[[file.claim]]
+lemma = "secrecy_PKMF_UP_PRUK_ID_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1140"
+
+[[file.claim]]
+lemma = "secrecy_PKMF_RSC_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noDiscoveryKeyRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1150"
+
+[[file.claim]]
+lemma = "secrecy_PKMF_K_NRp_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1163"
+
+[[file.claim]]
+lemma = "secrecy_HN_UP_PRUK_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1176"
+
+[[file.claim]]
+lemma = "secrecy_HN_UP_PRUK_ID_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1186"
+
+[[file.claim]]
+lemma = "secrecy_HN_SUPI_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1197"
+
+[[file.claim]]
+lemma = "secrecy_HN_RSC_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noDiscoveryKeyRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1208"
+
+[[file.claim]]
+lemma = "secrecy_HN_K_NRp_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1221"
+
+[[file.claim]]
+lemma = "weakagreement_remote_relay_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1234"
+
+[[file.claim]]
+lemma = "weakagreement_relay_remote_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1244"
+
+[[file.claim]]
+lemma = "weakagreement_remote_HN_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1259"
+
+[[file.claim]]
+lemma = "weakagreement_HN_remote_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1270"
+
+[[file.claim]]
+lemma = "weakagreement_relay_PKMF_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1284"
+
+[[file.claim]]
+lemma = "weakagreement_PKMF_relay_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1295"
+
+[[file.claim]]
+lemma = "weakagreement_relay_HN_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1309"
+
+[[file.claim]]
+lemma = "weakagreement_HN_PKMF_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1323"
+
+[[file.claim]]
+lemma = "weakagreement_PKMF_HN_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1334"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_remote_relay_SeCap_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1348"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_relay_remote_SeCap_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1358"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_remote_relay_CPsecuritypolicy_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1368"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_relay_remote_CPsecuritypolicy_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1378"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_remote_relay_UPsecuritypolicy_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1388"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_relay_remote_UPsecuritypolicy_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1398"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_relay_remote_UP_PRUKID_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1408"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_remote_relay_UP_PRUKID_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1418"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_relay_remote_RSC_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1428"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_remote_relay_RSC_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1438"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_relay_remote_K_NRp_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1448"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_remote_relay_K_NRp_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1458"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_remote_HN_UP_PRUK_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1473"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_HN_remote_UP_PRUK_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1484"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_remote_HN_UP_PRUKID_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1494"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_HN_remote_UP_PRUKID_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1504"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_remote_HN_RSC_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1514"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_HN_remote_RSC_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1524"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_remote_HN_supi_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1534"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_HN_remote_supi_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1544"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_remote_HN_PLMNID_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1555"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_HN_remote_PLMNID_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1565"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_PKMF_relay_supi_relay_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1580"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_relay_PKMF_supi_relay_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1590"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_relay_PKMF_RSC_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1601"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_PKMF_relay_RSC_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1612"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_relay_PKMF_PLMNID_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1623"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_PKMF_relay_PLMNID_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1634"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_relay_HN_UP_PRUKID_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1650"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_relay_HN_RSC_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1660"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_relay_HN_K_NRp_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1671"
+
+[[file.claim]]
+lemma = "injectiveagreement_remote_relay_K_relay_sess_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1686"
+
+[[file.claim]]
+lemma = "injectiveagreement_relay_remote_K_relay_sess_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1699"
+
+[[file.claim]]
+lemma = "injectiveagreement_remote_relay_K_sessID_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1712"
+
+[[file.claim]]
+lemma = "injectiveagreement_relay_remote_K_sessID_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1726"
+
+[[file.claim]]
+lemma = "injectiveagreement_remote_relay_K_relay_enc_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1739"
+
+[[file.claim]]
+lemma = "injectiveagreement_relay_remote_K_relay_enc_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1752"
+
+[[file.claim]]
+lemma = "injectiveagreement_remote_relay_K_relay_int_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1765"
+
+[[file.claim]]
+lemma = "injectiveagreement_relay_remote_K_relay_int_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev"
+result = "verified"
+kind = "author annotation convention"
+evidence = "Timed property in the fixed model, using the authors’ proof/attack annotation convention."
+url = "https://github.com/usernameforcode/5G_ProSe_AKA/blob/d5709963f6c3fa0adca71ca94aa684f05a6611e3/5G_ProSe_UP_AKA_fix/5G_ProSe_UP_AKA_fix.spthy#L1778"

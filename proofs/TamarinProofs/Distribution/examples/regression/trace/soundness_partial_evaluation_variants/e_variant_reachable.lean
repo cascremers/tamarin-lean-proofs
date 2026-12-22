@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinReplay.examples.regression.trace.soundness_partial_evaluation_variants.e_variant_reachable
+
+theorem TamarinProofs.Distribution.examples.regression.trace.soundness_partial_evaluation_variants.e_variant_reachable.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessPartialEvaluationVariants.deep _root_.SoundnessPartialEvaluationVariants.e_variant_reachable.deep :=
+  _root_.SoundnessPartialEvaluationVariants.e_variant_reachable.holds

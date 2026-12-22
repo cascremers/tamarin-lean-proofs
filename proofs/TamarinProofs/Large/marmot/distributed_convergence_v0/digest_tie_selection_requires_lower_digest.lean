@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.Marmot.digest_tie_selection_requires_lower_digest
+
+theorem TamarinProofs.Large.marmot.distributed_convergence_v0.digest_tie_selection_requires_lower_digest.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.digest_tie_selection_requires_lower_digest.deep :=
+  _root_.distributed_convergence_v0.digest_tie_selection_requires_lower_digest.holds

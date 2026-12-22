@@ -1,0 +1,17 @@
+theory ContraNdc
+begin
+
+functions: enc/3, dec/2, pk/1, pdec/2, transform/1 [NDC]
+equations [convergent]:
+    dec(enc(m, pk(k), r), k) = m,
+    transform(pdec(c, k)) = dec(c, k)
+
+rule Leak:
+  [ Fr(~s), Fr(~k1), Fr(~k2), Fr(~r1), Fr(~r2) ]
+  --[ Secret(~s) ]->
+  [ Out(pdec(enc(pdec(enc(~s, pk(~k2), ~r2), ~k2), pk(~k1), ~r1), ~k1)) ]
+
+lemma secret:
+  "All s #i. Secret(s) @ #i ==> not (Ex #j. K(s) @ #j)"
+
+end

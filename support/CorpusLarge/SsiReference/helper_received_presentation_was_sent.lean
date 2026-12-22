@@ -1,0 +1,9 @@
+import CorpusLarge.SsiReference.presentation_origin
+
+namespace Reference_SSI
+
+theorem helper_received_presentation_was_sent.proof : helper_received_presentation_was_sent :=
+  presentation_origin.proof
+
+#tamarin_check_axioms helper_received_presentation_was_sent.proof
+end Reference_SSI

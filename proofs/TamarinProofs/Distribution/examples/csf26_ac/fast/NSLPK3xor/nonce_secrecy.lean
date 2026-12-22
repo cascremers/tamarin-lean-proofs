@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsTrace.Csf26NSLPK3xorAttackProofs
+
+theorem TamarinProofs.Distribution.examples.csf26_ac.fast.NSLPK3xor.nonce_secrecy.fails :
+    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.NSLPK3XOR.deep _root_.NSLPK3XOR.nonce_secrecy.deep :=
+  _root_.NSLPK3XOR.nonce_secrecy.fails

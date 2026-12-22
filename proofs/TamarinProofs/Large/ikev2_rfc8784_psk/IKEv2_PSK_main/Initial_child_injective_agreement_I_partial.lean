@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.Ikev2Rfc8784Psk.Initial_child_injective_agreement_I_partial
+
+theorem TamarinProofs.Large.ikev2_rfc8784_psk.IKEv2_PSK_main.Initial_child_injective_agreement_I_partial.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.IKEv2PSK_main.deep _root_.IKEv2PSK_main.Initial_child_injective_agreement_I_partial.deep :=
+  _root_.IKEv2PSK_main.Initial_child_injective_agreement_I_partial.holds

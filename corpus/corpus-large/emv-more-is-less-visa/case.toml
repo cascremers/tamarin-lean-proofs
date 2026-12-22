@@ -1,0 +1,156 @@
+# See ../../README.md for the case descriptor fields.
+title = "EMV contactless with Apple Pay and Samsung Pay, Visa (repository of \"More is Less\")"
+
+[source]
+url = "https://gitlab.com/anonym_123/anon_payments/-/blob/b118c5afb57162ae910a68a4ae1f580bdd112e73/tamarin_models/Visa_PinPlasticAppleSamsung.spthy"
+licence = "none stated"
+
+[[file]]
+path = "Visa_PinPlasticAppleSamsung.spthy"
+sha256 = "27c095e2e85c3439c07ffe9a771c9ac02bef3ec9a7f864ddc4df9858a62537be"
+module = "CorpusLarge.EmvMoreIsLessVisa.Theory"
+
+[file.paper]
+reference = "George Pavlides, Anna Clee, Ioana Boureanu, Tom Chothia: \"More is Less: Extra Features in Contactless Payments Break Security\", USENIX Security 2025"
+url = "https://www.usenix.org/conference/usenixsecurity25/presentation/pavlides"
+notes = "The embedded summary names Visa_Apple_Samsung_Updated.spthy. The corpus file adds plastic-card and PIN behavior and has a different active lemma set. The table distinguishes explicit local result annotations from same-name verdicts found only in the earlier summary. An ambiguous annotation or conflict is recorded as undetermined. [Supporting source](https://www.usenix.org/system/files/usenixsecurity25-pavlides.pdf)."
+
+[[file.claim]]
+lemma = "Correctness_Samsung_NoAuthAiP_Transit_Zero_NoAuth"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Embedded summary names Visa_Apple_Samsung_Updated.spthy and reports verified. Same-name result for this expanded model unconfirmed."
+url = "https://gitlab.com/anonym_123/anon_payments/-/blob/b118c5afb57162ae910a68a4ae1f580bdd112e73/tamarin_models/Visa_PinPlasticAppleSamsung.spthy#L9"
+
+[[file.claim]]
+lemma = "Correctness_Samsung_NoAuthAiP_Retail_High_Auth"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Embedded summary names Visa_Apple_Samsung_Updated.spthy and reports verified. Same-name result for this expanded model unconfirmed."
+url = "https://gitlab.com/anonym_123/anon_payments/-/blob/b118c5afb57162ae910a68a4ae1f580bdd112e73/tamarin_models/Visa_PinPlasticAppleSamsung.spthy#L12"
+
+[[file.claim]]
+lemma = "Correctness_Samsung_NoAuthAiP_Retail_Low_Auth"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Embedded summary names Visa_Apple_Samsung_Updated.spthy and reports verified. Same-name result for this expanded model unconfirmed."
+url = "https://gitlab.com/anonym_123/anon_payments/-/blob/b118c5afb57162ae910a68a4ae1f580bdd112e73/tamarin_models/Visa_PinPlasticAppleSamsung.spthy#L13"
+
+[[file.claim]]
+lemma = "Correctness_Apple_NoAuthAiP_Transit_AnyAmount_NoAuth"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Embedded summary names Visa_Apple_Samsung_Updated.spthy and reports verified. Same-name result for this expanded model unconfirmed."
+url = "https://gitlab.com/anonym_123/anon_payments/-/blob/b118c5afb57162ae910a68a4ae1f580bdd112e73/tamarin_models/Visa_PinPlasticAppleSamsung.spthy#L15"
+
+[[file.claim]]
+lemma = "Samsung_Can_Finish_Transit_term_fDDA_mode_noMatterTheMagic"
+result = "verified"
+kind = "author result annotation"
+evidence = "Result annotation on this declaration."
+url = "https://gitlab.com/anonym_123/anon_payments/-/blob/b118c5afb57162ae910a68a4ae1f580bdd112e73/tamarin_models/Visa_PinPlasticAppleSamsung.spthy#L1100"
+
+[[file.claim]]
+lemma = "Plastic_Can_Finish_fDDA_mode"
+result = "verified"
+kind = "author result annotation"
+evidence = "Result annotation on this declaration."
+url = "https://gitlab.com/anonym_123/anon_payments/-/blob/b118c5afb57162ae910a68a4ae1f580bdd112e73/tamarin_models/Visa_PinPlasticAppleSamsung.spthy#L1116"
+
+[[file.claim]]
+lemma = "Plastic_Can_Finish_emv_high"
+result = "falsified"
+kind = "author result annotation"
+evidence = "Result annotation on this declaration."
+url = "https://gitlab.com/anonym_123/anon_payments/-/blob/b118c5afb57162ae910a68a4ae1f580bdd112e73/tamarin_models/Visa_PinPlasticAppleSamsung.spthy#L1148"
+
+[[file.claim]]
+lemma = "Samsung_Can_Finish_Transit_term_fDDA_mode_activelyIgnoringMagicBytes"
+result = "verified"
+kind = "author result annotation"
+evidence = "Result annotation on this declaration."
+url = "https://gitlab.com/anonym_123/anon_payments/-/blob/b118c5afb57162ae910a68a4ae1f580bdd112e73/tamarin_models/Visa_PinPlasticAppleSamsung.spthy#L1166"
+
+[[file.claim]]
+lemma = "Apple_Can_Finish_Transit_term_fDDA_mode_noMatterTheMagic"
+result = "verified"
+kind = "author result annotation"
+evidence = "Result annotation on this declaration."
+url = "https://gitlab.com/anonym_123/anon_payments/-/blob/b118c5afb57162ae910a68a4ae1f580bdd112e73/tamarin_models/Visa_PinPlasticAppleSamsung.spthy#L1183"
+
+[[file.claim]]
+lemma = "Apple_Can_Finish_Transit_term_fDDA_mode_processingMagic"
+result = "verified"
+kind = "author result annotation"
+evidence = "Result annotation on this declaration."
+url = "https://gitlab.com/anonym_123/anon_payments/-/blob/b118c5afb57162ae910a68a4ae1f580bdd112e73/tamarin_models/Visa_PinPlasticAppleSamsung.spthy#L1198"
+
+[[file.claim]]
+lemma = "Samsung_Finishing_Transit_term_fDDA_mode_onlyWithZero"
+result = "undetermined"
+kind = "conflicting evidence"
+evidence = "Copied sanity-check comment says proved. Embedded earlier-model summary reports falsified (line 21)."
+url = "https://gitlab.com/anonym_123/anon_payments/-/blob/b118c5afb57162ae910a68a4ae1f580bdd112e73/tamarin_models/Visa_PinPlasticAppleSamsung.spthy#L1213"
+
+[[file.claim]]
+lemma = "Can_Finish_NoCDCVM"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Embedded summary names Visa_Apple_Samsung_Updated.spthy and reports verified. Same-name result for this expanded model unconfirmed."
+url = "https://gitlab.com/anonym_123/anon_payments/-/blob/b118c5afb57162ae910a68a4ae1f580bdd112e73/tamarin_models/Visa_PinPlasticAppleSamsung.spthy#L22"
+
+[[file.claim]]
+lemma = "Can_Finish_CDCVM"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Embedded summary names Visa_Apple_Samsung_Updated.spthy and reports verified. Same-name result for this expanded model unconfirmed."
+url = "https://gitlab.com/anonym_123/anon_payments/-/blob/b118c5afb57162ae910a68a4ae1f580bdd112e73/tamarin_models/Visa_PinPlasticAppleSamsung.spthy#L23"
+
+[[file.claim]]
+lemma = "Bank_Gets_Correct_MCC"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Embedded summary names Visa_Apple_Samsung_Updated.spthy and reports verified. Same-name result for this expanded model unconfirmed."
+url = "https://gitlab.com/anonym_123/anon_payments/-/blob/b118c5afb57162ae910a68a4ae1f580bdd112e73/tamarin_models/Visa_PinPlasticAppleSamsung.spthy#L24"
+
+[[file.claim]]
+lemma = "High_Amount_Needs_CDCVM"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Embedded summary names Visa_Apple_Samsung_Updated.spthy and reports falsified. Same-name result for this expanded model unconfirmed."
+url = "https://gitlab.com/anonym_123/anon_payments/-/blob/b118c5afb57162ae910a68a4ae1f580bdd112e73/tamarin_models/Visa_PinPlasticAppleSamsung.spthy#L25"
+
+[[file.claim]]
+lemma = "Bypassing_CDCVM_Needs_MagicBytes"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Embedded summary names Visa_Apple_Samsung_Updated.spthy and reports falsified. Same-name result for this expanded model unconfirmed."
+url = "https://gitlab.com/anonym_123/anon_payments/-/blob/b118c5afb57162ae910a68a4ae1f580bdd112e73/tamarin_models/Visa_PinPlasticAppleSamsung.spthy#L26"
+
+[[file.claim]]
+lemma = "Bypassing_CDCVM_Needs_MCC_Equal_Transit"
+result = "falsified"
+kind = "author result annotation"
+evidence = "Authors explicitly record failure on Visa."
+url = "https://gitlab.com/anonym_123/anon_payments/-/blob/b118c5afb57162ae910a68a4ae1f580bdd112e73/tamarin_models/Visa_PinPlasticAppleSamsung.spthy#L1263"
+
+[[file.claim]]
+lemma = "plastic_high_accepted_by_bank"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Active declaration has no matching published verdict for this variant."
+url = "https://gitlab.com/anonym_123/anon_payments/-/blob/b118c5afb57162ae910a68a4ae1f580bdd112e73/tamarin_models/Visa_PinPlasticAppleSamsung.spthy#L1272"
+
+[[file.claim]]
+lemma = "Existence_Of_Apple_Visa_Attack"
+result = "verified"
+kind = "author result annotation"
+evidence = "Authors describe the exhibited trace and list the existential result in the header."
+url = "https://gitlab.com/anonym_123/anon_payments/-/blob/b118c5afb57162ae910a68a4ae1f580bdd112e73/tamarin_models/Visa_PinPlasticAppleSamsung.spthy#L1279"
+
+[[file.claim]]
+lemma = "Existence_Of_Timurs_Attack"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Active declaration has no matching published verdict for this variant."
+url = "https://gitlab.com/anonym_123/anon_payments/-/blob/b118c5afb57162ae910a68a4ae1f580bdd112e73/tamarin_models/Visa_PinPlasticAppleSamsung.spthy#L1288"

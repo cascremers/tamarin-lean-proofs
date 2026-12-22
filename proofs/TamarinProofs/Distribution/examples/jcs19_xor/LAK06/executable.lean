@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinReplay.examples.jcs19_xor.LAK06.executable
+
+theorem TamarinProofs.Distribution.examples.jcs19_xor.LAK06.executable.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.LAK06.deep _root_.LAK06.executable.deep :=
+  _root_.LAK06.executable.holds

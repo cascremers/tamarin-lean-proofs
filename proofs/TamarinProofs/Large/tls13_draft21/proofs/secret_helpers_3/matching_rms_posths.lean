@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.Tls13Draft21.SecretHelpers3Proofs
+
+theorem TamarinProofs.Large.tls13_draft21.proofs.secret_helpers_3.matching_rms_posths.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TLS_13_secret_helpers.deep _root_.TLS_13_secret_helpers.matching_rms_posths.deep :=
+  _root_.TLS_13_secret_helpers.matching_rms_posths.holds

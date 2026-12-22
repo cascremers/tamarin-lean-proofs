@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsTrace.IdBasedPrintedIBS1AlivenessResponderProofs
+
+theorem TamarinProofs.Distribution.examples.idbased.proofs.BP_IBS_1_full_without_secrecy.alivenessResponderNoSignReveal.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BP_IBS_1__BPIBS_1_ORACLE_auth_4004.deep _root_.BP_IBS_1__BPIBS_1_ORACLE_auth_4004.alivenessResponderNoSignReveal.deep :=
+  _root_.BP_IBS_1__BPIBS_1_ORACLE_auth_4004.alivenessResponderNoSignReveal.holds

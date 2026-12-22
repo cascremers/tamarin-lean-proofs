@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.EmvMoreIsLessVisa.Bypassing_CDCVM_Needs_MagicBytes
+
+theorem TamarinProofs.Large.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.Bypassing_CDCVM_Needs_MagicBytes.fails :
+    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Visa_PinPlasticAppleSamsung.deep _root_.Visa_PinPlasticAppleSamsung.Bypassing_CDCVM_Needs_MagicBytes.deep :=
+  _root_.Visa_PinPlasticAppleSamsung.Bypassing_CDCVM_Needs_MagicBytes.fails

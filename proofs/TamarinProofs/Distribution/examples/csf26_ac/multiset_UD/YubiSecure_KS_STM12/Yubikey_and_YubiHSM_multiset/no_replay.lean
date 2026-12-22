@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTests.ACYubikeyHSMMultisetProofs
+
+theorem TamarinProofs.Distribution.examples.csf26_ac.multiset_UD.YubiSecure_KS_STM12.Yubikey_and_YubiHSM_multiset.no_replay.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Yubikey_and_YubiHSM_multiset.deep _root_.Yubikey_and_YubiHSM_multiset.no_replay.deep :=
+  _root_.Yubikey_and_YubiHSM_multiset.no_replay.holds

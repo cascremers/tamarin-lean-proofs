@@ -1,0 +1,24 @@
+/*
+ * Conflicting verdict: Tamarin reports `secret` verified, Lean proves its negation.
+ * `Dec` is a decryption oracle, so the attacker learns `~m` by sending Enc's ciphertext
+ * to it. Tamarin falsifies the [sources] lemma `typing`, but still uses it to refine the
+ * sources of `Dec`'s output, which removes the attack from the proof of `secret`.
+ */
+theory ContraSources
+begin
+
+builtins: symmetric-encryption
+
+rule Gen: [ Fr(~k) ] --> [ !Ltk(~k) ]
+
+rule Enc: [ !Ltk(k), Fr(~m) ] --[ Secret(~m) ]-> [ Out(senc(~m, k)) ]
+
+rule Dec: [ !Ltk(k), In(senc(x, k)) ] --[ Dec(x) ]-> [ Out(x) ]
+
+lemma typing [sources]:
+  "All x #i. Dec(x) @ #i ==> (Ex #j. K(x) @ #j & #j < #i)"
+
+lemma secret:
+  "All m #i. Secret(m) @ #i ==> not (Ex #j. K(m) @ #j)"
+
+end

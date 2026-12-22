@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsTrace.GDHRoundProofs
+
+theorem TamarinProofs.Distribution.examples.sp14.GDH_executable2_executable3_executable4_executable5_secure.Relate_KeyFor_RoundKey.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.GDH_executable2_executable3_executable4_executable5_secure.deep _root_.GDH_executable2_executable3_executable4_executable5_secure.Relate_KeyFor_RoundKey.deep :=
+  _root_.GDH_executable2_executable3_executable4_executable5_secure.Relate_KeyFor_RoundKey.holds

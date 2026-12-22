@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinReplay.examples.related_work.StatVerif_ARR_CSF11.StatVerif_GM_Contract_Signing.resolved1_contract_reachable
+
+theorem TamarinProofs.Distribution.examples.related_work.StatVerif_ARR_CSF11.StatVerif_GM_Contract_Signing.resolved1_contract_reachable.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.StatVerif_GM_Contract_Signing.deep _root_.StatVerif_GM_Contract_Signing.resolved1_contract_reachable.deep :=
+  _root_.StatVerif_GM_Contract_Signing.resolved1_contract_reachable.holds

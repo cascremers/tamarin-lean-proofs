@@ -1,0 +1,15 @@
+import TamarinTestsAlt2.SapicGjmTimelinessB
+import TamarinSemanticsHolds.TamarinTestsAlt2.SapicGjmTimelinessBProofs
+import TamarinTestsTrace.GjmFairnessCommands
+import TamarinDyLean.ProtocolProofs.EquationModel
+import TamarinDyLean.ProtocolProofs.AllocationSlots
+import TamarinDyLean.ProtocolProofs.ActionArguments
+import TamarinDyLean.ProtocolProofs.IndexedBudget
+
+run_cmd GjmFairnessCommands.initiator true
+
+namespace GJMLocks
+
+theorem fullfairnessA_proof : fullfairnessA := initiatorFairness
+
+end GJMLocks

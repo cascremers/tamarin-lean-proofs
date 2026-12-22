@@ -1,0 +1,14 @@
+import TamarinCorpus.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_LocalAuth_CopyIAD_NoCVM_Low
+import TamarinTestsTrace.CardIssuerInjectivity
+
+namespace C8_LocalAuth_CopyIAD_NoCVM_Low
+open Tamarin.Semantics
+
+theorem auth_to_issuer_proof : auth_to_issuer := by
+  intro tr adm θ ht bank _ peer _ role _ t _ u commit
+  obtain ⟨ex,ok,rfl⟩ := adm.1
+  rcases CardAuthentication.commitCorrespondence ok adm θ ht commit with run | leaked
+  · exact Or.inl ⟨run,fun ⟨b,_,p,_,v,other,ne⟩ => ne (CardAuthentication.commitTime ok adm θ ht other commit)⟩
+  · exact Or.inr leaked
+
+end C8_LocalAuth_CopyIAD_NoCVM_Low

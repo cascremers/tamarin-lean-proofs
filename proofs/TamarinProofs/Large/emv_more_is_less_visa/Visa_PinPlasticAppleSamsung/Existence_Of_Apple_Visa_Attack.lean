@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinReplay.corpus_large.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.Existence_Of_Apple_Visa_Attack
+
+theorem TamarinProofs.Large.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.Existence_Of_Apple_Visa_Attack.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Visa_PinPlasticAppleSamsung.deep _root_.Visa_PinPlasticAppleSamsung.Existence_Of_Apple_Visa_Attack.deep :=
+  _root_.Visa_PinPlasticAppleSamsung.Existence_Of_Apple_Visa_Attack.holds

@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsAlt2.CounterProtocolDetectProofs
+
+theorem TamarinProofs.Distribution.examples.csf17.counter_protocol.unmatching_implies_detect_with_R_uncompromised.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.counter_example.deep _root_.counter_example.unmatching_implies_detect_with_R_uncompromised.deep :=
+  _root_.counter_example.unmatching_implies_detect_with_R_uncompromised.holds

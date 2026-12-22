@@ -1,0 +1,6 @@
+import TamarinTestsTrace.IdBasedIBS3InitiatorAgreement
+import TamarinTestsTrace.IdBasedProofCommands
+
+run_cmd IdBasedProofCommands.inTheory "BP_IBS_3" "IdBasedIBS4Pairing.lean" IBSProofInputs.ibs4Pairing
+run_cmd IdBasedProofCommands.inTheory "BP_IBS_3" "IdBasedIBS4Sessions.lean" IBSProofInputs.ibs4Sessions
+run_cmd IdBasedProofCommands.inTheory "BP_IBS_3" "IdBasedIBS4SessionAgreement.lean" IBSProofInputs.ibs4SessionAgreement

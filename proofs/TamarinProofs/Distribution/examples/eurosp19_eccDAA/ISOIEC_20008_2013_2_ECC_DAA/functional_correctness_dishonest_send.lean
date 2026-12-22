@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsAlt2.BeyondISOIEC2000820132ECCDAAAutoSrcProofs
+
+theorem TamarinProofs.Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA.functional_correctness_dishonest_send.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ISOIEC_20008_2013_2_ECC_DAA.deep _root_.ISOIEC_20008_2013_2_ECC_DAA.functional_correctness_dishonest_send.deep :=
+  _root_.ISOIEC_20008_2013_2_ECC_DAA.functional_correctness_dishonest_send.holds

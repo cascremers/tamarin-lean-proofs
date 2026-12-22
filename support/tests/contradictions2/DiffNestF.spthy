@@ -1,0 +1,8 @@
+theory DiffNestF
+begin
+functions: c/0, f/2, h/1, g/1
+equations:
+    f(h(g(x)), h(g(x))) = c()
+rule out:
+   [ Fr( ~x ) ] --> [ Out( diff(~x, g(~x)) ) ]
+end

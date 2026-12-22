@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinReplay.corpus_large.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.Samsung_Finishing_Transit_term_fDDA_mode_onlyWithZero
+
+theorem TamarinProofs.Large.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.Samsung_Finishing_Transit_term_fDDA_mode_onlyWithZero.fails :
+    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Visa_PinPlasticAppleSamsung.deep _root_.Visa_PinPlasticAppleSamsung.Samsung_Finishing_Transit_term_fDDA_mode_onlyWithZero.deep :=
+  _root_.Visa_PinPlasticAppleSamsung.Samsung_Finishing_Transit_term_fDDA_mode_onlyWithZero.fails

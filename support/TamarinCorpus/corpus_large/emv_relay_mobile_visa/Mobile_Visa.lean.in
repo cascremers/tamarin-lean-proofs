@@ -1,0 +1,12 @@
+-- The theory of `corpus-large/emv-relay-mobile-visa/Mobile_Visa.spthy` for the modules of its replayed lemmas in `TamarinReplay/`
+-- (spthy2lean replay, D398). Regenerate instead of editing.
+/- The spthy file from `Mobile_Visa.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+import TamarinDyLean.Replay.Semantics
+
+open Tamarin.DSL
+set_option tamarin.corpusLemmas true
+
+@@SPTHY@@
+#end_spthy
+
+#tamarin_dylean Mobile_Visa_EMV_with_MagicBytes.deep as Mobile_Visa_EMV_with_MagicBytes.Replay

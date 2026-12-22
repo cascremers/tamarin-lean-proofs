@@ -1,0 +1,10 @@
+import TamarinCorpus.examples.thesis_SvenHammann_POIDC.POIDC_CMB
+import TamarinTestsTrace.PrivateLoginProofCommands
+
+run_cmd PrivateLoginProofCommands.check false true .combined
+
+namespace POIDC_CMB
+
+theorem User_Authentication_proof : User_Authentication := privateLogin
+
+end POIDC_CMB

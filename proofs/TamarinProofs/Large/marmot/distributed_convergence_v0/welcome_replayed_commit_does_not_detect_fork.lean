@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.Marmot.welcome_replayed_commit_does_not_detect_fork
+
+theorem TamarinProofs.Large.marmot.distributed_convergence_v0.welcome_replayed_commit_does_not_detect_fork.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.welcome_replayed_commit_does_not_detect_fork.deep :=
+  _root_.distributed_convergence_v0.welcome_replayed_commit_does_not_detect_fork.holds

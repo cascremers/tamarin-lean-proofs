@@ -1,0 +1,47 @@
+# Settings for examples/thesis-benedikt/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[file]]
+path = "thesis-benedikt/running-examples/DH_Message_Deduction.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt: \"Formal Analysis of Key Exchange Protocols and Physical Protocols\". Doctoral thesis (Diss. ETH No. 20856), ETH Zurich, 2012."
+url = "https://doi.org/10.3929/ethz-a-009898924"
+notes = "The three files are the thesis's running examples P_Msg (Example 3.6), P_UM (Figures 3.2 and 3.3) and P_UM' (Example 3.30), as their header comments say. The thesis shows by constraint solving that the exists-trace properties have traces and that the P_UM responder property is valid; page numbers refer to the PDF in the Research Collection."
+
+[[file.claim]]
+lemma = "key_deducible"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Example 3.6 says P_Msg has the execution of Figure 3.1 with trace [Start(), K(g^a), Fin()], a trace with exactly one Start and one Fin as the lemma requires."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/9515c739-e084-4134-a3da-410c511e4fcb/content#page=47"
+
+[[file]]
+path = "thesis-benedikt/running-examples/UM_one_pass_eCK_like.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt: \"Formal Analysis of Key Exchange Protocols and Physical Protocols\". Doctoral thesis (Diss. ETH No. 20856), ETH Zurich, 2012."
+url = "https://doi.org/10.3929/ethz-a-009898924"
+notes = "The three files are the thesis's running examples P_Msg (Example 3.6), P_UM (Figures 3.2 and 3.3) and P_UM' (Example 3.30), as their header comments say. The thesis shows by constraint solving that the exists-trace properties have traces and that the P_UM responder property is valid; page numbers refer to the PDF in the Research Collection."
+
+[[file.claim]]
+lemma = "UM_secure_responder"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Property phi_UM-sec of Figure 3.3 is this lemma; the thesis states it is valid for P_UM and proves it by constraint solving in Section 3.3.5."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/9515c739-e084-4134-a3da-410c511e4fcb/content#page=81"
+
+[[file]]
+path = "thesis-benedikt/running-examples/UM_one_pass_private.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt: \"Formal Analysis of Key Exchange Protocols and Physical Protocols\". Doctoral thesis (Diss. ETH No. 20856), ETH Zurich, 2012."
+url = "https://doi.org/10.3929/ethz-a-009898924"
+notes = "The three files are the thesis's running examples P_Msg (Example 3.6), P_UM (Figures 3.2 and 3.3) and P_UM' (Example 3.30), as their header comments say. The thesis shows by constraint solving that the exists-trace properties have traces and that the P_UM responder property is valid; page numbers refer to the PDF in the Research Collection."
+
+[[file.claim]]
+lemma = "UM_executable"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Example 3.30 shows phi_UM-exec' satisfiable for P_UM' and gives the model of Figure 3.13; that property is this lemma without its two no-reveal conjuncts, and the model contains no reveals."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/9515c739-e084-4134-a3da-410c511e4fcb/content#page=67"

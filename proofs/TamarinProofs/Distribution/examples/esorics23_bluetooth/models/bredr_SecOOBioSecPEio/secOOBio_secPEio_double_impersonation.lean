@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsConfig.BluetoothBredrSecOOBioSecPEioSafetyProofs
+
+theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_SecOOBioSecPEio.secOOBio_secPEio_double_impersonation.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothClassicPairing_SecOOBioSecPEio.deep _root_.BluetoothClassicPairing_SecOOBioSecPEio.secOOBio_secPEio_double_impersonation.deep :=
+  _root_.BluetoothClassicPairing_SecOOBioSecPEio.secOOBio_secPEio_double_impersonation.holds

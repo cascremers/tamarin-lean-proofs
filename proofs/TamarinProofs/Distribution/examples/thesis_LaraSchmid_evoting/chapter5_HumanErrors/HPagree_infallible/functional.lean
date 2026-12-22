@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinReplay.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.HPagree_infallible.functional
+
+theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.HPagree_infallible.functional.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.HPagree_infallible.deep _root_.HPagree_infallible.functional.deep :=
+  _root_.HPagree_infallible.functional.holds

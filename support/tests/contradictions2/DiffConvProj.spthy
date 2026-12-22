@@ -1,0 +1,8 @@
+theory DiffConvProj
+begin
+functions: f/2, g/1
+equations [convergent]:
+    f(g(y), x) = x
+rule out:
+  [ Fr(~x) ] --> [ Out(diff(g(~x), ~x)) ]
+end

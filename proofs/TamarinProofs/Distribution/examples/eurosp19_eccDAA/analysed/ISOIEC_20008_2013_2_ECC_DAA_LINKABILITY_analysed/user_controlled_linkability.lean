@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsAlt.DaaEccLinkPrintedProofs
+
+theorem TamarinProofs.Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY_analysed.user_controlled_linkability.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.deep _root_.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.user_controlled_linkability.deep :=
+  _root_.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.user_controlled_linkability.holds

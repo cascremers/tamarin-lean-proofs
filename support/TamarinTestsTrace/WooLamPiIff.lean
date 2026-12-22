@@ -1,0 +1,5 @@
+import TamarinTestsTrace.WooLamPiInvariant
+
+namespace WooLamChecked
+#tamarin_semantics_iff
+end WooLamChecked

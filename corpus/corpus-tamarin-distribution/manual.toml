@@ -1,0 +1,234 @@
+# Settings for manual/ in the Tamarin distribution.
+# See ../README.md for the case descriptor fields.
+
+[[file]]
+path = "manual/code/ChannelExample.spthy"
+
+[file.paper]
+reference = "The Tamarin Team: \"Tamarin Prover Manual: Security Protocol Analysis in the Symbolic Model\" (online manual, sources in manual/src of the Tamarin repository)"
+url = "https://tamarin-prover.com/manual"
+notes = "The manual states results in its text for the files it includes: the run summary of FirstExample (003_example.md), the channel examples and the induction example (011_advanced-features.md), the NSLPK3 sources-lemma example (009_precomputation.md) and the two secrecy examples (007_property-specification.md). FirstTimeUser (results are stated only for the broken variants in code_ERRORexamples), auth-signing(-simple), TimingExample and the executable lemmas have no stated results. Reference: documentation, not a dblp publication; text read at the pinned commit of the Tamarin checkout."
+
+[[file.claim]]
+lemma = "message_authentication"
+result = "falsified"
+kind = "author group claim"
+evidence = "The manual says that with insecure channels \"none of the properties hold\" (nonce_secret_initiator, nonce_secret_receiver, message_authentication)."
+url = "manual/src/011_advanced-features.md#L445-L454"
+
+[[file.claim]]
+lemma = "nonce_secret_initiator"
+result = "falsified"
+kind = "author group claim"
+evidence = "The manual says that with insecure channels \"none of the properties hold\" (nonce_secret_initiator, nonce_secret_receiver, message_authentication)."
+url = "manual/src/011_advanced-features.md#L445-L454"
+
+[[file.claim]]
+lemma = "nonce_secret_receiver"
+result = "falsified"
+kind = "author group claim"
+evidence = "The manual says that with insecure channels \"none of the properties hold\" (nonce_secret_initiator, nonce_secret_receiver, message_authentication)."
+url = "manual/src/011_advanced-features.md#L445-L454"
+
+[[file]]
+path = "manual/code/ChannelExample_auth.spthy"
+
+[file.paper]
+reference = "The Tamarin Team: \"Tamarin Prover Manual: Security Protocol Analysis in the Symbolic Model\" (online manual, sources in manual/src of the Tamarin repository)"
+url = "https://tamarin-prover.com/manual"
+notes = "The manual states results in its text for the files it includes: the run summary of FirstExample (003_example.md), the channel examples and the induction example (011_advanced-features.md), the NSLPK3 sources-lemma example (009_precomputation.md) and the two secrecy examples (007_property-specification.md). FirstTimeUser (results are stated only for the broken variants in code_ERRORexamples), auth-signing(-simple), TimingExample and the executable lemmas have no stated results. Reference: documentation, not a dblp publication; text read at the pinned commit of the Tamarin checkout."
+
+[[file.claim]]
+lemma = "message_authentication"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "The manual says that in the authentic-channel protocol \"the lemma message_authentication is proven by Tamarin\"."
+url = "manual/src/011_advanced-features.md#L511-L512"
+
+[[file]]
+path = "manual/code/ChannelExample_conf.spthy"
+
+[file.paper]
+reference = "The Tamarin Team: \"Tamarin Prover Manual: Security Protocol Analysis in the Symbolic Model\" (online manual, sources in manual/src of the Tamarin repository)"
+url = "https://tamarin-prover.com/manual"
+notes = "The manual states results in its text for the files it includes: the run summary of FirstExample (003_example.md), the channel examples and the induction example (011_advanced-features.md), the NSLPK3 sources-lemma example (009_precomputation.md) and the two secrecy examples (007_property-specification.md). FirstTimeUser (results are stated only for the broken variants in code_ERRORexamples), auth-signing(-simple), TimingExample and the executable lemmas have no stated results. Reference: documentation, not a dblp publication; text read at the pinned commit of the Tamarin checkout."
+
+[[file.claim]]
+lemma = "nonce_secret_initiator"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "The manual says that in the confidential-channel protocol \"the lemma nonce_secret_initiator holds\"."
+url = "manual/src/011_advanced-features.md#L485-L487"
+
+[[file]]
+path = "manual/code/ChannelExample_sec.spthy"
+
+[file.paper]
+reference = "The Tamarin Team: \"Tamarin Prover Manual: Security Protocol Analysis in the Symbolic Model\" (online manual, sources in manual/src of the Tamarin repository)"
+url = "https://tamarin-prover.com/manual"
+notes = "The manual states results in its text for the files it includes: the run summary of FirstExample (003_example.md), the channel examples and the induction example (011_advanced-features.md), the NSLPK3 sources-lemma example (009_precomputation.md) and the two secrecy examples (007_property-specification.md). FirstTimeUser (results are stated only for the broken variants in code_ERRORexamples), auth-signing(-simple), TimingExample and the executable lemmas have no stated results. Reference: documentation, not a dblp publication; text read at the pinned commit of the Tamarin checkout."
+
+[[file.claim]]
+lemma = "message_authentication"
+result = "verified"
+kind = "author group claim"
+evidence = "The manual says that for the secure-channel protocol \"Tamarin proves all the considered lemmas\"."
+url = "manual/src/011_advanced-features.md#L539-L540"
+
+[[file.claim]]
+lemma = "nonce_secret_initiator"
+result = "verified"
+kind = "author group claim"
+evidence = "The manual says that for the secure-channel protocol \"Tamarin proves all the considered lemmas\"."
+url = "manual/src/011_advanced-features.md#L539-L540"
+
+[[file.claim]]
+lemma = "nonce_secret_receiver"
+result = "verified"
+kind = "author group claim"
+evidence = "The manual says that for the secure-channel protocol \"Tamarin proves all the considered lemmas\"."
+url = "manual/src/011_advanced-features.md#L539-L540"
+
+[[file]]
+path = "manual/code/FirstExample.spthy"
+
+[file.paper]
+reference = "The Tamarin Team: \"Tamarin Prover Manual: Security Protocol Analysis in the Symbolic Model\" (online manual, sources in manual/src of the Tamarin repository)"
+url = "https://tamarin-prover.com/manual"
+notes = "The manual states results in its text for the files it includes: the run summary of FirstExample (003_example.md), the channel examples and the induction example (011_advanced-features.md), the NSLPK3 sources-lemma example (009_precomputation.md) and the two secrecy examples (007_property-specification.md). FirstTimeUser (results are stated only for the broken variants in code_ERRORexamples), auth-signing(-simple), TimingExample and the executable lemmas have no stated results. Reference: documentation, not a dblp publication; text read at the pinned commit of the Tamarin checkout."
+
+[[file.claim]]
+lemma = "Client_session_key_secrecy"
+result = "verified"
+kind = "published run summary"
+evidence = "The manual prints the summary \"Client_session_key_secrecy (all-traces): verified (5 steps)\" for this file."
+url = "manual/src/003_example.md#L536-L541"
+
+[[file.claim]]
+lemma = "Client_auth"
+result = "verified"
+kind = "published run summary"
+evidence = "The manual prints the summary \"Client_auth (all-traces): verified (11 steps)\" for this file."
+url = "manual/src/003_example.md#L536-L541"
+
+[[file.claim]]
+lemma = "Client_auth_injective"
+result = "verified"
+kind = "published run summary"
+evidence = "The manual prints the summary \"Client_auth_injective (all-traces): verified (15 steps)\" for this file."
+url = "manual/src/003_example.md#L536-L541"
+
+[[file.claim]]
+lemma = "Client_session_key_honest_setup"
+result = "verified"
+kind = "published run summary"
+evidence = "The manual prints the summary \"Client_session_key_honest_setup (exists-trace): verified (5 steps)\" for this file."
+url = "manual/src/003_example.md#L536-L541"
+
+[[file]]
+path = "manual/code/InductionExample.spthy"
+
+[file.paper]
+reference = "The Tamarin Team: \"Tamarin Prover Manual: Security Protocol Analysis in the Symbolic Model\" (online manual, sources in manual/src of the Tamarin repository)"
+url = "https://tamarin-prover.com/manual"
+notes = "The manual states results in its text for the files it includes: the run summary of FirstExample (003_example.md), the channel examples and the induction example (011_advanced-features.md), the NSLPK3 sources-lemma example (009_precomputation.md) and the two secrecy examples (007_property-specification.md). FirstTimeUser (results are stated only for the broken variants in code_ERRORexamples), auth-signing(-simple), TimingExample and the executable lemmas have no stated results. Reference: documentation, not a dblp publication; text read at the pinned commit of the Tamarin checkout."
+
+[[file.claim]]
+lemma = "AlwaysStarts"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "The manual presents this lemma as the one that needs induction (without [use_induction] Tamarin loops) and later uses it as a reuse lemma; it does not print a run summary."
+url = "manual/src/011_advanced-features.md#L570-L575"
+
+[[file.claim]]
+lemma = "AlwaysStartsWhenEnds"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "The manual says Tamarin fails to prove it with induction as written, but that it is easily proven once AlwaysStarts is marked reuse (same rules and formula, other lemma annotations)."
+url = "manual/src/011_advanced-features.md#L599-L608"
+
+[[file]]
+path = "manual/code/NSLPK3.spthy"
+
+[file.paper]
+reference = "The Tamarin Team: \"Tamarin Prover Manual: Security Protocol Analysis in the Symbolic Model\" (online manual, sources in manual/src of the Tamarin repository)"
+url = "https://tamarin-prover.com/manual"
+notes = "The manual states results in its text for the files it includes: the run summary of FirstExample (003_example.md), the channel examples and the induction example (011_advanced-features.md), the NSLPK3 sources-lemma example (009_precomputation.md) and the two secrecy examples (007_property-specification.md). FirstTimeUser (results are stated only for the broken variants in code_ERRORexamples), auth-signing(-simple), TimingExample and the executable lemmas have no stated results. Reference: documentation, not a dblp publication; text read at the pinned commit of the Tamarin checkout."
+
+[[file.claim]]
+lemma = "nonce_secrecy"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "The manual says that with the sources lemma (lemma types in this file) \"Tamarin can then automatically prove the lemma nonce_secrecy\"."
+url = "manual/src/009_precomputation.md#L149-L150"
+
+[[file]]
+path = "manual/code/example.spthy"
+
+[file.paper]
+reference = "Simon Meier, Benedikt Schmidt, Cas Cremers, David A. Basin: \"The TAMARIN Prover for the Symbolic Analysis of Security Protocols\". CAV 2013, LNCS 8044, pp. 696-701"
+url = "https://doi.org/10.1007/978-3-642-39799-8_48"
+notes = "manual/code/example.spthy says \"Described in: CAV 2013 Submission\" and is byte-identical to examples/cav13/DH_example.spthy. Section 2.1 (PDF page 3 of the accepted manuscript) prints Tamarin's output for Accept_Secret; Accept_Secret_Counter is not mentioned."
+
+[[file.claim]]
+lemma = "Accept_Secret"
+result = "verified"
+kind = "published run summary"
+evidence = "The CAV 2013 paper prints \"analyzed example.spthy: Accept_Secret (all-traces) verified (9 steps)\" for this example (same file as examples/cav13/DH_example.spthy)."
+url = "https://ora.ox.ac.uk/objects/uuid:c40973fe-f8ea-4320-b46c-e1b8c5255911/files/m82e1e0dca458c2cc1b796cdb98a3ecc2#page=3"
+
+[[file]]
+path = "manual/code/secrecy-asymm-large.spthy"
+
+[file.paper]
+reference = "The Tamarin Team: \"Tamarin Prover Manual: Security Protocol Analysis in the Symbolic Model\" (online manual, sources in manual/src of the Tamarin repository)"
+url = "https://tamarin-prover.com/manual"
+notes = "The manual states results in its text for the files it includes: the run summary of FirstExample (003_example.md), the channel examples and the induction example (011_advanced-features.md), the NSLPK3 sources-lemma example (009_precomputation.md) and the two secrecy examples (007_property-specification.md). FirstTimeUser (results are stated only for the broken variants in code_ERRORexamples), auth-signing(-simple), TimingExample and the executable lemmas have no stated results. Reference: documentation, not a dblp publication; text read at the pinned commit of the Tamarin checkout."
+
+[[file.claim]]
+lemma = "secret_A"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "The manual says both agents claim secrecy \"but only agent A's claim is true\" (lemma secret_A)."
+url = "manual/src/007_property-specification.md#L727-L731"
+
+[[file.claim]]
+lemma = "secret_B"
+result = "falsified"
+kind = "paper or artifact claim"
+evidence = "The manual says both agents claim secrecy \"but only agent A's claim is true\", so B's claim (lemma secret_B) fails."
+url = "manual/src/007_property-specification.md#L727-L731"
+
+[[file.claim]]
+lemma = "secrecy_PFS_A"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "The manual says \"the perfect forward secrecy claim does not hold for agent A\" and shows this with this exists-trace lemma on the negated property, so a trace exists."
+url = "manual/src/007_property-specification.md#L735-L737"
+
+[[file]]
+path = "manual/code/secrecy-asymm.spthy"
+
+[file.paper]
+reference = "The Tamarin Team: \"Tamarin Prover Manual: Security Protocol Analysis in the Symbolic Model\" (online manual, sources in manual/src of the Tamarin repository)"
+url = "https://tamarin-prover.com/manual"
+notes = "The manual states results in its text for the files it includes: the run summary of FirstExample (003_example.md), the channel examples and the induction example (011_advanced-features.md), the NSLPK3 sources-lemma example (009_precomputation.md) and the two secrecy examples (007_property-specification.md). FirstTimeUser (results are stated only for the broken variants in code_ERRORexamples), auth-signing(-simple), TimingExample and the executable lemmas have no stated results. Reference: documentation, not a dblp publication; text read at the pinned commit of the Tamarin checkout."
+
+[[file.claim]]
+lemma = "secret_A"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "The manual says \"the lemma secret_A holds as the initiator generated the fresh value\"."
+url = "manual/src/007_property-specification.md#L176-L178"
+
+[[file.claim]]
+lemma = "secret_B"
+result = "falsified"
+kind = "paper or artifact claim"
+evidence = "The manual says \"the responder has no guarantees, i.e., lemma secret_B yields an attack\"."
+url = "manual/src/007_property-specification.md#L176-L178"
+
+[[variant]]
+file = "manual/code/TimingExample.spthy"
+flags = ["nottimed", "timethis"]
+lemma_only = true

@@ -1,0 +1,24 @@
+import CorpusLarge.Model5gEapTls.SessionKeyProtection
+
+namespace «5G_EAP_TLS».secret_Kseaf_UE_noRev
+open Tamarin.Semantics «5G_EAP_TLS».Channel «5G_EAP_TLS».SessionKeyBudget «5G_EAP_TLS».SessionKeyOrigin
+
+theorem proof : «5G_EAP_TLS».secret_Kseaf_UE_noRev := by
+  intro tr adm θ _ n _ t seen
+  by_cases known : ∃ u, tr.actionOccursAt (row "K" [cls n]) u
+  · obtain ⟨u,knowledge⟩ := known
+    obtain ⟨ex,valid,rfl⟩ := adm.1
+    obtain ⟨ep,he,σ,i,fire,rfl,eq⟩ := Execution.fired_of_action valid seen
+    change ep ∈ [(R[35],R[35].actions[1])] at he
+    obtain rfl := List.mem_singleton.mp he
+    have same : cls (v σ "Kseaf") = cls n :=
+      Option.some.inj (congrArg (fun f : GFact FV PV E => f.args[0]?) eq)
+    have protectedKey := SessionKeyProtection.handsetConfirmed valid fire
+    rw [same] at protectedKey
+    exact Or.inr (SessionKeyProtection.reveal adm (au := v σ "idAUSF") (sub := v σ "supi") protectedKey knowledge
+      ((fire.firingAt valid).action R[35].actions[12] (List.getElem_mem ..))
+      ((fire.firingAt valid).action R[35].actions[10] (List.getElem_mem ..)))
+  · exact Or.inl known
+
+#tamarin_check_axioms proof
+end «5G_EAP_TLS».secret_Kseaf_UE_noRev

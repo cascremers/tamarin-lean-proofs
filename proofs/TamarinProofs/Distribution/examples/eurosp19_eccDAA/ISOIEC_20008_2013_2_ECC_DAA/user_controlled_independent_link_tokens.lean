@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTests.DaaEccProofs
+
+theorem TamarinProofs.Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA.user_controlled_independent_link_tokens.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ISOIEC_20008_2013_2_ECC_DAA.deep _root_.ISOIEC_20008_2013_2_ECC_DAA.user_controlled_independent_link_tokens.deep :=
+  _root_.ISOIEC_20008_2013_2_ECC_DAA.user_controlled_independent_link_tokens.holds

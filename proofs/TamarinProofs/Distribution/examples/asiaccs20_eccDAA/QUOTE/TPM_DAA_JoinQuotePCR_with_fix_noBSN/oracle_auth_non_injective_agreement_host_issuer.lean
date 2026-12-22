@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsTrace.DaaQuoteNoBsnHostAgreementProofs
+
+theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_noBSN.oracle_auth_non_injective_agreement_host_issuer.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinQuote_with_fix_noBSN.deep _root_.TPM_DAA_JoinQuote_with_fix_noBSN.oracle_auth_non_injective_agreement_host_issuer.deep :=
+  _root_.TPM_DAA_JoinQuote_with_fix_noBSN.oracle_auth_non_injective_agreement_host_issuer.holds

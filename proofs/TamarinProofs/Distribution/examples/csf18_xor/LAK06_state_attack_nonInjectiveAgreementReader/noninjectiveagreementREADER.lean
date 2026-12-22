@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinReplay.examples.csf18_xor.LAK06_state_attack_nonInjectiveAgreementReader.noninjectiveagreementREADER
+
+theorem TamarinProofs.Distribution.examples.csf18_xor.LAK06_state_attack_nonInjectiveAgreementReader.noninjectiveagreementREADER.fails :
+    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.LAK06_state_attack_niagree_Reader.deep _root_.LAK06_state_attack_niagree_Reader.noninjectiveagreementREADER.deep :=
+  _root_.LAK06_state_attack_niagree_Reader.noninjectiveagreementREADER.fails

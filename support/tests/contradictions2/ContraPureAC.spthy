@@ -1,0 +1,27 @@
+/*
+ * Conflicting verdicts with a user-defined AC symbol without equations (a multiset madd with
+ * the element destructor elem, as in examples/csf26-ac/multiset-UD). Tamarin reports
+ * learn_key verified and falsifies key_secret, with and without --no-ndc. But ~k is never
+ * sent, and Echo returns only a summand of what the attacker sent, so the attacker never
+ * learns ~k. Tamarin's "trace": Echo receives madd(t, y), whose KU goal Tamarin leaves
+ * unsolved (an AC term over message variables), and Echo's output KD(t) is connected to the
+ * premise KD(~k) without t being instantiated (the xor bug of the first scan, without xor).
+ */
+theory ContraPureAC
+begin
+
+functions: madd/2 [AC], elem/1 [destructor]
+equations: elem(madd(x, y)) = x
+
+rule Gen: [ Fr(~k) ] --[ Key(~k) ]-> [ !Ltk(~k) ]
+
+// echoes a summand of what it receives
+rule Echo: [ In(madd(x, y)) ] --[ Echo(x) ]-> [ Out(x) ]
+
+lemma learn_key: exists-trace
+  "Ex k #i #j. Key(k) @ #i & K(k) @ #j"
+
+lemma key_secret:
+  "All k #i #j. Key(k) @ #i & K(k) @ #j ==> F"
+
+end

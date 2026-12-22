@@ -1,0 +1,30 @@
+import TamarinTestsConfig.BluetoothBleSecOOBiLegJW
+import TamarinTestsConfig.BluetoothSafetyProofs
+
+namespace BluetoothLowEnergyPairing_SecOOBiLegJW
+
+/-- Each rule producing one of these names requires another name in the list. -/
+private def missing : List String :=
+  [ "InitiatorFinishedSecPairing",
+    "InitSecExpectKeysize",
+    "InitEndedDHKeyCheck",
+    "InitSendDHKeyCheck",
+    "InitEndedStep2",
+    "InitSecOOBSendRandom",
+    "InitDoneSecOOBexchange",
+    "InitWaitOOBOutput",
+    "RespOOBchannel" ]
+
+private theorem closedMissing : Bluetooth.Functionality.closed deep missing = true := by
+  decide +kernel
+
+theorem secOOBi_legJW_auth_init_proof : secOOBi_legJW_auth_init :=
+  Bluetooth.Safety.of_closed deep missing closedMissing secOOBi_legJW_auth_init.deep rfl (by decide +kernel)
+
+theorem secOOBi_legJW_weaksecret_init_proof : secOOBi_legJW_weaksecret_init :=
+  Bluetooth.Safety.of_closed deep missing closedMissing secOOBi_legJW_weaksecret_init.deep rfl (by decide +kernel)
+
+theorem secOOBi_legJW_double_impersonation_proof : secOOBi_legJW_double_impersonation :=
+  Bluetooth.Safety.of_closed deep missing closedMissing secOOBi_legJW_double_impersonation.deep rfl (by decide +kernel)
+
+end BluetoothLowEnergyPairing_SecOOBiLegJW

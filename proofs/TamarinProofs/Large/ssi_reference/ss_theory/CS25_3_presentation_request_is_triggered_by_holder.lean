@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.SsiReference.CS25_3_presentation_request_is_triggered_by_holder
+
+theorem TamarinProofs.Large.ssi_reference.ss_theory.CS25_3_presentation_request_is_triggered_by_holder.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.CS25_3_presentation_request_is_triggered_by_holder.deep :=
+  _root_.Reference_SSI.CS25_3_presentation_request_is_triggered_by_holder.holds

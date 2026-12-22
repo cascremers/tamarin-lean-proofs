@@ -1,0 +1,177 @@
+# See ../../README.md for the case descriptor fields.
+title = "SecureDrop protocol (Freedom of the Press Foundation)"
+
+[source]
+url = "https://github.com/freedomofpress/securedrop-protocol-models/blob/d8d441b2a722b55282e8c487ea40d55ef81dd068/proof/Executability.spthy"
+licence = "MIT"
+
+[[file]]
+path = "Executability.spthy"
+sha256 = "03b6139a83685286514f6f1e5b6f7e1683df90fd04c4391cebcefe8c7ba6a26a"
+module = "CorpusLarge.Securedrop.Theory"
+
+[file.paper]
+reference = "Giulio Berra et al.: \"The SecureDrop Protocol: End-to-End Encrypted Whistleblowing for All\", IACR ePrint 2026/1484, 2026"
+url = "https://eprint.iacr.org/2026/1484"
+notes = "Sibling files in proof/ cover different lemma groups. The table uses completed proof trees where the archived rules, restrictions, quantifier and target formula match the corpus model."
+
+[[file.claim]]
+lemma = "Easy_NewsroomKeySecrecy"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/freedomofpress/securedrop-protocol-models/blob/d8d441b2a722b55282e8c487ea40d55ef81dd068/proof/Easy_.spthy#L190"
+
+[[file.claim]]
+lemma = "Easy_SourcePassphraseSecrecy"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/freedomofpress/securedrop-protocol-models/blob/d8d441b2a722b55282e8c487ea40d55ef81dd068/proof/Easy_.spthy#L289"
+
+[[file.claim]]
+lemma = "Easy_SourceFetchingKeySecrecy"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/freedomofpress/securedrop-protocol-models/blob/d8d441b2a722b55282e8c487ea40d55ef81dd068/proof/Easy_.spthy#L307"
+
+[[file.claim]]
+lemma = "Easy_SourcePKEKeySecrecy"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/freedomofpress/securedrop-protocol-models/blob/d8d441b2a722b55282e8c487ea40d55ef81dd068/proof/Easy_.spthy#L333"
+
+[[file.claim]]
+lemma = "Easy_SourceAPKEKeySecrecy"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/freedomofpress/securedrop-protocol-models/blob/d8d441b2a722b55282e8c487ea40d55ef81dd068/proof/Easy_.spthy#L359"
+
+[[file.claim]]
+lemma = "Easy_JournalistFetchingKeySecrecy"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/freedomofpress/securedrop-protocol-models/blob/d8d441b2a722b55282e8c487ea40d55ef81dd068/proof/Easy_.spthy#L430"
+
+[[file.claim]]
+lemma = "Easy_JournalistSIGKeySecrecy"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/freedomofpress/securedrop-protocol-models/blob/d8d441b2a722b55282e8c487ea40d55ef81dd068/proof/Easy_.spthy#L456"
+
+[[file.claim]]
+lemma = "Easy_JournalistAPKEKeySecrecy"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/freedomofpress/securedrop-protocol-models/blob/d8d441b2a722b55282e8c487ea40d55ef81dd068/proof/Easy_.spthy#L482"
+
+[[file.claim]]
+lemma = "Easy_JournalistEPKEKeySecrecy"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/freedomofpress/securedrop-protocol-models/blob/d8d441b2a722b55282e8c487ea40d55ef81dd068/proof/Easy_.spthy#L538"
+
+[[file.claim]]
+lemma = "Easy_JournalistEAPKEKeySecrecy"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/freedomofpress/securedrop-protocol-models/blob/d8d441b2a722b55282e8c487ea40d55ef81dd068/proof/Easy_.spthy#L564"
+
+[[file.claim]]
+lemma = "Easy_Submissions"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/freedomofpress/securedrop-protocol-models/blob/d8d441b2a722b55282e8c487ea40d55ef81dd068/proof/Easy_.spthy#L2293"
+
+[[file.claim]]
+lemma = "Auto_SecureChannelSources"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/freedomofpress/securedrop-protocol-models/blob/d8d441b2a722b55282e8c487ea40d55ef81dd068/proof/Auto_.spthy#L2227"
+
+[[file.claim]]
+lemma = "Executability"
+result = "verified"
+kind = "saved proof"
+evidence = "Saved trace in exists-trace proof tree."
+url = "Executability.spthy#L2335"
+
+[[file.claim]]
+lemma = "Easy_SessionSecrecy"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/freedomofpress/securedrop-protocol-models/blob/d8d441b2a722b55282e8c487ea40d55ef81dd068/proof/Easy_.spthy#L2992"
+
+[[file.claim]]
+lemma = "Easy_EphemeralDHSecrecy"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/freedomofpress/securedrop-protocol-models/blob/d8d441b2a722b55282e8c487ea40d55ef81dd068/proof/Easy_.spthy#L3080"
+
+[[file.claim]]
+lemma = "Agreement_Source"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/freedomofpress/securedrop-protocol-models/blob/d8d441b2a722b55282e8c487ea40d55ef81dd068/proof/Agreement_.spthy#L2331"
+
+[[file.claim]]
+lemma = "Agreement_Journalist"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/freedomofpress/securedrop-protocol-models/blob/d8d441b2a722b55282e8c487ea40d55ef81dd068/proof/Agreement_.spthy#L2520"
+
+[[file.claim]]
+lemma = "Easy_SubmissionEquality"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/freedomofpress/securedrop-protocol-models/blob/d8d441b2a722b55282e8c487ea40d55ef81dd068/proof/Easy_.spthy#L3749"
+
+[[file.claim]]
+lemma = "Auto_FetchingSharedSecretSecrecySourceSubmission"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/freedomofpress/securedrop-protocol-models/blob/d8d441b2a722b55282e8c487ea40d55ef81dd068/proof/Auto_.spthy#L26902"
+
+[[file.claim]]
+lemma = "Auto_FetchingSharedSecretSecrecyJournalistSubmission"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/freedomofpress/securedrop-protocol-models/blob/d8d441b2a722b55282e8c487ea40d55ef81dd068/proof/Auto_.spthy#L41441"
+
+[[file.claim]]
+lemma = "Auto_FetchingChallengeSecrecy"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/freedomofpress/securedrop-protocol-models/blob/d8d441b2a722b55282e8c487ea40d55ef81dd068/proof/Auto_.spthy#L57488"
+
+[[file.claim]]
+lemma = "Secrecy_SourceSubmission"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/freedomofpress/securedrop-protocol-models/blob/d8d441b2a722b55282e8c487ea40d55ef81dd068/proof/Secrecy_.spthy#L2490"
+
+[[file.claim]]
+lemma = "Secrecy_JournalistSubmission"
+result = "verified"
+kind = "saved proof"
+evidence = "Closed all-traces proof tree without a satisfying constraint system."
+url = "https://github.com/freedomofpress/securedrop-protocol-models/blob/d8d441b2a722b55282e8c487ea40d55ef81dd068/proof/Secrecy_.spthy#L3020"

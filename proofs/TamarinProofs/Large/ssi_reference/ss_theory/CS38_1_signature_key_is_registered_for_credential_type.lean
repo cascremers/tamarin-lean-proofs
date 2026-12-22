@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.SsiReference.CS38_1_signature_key_is_registered_for_credential_type
+
+theorem TamarinProofs.Large.ssi_reference.ss_theory.CS38_1_signature_key_is_registered_for_credential_type.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.CS38_1_signature_key_is_registered_for_credential_type.deep :=
+  _root_.Reference_SSI.CS38_1_signature_key_is_registered_for_credential_type.holds

@@ -1,0 +1,5 @@
+import TamarinTestsTrace.WideMouthedFrogInvariant
+
+namespace FrogChecked
+#tamarin_semantics_iff
+end FrogChecked

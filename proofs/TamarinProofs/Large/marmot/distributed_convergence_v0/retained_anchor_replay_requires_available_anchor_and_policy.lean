@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.Marmot.retained_anchor_replay_requires_available_anchor_and_policy
+
+theorem TamarinProofs.Large.marmot.distributed_convergence_v0.retained_anchor_replay_requires_available_anchor_and_policy.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.retained_anchor_replay_requires_available_anchor_and_policy.deep :=
+  _root_.distributed_convergence_v0.retained_anchor_replay_requires_available_anchor_and_policy.holds

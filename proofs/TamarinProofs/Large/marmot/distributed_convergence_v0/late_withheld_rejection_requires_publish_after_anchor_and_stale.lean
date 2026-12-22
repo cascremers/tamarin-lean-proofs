@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.Marmot.late_withheld_rejection_requires_publish_after_anchor_and_stale
+
+theorem TamarinProofs.Large.marmot.distributed_convergence_v0.late_withheld_rejection_requires_publish_after_anchor_and_stale.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.late_withheld_rejection_requires_publish_after_anchor_and_stale.deep :=
+  _root_.distributed_convergence_v0.late_withheld_rejection_requires_publish_after_anchor_and_stale.holds

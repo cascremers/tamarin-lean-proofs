@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTests.RegExportRefactoringProofs
+
+theorem TamarinProofs.Distribution.examples.regression.trace.export_refactoring_regressions.identity_axiom_instruments_shared_timepoint.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.export_refactoring_regressions.deep _root_.export_refactoring_regressions.identity_axiom_instruments_shared_timepoint.deep :=
+  _root_.export_refactoring_regressions.identity_axiom_instruments_shared_timepoint.holds

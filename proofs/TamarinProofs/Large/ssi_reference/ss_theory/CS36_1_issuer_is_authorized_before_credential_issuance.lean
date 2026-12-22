@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.SsiReference.CS36_1_issuer_is_authorized_before_credential_issuance
+
+theorem TamarinProofs.Large.ssi_reference.ss_theory.CS36_1_issuer_is_authorized_before_credential_issuance.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.CS36_1_issuer_is_authorized_before_credential_issuance.deep :=
+  _root_.Reference_SSI.CS36_1_issuer_is_authorized_before_credential_issuance.holds

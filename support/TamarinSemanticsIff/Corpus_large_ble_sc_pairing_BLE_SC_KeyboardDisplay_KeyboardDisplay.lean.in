@@ -1,0 +1,14 @@
+/- The spthy file from `BLE_SC-KeyboardDisplay_KeyboardDisplay.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+import TamarinDyLean.DyLeanProof
+
+open Tamarin.DSL
+set_option tamarin.corpusLemmas true
+
+@@SPTHY@@
+#end_spthy
+
+#tamarin_dylean BLE_SC_JW_NC_PE_OOB.deep as BLE_SC_JW_NC_PE_OOB.Model
+namespace BLE_SC_JW_NC_PE_OOB.Model
+#tamarin_model_correspondence
+#tamarin_model_lemmas BLE_SC_JW_NC_PE_OOB.deep
+end BLE_SC_JW_NC_PE_OOB.Model

@@ -1,0 +1,202 @@
+/-
+  (The thesis's copy of the CSF'20 theory, with the lemmas `TimelyP` and `AuthP` renamed `DRvoterT` and
+  `DRauth`; the proofs are those of `TamarinTests/PR6SmHhProofs.lean`.)
+  Design document §16, dispute resolution (D55): the lemma `DRvoterT` of
+  `examples/thesis-LaraSchmid-evoting/chapter4_DisputeResolution/PR6_SmHh.spthy` (protocol PR6 with a malicious server,
+  modelled by the attacker, and an honest voter), proven with Bob DyLean's methodology, as for
+  `PR6_ShHh` (`PR6ShHhProofs.lean`): the voter publishes its ballot. No hypotheses.
+-/
+import TamarinTestsAlt.ThPR6SmHh
+import TamarinDyLean.ProtocolProofs.ProofSetup
+
+open DY Tamarin
+open Tamarin.Notation
+
+namespace PR6_SmHh
+
+#tamarin_proof_traces
+
+instance preds : AppPreds where
+  encPred _ _ _ := False
+  signPred _ _ _ := False
+  commit _ := False
+  hashPred _ _ := False
+
+instance predsLater [Bytes.Invariants.Def] : AppPredsLater where
+  encPred_later := by intro _ _ _ _ _ _ _ _ _ h; exact h
+  signPred_later := by intro _ _ _ _ _ _ _ _ _ h; exact h
+  hashPred_later := by intro _ _ _ _ _ _ _ _ h; exact h
+
+#tamarin_proof_bytes
+
+/-! ## Invariants of facts and actions -/
+
+instance factInv : FactInv Fact where
+  inv f tr := match f with
+    | .Out_A _ m => m.Publishable tr
+    | .Auth _ m => m.Publishable tr
+    | .In_A _ m => m.Publishable tr
+    | .Out_IU _ _ m => m.Publishable tr
+    | _ => True
+  inv_later := by
+    intro f tr1 tr2 hle h
+    cases f
+    all_goals first
+      | trivial
+      | exact Bytes.Publishable.mono_fast _ _ _ hle h
+      | exact h
+
+/-- What the lemmas need of the actions, mostly about the actions logged with them. -/
+instance actInv : ActInv Action where
+  inv a acts _ := match a with
+    | .Ballot H b => (∃ S, LAction.user (Action.Pub H S b) ∈ acts) ∧ ∃ v, b = ⟪v, H⟫
+    | .End => ∃ BB b, LAction.user (Action.BB_recorded BB ⟪pub "bs", b⟫) ∈ acts
+    | _ => True
+
+#tamarin_proof_invariant
+
+-- helpers on actions, known values, prefixes and tuples (design document §16)
+#tamarin_proof_kit
+/-! ## Messages -/
+
+/-! ## The rules keep the invariant -/
+
+theorem chanOutA_ok : RuleInv ChanOut_A (fun _ _ => (fun _ => Label.pub, Usage.nothing)) := ⟨by
+  intro σ hs fr tr hwf _ _ _ hprems
+  have h := hprems (Prem.linear (LFact.user (Fact.Out_A σ.A σ.x))) (by simp [ChanOut_A])
+  simp only [Prem.fact, stateInv_user] at h
+  refine ⟨by simp [eventInv_mkInstance, ChanOut_A, ActInv.inv], fun tr' hle _ _ => ?_⟩
+  have h' := Bytes.Publishable.mono_fast _ _ _ hle h
+  refine ⟨fun c hc => by simp only [ChanOut_A, List.mem_singleton] at hc; subst hc; exact h', ?_⟩
+  intro o ho
+  simp only [ChanOut_A, List.mem_singleton] at ho
+  subst ho
+  exact tuple_pub (by simp) (by simp [isPub_publishable hwf.1 tr', h'])⟩
+
+theorem chanInA_ok : RuleInv ChanIn_A (fun _ _ => (fun _ => Label.pub, Usage.nothing)) := ⟨by
+  intro σ hs fr tr _ _ _ _ hprems
+  have h := hprems (Prem.persistent (LFact.user (Fact.Auth σ.A σ.x))) (by simp [ChanIn_A])
+  simp only [Prem.fact, stateInv_user] at h
+  refine ⟨by simp [eventInv_mkInstance, ChanIn_A, ActInv.inv], fun tr' hle _ _ => ⟨?_, by simp [ChanIn_A]⟩⟩
+  intro c hc
+  simp only [ChanIn_A, List.mem_singleton] at hc
+  subst hc
+  exact Bytes.Publishable.mono_fast _ _ _ hle h⟩
+
+theorem chanOutIU_ok : RuleInv ChanOut_IU (fun _ _ => (fun _ => Label.pub, Usage.nothing)) := ⟨by
+  intro σ hs fr tr hwf _ _ _ hprems
+  have h := hprems (Prem.linear (LFact.user (Fact.Out_IU σ.A σ.B σ.m))) (by simp [ChanOut_IU])
+  simp only [Prem.fact, stateInv_user] at h
+  refine ⟨by simp [eventInv_mkInstance, ChanOut_IU, ActInv.inv], fun tr' hle _ _ => ⟨by simp [ChanOut_IU], ?_⟩⟩
+  intro o ho
+  simp only [ChanOut_IU, List.mem_singleton] at ho
+  subst ho
+  exact tuple_pub (by simp) (by simp [isPub_publishable hwf.1 tr', isPub_publishable hwf.2.1 tr',
+    Bytes.Publishable.mono_fast _ _ _ hle h])⟩
+
+theorem chanInIU_ok : RuleInv ChanIn_IU (fun _ _ => (fun _ => Label.pub, Usage.nothing)) := ⟨by
+  intro σ hs fr tr _ _ _ _ _
+  exact ⟨by simp [eventInv_mkInstance, ChanIn_IU, ActInv.inv],
+    fun _ _ _ _ => ⟨by simp [ChanIn_IU, FactInv.inv], by simp [ChanIn_IU]⟩⟩⟩
+
+theorem fakeEvidence_ok : RuleInv fakeEvidence (fun _ _ => (fun _ => Label.pub, Usage.nothing)) := ⟨by
+  intro σ hs fr tr _ _ _ _ _
+  exact ⟨by simp [eventInv_mkInstance, fakeEvidence, ActInv.inv],
+    fun _ _ _ _ => ⟨by simp [fakeEvidence], by simp [fakeEvidence]⟩⟩⟩
+
+theorem pki_ok : RuleInv publickeyinfrastructure (fun _ _ => (fun _ => Label.pub, Usage.nothing)) := ⟨by
+  intro σ hs fr tr _ _ hfr _ _
+  refine ⟨by simp [eventInv_mkInstance, publickeyinfrastructure, ActInv.inv], fun tr' hle _ _ => ?_⟩
+  obtain ⟨h0i, -, -⟩ := lift3 hle (hfr 0 (by decide))
+  refine ⟨by simp [publickeyinfrastructure, FactInv.inv], ?_⟩
+  intro o ho
+  simp only [publickeyinfrastructure, List.mem_singleton] at ho
+  subst ho
+  rw [app_free sig_known rfl (by decide)]
+  exact pk_publishable h0i⟩
+
+theorem setup_ok : RuleInv Setup (fun _ _ => (fun _ => Label.pub, Usage.nothing)) := ⟨by
+  intro σ hs fr tr _ _ _ _ _
+  refine ⟨by simp [eventInv_mkInstance, Setup, ActInv.inv], fun tr' _ _ _ => ⟨?_, ?_⟩⟩
+  · intro c hc
+    simp only [Setup, List.mem_cons, List.not_mem_nil, or_false] at hc
+    rcases hc with rfl | rfl <;> trivial
+  · intro o ho
+    simp only [Setup, List.mem_singleton] at ho
+    subst ho
+    exact tuple_pub (by simp) (by simp [pub_publishable, tuple])⟩
+
+theorem h1_ok : RuleInv H_1 (fun _ _ => (fun _ => Label.pub, Usage.nothing)) := ⟨by
+  intro σ hs fr tr hwf _ _ _ _
+  obtain ⟨hH, -, hv, -⟩ := hwf
+  refine ⟨?_, fun tr' _ _ _ => ⟨?_, by simp [H_1]⟩⟩
+  · rw [eventInv_mkInstance]
+    intro a ha
+    simp only [H_1, List.mem_cons, List.not_mem_nil, or_false] at ha
+    rcases ha with rfl | rfl | rfl | rfl
+    · trivial
+    · exact ⟨⟨σ.S, by simp [H_1]⟩, σ.v, rfl⟩
+    · trivial
+    · trivial
+  · intro c hc
+    simp only [H_1, List.mem_cons, List.not_mem_nil, or_false] at hc
+    rcases hc with rfl | rfl
+    · trivial
+    · exact tuple_pub (by simp) (by simp [isPub_publishable hv tr', isPub_publishable hH tr'])⟩
+
+theorem bb_ok : RuleInv BB (fun _ _ => (fun _ => Label.pub, Usage.nothing)) := ⟨by
+  intro σ hs fr tr _ _ _ _ hprems
+  have h2 := hprems (Prem.linear (LFact.In ⟪σ.S, ⟪pub "bs", σ.bs⟫⟫)) (by simp [BB])
+  have h3 := hprems (Prem.linear (LFact.In ⟪σ.S, ⟪pub "vs", σ.vs⟫⟫)) (by simp [BB])
+  simp only [Prem.fact, stateInv_In] at h2 h3
+  have h2 := tuple_args_publishable sig_known rfl h2 (by simp) ⟪pub "bs", σ.bs⟫ (by simp)
+  have h3 := tuple_args_publishable sig_known rfl h3 (by simp) ⟪pub "vs", σ.vs⟫ (by simp)
+  refine ⟨?_, ?_⟩
+  · rw [eventInv_mkInstance]
+    intro a ha
+    simp only [BB, List.mem_cons, List.not_mem_nil, or_false] at ha
+    rcases ha with rfl | rfl | rfl
+    · trivial
+    · trivial
+    · exact ⟨σ.BB, σ.bs, by simp [BB]⟩
+  intro tr' hle _ _
+  refine ⟨?_, by simp [BB]⟩
+  intro c hc
+  simp only [BB, List.mem_cons, List.not_mem_nil, or_false] at hc
+  rcases hc with rfl | rfl
+  · exact Bytes.Publishable.mono_fast _ _ _ hle h2
+  · exact Bytes.Publishable.mono_fast _ _ _ hle h3⟩
+
+theorem h5_ok : RuleInv H_5 (fun _ _ => (fun _ => Label.pub, Usage.nothing)) := ⟨by
+  intro σ hs fr tr _ _ _ _ _
+  exact ⟨by simp [eventInv_mkInstance, H_5, ActInv.inv], fun _ _ _ _ => ⟨by simp [H_5], by simp [H_5]⟩⟩⟩
+
+theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label) × Usage, RuleInv r L := by
+  intro r hr
+  rcases mem_rules hr with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact ⟨_, chanOutA_ok⟩
+  · exact ⟨_, chanInA_ok⟩
+  · exact ⟨_, chanOutIU_ok⟩
+  · exact ⟨_, chanInIU_ok⟩
+  · exact ⟨_, fakeEvidence_ok⟩
+  · exact ⟨_, pki_ok⟩
+  · exact ⟨_, setup_ok⟩
+  · exact ⟨_, h1_ok⟩
+  · exact ⟨_, bb_ok⟩
+  · exact ⟨_, h5_ok⟩
+
+/-! ## The lemmas -/
+
+/-- **`DRvoterT`**, proven with Bob DyLean's methodology: the voter publishes its ballot;
+    the board's `End()` comes with a recorded ballot. -/
+theorem DRvoterT_proof : DRvoterT := by
+  intro tr h _ _ H b i j ⟨hi, hj, _⟩
+  obtain ⟨trP, rfl, hinv⟩ := reachable_invariant' rules rules_ok tr h
+  obtain ⟨ri, hri, -, ⟨S, hpub⟩, v, hb⟩ := act_inv hinv hi
+  obtain ⟨rj, hrj, -, BB, b1, hrec⟩ := act_inv hinv hj
+  by_cases he : b1 = b
+  · subst he
+    exact .inl ⟨BB, j, rj, hrj, hrec⟩
+  · exact .inr ⟨BB, H, S, b1, j, i, v, ⟨rj, hrj, hrec⟩, he, ⟨ri, hri, hpub⟩, hb⟩
+
+end PR6_SmHh

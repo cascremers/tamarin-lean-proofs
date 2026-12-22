@@ -1,0 +1,2 @@
+import TamarinTests.AlgebraReplay
+import TamarinTests.XorReplay

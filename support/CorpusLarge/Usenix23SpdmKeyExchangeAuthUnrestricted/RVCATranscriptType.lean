@@ -1,0 +1,7 @@
+import CorpusLarge.Usenix23SpdmKeyExchangeAuth.RVCATranscriptType
+import CorpusLarge.Usenix23SpdmKeyExchangeAuthUnrestricted.Admissibility
+
+theorem spdm_kex_unrestricted.RVCATranscriptType.proof : spdm_kex_unrestricted.RVCATranscriptType :=
+  spdm_kex_unrestricted.of_fast spdm_kex.RVCATranscriptType.proof
+
+#tamarin_check_axioms spdm_kex_unrestricted.RVCATranscriptType.proof

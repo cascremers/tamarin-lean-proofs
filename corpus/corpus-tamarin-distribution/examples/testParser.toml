@@ -1,0 +1,7 @@
+# Settings for examples/testParser/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[skip]]
+file = "testParser/define.spthy"
+flags = ["*"]
+reason = "a test of the parser's #ifdef and #define: each flag adds a rule for one of its exists-trace lemmas, and no test case sets them"

@@ -1,0 +1,84 @@
+# Settings for examples/loops/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[file]]
+path = "loops/Minimal_Typing_Example.spthy"
+
+[file.paper]
+reference = "Simon Meier: \"Advancing automated security protocol verification\", PhD thesis, ETH Zurich, 2013"
+url = "https://doi.org/10.3929/ethz-a-009790675"
+notes = "Table 9.2 (p. 161) and the text of Section 9.3.2 (pp. 161-162) report the TESLA problems: Scheme 1 (honest execution and stream authentication proven), Scheme 2 lossless (proven with two invariants, one being uniqueness of hash-chain keys) and Scheme 2 with re-authentication (non-termination). The text states that every problem includes a sanity check proving an honest execution, which is applied to honestly_executable. Example 34/35 (pp. 142-145) proves the responder secrecy claim of the Minimal_Typing_Example model with a type assertion. The other files of the directory (Minimal_* loop examples, JCS12_Typing_Example, RFID_Simple, Typing_and_Destructors) have no reported results."
+
+[[file.claim]]
+lemma = "Responder_secrecy"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Example 34/35 proves the responder secrecy claim of this artificial protocol using a type assertion and refers to this file for the proof."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=145"
+
+[[file]]
+path = "loops/TESLA_Scheme1.spthy"
+
+[file.paper]
+reference = "Simon Meier: \"Advancing automated security protocol verification\", PhD thesis, ETH Zurich, 2013"
+url = "https://doi.org/10.3929/ethz-a-009790675"
+notes = "Table 9.2 (p. 161) and the text of Section 9.3.2 (pp. 161-162) report the TESLA problems: Scheme 1 (honest execution and stream authentication proven), Scheme 2 lossless (proven with two invariants, one being uniqueness of hash-chain keys) and Scheme 2 with re-authentication (non-termination). The text states that every problem includes a sanity check proving an honest execution, which is applied to honestly_executable. Example 34/35 (pp. 142-145) proves the responder secrecy claim of the Minimal_Typing_Example model with a type assertion. The other files of the directory (Minimal_* loop examples, JCS12_Typing_Example, RFID_Simple, Typing_and_Destructors) have no reported results."
+
+[[file.claim]]
+lemma = "authentic"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Problem 1 (TESLA Scheme 1): the thesis verifies that stream authentication is guaranteed (3.3 s, using trace induction)."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=161"
+
+[[file.claim]]
+lemma = "authentic_reachable"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Problem 1 (TESLA Scheme 1): the thesis verifies that there is an honest execution in the model."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=161"
+
+[[file]]
+path = "loops/TESLA_Scheme2.spthy"
+module = "TamarinTestsTrace.TeslaScheme2Full"
+
+[file.paper]
+reference = "Simon Meier: \"Advancing automated security protocol verification\", PhD thesis, ETH Zurich, 2013"
+url = "https://doi.org/10.3929/ethz-a-009790675"
+notes = "Table 9.2 (p. 161) and the text of Section 9.3.2 (pp. 161-162) report the TESLA problems: Scheme 1 (honest execution and stream authentication proven), Scheme 2 lossless (proven with two invariants, one being uniqueness of hash-chain keys) and Scheme 2 with re-authentication (non-termination). The text states that every problem includes a sanity check proving an honest execution, which is applied to honestly_executable. Example 34/35 (pp. 142-145) proves the responder secrecy claim of the Minimal_Typing_Example model with a type assertion. The other files of the directory (Minimal_* loop examples, JCS12_Typing_Example, RFID_Simple, Typing_and_Destructors) have no reported results."
+
+[[file.claim]]
+lemma = "authentic"
+result = "undetermined"
+kind = "paper or artifact claim"
+evidence = "Problem 3 (TESLA Scheme 2 with the n-th hash check): Tamarin does not terminate, so no verdict is reported."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=162"
+
+[[file]]
+path = "loops/TESLA_Scheme2_lossless.spthy"
+
+[file.paper]
+reference = "Simon Meier: \"Advancing automated security protocol verification\", PhD thesis, ETH Zurich, 2013"
+url = "https://doi.org/10.3929/ethz-a-009790675"
+notes = "Table 9.2 (p. 161) and the text of Section 9.3.2 (pp. 161-162) report the TESLA problems: Scheme 1 (honest execution and stream authentication proven), Scheme 2 lossless (proven with two invariants, one being uniqueness of hash-chain keys) and Scheme 2 with re-authentication (non-termination). The text states that every problem includes a sanity check proving an honest execution, which is applied to honestly_executable. Example 34/35 (pp. 142-145) proves the responder secrecy claim of the Minimal_Typing_Example model with a type assertion. The other files of the directory (Minimal_* loop examples, JCS12_Typing_Example, RFID_Simple, Typing_and_Destructors) have no reported results."
+
+[[file.claim]]
+lemma = "authentic"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Problem 2 (TESLA Scheme 2, lossless): Tamarin verifies authentication in 16.6 s using two invariants."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=161"
+
+[[file.claim]]
+lemma = "chain_keys_unique"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Problem 2 uses two proven invariants, one formalizing the uniqueness of the keys in a hash chain."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=161"
+
+[[file.claim]]
+lemma = "honestly_executable"
+result = "verified"
+kind = "author group claim"
+evidence = "The thesis states that all verification problems include a sanity check proving the existence of an honest execution."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=161"

@@ -1,0 +1,17 @@
+# Settings for examples/cav13/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[file]]
+path = "cav13/DH_example.spthy"
+
+[file.paper]
+reference = "Simon Meier, Benedikt Schmidt, Cas Cremers, David Basin: \"The TAMARIN Prover for the Symbolic Analysis of Security Protocols\". CAV 2013, LNCS 8044, pp. 696-701, Springer, 2013."
+url = "https://doi.org/10.1007/978-3-642-39799-8_48"
+notes = "The file is the running example of Section 2.1 (rules Step1, Step2, RevealKey). The paper states lemma Accept_Secret and prints Tamarin's output for it on page 698 (PDF page 3). The paper does not mention Accept_Secret_Counter, so that lemma has no claim."
+
+[[file.claim]]
+lemma = "Accept_Secret"
+result = "verified"
+kind = "published run summary"
+evidence = "The paper prints the output \"analyzed example.spthy: Accept_Secret (all-traces) verified (9 steps)\" for this example."
+url = "https://link.springer.com/content/pdf/10.1007/978-3-642-39799-8_48.pdf#page=3"

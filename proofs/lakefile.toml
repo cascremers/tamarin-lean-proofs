@@ -1,0 +1,12 @@
+name = "tamarin-proofs"
+version = "0.1.0"
+defaultTargets = ["TamarinProofs"]
+leanOptions = { autoImplicit = false }
+
+[[require]]
+name = "tamarin-studies"
+path = "../support"
+
+[[lean_lib]]
+name = "TamarinProofs"
+globs = ["TamarinProofs.+"]

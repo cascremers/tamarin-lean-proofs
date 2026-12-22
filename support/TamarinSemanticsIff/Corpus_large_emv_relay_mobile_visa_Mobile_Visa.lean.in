@@ -1,0 +1,14 @@
+/- The spthy file from `Mobile_Visa.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+import TamarinDyLean.DyLeanProof
+
+open Tamarin.DSL
+set_option tamarin.corpusLemmas true
+
+@@SPTHY@@
+#end_spthy
+
+#tamarin_dylean Mobile_Visa_EMV_with_MagicBytes.deep as Mobile_Visa_EMV_with_MagicBytes.Model
+namespace Mobile_Visa_EMV_with_MagicBytes.Model
+#tamarin_model_correspondence
+#tamarin_model_lemmas Mobile_Visa_EMV_with_MagicBytes.deep
+end Mobile_Visa_EMV_with_MagicBytes.Model

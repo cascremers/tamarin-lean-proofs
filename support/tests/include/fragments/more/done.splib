@@ -1,0 +1,1 @@
+rule Done: [ Fr(~x) ] --[ Done(f(~x)) ]-> [ Out(h(~x)) ]

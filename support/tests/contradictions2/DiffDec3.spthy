@@ -1,0 +1,7 @@
+theory DiffDec3
+begin
+functions: h/1, dec/3, enc/2
+equations: dec(enc(m, k), k, h(x)) = m
+rule out:
+    [ Fr(~x) ]-->[ Out(diff(~x, h(~x))) ]
+end

@@ -1,0 +1,4 @@
+import TamarinTestsTrace.IdBasedPrintedIBS4SecretSessions
+import TamarinTestsTrace.IdBasedPrintedIBS4EventOrder
+
+run_cmd IdBasedProofCommands.check "IdBasedIBS4ForwardSecrecy.lean" IBSProofInputs.ibs4ForwardSecrecy

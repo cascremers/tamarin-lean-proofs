@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.CorpusLarge.Usenix23SpdmDeviceAttestation.UniqueThreadsResp
+
+theorem TamarinProofs.Large.usenix23_spdm_device_attestation.device_attestation_corpus_Sanity_fast.UniqueThreadsResp.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.initphase_device_attestation.deep _root_.initphase_device_attestation.UniqueThreadsResp.deep :=
+  _root_.initphase_device_attestation.UniqueThreadsResp.holds

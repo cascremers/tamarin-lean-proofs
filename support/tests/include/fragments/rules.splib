@@ -1,0 +1,6 @@
+#ifdef B
+rule OnlyWithB: [ Fr(~x) ] --[ B(~x) ]-> [ Out(~x) ]
+#endif
+
+// Relative to this file's directory: `fragments/more/done.splib`.
+#include "more/done.splib"

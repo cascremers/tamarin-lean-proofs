@@ -1,0 +1,7 @@
+import CorpusLarge.Usenix23SpdmKeyExchangeAuth.can_send_receive_message
+import CorpusLarge.Usenix23SpdmKeyExchangeAuthUnrestricted.Admissibility
+
+theorem spdm_kex_unrestricted.can_send_receive_message.proof : spdm_kex_unrestricted.can_send_receive_message :=
+  spdm_kex_unrestricted.of_fast spdm_kex.can_send_receive_message.proof
+
+#tamarin_check_axioms spdm_kex_unrestricted.can_send_receive_message.proof

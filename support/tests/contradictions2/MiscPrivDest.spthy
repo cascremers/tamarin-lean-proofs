@@ -1,0 +1,25 @@
+theory MiscPrivDest
+begin
+
+/* Scan 2 (track misc): MiscPrivGround with d a destructor (design document §14 item 34).
+   A subterm-convergent equation whose right-hand side is a ground term with a private
+   function symbol of arity > 0. The attacker builds c(z) and applies
+   the public d, so it knows d(c(z)) = g(z), and Got() is reachable. Tamarin's proof of
+   got_reach is `solve( !KU( g(z) ) @ #vk )` with no case: none of its intruder rules derives
+   g(z). Only a private *constant* on a right-hand side gets a construction rule
+   (privateConstructorRules); and the attacker does not derive g(z) even when the protocol
+   sends c(z) or fresh values (checked with Tamarin). */
+
+functions: d/1 [destructor], c/1, g/1 [private], z/0
+equations: d(c(x)) = g(z)
+
+rule Check:
+  [ In(g(z)) ] --[ Got() ]-> [ ]
+
+lemma got_reach: exists-trace
+  "Ex #i. Got()@i"
+
+lemma got_never:
+  "All #i. Got()@i ==> F"
+
+end

@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinTestsAlt.SapicFNdcNested4Proofs
+
+theorem TamarinProofs.Distribution.examples.sapic.fast.basic.ndc_nested_4.oneEventAlways.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.nestedNDC3.deep _root_.nestedNDC3.oneEventAlways.deep :=
+  _root_.nestedNDC3.oneEventAlways.holds

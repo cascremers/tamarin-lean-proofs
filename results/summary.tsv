@@ -1,0 +1,9 @@
+collection	validation	trust	proved	refuted	open
+Distribution	DSL only	kernel	2	2	0
+Distribution	DSL only	native	1	0	0
+Distribution	validated	kernel	4150	202	0
+Distribution	validated	native	1191	2683	0
+Distribution	warning	kernel	259	49	0
+Distribution	warning	native	41	135	0
+Large	validated	kernel	1313	101	0
+Large	validated	native	152	27	0

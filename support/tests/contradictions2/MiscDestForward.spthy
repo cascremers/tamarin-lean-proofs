@@ -1,0 +1,25 @@
+theory MiscDestForward
+begin
+
+/* Scan 2 (track misc): with a destructor (design document §14 item 34), Tamarin's attacker
+   cannot forward a message it received. Rule Emit sends the stuck term sdec('a', 'b'), which
+   has no fresh names and no private symbols; Tamarin forbids such received terms (KD facts,
+   hasForbiddenKD), assuming the attacker could build them itself (KU), but it cannot build
+   sdec('a', 'b'): sdec is a destructor and the term does not reduce. So Tamarin finds no
+   trace in which the attacker sends the message it received. */
+
+builtins: dest-symmetric-encryption
+
+rule Emit:
+  [ ] --[ Emitted(sdec('a', 'b')) ]-> [ Out(sdec('a', 'b')) ]
+
+rule Recv:
+  [ In(m) ] --[ Got(m) ]-> [ ]
+
+lemma forward: exists-trace
+  "Ex m #i #j. Emitted(m)@i & Got(m)@j"
+
+lemma never_forward:
+  "All m #i #j. Emitted(m)@i & Got(m)@j ==> F"
+
+end

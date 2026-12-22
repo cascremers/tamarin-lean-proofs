@@ -1,0 +1,5 @@
+import TamarinSemanticsHolds.TamarinReplay.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA.functional_correctness
+
+theorem TamarinProofs.Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA.functional_correctness.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ISOIEC_20008_2013_2_ECC_DAA.deep _root_.ISOIEC_20008_2013_2_ECC_DAA.functional_correctness.deep :=
+  _root_.ISOIEC_20008_2013_2_ECC_DAA.functional_correctness.holds
