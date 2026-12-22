@@ -2,6 +2,8 @@
 
 This repository contains the protocol models and Lean proofs for the Tamarin case studies. The [Tamarin Lean library](https://github.com/cascremers/tamarin-lean) is a separate dependency.
 
+The upstream sources for 19 case studies specify no licence, so this repository omits their Tamarin models and the Lean files that embed them. Run [`python3 fetch_models.py`](fetch_models.py) from the repository root to retrieve all external models and generate the corresponding Lean files. To download individual studies, see [Fetch external models](#fetch-external-models).
+
 The [proof index](proofs/index.tsv) records one theorem per lemma and configuration. Paths in the index start in this directory. The [corpus guide](corpus/README.md) explains how to identify variants. [The summary](results/summary.tsv) groups current results by validation, trust and conclusion.
 
 ## Citing the paper
