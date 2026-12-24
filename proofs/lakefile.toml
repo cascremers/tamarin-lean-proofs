@@ -817,7 +817,7 @@ needs = ["ProofReuse_NoiseIK_InitiatorSecrecy_input1"]
 
 [[input_file]]
 name = "ProofReuse_NoiseIK_ResponderDishonestRe_input1"
-path = "Distribution/examples/features/noise/secrecy_2_IK/NoiseIKResponderDishonestReProofs.lean"
+path = "Distribution/examples/features/noise/secrecy_2_IK/Responder/NoiseIKResponderDishonestReProofs.lean"
 text = true
 
 [[lean_lib]]
@@ -827,7 +827,7 @@ needs = ["ProofReuse_NoiseIK_ResponderDishonestRe_input1"]
 
 [[input_file]]
 name = "ProofReuse_NoiseIK_ResponderDishonestRs_input1"
-path = "Distribution/examples/features/noise/secrecy_2_IK/NoiseIKResponderDishonestRsProofs.lean"
+path = "Distribution/examples/features/noise/secrecy_2_IK/Responder/NoiseIKResponderDishonestRsProofs.lean"
 text = true
 
 [[lean_lib]]

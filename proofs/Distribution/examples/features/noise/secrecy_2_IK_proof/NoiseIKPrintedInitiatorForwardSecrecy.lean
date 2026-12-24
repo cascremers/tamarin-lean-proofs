@@ -1,8 +1,0 @@
-import ProofReuse.NoiseIK.InitiatorForwardSecrecy
-import Distribution.examples.features.noise.secrecy_2_IK_proof.NoiseIKPrintedInitiatorSecrecy
-import TamarinDyLean.ProtocolProofs.TracePrefix
-import TamarinDyLean.ProtocolProofs.TupleTags
-
-run_cmd NoiseIKPrintedProofCommands.check "NoiseIKTranscriptKeys.lean" (ProofReuse.NoiseIK.InitiatorForwardSecrecy.NoiseIKTranscriptKeys)
-run_cmd NoiseIKPrintedProofCommands.check "NoiseIKRevealPrefix.lean" (ProofReuse.NoiseIK.InitiatorForwardSecrecy.NoiseIKRevealPrefix)
-run_cmd NoiseIKPrintedProofCommands.check "NoiseIKInitiatorForwardSecrecy.lean" (ProofReuse.NoiseIK.InitiatorForwardSecrecy.NoiseIKInitiatorForwardSecrecy)

@@ -1,4 +1,4 @@
-import Distribution.examples.features.noise.secrecy_2_IK.NoiseIKResponderDishonestRsProofs
+import Distribution.examples.features.noise.secrecy_2_IK.Responder.NoiseIKResponderDishonestRsProofs
 import TamarinDyLean.SemanticsHolds
 
 set_option autoImplicit false

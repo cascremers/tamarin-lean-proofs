@@ -1,5 +1,0 @@
-import ProofReuse.NoiseIK.ResponderForwardSecrecy
-import Distribution.examples.features.noise.secrecy_2_IK_proof.NoiseIKPrintedInitiatorForwardSecrecy
-
-run_cmd NoiseIKPrintedProofCommands.check "NoiseIKPrefixWeights.lean" (ProofReuse.NoiseIK.ResponderForwardSecrecy.NoiseIKPrefixWeights)
-run_cmd NoiseIKPrintedProofCommands.check "NoiseIKResponderForwardSecrecy.lean" (ProofReuse.NoiseIK.ResponderForwardSecrecy.NoiseIKResponderForwardSecrecy)

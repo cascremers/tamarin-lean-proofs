@@ -1,4 +1,4 @@
-import Distribution.examples.features.noise.secrecy_2_IK.NoiseIK_Initiator_Dre_ReB_RsB_RreBProofs
+import Distribution.examples.features.noise.secrecy_2_IK.Initiator.NoiseIK_Initiator_Dre_ReB_RsB_RreBProofs
 import TamarinDyLean.SemanticsHolds
 
 set_option autoImplicit false
