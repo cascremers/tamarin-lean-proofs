@@ -1,5 +1,5 @@
 import TamarinCorpus.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN
-import DaaIssuerPresenceCommands
+import Shared.Commands.DaaIssuerPresenceCommands
 import TamarinDyLean.ProtocolProofs.RuleOccurrence
 import TamarinDyLean.Equations.ConfluenceCheck
 import TamarinDyLean.ProtocolProofs.EquationModel

@@ -1,4 +1,4 @@
-import WooLamPiInputs
+import Shared.Inputs.WooLamPiInputs
 import TamarinTestsTrace.SharedProofCommands
 import TamarinDyLean.ProofFixture
 import TamarinDyLean.ProtocolProofs.ProofSetup

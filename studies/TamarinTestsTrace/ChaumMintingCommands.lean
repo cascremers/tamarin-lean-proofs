@@ -1,4 +1,4 @@
-import ChaumMintingInputs
+import Shared.Inputs.ChaumMintingInputs
 import TamarinTestsTrace.SharedProofCommands
 namespace ChaumMintingCommands
 open Lean Elab Command

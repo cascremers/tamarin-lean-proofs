@@ -1,5 +1,5 @@
 import TamarinTests.BeyondWideMouthedFrogLowe
-import WideMouthedFrogShared
+import Shared.Lemmas.WideMouthedFrogShared
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.ProtocolProofs.TraceInvP
 

@@ -1,5 +1,5 @@
 import TamarinTests.BeyondSpliceAS3
-import SpliceASResponderShared
+import Shared.Lemmas.SpliceASResponderShared
 import TamarinDyLean.ProtocolProofs.ProofSetup
 
 open DY Tamarin

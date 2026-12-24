@@ -1,4 +1,4 @@
-import YahalomUniquenessInputs
+import Shared.Inputs.YahalomUniquenessInputs
 import TamarinTestsTrace.SharedProofCommands
 import TamarinTests.BeyondYahalomLowe
 import TamarinTestsTrace.YahalomLoweInitiatorAgreementProofs

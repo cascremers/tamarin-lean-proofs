@@ -1,7 +1,7 @@
 import TamarinTests.BeyondASModifiedRPC
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinTestsTrace.SharedProofCommands
-import AndrewRpcProofInputs
+import Shared.Inputs.AndrewRpcProofInputs
 
 open DY Tamarin
 open Tamarin.Notation

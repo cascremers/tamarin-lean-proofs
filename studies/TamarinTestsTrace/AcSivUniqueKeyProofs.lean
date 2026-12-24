@@ -1,7 +1,7 @@
 import TamarinTestsAlt.BeyondACSiv
 import TamarinDyLean.ProtocolProofs.ACProofSetup
 import TamarinDyLean.Traces.Origin
-import AcWrappingKeyShared
+import Shared.Lemmas.AcWrappingKeyShared
 
 open DY Tamarin
 open Tamarin.Notation

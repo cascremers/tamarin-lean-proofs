@@ -1,5 +1,5 @@
 import TamarinCorpus.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA_linkability
-import DaaGroupVerificationInputs
+import Shared.Inputs.DaaGroupVerificationInputs
 import TamarinTestsTrace.SharedProofCommands
 
 set_option tamarin.corpusLemmas true

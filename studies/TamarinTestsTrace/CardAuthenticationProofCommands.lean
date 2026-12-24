@@ -1,5 +1,5 @@
 import TamarinTestsTrace.CardAuthenticationProofInputs
-import CardIssuerProofInputs
+import Shared.Inputs.CardIssuerProofInputs
 import TamarinTestsTrace.SharedProofCommands
 import TamarinDyLean.ProtocolProofs.ExecutionInvariant
 import TamarinDyLean.ProtocolProofs.AllocationSeparation

@@ -1,5 +1,5 @@
 import TamarinTestsTrace.YahalomProofCommands
-import YahalomBanInputs
+import Shared.Inputs.YahalomBanInputs
 import TamarinTestsTrace.SharedProofCommands
 import TamarinDyLean.ProofFixture
 import TamarinDyLean.SemanticsIff

@@ -1,5 +1,5 @@
 import TamarinTestsTrace.DaaSignBsn
-import DaaIssuerPresenceCommands
+import Shared.Commands.DaaIssuerPresenceCommands
 import TamarinDyLean.ProtocolProofs.RuleOccurrence
 import TamarinDyLean.Equations.ConfluenceCheck
 import TamarinDyLean.ProtocolProofs.EquationModel

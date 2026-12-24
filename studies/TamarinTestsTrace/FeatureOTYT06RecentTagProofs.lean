@@ -1,6 +1,6 @@
 import TamarinTests.XorOTYT06
 import TamarinTestsTrace.RfidChallengeOrder
-import AcOTYT06Shared
+import Shared.Lemmas.AcOTYT06Shared
 import TamarinDyLean.ProtocolProofs.XorNormal
 
 open DY Tamarin

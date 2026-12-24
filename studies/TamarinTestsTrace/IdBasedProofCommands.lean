@@ -1,4 +1,4 @@
-import IBSProofInputs
+import Shared.Inputs.IBSProofInputs
 import TamarinTestsTrace.SharedProofCommands
 
 namespace IdBasedProofCommands

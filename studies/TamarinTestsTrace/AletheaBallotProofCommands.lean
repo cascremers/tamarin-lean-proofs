@@ -1,4 +1,4 @@
-import AletheaBallotInputs
+import Shared.Inputs.AletheaBallotInputs
 import TamarinTestsTrace.AletheaEligibilityProofCommands
 
 namespace AletheaBallotProofCommands

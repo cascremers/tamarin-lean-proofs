@@ -1,4 +1,4 @@
-import Dnp3PrintedInputs
+import Shared.Inputs.Dnp3PrintedInputs
 import TamarinTestsTrace.SharedProofCommands
 
 namespace Dnp3PrintedProofCommands

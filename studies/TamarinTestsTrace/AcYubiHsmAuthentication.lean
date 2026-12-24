@@ -2,7 +2,7 @@ import TamarinTests.ACYubikeyHSMMultiset
 import TamarinTests.ACYubikeyHSMMultisetProofs
 import TamarinDyLean.ProtocolProofs.ACProofSetup
 import TamarinDyLean.ProtocolProofs.TraceInvU
-import AcYubiHsmShared
+import Shared.Lemmas.AcYubiHsmShared
 
 open DY Tamarin
 open Tamarin.Notation

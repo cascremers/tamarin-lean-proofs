@@ -1,52 +1,16 @@
 name = "tamarin-studies"
 version = "0.1.0"
-defaultTargets = ["TamarinTests", "TamarinTestsAlt", "TamarinTestsAlt2", "TamarinTestsAlt3", "TamarinTestsAlt4", "TamarinTestsAlt5", "TamarinTests5G", "TamarinTestsConfig", "TamarinTestsTrace"]
+defaultTargets = ["TamarinTests", "TamarinTests5G", "TamarinTestsAlt", "TamarinTestsAlt2", "TamarinTestsAlt3", "TamarinTestsAlt4", "TamarinTestsAlt5", "TamarinTestsConfig", "TamarinTestsTrace", "Regression"]
 
 [[require]]
 name = "tamarindylean"
 path = "../.method/tamarindylean"
 
-# Model5gEapTls still imports the algebra tactic for its historical replay environment.
 [[require]]
 name = "tamarin-integration"
 path = "../.method/integration"
 
-# Re-elaborate shared IBS proof declarations when their source changes.
-[[input_dir]]
-name = "ibsProofFiles"
-path = "TamarinTestsTrace"
-text = true
-filter = { fileName = { startsWith = "IdBasedIBS" } }
-
-[[input_dir]]
-name = "cardIssuerFiles"
-path = "TamarinTestsTrace"
-text = true
-filter = { fileName = ["CardOnlineIssuerTerms.lean", "CardOnlineIssuerAuthorization.lean", "CardOnlineIssuerFlow.lean"] }
-
-[[input_file]]
-name = "cardPINMode"
-path = "TamarinTestsTrace/CardPINIssuerMode.lean"
-text = true
-
-[[input_dir]]
-name = "aletheaVotingFiles"
-path = "TamarinTestsTrace"
-text = true
-filter = { fileName = ["AletheaDVotingSmHhWitnessProofs.lean", "AletheaVotingSmHhWitnessProofs.lean"] }
-
-[[input_dir]]
-name = "aletheaEligibilityFiles"
-path = "TamarinTests"
-text = true
-filter = { fileName = ["ThAletheaDVotShHhEligProofs.lean", "ThAletheaDVotSmHhEligProofs.lean"] }
-
-[[input_dir]]
-name = "aletheaBallotFiles"
-path = "TamarinTestsTrace"
-text = true
-filter = { fileName = ["AletheaDVotingBallotOriginProofs.lean", "AletheaDSmHhFunctionalEligibility.lean"] }
-
+# Track Lean source fragments read with include_str by the shared proof commands.
 [[input_file]]
 name = "otyt06RecentProof"
 path = "TamarinTestsAlt2/XorOTYT06Jcs19AliveProofs.lean"
@@ -54,6 +18,7 @@ text = true
 
 [[lean_lib]]
 name = "AcOTYT06Shared"
+roots = ["Shared.Lemmas.AcOTYT06Shared"]
 needs = ["otyt06RecentProof"]
 
 [[input_file]]
@@ -63,26 +28,29 @@ text = true
 
 [[lean_lib]]
 name = "AcLD07Shared"
+roots = ["Shared.Lemmas.AcLD07Shared"]
 needs = ["ld07RecentProof"]
 
 [[input_dir]]
 name = "daaQuoteProofInputs"
 path = "TamarinTestsTrace"
 text = true
-filter = { fileName = ["DaaQuoteNoBsnIdentity.lean", "DaaQuoteNoBsnChannel.lean", "DaaQuoteNoBsnSignatures.lean", "DaaQuoteNoBsnKnowledge.lean", "DaaQuoteNoBsnInvariant.lean", "DaaQuoteNoBsnDeductions.lean", "DaaQuoteNoBsnVerification.lean"] }
+filter = { fileName = ["DaaQuoteNoBsnChannel.lean", "DaaQuoteNoBsnDeductions.lean", "DaaQuoteNoBsnIdentity.lean", "DaaQuoteNoBsnInvariant.lean", "DaaQuoteNoBsnKnowledge.lean", "DaaQuoteNoBsnSignatures.lean", "DaaQuoteNoBsnVerification.lean"] }
 
 [[lean_lib]]
 name = "DaaQuoteProofCommands"
+roots = ["Shared.Commands.DaaQuoteProofCommands"]
 needs = ["daaQuoteProofInputs"]
 
 [[input_dir]]
 name = "daaIssuerPresenceProofs"
 path = "TamarinTestsTrace"
 text = true
-filter = { fileName = ["DaaCertifyNoBsnIssuerPresence.lean", "DaaCertifyNoBsnIssuerParticipationProofs.lean", "DaaCertifyNoBsnNormal.lean", "DaaCertifyNoBsnIdentity.lean", "DaaCertifyNoBsnVerification.lean"] }
+filter = { fileName = ["DaaCertifyNoBsnIdentity.lean", "DaaCertifyNoBsnIssuerParticipationProofs.lean", "DaaCertifyNoBsnIssuerPresence.lean", "DaaCertifyNoBsnNormal.lean", "DaaCertifyNoBsnVerification.lean"] }
 
 [[lean_lib]]
 name = "DaaIssuerPresenceCommands"
+roots = ["Shared.Commands.DaaIssuerPresenceCommands"]
 needs = ["daaIssuerPresenceProofs"]
 
 [[input_file]]
@@ -97,6 +65,7 @@ text = true
 
 [[lean_lib]]
 name = "PhoolproofMessageInputs"
+roots = ["Shared.Inputs.PhoolproofMessageInputs"]
 needs = ["phoolproofMessageTheory", "phoolproofEntityProof"]
 
 [[input_file]]
@@ -106,6 +75,7 @@ text = true
 
 [[lean_lib]]
 name = "AcYubiHsmShared"
+roots = ["Shared.Lemmas.AcYubiHsmShared"]
 needs = ["yubiHsmMultisetProof"]
 
 [[input_dir]]
@@ -116,6 +86,7 @@ filter = { fileName = ["Csf19GcmKeyProofs.lean", "Csf19SivKeyProofs.lean"] }
 
 [[lean_lib]]
 name = "AcWrappingKeyShared"
+roots = ["Shared.Lemmas.AcWrappingKeyShared"]
 needs = ["wrappingKeyProofs"]
 
 [[input_file]]
@@ -125,6 +96,7 @@ text = true
 
 [[lean_lib]]
 name = "SpliceASResponderShared"
+roots = ["Shared.Lemmas.SpliceASResponderShared"]
 needs = ["spliceResponderProof"]
 
 [[input_file]]
@@ -134,6 +106,7 @@ text = true
 
 [[lean_lib]]
 name = "WooLamPiInputs"
+roots = ["Shared.Inputs.WooLamPiInputs"]
 needs = ["wooLamTheory"]
 
 [[input_file]]
@@ -143,6 +116,7 @@ text = true
 
 [[lean_lib]]
 name = "OtwayReesInputs"
+roots = ["Shared.Inputs.OtwayReesInputs"]
 needs = ["otwayReesTheory"]
 
 [[input_file]]
@@ -152,6 +126,7 @@ text = true
 
 [[lean_lib]]
 name = "NsskAmendedShared"
+roots = ["Shared.Lemmas.NsskAmendedShared"]
 needs = ["nsskInvariant"]
 
 [[input_file]]
@@ -161,6 +136,7 @@ text = true
 
 [[lean_lib]]
 name = "WideMouthedFrogShared"
+roots = ["Shared.Lemmas.WideMouthedFrogShared"]
 needs = ["frogInvariant"]
 
 [[input_file]]
@@ -170,6 +146,7 @@ text = true
 
 [[lean_lib]]
 name = "WideMouthedFrogInputs"
+roots = ["Shared.Inputs.WideMouthedFrogInputs"]
 needs = ["frogTheory"]
 
 [[input_file]]
@@ -184,6 +161,7 @@ text = true
 
 [[lean_lib]]
 name = "YahalomResponderInputs"
+roots = ["Shared.Inputs.YahalomResponderInputs"]
 needs = ["yahalomResponderOrigins", "yahalomResponderNonce"]
 
 [[input_file]]
@@ -193,6 +171,7 @@ text = true
 
 [[lean_lib]]
 name = "YahalomUniquenessInputs"
+roots = ["Shared.Inputs.YahalomUniquenessInputs"]
 needs = ["yahalomInitiatorUniqueness"]
 
 [[input_file]]
@@ -202,6 +181,7 @@ text = true
 
 [[lean_lib]]
 name = "YahalomAgreementInputs"
+roots = ["Shared.Inputs.YahalomAgreementInputs"]
 needs = ["yahalomAgreementProof"]
 
 [[input_file]]
@@ -211,6 +191,7 @@ text = true
 
 [[lean_lib]]
 name = "YahalomProofInputs"
+roots = ["Shared.Inputs.YahalomProofInputs"]
 needs = ["yahalomSessionProof"]
 
 [[input_file]]
@@ -220,12 +201,18 @@ text = true
 
 [[lean_lib]]
 name = "YahalomBanInputs"
+roots = ["Shared.Inputs.YahalomBanInputs"]
 needs = ["yahalomBanTheory"]
 
 [[input_file]]
 name = "denningSaccoTheory"
 path = "TamarinCorpus/examples/features/auto_sources/spore/Denning_Sacco_SK.lean"
 text = true
+
+[[lean_lib]]
+name = "DenningSaccoProofInputs"
+roots = ["Shared.Inputs.DenningSaccoProofInputs"]
+needs = ["denningSaccoTheory"]
 
 [[input_file]]
 name = "denningSaccoLoweTheory"
@@ -238,11 +225,8 @@ path = "TamarinTestsTrace/DenningSaccoTicketInvariant.lean"
 text = true
 
 [[lean_lib]]
-name = "DenningSaccoProofInputs"
-needs = ["denningSaccoTheory"]
-
-[[lean_lib]]
 name = "DenningSaccoLoweInputs"
+roots = ["Shared.Inputs.DenningSaccoLoweInputs"]
 needs = ["denningSaccoLoweTheory", "denningSaccoTickets"]
 
 [[input_file]]
@@ -252,6 +236,7 @@ text = true
 
 [[lean_lib]]
 name = "AndrewRpcProofInputs"
+roots = ["Shared.Inputs.AndrewRpcProofInputs"]
 needs = ["andrewRpcSecrecyProof"]
 
 [[input_file]]
@@ -260,17 +245,18 @@ path = "TamarinCorpus/examples/features/xor/chaum_offline_anonymity.lean"
 text = true
 
 [[input_file]]
-name = "chaumUserXorTheory"
-path = "TamarinTestsTrace/Csf26ChaumOfflineAnonymity.lean"
-text = true
-
-[[input_file]]
 name = "chaumMintingProof"
 path = "TamarinTests/ConvChaumOfflineProofs.lean"
 text = true
 
+[[input_file]]
+name = "chaumUserXorTheory"
+path = "TamarinTestsTrace/Csf26ChaumOfflineAnonymity.lean"
+text = true
+
 [[lean_lib]]
 name = "ChaumMintingInputs"
+roots = ["Shared.Inputs.ChaumMintingInputs"]
 needs = ["chaumMintingTheory", "chaumMintingProof", "chaumUserXorTheory"]
 
 [[input_file]]
@@ -280,6 +266,7 @@ text = true
 
 [[lean_lib]]
 name = "DaaGroupVerificationInputs"
+roots = ["Shared.Inputs.DaaGroupVerificationInputs"]
 needs = ["daaGroupVerificationCertificate"]
 
 [[input_file]]
@@ -289,112 +276,138 @@ text = true
 
 [[lean_lib]]
 name = "Dnp3PrintedInputs"
+roots = ["Shared.Inputs.Dnp3PrintedInputs"]
 needs = ["dnp3SymmetricSource"]
+
+[[input_dir]]
+name = "aletheaBallotFiles"
+path = "TamarinTestsTrace"
+text = true
+filter = { fileName = ["AletheaDSmHhFunctionalEligibility.lean", "AletheaDVotingBallotOriginProofs.lean"] }
 
 [[lean_lib]]
 name = "AletheaBallotInputs"
+roots = ["Shared.Inputs.AletheaBallotInputs"]
 needs = ["aletheaBallotFiles"]
+
+[[input_dir]]
+name = "aletheaEligibilityFiles"
+path = "TamarinTests"
+text = true
+filter = { fileName = ["ThAletheaDVotShHhEligProofs.lean", "ThAletheaDVotSmHhEligProofs.lean"] }
 
 [[lean_lib]]
 name = "AletheaEligibilityInputs"
+roots = ["Shared.Inputs.AletheaEligibilityInputs"]
 needs = ["aletheaEligibilityFiles"]
+
+[[input_dir]]
+name = "aletheaVotingFiles"
+path = "TamarinTestsTrace"
+text = true
+filter = { fileName = ["AletheaDVotingSmHhWitnessProofs.lean", "AletheaVotingSmHhWitnessProofs.lean"] }
 
 [[lean_lib]]
 name = "AletheaVotingProofInputs"
+roots = ["Shared.Inputs.AletheaVotingProofInputs"]
 needs = ["aletheaVotingFiles"]
+
+[[input_file]]
+name = "cardPINMode"
+path = "TamarinTestsTrace/CardPINIssuerMode.lean"
+text = true
 
 [[lean_lib]]
 name = "CardPINProofInputs"
+roots = ["Shared.Inputs.CardPINProofInputs"]
 needs = ["cardPINMode"]
+
+[[input_dir]]
+name = "cardIssuerFiles"
+path = "TamarinTestsTrace"
+text = true
+filter = { fileName = ["CardOnlineIssuerAuthorization.lean", "CardOnlineIssuerFlow.lean", "CardOnlineIssuerTerms.lean"] }
 
 [[lean_lib]]
 name = "CardIssuerProofInputs"
+roots = ["Shared.Inputs.CardIssuerProofInputs"]
 needs = ["cardIssuerFiles"]
+
+[[input_dir]]
+name = "ibsProofFiles"
+path = "TamarinTestsTrace"
+text = true
+filter = { fileName = ["IdBasedIBS0.lean", "IdBasedIBS0AlivenessResponderProofs.lean", "IdBasedIBS0ExecutableProofs.lean", "IdBasedIBS0InitiatorProofs.lean", "IdBasedIBS0Origin.lean", "IdBasedIBS0Presentation.lean", "IdBasedIBS0RedirectProofs.lean", "IdBasedIBS0ResponderOrigin.lean", "IdBasedIBS0SecretSessions.lean", "IdBasedIBS0SessionSecrecyProofs.lean", "IdBasedIBS0Steps.lean", "IdBasedIBS1.lean", "IdBasedIBS1AlivenessResponderProofs.lean", "IdBasedIBS1ExecutableProofs.lean", "IdBasedIBS1InitiatorProofs.lean", "IdBasedIBS1InitiatorSteps.lean", "IdBasedIBS1Origin.lean", "IdBasedIBS1RedirectProofs.lean", "IdBasedIBS1ResponderOrigin.lean", "IdBasedIBS1SecretSessions.lean", "IdBasedIBS1SessionSecrecyProofs.lean", "IdBasedIBS2.lean", "IdBasedIBS2AlivenessInitiatorProofs.lean", "IdBasedIBS2AlivenessResponderProofs.lean", "IdBasedIBS2ExecutableProofs.lean", "IdBasedIBS2InitiatorOrigin.lean", "IdBasedIBS2Origin.lean", "IdBasedIBS2PeerProofs.lean", "IdBasedIBS2PeerSteps.lean", "IdBasedIBS2RedirectProofs.lean", "IdBasedIBS2ResponderOrigin.lean", "IdBasedIBS2SecretSessions.lean", "IdBasedIBS2SessionSecrecyProofs.lean", "IdBasedIBS3.lean", "IdBasedIBS3AlivenessInitiatorProofs.lean", "IdBasedIBS3AlivenessResponderProofs.lean", "IdBasedIBS3EventOrder.lean", "IdBasedIBS3ExecutableProofs.lean", "IdBasedIBS3InitiatorAgreement.lean", "IdBasedIBS3InjectiveInitiatorProofs.lean", "IdBasedIBS3NoninjectiveInitiatorProofs.lean", "IdBasedIBS3Origin.lean", "IdBasedIBS3RedirectProofs.lean", "IdBasedIBS3ResponderOrigin.lean", "IdBasedIBS3SecretSessions.lean", "IdBasedIBS3SessionAgreement.lean", "IdBasedIBS3SessionSecrecyProofs.lean", "IdBasedIBS3WeakagreementInitiatorProofs.lean", "IdBasedIBS4.lean", "IdBasedIBS4Actions.lean", "IdBasedIBS4Agreement.lean", "IdBasedIBS4AlivenessInitiatorProofs.lean", "IdBasedIBS4AlivenessResponderProofs.lean", "IdBasedIBS4CommitUniqueness.lean", "IdBasedIBS4EventOrder.lean", "IdBasedIBS4ExecutableProofs.lean", "IdBasedIBS4Exponent.lean", "IdBasedIBS4ExponentFlow.lean", "IdBasedIBS4ForwardSecrecy.lean", "IdBasedIBS4InitiatorAgreement.lean", "IdBasedIBS4InjectiveInitiatorProofs.lean", "IdBasedIBS4InjectiveResponderProofs.lean", "IdBasedIBS4Invariant.lean", "IdBasedIBS4KeyIndices.lean", "IdBasedIBS4Messages.lean", "IdBasedIBS4NoninjectiveInitiatorProofs.lean", "IdBasedIBS4NoninjectiveResponderProofs.lean", "IdBasedIBS4Notation.lean", "IdBasedIBS4Origin.lean", "IdBasedIBS4Pairing.lean", "IdBasedIBS4Preservation.lean", "IdBasedIBS4Protocol.lean", "IdBasedIBS4RedirectProofs.lean", "IdBasedIBS4ResponderAgreement.lean", "IdBasedIBS4ResponderUniqueness.lean", "IdBasedIBS4ResponseShare.lean", "IdBasedIBS4SecrecyDegree.lean", "IdBasedIBS4SecretSessions.lean", "IdBasedIBS4SessionAgreement.lean", "IdBasedIBS4SessionSecrecyProofs.lean", "IdBasedIBS4Sessions.lean", "IdBasedIBS4Signature.lean", "IdBasedIBS4StrongForwardSecrecyProofs.lean", "IdBasedIBS4WeakForwardSecrecyProofs.lean", "IdBasedIBS4WeakagreementInitiatorProofs.lean", "IdBasedIBS4WeakagreementResponderProofs.lean", "IdBasedIBSRedirectSteps.lean", "IdBasedIBSSimplified.lean", "IdBasedIBSSimplifiedAliveAttackProofs.lean", "IdBasedIBSSimplifiedAttackProofs.lean", "IdBasedIBSSimplifiedExecutableProofs.lean", "IdBasedIBSSimplifiedSteps.lean"] }
 
 [[lean_lib]]
 name = "IBSProofInputs"
+roots = ["Shared.Inputs.IBSProofInputs"]
 needs = ["ibsProofFiles"]
 
+# Theories may declare the same namespace. Build each module independently.
 [[lean_lib]]
-name = "TamarinTests"
+name = "CorpusLarge"
+globs = ["CorpusLarge.+"]
 
-# Test theories whose names repeat those of `TamarinTests` (copies of a theory elsewhere in the
-# corpus, such as the thesis's copies of the dispute-resolution theories): never imported together.
-[[lean_lib]]
-name = "TamarinTestsAlt"
-
-# A third copy of a theory name (`JCS12_Typing_Example`: the copy in `examples/loops`, whose text
-# differs from both copies in `auto-sources`).
-[[lean_lib]]
-name = "TamarinTestsAlt2"
-
-# A fourth and fifth copy of a theory name (`LAK06_state`: the copies of `examples/features/xor`
-# that Tamarin printed with their proofs).
-[[lean_lib]]
-name = "TamarinTestsAlt3"
-
-[[lean_lib]]
-name = "TamarinTestsAlt4"
-
-# A sixth copy of `LAK06_state`: the copy of `examples/csf18-xor`, whose lemma attributes differ.
-[[lean_lib]]
-name = "TamarinTestsAlt5"
-
-# The 5G AKA theories of `examples/ccs18-5G`: 42 of them are named `5G_aka` (Tamarin's printed copies),
-# so their modules are never imported together; each module is built on its own (`globs`).
-[[lean_lib]]
-name = "TamarinTests5G"
-globs = ["TamarinTests5G.+"]
-
-# Proofs about configurations of corpus files (a file read with `-D` flags, D412): the configurations' theory
-# modules, copied from the corpus run (`scripts/gen_variant_copies.py`), and their proofs. A configuration's
-# declarations live in the namespace `<theory>_<flags>` (D414), so its module can be imported next to the
-# file's own theory; a proof may use the file's proofs (`Holds.of_restrictions_sublist`).
-[[lean_lib]]
-name = "TamarinTestsConfig"
-globs = ["TamarinTestsConfig.+"]
-
-# Direct proofs over TamarinCorpus theories. Theories can share a namespace.
-[[lean_lib]]
-name = "TamarinTestsTrace"
-globs = ["TamarinTestsTrace.+"]
-
-# Per-theory instances of `semantics_iff_dsl` without hypotheses (improvements items 6 and 7, D249): one
-# module per theory of the semantics fragment, a copy of the converter's output followed by
-# `#tamarin_semantics_iff` (`scripts/gen_semantics_iff.py`). Theory names repeat, so each module is built on
-# its own (`globs`). Not a default target: `lake build TamarinSemanticsIff`.
-[[lean_lib]]
-name = "TamarinSemanticsIff"
-globs = ["TamarinSemanticsIff.+"]
-
-# The corpus lemmas as statements of Tamarin's trace semantics (D402): for each proof module of
-# `corpus/audit.tsv`, a module that composes its theorems with the theory's `L.semantics_iff`
-# into `Holds FV PV T.deep T.L.deep` or its negation; `Theory/` holds `#tamarin_semantics_iff`
-# once per theory module (`scripts/gen_semantics_holds.py`). Theory names repeat, so each
-# module is built on its own (`globs`). Not a default target: `lake build TamarinSemanticsHolds`.
-[[lean_lib]]
-name = "TamarinSemanticsHolds"
-globs = ["TamarinSemanticsHolds.+"]
-
-# The theories of the replay's proofs (D398): `TamarinCorpus/<path>.lean` is the theory at the
-# corpus path `<path>.spthy`, which the modules of its replayed lemmas import, so that it is
-# elaborated once. Not a default target: a module is built when another needs it. Theory names
-# repeat, so the modules are never imported together (`globs`).
 [[lean_lib]]
 name = "TamarinCorpus"
 globs = ["TamarinCorpus.+"]
 
-# The replay's proofs (D228): one module per `proven` row of `corpus/replay.tsv` (Tamarin's trace
-# and the proof), under a name from the theory's path and the lemma; it imports the module of
-# its theory, `TamarinCorpus.<path>`. Not a default target: `lake build TamarinReplay`, or
-# `spthy2lean replaylib --build`, which first compares the modules with the manifest's hashes.
 [[lean_lib]]
 name = "TamarinReplay"
 globs = ["TamarinReplay.+"]
 
-# Proofs about the models of ../corpus/external (D417). Each case study's theory module is a copy of
-# the corpus run's text that its descriptor names (`module`, scripts/gen_variant_copies.py). Not a
-# default target: `lake build CorpusLarge`.
 [[lean_lib]]
-name = "CorpusLarge"
-globs = ["CorpusLarge.+"]
+name = "TamarinSemanticsHolds"
+globs = ["TamarinSemanticsHolds.+"]
+
+[[lean_lib]]
+name = "TamarinTests"
+globs = ["TamarinTests.+"]
+
+[[lean_lib]]
+name = "TamarinTests5G"
+globs = ["TamarinTests5G.+"]
+
+[[lean_lib]]
+name = "TamarinTestsAlt"
+globs = ["TamarinTestsAlt.+"]
+
+[[lean_lib]]
+name = "TamarinTestsAlt2"
+globs = ["TamarinTestsAlt2.+"]
+
+[[lean_lib]]
+name = "TamarinTestsAlt3"
+globs = ["TamarinTestsAlt3.+"]
+
+[[lean_lib]]
+name = "TamarinTestsAlt4"
+globs = ["TamarinTestsAlt4.+"]
+
+[[lean_lib]]
+name = "TamarinTestsAlt5"
+globs = ["TamarinTestsAlt5.+"]
+
+[[lean_lib]]
+name = "TamarinTestsConfig"
+globs = ["TamarinTestsConfig.+"]
+
+[[lean_lib]]
+name = "TamarinTestsTrace"
+globs = ["TamarinTestsTrace.+"]
+
+[[lean_lib]]
+name = "Regression"
+srcDir = "Tests"
+globs = ["Regression.+"]
+
+[[lean_lib]]
+name = "Correspondence"
+srcDir = "Tests"
+globs = ["Correspondence.+"]
+
+[[lean_lib]]
+name = "Imports"
+srcDir = "Tests"
+globs = ["Imports.+"]

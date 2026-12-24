@@ -1,4 +1,4 @@
-import YahalomResponderInputs
+import Shared.Inputs.YahalomResponderInputs
 import TamarinTestsTrace.SharedProofCommands
 
 namespace YahalomResponderCommands

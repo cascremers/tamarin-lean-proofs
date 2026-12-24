@@ -41,8 +41,8 @@ Other proofs establish the trace property directly or replay a trace found by Ta
 | [`TamarinTestsTrace`](TamarinTestsTrace/) | Direct proofs about traces in Tamarin’s semantics. |
 | [`TamarinCorpus`](TamarinCorpus/) and [`TamarinReplay`](TamarinReplay/) | Each replay imports the Lean representation of its theory from `TamarinCorpus`. The replay module records the trace and checks it in Lean. |
 | [`TamarinSemanticsHolds`](TamarinSemanticsHolds/) | Generated modules that express proof results in Tamarin’s trace semantics, as in the tutorial above. |
-| [`TamarinSemanticsIff`](TamarinSemanticsIff/) | Separate checks of the correspondence between the two formulations for [selected theories](TamarinSemanticsIff/modules.tsv). |
+| [`Tests/Correspondence`](Tests/Correspondence/) | Separate checks of the correspondence between the two formulations for [selected theories](Tests/Correspondence/Sample/modules.tsv). |
 
-The [`tests/`](tests/) directory contains small Tamarin inputs for regression tests, including theories that use `#include`. The top-level `*Inputs.lean` and `*Shared.lean` files let related studies reuse declarations. The [Lake configuration](lakefile.toml) records the source files they depend on.
+The [`Tests/Inputs/`](Tests/Inputs/) directory contains small Tamarin inputs for regression tests, including theories that use `#include`. See also the [regression tests](Tests/Regression/) and [historical import groups](Tests/Imports/). The [shared modules](Shared/) let related studies reuse declarations. The [Lake configuration](lakefile.toml) records the source files they depend on.
 
 A bare `lake build` in `studies/` builds the default targets listed there. To recheck the full indexed collection, [fetch all external models](../README.md#fetch-external-models) and run `lake build` in [`proofs/`](../proofs/README.md#large-5g-eap-tls-certificates).

@@ -1,14 +1,14 @@
 import Lean.Elab.Import
 
 /- List indexed wrappers whose entire import closure is available in this
-   project. Run in direct/ after setup. Compiling those wrappers remains the
+   project. Run in direct-build/ after setup. Compiling those wrappers remains the
    test for elaborator, tactic and other non-import dependencies. -/
 open Lean System
 
 private def fileFor (moduleName : Name) : Option FilePath := do
   let base ← match moduleName.getRoot.toString with
     | "TamarinProofs" => some "../proofs"
-    | "TamarinTestsTrace" | "TamarinTestsConfig" | "TamarinSemanticsHolds" | "CorpusLarge" =>
+    | "CorpusLarge" | "TamarinSemanticsHolds" | "TamarinTestsConfig" | "TamarinTestsTrace" =>
       some "../studies"
     | "TamarinDyLean" => some "../.method/tamarindylean"
     | _ => none

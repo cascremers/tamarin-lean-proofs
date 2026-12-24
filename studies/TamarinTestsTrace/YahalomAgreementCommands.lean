@@ -1,4 +1,4 @@
-import YahalomAgreementInputs
+import Shared.Inputs.YahalomAgreementInputs
 import TamarinTestsTrace.SharedProofCommands
 
 namespace YahalomAgreementCommands

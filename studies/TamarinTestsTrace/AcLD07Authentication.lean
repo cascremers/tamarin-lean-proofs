@@ -1,7 +1,7 @@
 import TamarinTestsAlt.BeyondACXorLD07
 import TamarinDyLean.ProtocolProofs.ACXorNormal
 import TamarinDyLean.ProtocolProofs.ACProofSetup
-import AcLD07Shared
+import Shared.Lemmas.AcLD07Shared
 
 open DY Tamarin
 open Tamarin.Notation

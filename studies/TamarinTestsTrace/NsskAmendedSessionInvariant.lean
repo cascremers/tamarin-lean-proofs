@@ -1,5 +1,5 @@
 import TamarinTests.BeyondNsskAmended
-import NsskAmendedShared
+import Shared.Lemmas.NsskAmendedShared
 import TamarinDyLean.ProtocolProofs.ProofSetup
 
 open DY Tamarin

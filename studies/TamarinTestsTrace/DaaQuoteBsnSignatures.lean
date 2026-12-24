@@ -1,5 +1,5 @@
 import TamarinTestsTrace.DaaQuoteBsnChannel
-import DaaQuoteProofCommands
+import Shared.Commands.DaaQuoteProofCommands
 
 namespace TPM_DAA_JoinQuote_with_fix_BSN.QuoteSecurity
 open Tamarin.Semantics JoinAlgebra

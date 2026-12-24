@@ -1,4 +1,4 @@
-import CardPINProofInputs
+import Shared.Inputs.CardPINProofInputs
 import TamarinTestsTrace.CardOnlineIssuerProofCommands
 
 namespace CardPINIssuerProofCommands

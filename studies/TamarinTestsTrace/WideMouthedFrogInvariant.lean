@@ -1,4 +1,4 @@
-import WideMouthedFrogInputs
+import Shared.Inputs.WideMouthedFrogInputs
 import TamarinTestsTrace.SharedProofCommands
 import TamarinDyLean.ProofFixture
 import TamarinDyLean.ProtocolProofs.ProofSetup
