@@ -5,7 +5,7 @@
   `Equations/ConvergentCheck.lean`), and the command proves its hypotheses for each theory, and
   `L.semantics_iff` for each lemma `L`, without hypotheses and with Lean's standard axioms only.
 
-  Each theory has a module of its own in `TamarinTests/SemanticsIffConvergent/`. Three corpus theories
+  Each theory has a module of its own in `Tests/Correspondence/Convergent/`. Three corpus theories
   have blind signatures, whose equation `unblind(sign(blind(m, r), k), r) = sign(m, k)` has a
   right-hand side that is neither a subterm of the left-hand side nor ground
   (`Chaum_Unforgeability`, `FOO_Eligibility`, and `Chaum_Offline_Anonymity` with the built-in

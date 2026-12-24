@@ -4,7 +4,7 @@
   DSL's subterm relation is the book's (`TamarinDyLean.subtermInFragment`), and the command then
   proves `L.semantics_iff` for the lemma, without hypotheses and with Lean's standard axioms only.
 
-  Each theory has a module of its own in `TamarinTests/SemanticsIffSubterm/`: the corpus theories with
+  Each theory has a module of its own in `Tests/Correspondence/Subterm/`: the corpus theories with
   `<<`, which are the example of the paper that introduced the relation (`YellowTest`), its
   bi-system (`YellowDiffTest`), and three regression tests of Tamarin
   (`SoundnessSubtermWitness`, `SubtermWitnessPublic`, `ProofMethodExhaustion`); and a theory
@@ -13,7 +13,7 @@
   The file also checks the fragment's verdict on a formula with `<<`: none for a signature with
   pairing, with multisets, with numbers or with an AC symbol without a neutral element, and for
   each other signature the reason that names what is in the way. The theories with numbers and
-  `<<` are in `TamarinTests/SemanticsIffNatTests.lean`.
+  `<<` are in `Tests/Correspondence/Nat.lean`.
 -/
 import Correspondence.Subterm.YellowTest
 import Correspondence.Subterm.YellowDiffTest

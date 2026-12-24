@@ -4,7 +4,7 @@
   hypotheses for each theory, and `L.semantics_iff` for each lemma `L` of the fragment, without
   hypotheses and with Lean's standard axioms only.
 
-  Each theory has a module of its own in `TamarinTests/SemanticsIffNat/`. `NatSubtermSorts` is the
+  Each theory has a module of its own in `Tests/Correspondence/Nat/`. `NatSubtermSorts` is the
   corpus theory `examples/regression/trace/nat-subterm-sorts.spthy`: its twelve lemmas are in
   the fragment, nine of them with the subterm relation `<<` between numbers and other
   messages. `NatCounter` is a counter with `%1` and `%+` in its rules and in the formulas of

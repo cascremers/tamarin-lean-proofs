@@ -4,7 +4,7 @@
   together with `multiset` and `xor`, and the command proves its hypotheses for each theory, and
   `L.semantics_iff` for each lemma `L`, without hypotheses and with Lean's standard axioms only.
 
-  Each theory has a module of its own in `TamarinTests/SemanticsIffDH/`. Three have the built-in
+  Each theory has a module of its own in `Tests/Correspondence/DH/`. Three have the built-in
   `diffie-hellman` (`DHExample`, `SignedDH`, `NAXOS`), two have `bilinear-pairing` (`RYY`, and
   `Scott` with the constant `DH_neutral` in a restriction), one has `bilinear-pairing` and
   `multiset` (`Joux`), and one has `diffie-hellman` and `multiset` (`UMThreePass`). All lemmas
@@ -13,7 +13,7 @@
 
   Two theories of `examples/csf26-ac` combine the built-ins with a user-defined AC symbol,
   `add/2 [AC]` with an element destructor: `ACUMThreePass` (`diffie-hellman`), and
-  `TamarinTestsAlt2/SemanticsIffACJoux.lean` (`bilinear-pairing`; the theory repeats the name `Joux`,
+  `Tests/Correspondence/AC/SemanticsIffACJoux.lean` (`bilinear-pairing`; the theory repeats the name `Joux`,
   so its module is with its theory).
 -/
 import Correspondence.DH.DHExample

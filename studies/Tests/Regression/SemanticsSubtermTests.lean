@@ -1,6 +1,6 @@
 /-
   Tests of the subterm relation `<<` of the semantics (`Subterm`, `Tamarin/Semantics/Subterm.lean`), on
-  small messages. `TamarinTests/SemanticsTests.lean` has two examples without rewriting rules; here
+  small messages. `Tests/Regression/SemanticsTests.lean` has two examples without rewriting rules; here
   are examples with rewriting rules, and examples where the relation does not hold. They use
   the lemmas of `Correspondence/Subterm.lean` that need no values of the DSL.
 

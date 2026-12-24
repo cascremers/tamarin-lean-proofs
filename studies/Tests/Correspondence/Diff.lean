@@ -5,7 +5,7 @@
   equivalence statement of a bi-system has no meaning in the semantics, and nothing is proven
   about it.
 
-  Each bi-system has a module of its own in `TamarinTests/SemanticsIffDiff/`: the example of the book's
+  Each bi-system has a module of its own in `Tests/Correspondence/Diff/`: the example of the book's
   chapter on observational equivalence (`ObsEquiv`), two further theories without algorithmic
   built-ins (`InputOutput`, `RfidFeldhofer`), one with the built-ins `xor` and `multiset`
   (`CH07UK3`), and one with `multiset` (`AletheaSelAnonymity`).

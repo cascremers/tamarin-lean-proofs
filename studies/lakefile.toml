@@ -1,6 +1,6 @@
 name = "tamarin-studies"
 version = "0.1.0"
-defaultTargets = ["Distribution", "Regression"]
+defaultTargets = ["Distribution", "Regression", "Correspondence"]
 
 [[require]]
 name = "tamarindylean"
@@ -368,470 +368,70 @@ name = "CardIssuerProofInputs"
 roots = ["Shared.Inputs.CardIssuerProofInputs"]
 needs = ["cardIssuerFiles"]
 
-[[input_file]]
-name = "ibsProofFiles1"
-path = "Distribution/examples/idbased/BP_IBS_0/Theory.lean"
+[[input_dir]]
+name = "ibsBPIBS0"
+path = "Distribution/examples/idbased/BP_IBS_0"
 text = true
+filter = { fileName = ["IdBasedIBS0AlivenessResponderProofs.lean", "IdBasedIBS0ExecutableProofs.lean", "IdBasedIBS0InitiatorProofs.lean", "IdBasedIBS0Origin.lean", "IdBasedIBS0RedirectProofs.lean", "IdBasedIBS0ResponderOrigin.lean", "IdBasedIBS0SecretSessions.lean", "IdBasedIBS0SessionSecrecyProofs.lean", "Theory.lean"] }
 
-[[input_file]]
-name = "ibsProofFiles2"
-path = "Distribution/examples/idbased/BP_IBS_0/IdBasedIBS0AlivenessResponderProofs.lean"
+[[input_dir]]
+name = "ibsBPIBS1"
+path = "Distribution/examples/idbased/BP_IBS_1"
 text = true
+filter = { fileName = ["IdBasedIBS0Steps.lean", "IdBasedIBS1AlivenessResponderProofs.lean", "IdBasedIBS1ExecutableProofs.lean", "IdBasedIBS1InitiatorProofs.lean", "IdBasedIBS1Origin.lean", "IdBasedIBS1RedirectProofs.lean", "IdBasedIBS1ResponderOrigin.lean", "IdBasedIBS1SecretSessions.lean", "IdBasedIBS1SessionSecrecyProofs.lean", "Theory.lean"] }
 
-[[input_file]]
-name = "ibsProofFiles3"
-path = "Distribution/examples/idbased/BP_IBS_0/IdBasedIBS0ExecutableProofs.lean"
+[[input_dir]]
+name = "ibsBPIBS2"
+path = "Distribution/examples/idbased/BP_IBS_2"
 text = true
+filter = { fileName = ["IdBasedIBS2AlivenessInitiatorProofs.lean", "IdBasedIBS2AlivenessResponderProofs.lean", "IdBasedIBS2ExecutableProofs.lean", "IdBasedIBS2InitiatorOrigin.lean", "IdBasedIBS2Origin.lean", "IdBasedIBS2PeerProofs.lean", "IdBasedIBS2RedirectProofs.lean", "IdBasedIBS2ResponderOrigin.lean", "IdBasedIBS2SecretSessions.lean", "IdBasedIBS2SessionSecrecyProofs.lean", "Theory.lean"] }
 
-[[input_file]]
-name = "ibsProofFiles4"
-path = "Distribution/examples/idbased/BP_IBS_0/IdBasedIBS0InitiatorProofs.lean"
+[[input_dir]]
+name = "ibsBPIBS3"
+path = "Distribution/examples/idbased/BP_IBS_3"
 text = true
+filter = { fileName = ["IdBasedIBS3AlivenessInitiatorProofs.lean", "IdBasedIBS3AlivenessResponderProofs.lean", "IdBasedIBS3EventOrder.lean", "IdBasedIBS3ExecutableProofs.lean", "IdBasedIBS3InitiatorAgreement.lean", "IdBasedIBS3InjectiveInitiatorProofs.lean", "IdBasedIBS3NoninjectiveInitiatorProofs.lean", "IdBasedIBS3Origin.lean", "IdBasedIBS3RedirectProofs.lean", "IdBasedIBS3ResponderOrigin.lean", "IdBasedIBS3SecretSessions.lean", "IdBasedIBS3SessionAgreement.lean", "IdBasedIBS3SessionSecrecyProofs.lean", "IdBasedIBS3WeakagreementInitiatorProofs.lean", "Theory.lean"] }
 
-[[input_file]]
-name = "ibsProofFiles5"
-path = "Distribution/examples/idbased/BP_IBS_0/IdBasedIBS0Origin.lean"
+[[input_dir]]
+name = "ibsBPIBS4"
+path = "Distribution/examples/idbased/BP_IBS_4"
 text = true
+filter = { fileName = ["IdBasedIBS4Actions.lean", "IdBasedIBS4Agreement.lean", "IdBasedIBS4AlivenessInitiatorProofs.lean", "IdBasedIBS4AlivenessResponderProofs.lean", "IdBasedIBS4CommitUniqueness.lean", "IdBasedIBS4EventOrder.lean", "IdBasedIBS4ExecutableProofs.lean", "IdBasedIBS4ExponentFlow.lean", "IdBasedIBS4ForwardSecrecy.lean", "IdBasedIBS4InitiatorAgreement.lean", "IdBasedIBS4InjectiveInitiatorProofs.lean", "IdBasedIBS4InjectiveResponderProofs.lean", "IdBasedIBS4KeyIndices.lean", "IdBasedIBS4NoninjectiveInitiatorProofs.lean", "IdBasedIBS4NoninjectiveResponderProofs.lean", "IdBasedIBS4Pairing.lean", "IdBasedIBS4RedirectProofs.lean", "IdBasedIBS4ResponderAgreement.lean", "IdBasedIBS4ResponderUniqueness.lean", "IdBasedIBS4ResponseShare.lean", "IdBasedIBS4SecrecyDegree.lean", "IdBasedIBS4SecretSessions.lean", "IdBasedIBS4SessionAgreement.lean", "IdBasedIBS4SessionSecrecyProofs.lean", "IdBasedIBS4Sessions.lean", "IdBasedIBS4StrongForwardSecrecyProofs.lean", "IdBasedIBS4WeakForwardSecrecyProofs.lean", "IdBasedIBS4WeakagreementInitiatorProofs.lean", "IdBasedIBS4WeakagreementResponderProofs.lean", "Theory.lean"] }
 
-[[input_file]]
-name = "ibsProofFiles6"
-path = "Distribution/examples/idbased/proofs/BP_IBS_0_full_without_secrecy/IdBasedIBS0Presentation.lean"
+[[input_dir]]
+name = "ibsShared"
+path = "Distribution/examples/idbased/Shared"
 text = true
+filter = { fileName = ["IdBasedIBS1InitiatorSteps.lean", "IdBasedIBS4Exponent.lean", "IdBasedIBS4Invariant.lean", "IdBasedIBS4Messages.lean", "IdBasedIBS4Notation.lean", "IdBasedIBS4Origin.lean", "IdBasedIBS4Preservation.lean", "IdBasedIBS4Protocol.lean", "IdBasedIBS4Signature.lean", "IdBasedIBSRedirectSteps.lean"] }
 
-[[input_file]]
-name = "ibsProofFiles7"
-path = "Distribution/examples/idbased/BP_IBS_0/IdBasedIBS0RedirectProofs.lean"
+[[input_dir]]
+name = "ibsbadIBSmodelingBPIBS4simplified"
+path = "Distribution/examples/idbased/badIBSmodeling_BPIBS_4_simplified"
 text = true
+filter = { fileName = ["IdBasedIBSSimplifiedAliveAttackProofs.lean", "IdBasedIBSSimplifiedAttackProofs.lean", "IdBasedIBSSimplifiedExecutableProofs.lean", "Theory.lean"] }
 
-[[input_file]]
-name = "ibsProofFiles8"
-path = "Distribution/examples/idbased/BP_IBS_0/IdBasedIBS0ResponderOrigin.lean"
+[[input_dir]]
+name = "ibsBPIBS0fullwithoutsecrecy"
+path = "Distribution/examples/idbased/proofs/BP_IBS_0_full_without_secrecy"
 text = true
+filter = { fileName = ["IdBasedIBS0Presentation.lean"] }
 
-[[input_file]]
-name = "ibsProofFiles9"
-path = "Distribution/examples/idbased/BP_IBS_0/IdBasedIBS0SecretSessions.lean"
+[[input_dir]]
+name = "ibsBPIBS2Full"
+path = "Distribution/examples/idbased/proofs/BP_IBS_2_Full"
 text = true
+filter = { fileName = ["IdBasedIBS2PeerSteps.lean"] }
 
-[[input_file]]
-name = "ibsProofFiles10"
-path = "Distribution/examples/idbased/BP_IBS_0/IdBasedIBS0SessionSecrecyProofs.lean"
+[[input_dir]]
+name = "ibsbadIBSmodelingAttackSecrecyBPIBS4simplified"
+path = "Distribution/examples/idbased/proofs/badIBSmodelingAttackSecrecy_BPIBS_4_simplified"
 text = true
-
-[[input_file]]
-name = "ibsProofFiles11"
-path = "Distribution/examples/idbased/BP_IBS_1/IdBasedIBS0Steps.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles12"
-path = "Distribution/examples/idbased/BP_IBS_1/Theory.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles13"
-path = "Distribution/examples/idbased/BP_IBS_1/IdBasedIBS1AlivenessResponderProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles14"
-path = "Distribution/examples/idbased/BP_IBS_1/IdBasedIBS1ExecutableProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles15"
-path = "Distribution/examples/idbased/BP_IBS_1/IdBasedIBS1InitiatorProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles16"
-path = "Distribution/examples/idbased/Shared/IdBasedIBS1InitiatorSteps.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles17"
-path = "Distribution/examples/idbased/BP_IBS_1/IdBasedIBS1Origin.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles18"
-path = "Distribution/examples/idbased/BP_IBS_1/IdBasedIBS1RedirectProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles19"
-path = "Distribution/examples/idbased/BP_IBS_1/IdBasedIBS1ResponderOrigin.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles20"
-path = "Distribution/examples/idbased/BP_IBS_1/IdBasedIBS1SecretSessions.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles21"
-path = "Distribution/examples/idbased/BP_IBS_1/IdBasedIBS1SessionSecrecyProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles22"
-path = "Distribution/examples/idbased/BP_IBS_2/Theory.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles23"
-path = "Distribution/examples/idbased/BP_IBS_2/IdBasedIBS2AlivenessInitiatorProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles24"
-path = "Distribution/examples/idbased/BP_IBS_2/IdBasedIBS2AlivenessResponderProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles25"
-path = "Distribution/examples/idbased/BP_IBS_2/IdBasedIBS2ExecutableProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles26"
-path = "Distribution/examples/idbased/BP_IBS_2/IdBasedIBS2InitiatorOrigin.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles27"
-path = "Distribution/examples/idbased/BP_IBS_2/IdBasedIBS2Origin.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles28"
-path = "Distribution/examples/idbased/BP_IBS_2/IdBasedIBS2PeerProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles29"
-path = "Distribution/examples/idbased/proofs/BP_IBS_2_Full/IdBasedIBS2PeerSteps.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles30"
-path = "Distribution/examples/idbased/BP_IBS_2/IdBasedIBS2RedirectProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles31"
-path = "Distribution/examples/idbased/BP_IBS_2/IdBasedIBS2ResponderOrigin.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles32"
-path = "Distribution/examples/idbased/BP_IBS_2/IdBasedIBS2SecretSessions.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles33"
-path = "Distribution/examples/idbased/BP_IBS_2/IdBasedIBS2SessionSecrecyProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles34"
-path = "Distribution/examples/idbased/BP_IBS_3/Theory.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles35"
-path = "Distribution/examples/idbased/BP_IBS_3/IdBasedIBS3AlivenessInitiatorProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles36"
-path = "Distribution/examples/idbased/BP_IBS_3/IdBasedIBS3AlivenessResponderProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles37"
-path = "Distribution/examples/idbased/BP_IBS_3/IdBasedIBS3EventOrder.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles38"
-path = "Distribution/examples/idbased/BP_IBS_3/IdBasedIBS3ExecutableProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles39"
-path = "Distribution/examples/idbased/BP_IBS_3/IdBasedIBS3InitiatorAgreement.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles40"
-path = "Distribution/examples/idbased/BP_IBS_3/IdBasedIBS3InjectiveInitiatorProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles41"
-path = "Distribution/examples/idbased/BP_IBS_3/IdBasedIBS3NoninjectiveInitiatorProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles42"
-path = "Distribution/examples/idbased/BP_IBS_3/IdBasedIBS3Origin.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles43"
-path = "Distribution/examples/idbased/BP_IBS_3/IdBasedIBS3RedirectProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles44"
-path = "Distribution/examples/idbased/BP_IBS_3/IdBasedIBS3ResponderOrigin.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles45"
-path = "Distribution/examples/idbased/BP_IBS_3/IdBasedIBS3SecretSessions.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles46"
-path = "Distribution/examples/idbased/BP_IBS_3/IdBasedIBS3SessionAgreement.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles47"
-path = "Distribution/examples/idbased/BP_IBS_3/IdBasedIBS3SessionSecrecyProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles48"
-path = "Distribution/examples/idbased/BP_IBS_3/IdBasedIBS3WeakagreementInitiatorProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles49"
-path = "Distribution/examples/idbased/BP_IBS_4/Theory.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles50"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4Actions.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles51"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4Agreement.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles52"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4AlivenessInitiatorProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles53"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4AlivenessResponderProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles54"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4CommitUniqueness.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles55"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4EventOrder.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles56"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4ExecutableProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles57"
-path = "Distribution/examples/idbased/Shared/IdBasedIBS4Exponent.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles58"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4ExponentFlow.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles59"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4ForwardSecrecy.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles60"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4InitiatorAgreement.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles61"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4InjectiveInitiatorProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles62"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4InjectiveResponderProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles63"
-path = "Distribution/examples/idbased/Shared/IdBasedIBS4Invariant.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles64"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4KeyIndices.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles65"
-path = "Distribution/examples/idbased/Shared/IdBasedIBS4Messages.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles66"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4NoninjectiveInitiatorProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles67"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4NoninjectiveResponderProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles68"
-path = "Distribution/examples/idbased/Shared/IdBasedIBS4Notation.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles69"
-path = "Distribution/examples/idbased/Shared/IdBasedIBS4Origin.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles70"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4Pairing.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles71"
-path = "Distribution/examples/idbased/Shared/IdBasedIBS4Preservation.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles72"
-path = "Distribution/examples/idbased/Shared/IdBasedIBS4Protocol.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles73"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4RedirectProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles74"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4ResponderAgreement.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles75"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4ResponderUniqueness.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles76"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4ResponseShare.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles77"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4SecrecyDegree.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles78"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4SecretSessions.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles79"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4SessionAgreement.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles80"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4SessionSecrecyProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles81"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4Sessions.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles82"
-path = "Distribution/examples/idbased/Shared/IdBasedIBS4Signature.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles83"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4StrongForwardSecrecyProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles84"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4WeakForwardSecrecyProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles85"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4WeakagreementInitiatorProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles86"
-path = "Distribution/examples/idbased/BP_IBS_4/IdBasedIBS4WeakagreementResponderProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles87"
-path = "Distribution/examples/idbased/Shared/IdBasedIBSRedirectSteps.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles88"
-path = "Distribution/examples/idbased/badIBSmodeling_BPIBS_4_simplified/Theory.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles89"
-path = "Distribution/examples/idbased/badIBSmodeling_BPIBS_4_simplified/IdBasedIBSSimplifiedAliveAttackProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles90"
-path = "Distribution/examples/idbased/badIBSmodeling_BPIBS_4_simplified/IdBasedIBSSimplifiedAttackProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles91"
-path = "Distribution/examples/idbased/badIBSmodeling_BPIBS_4_simplified/IdBasedIBSSimplifiedExecutableProofs.lean"
-text = true
-
-[[input_file]]
-name = "ibsProofFiles92"
-path = "Distribution/examples/idbased/proofs/badIBSmodelingAttackSecrecy_BPIBS_4_simplified/IdBasedIBSSimplifiedSteps.lean"
-text = true
+filter = { fileName = ["IdBasedIBSSimplifiedSteps.lean"] }
 
 [[lean_lib]]
 name = "IBSProofInputs"
 roots = ["Shared.Inputs.IBSProofInputs"]
-needs = ["ibsProofFiles1", "ibsProofFiles2", "ibsProofFiles3", "ibsProofFiles4", "ibsProofFiles5", "ibsProofFiles6", "ibsProofFiles7", "ibsProofFiles8", "ibsProofFiles9", "ibsProofFiles10", "ibsProofFiles11", "ibsProofFiles12", "ibsProofFiles13", "ibsProofFiles14", "ibsProofFiles15", "ibsProofFiles16", "ibsProofFiles17", "ibsProofFiles18", "ibsProofFiles19", "ibsProofFiles20", "ibsProofFiles21", "ibsProofFiles22", "ibsProofFiles23", "ibsProofFiles24", "ibsProofFiles25", "ibsProofFiles26", "ibsProofFiles27", "ibsProofFiles28", "ibsProofFiles29", "ibsProofFiles30", "ibsProofFiles31", "ibsProofFiles32", "ibsProofFiles33", "ibsProofFiles34", "ibsProofFiles35", "ibsProofFiles36", "ibsProofFiles37", "ibsProofFiles38", "ibsProofFiles39", "ibsProofFiles40", "ibsProofFiles41", "ibsProofFiles42", "ibsProofFiles43", "ibsProofFiles44", "ibsProofFiles45", "ibsProofFiles46", "ibsProofFiles47", "ibsProofFiles48", "ibsProofFiles49", "ibsProofFiles50", "ibsProofFiles51", "ibsProofFiles52", "ibsProofFiles53", "ibsProofFiles54", "ibsProofFiles55", "ibsProofFiles56", "ibsProofFiles57", "ibsProofFiles58", "ibsProofFiles59", "ibsProofFiles60", "ibsProofFiles61", "ibsProofFiles62", "ibsProofFiles63", "ibsProofFiles64", "ibsProofFiles65", "ibsProofFiles66", "ibsProofFiles67", "ibsProofFiles68", "ibsProofFiles69", "ibsProofFiles70", "ibsProofFiles71", "ibsProofFiles72", "ibsProofFiles73", "ibsProofFiles74", "ibsProofFiles75", "ibsProofFiles76", "ibsProofFiles77", "ibsProofFiles78", "ibsProofFiles79", "ibsProofFiles80", "ibsProofFiles81", "ibsProofFiles82", "ibsProofFiles83", "ibsProofFiles84", "ibsProofFiles85", "ibsProofFiles86", "ibsProofFiles87", "ibsProofFiles88", "ibsProofFiles89", "ibsProofFiles90", "ibsProofFiles91", "ibsProofFiles92"]
+needs = ["ibsBPIBS0", "ibsBPIBS1", "ibsBPIBS2", "ibsBPIBS3", "ibsBPIBS4", "ibsShared", "ibsbadIBSmodelingBPIBS4simplified", "ibsBPIBS0fullwithoutsecrecy", "ibsBPIBS2Full", "ibsbadIBSmodelingAttackSecrecyBPIBS4simplified"]
 
 # Theories may declare the same namespace. Build each module independently.
 [[lean_lib]]
@@ -846,6 +446,7 @@ globs = ["External.+"]
 name = "Generated"
 globs = ["Generated.+"]
 
+# Use Tests as a source directory to avoid DyLean’s Tests module root.
 [[lean_lib]]
 name = "Regression"
 srcDir = "Tests"
@@ -854,9 +455,16 @@ globs = ["Regression.+"]
 [[lean_lib]]
 name = "Correspondence"
 srcDir = "Tests"
-globs = ["Correspondence.+"]
+globs = [
+  "Correspondence.Basic", "Correspondence.Convergent.*",
+  "Correspondence.DH.*", "Correspondence.Diff.*",
+  "Correspondence.Multiset.*", "Correspondence.Nat.*",
+  "Correspondence.Subterm.*", "Correspondence.AC.+"
+]
 
+# The sample includes optional external models.
 [[lean_lib]]
-name = "Imports"
+name = "CorrespondenceSample"
 srcDir = "Tests"
-globs = ["Imports.+"]
+roots = ["Correspondence.Sample"]
+globs = ["Correspondence.Sample.+"]

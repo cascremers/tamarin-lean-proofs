@@ -2,7 +2,7 @@
   `#tamarin_semantics_iff` (`TamarinDyLean/SemanticsIff.lean`) for the two sides of the bi-system
   `examples/csf23-subterms/YellowDiffTest.spthy`, whose restriction `Start2Complication` is
   `All s t #i. Start(s, t)@i ==> s << t`. The module is the converter's output for the theory,
-  followed by the command, as the modules of `TamarinSemanticsIff/` are.
+  followed by the command, as the modules of `Tests/Correspondence/Sample/` are.
   The command, written once in the namespace of the bi-system, proves the hypotheses of
   `semantics_iff_dsl` for each side and, for each lemma `L` of a side, `L.semantics_iff`. It proves nothing
   about the equivalence statement of the bi-system, which has no meaning in the semantics.

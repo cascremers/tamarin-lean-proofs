@@ -12,7 +12,7 @@
   * rules with unbound variables, which the command accepts with a warning (D340).
 
   Each theory in Tamarin's spelling was also run through Tamarin 1.13.0 (`tamarin-prover
-  --prove`); the comments give Tamarin's outcome. `TamarinTests/GuideSugar.lean` has the
+  --prove`); the comments give Tamarin's outcome. `Tests/Regression/GuideSugar.lean` has the
   earlier cases (D322, D324, D332, D333).
 -/
 import TamarinDyLean.ProofFixture

@@ -2,7 +2,7 @@
   `#tamarin_semantics_iff` (`TamarinDyLean/SemanticsIff.lean`) for the two sides of the bi-system
   `examples/features/xor/diff-models/CH07-UK3.spthy` (`builtins: xor, hashing, multiset`). The module
   is the converter's output for the theory, followed by the command, as the modules of
-  `TamarinSemanticsIff/` are.
+  `Tests/Correspondence/Sample/` are.
   The command, written once in the namespace of the bi-system, proves the hypotheses of
   `semantics_iff_dsl` for each side and, for each lemma `L` of a side, `L.semantics_iff`. It proves nothing
   about the equivalence statement of the bi-system, which has no meaning in the semantics.

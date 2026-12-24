@@ -1,7 +1,7 @@
 /-
   Tests of `#tamarin_semantics_iff` and of the kernel-evaluated checks it uses (improvements items 5,
   6 and 7, decisions D247–D251, D264–D266). The corpus's theories of the semantics fragment are
-  checked by the library `TamarinSemanticsIff` (`scripts/gen_semantics_iff.py`); this file checks one theory
+  sampled by the library `CorrespondenceSample` (`scripts/gen_semantics_iff.py`); this file checks one theory
   in the default build (with `RulesCorr` and `L.semantics_iff`), one whose rules are kept as written
   (no `L.semantics_iff`), and the confluence check on equations that overlap.
 -/

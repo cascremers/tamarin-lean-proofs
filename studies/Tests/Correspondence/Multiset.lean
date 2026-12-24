@@ -4,7 +4,7 @@
   the command proves its hypotheses for each theory, and `L.semantics_iff` for each lemma `L`,
   without hypotheses and with Lean's standard axioms only.
 
-  Each theory has a module of its own in `TamarinTests/SemanticsIffMultiset/`. Three have the built-in
+  Each theory has a module of its own in `Tests/Correspondence/Multiset/`. Three have the built-in
   `multiset` (`Counter`, `AletheaSel`, `PR1`), two the built-in `xor` (`CRxor`, `KCL07`), and one
   has both (`FiveGAka`). The theory `CH07` of `examples/features/xor` is in the fragment as well,
   although its rule `reader2` contains the variable `hash` only below `XOR` in its premises (the
@@ -12,10 +12,10 @@
 
   Theories with user-defined AC symbols (`f/2 [AC]`). `ACYubiHSM` has `add/2 [AC]` with an element
   destructor. The other theories of `examples/csf26-ac` repeat the names of theories of this
-  library, so their modules are with their theories: `TamarinTestsAlt/SemanticsIffACCounter.lean` and
-  `TamarinTestsAlt/SemanticsIffACYubikey.lean` (`add/2 [AC]` with an element destructor),
-  `TamarinTestsAlt/SemanticsIffACLAK06.lean` and `TamarinTestsAlt3/SemanticsIffACCRxor.lean` (`xorr/2 [AC]`
-  with the neutral element `zeroo`), and `TamarinTests5G/SemanticsIffACAKABindFix.lean` (the built-in
+  library, so their modules are with their theories: `Tests/Correspondence/AC/SemanticsIffACCounter.lean` and
+  `Tests/Correspondence/AC/SemanticsIffACYubikey.lean` (`add/2 [AC]` with an element destructor),
+  `Distribution/examples/csf26_ac/jcs19_xor_UD/LAK06/SemanticsIffACLAK06.lean` and `Distribution/examples/csf26_ac/jcs19_xor_UD/CRxor/SemanticsIffACCRxor.lean` (`xorr/2 [AC]`
+  with the neutral element `zeroo`), and `Distribution/examples/csf26_ac/ccs18_5G_multiset_UD/_5G_AKA_bindingChannel/_5G_AKA_fix/SemanticsIffACAKABindFix.lean` (the built-in
   `xor` together with `add/2 [AC]`).
 -/
 import Correspondence.Multiset.Counter

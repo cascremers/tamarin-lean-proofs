@@ -231,7 +231,7 @@ Distribution/examples/regression/trace/soundness_sapic_nested_destructors/Theory
 Distribution/examples/regression/trace/soundness_sapic_destructor_nonvariable_result/Theory.lean	examples/regression/trace/soundness-sapic-destructor-nonvariable-result.spthy	fc0d1b5ebad335aee40dd0b94988984acb36728dea681720e50d1b7fe84f4028	sapic
 # Historical only. The archived Dec___VARIANT_1 uses an executable normal-form guard.
 # Its data omits this guard, so the archived statements lack a semantics bridge.
-# TamarinTests/SapicDPartialEvaluationExport.lean	examples/regression/trace/partial-evaluation-export.spthy	80f16a087a8b58b25b09793c19f7ac6850ba14db8a7bc530640043c255a6f497
+# Tests/Regression/SAPIC/SapicDPartialEvaluationExport.lean	examples/regression/trace/partial-evaluation-export.spthy	80f16a087a8b58b25b09793c19f7ac6850ba14db8a7bc530640043c255a6f497
 Distribution/examples/sapic/fast/feature_ass_immediate/test_channelin/Theory.lean	examples/sapic/fast/feature-ass-immediate/test-channelin.spthy	c78d19bc4a837cb641ee60c4bf94b3b170de46d67bb25394b9c5632b2e0a612c	sapic
 Distribution/examples/sapic/fast/feature_ass_immediate/test_all/Theory.lean	examples/sapic/fast/feature-ass-immediate/test-all.spthy	53c1e182f38d55e7a18d2864601836566173f60dacbd6917fa474e70e65b8bb8	sapic
 Distribution/examples/sapic/fast/feature_predicates/binding/Theory.lean	examples/sapic/fast/feature-predicates/binding.spthy	ac7d708bf040443caec1eb767204391e031974ff5836193244a07e7f646f7263	sapic
