@@ -22,4 +22,4 @@ cd proofs
 lake build NewModels.AES_GCM_GHASH.Proof
 ```
 
-Lean checks 13 `all-traces` lemmas and five `exists-trace` lemmas directly in the trace semantics. [check.txt](../../results/new-models/AES-GCM-GHASH/check.txt) lists the theorem for each lemma, the four expected warnings about non-subterm-convergent equations (D143), and the axioms used by the proofs.
+Lean checks 13 `all-traces` lemmas and five `exists-trace` lemmas directly in the trace semantics. [check.txt](../../results/new-models/AES-GCM-GHASH/check.txt) lists the theorem for each lemma, the four expected warnings about non-subterm-convergent equations, and the axioms used by the proofs.

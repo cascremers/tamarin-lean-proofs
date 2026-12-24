@@ -98,6 +98,14 @@ For Noise IK, start in the [original](Distribution/examples/features/noise/secre
 
 Each replay imports its study’s `ReplayModel.lean`. For example, the [tutorial replay](Distribution/examples/Tutorial/Replay/Client_session_key_honest_setup.lean) checks a trace against the [corresponding model](Distribution/examples/Tutorial/ReplayModel.lean). Some direct proofs also use these models.
 
+### Reading generated files and replay results
+
+Some headers credit `spthy2lean`, the converter used to produce archived Lean sources. Lake checks the supplied modules directly. For external studies, [fetch_models.py](../fetch_models.py) fills in the missing source text from the pinned models. The [fixture sources](../results/fixture-sources.tsv) identify the original inputs for archived theories, including cases where Tamarin translated a SAPIC process into rules. In those cases the proof concerns the translated rules.
+
+To distinguish a search result from a Lean result, look up the same theory and lemma in the [replay manifest](../results/replay.tsv) and the [proof index](index.tsv). The replay status records what happened in that run. A timeout gives no verdict. For example, the run for [the automatic sources example](../corpus/distribution/examples/features/auto-sources/running-example/running.spthy) timed out without `--auto-sources`. Its [Lean proof](Distribution/examples/features/auto_sources/running_example/running/Proofs.lean) establishes `nonce_secrecy` using labels and an encryption predicate. Other proofs record when a separate run with different options supplied a trace.
+
+The offline checker hashes file contents, including comments. [Fixture hashes](../results/proof-fixtures.tsv) cover individual Lean files. Each proven replay digest covers the hexadecimal SHA-256 of its model, a newline and the replay module’s bytes, in that order. The [statement hashes](../results/statements.tsv) identify the checked propositions and their kernel dependencies separately.
+
 ### Directory guide
 
 | Modules | Purpose |
@@ -117,10 +125,29 @@ The test libraries use `Tests/` as their source root. Their module names start w
 
 | Regression group | What to look for |
 | --- | --- |
-| [Trace properties](Tests/Regression/VerdictComparisons/TraceProperties/) and [observational equivalence](Tests/Regression/VerdictComparisons/ObservationalEquivalence/) | Comparisons with Tamarin verdicts, including earlier discrepancies that have since been resolved. The comments record the original scans and reviews. |
+| [Trace properties](Tests/Regression/VerdictComparisons/TraceProperties/) and [observational equivalence](Tests/Regression/VerdictComparisons/ObservationalEquivalence/) | Comparisons with Tamarin verdicts, including earlier discrepancies that have since been resolved. The Lean files describe the behaviour under test and the corresponding proof or refutation. |
 | [Language examples](Tests/Regression/LanguageExamples/) and [includes](Tests/Regression/Includes/) | Small Tamarin inputs alongside their Lean tests. The nested fragments exercise relative includes. |
 | [Syntax](Tests/Regression/Syntax/), [equational theories](Tests/Regression/EquationalTheories/) and [semantics](Tests/Regression/Semantics/) | Focused tests of the language and trace model. |
 | [Guide examples](Tests/Regression/GuideExamples/) and [SAPIC](Tests/Regression/SAPIC/) | Worked examples and tests of translated processes. |
+
+#### Reading the regression inputs
+
+The original `.spthy` inputs retain their historical comments. In the verdict comparisons, “first scan” refers to the [original XOR example](Tests/Regression/VerdictComparisons/TraceProperties/ContraXor.lean). “Scan 2” groups follow-up tests of destructors, private symbols and explicit variants. For the two review examples, see the current arguments for [output order](Tests/Regression/VerdictComparisons/ObservationalEquivalence/DiffOrderProofs.lean) and [bilinear pairing](Tests/Regression/VerdictComparisons/ObservationalEquivalence/DiffBPProofs.lean).
+
+A few numbers survive inside inputs and exact messages from the pinned library. They identify the following behaviours.
+
+| Where the label occurs | Meaning |
+| --- | --- |
+| [Token](Tests/Regression/LanguageExamples/Token.spthy), §4.1 | A linear token can be consumed only once. |
+| [LetShadow](Tests/Regression/LanguageExamples/LetShadow.spthy), §11 item 12, D79 | Sequential bindings can shadow earlier names. |
+| [Includes](Tests/Regression/Includes/main.spthy), D83 | Include directives expand only in active branches. |
+| [Many actions](Tests/Regression/LanguageExamples/manyActions.spthy), D160 | A large action signature exercises the recursion depth of action decoding. |
+| [Trace comparison inputs](Tests/Regression/VerdictComparisons/TraceProperties/), §14 items 34, 35 and 37 | These test destructors, explicit rule variants and equations involving private symbols, respectively. |
+| [ContraSubAC](Tests/Regression/VerdictComparisons/TraceProperties/ContraSubAC.spthy), D290 | Strict subterms under associativity and commutativity include proper submultisets. |
+| [Verbatim syntax](Tests/Regression/Syntax/VerbatimFeatures.lean), D72 | User functions that share reserved builtin names receive distinct names in the translation. |
+| [AC tests](Tests/Regression/EquationalTheories/ACTests.lean) and [well-formedness tests](Tests/Regression/Syntax/WellformednessTests.lean), D14 | The parser’s error text labels unsupported constructs with an earlier version plan. |
+| [Correspondence tests](Tests/Correspondence/Basic.lean), D229 | The diagnostic reports whether executable rules agree with their deep representation. |
+| [Recorded equation warnings](../results/new-models/AES-GCM-GHASH/check.txt), D143 | The warning flags equations that are not subterm-convergent. |
 
 The default `TamarinProofs` target lists the `Theorems/` directories in [lakefile.toml](lakefile.toml). When adding or moving an indexed theory, update the sorted list of globs and the index together. Run `python3 check.py` from the repository root to verify them.
 
@@ -152,6 +179,8 @@ For [TLS 1.3 draft 21](External/tls13_draft21/), start with [model checks](Exter
 Some proof commands use `include_str` to read Lean declarations as text and check them in another theory. Lake needs explicit file dependencies for these reads. For modules under [`ProofReuse/`](ProofReuse/), [proof_inputs.py](../proof_inputs.py) derives each library’s `needs` from the paths in the module. For example, [Yahalom/SessionKey.lean](ProofReuse/Yahalom/SessionKey.lean) embeds the [session key proof](Distribution/examples/features/auto_sources/spore/Yahalom/YahalomSessionKeyProofs.lean). A change to that proof invalidates the helper and its [consumer](Distribution/examples/features/auto_sources/spore/Shared/YahalomProofCommands.lean).
 
 After moving a helper or changing the files it reads, run `python3 proof_inputs.py --write` at the repository root and commit the updated Lake configurations. The offline checker verifies both generated sections. The [direct build](../direct-build/lakefile.toml) registers only the helpers its selected proofs use. When a direct proof starts using a new helper, include its module and any imported helpers in `DIRECT` in [proof_inputs.py](../proof_inputs.py) before regenerating. The [target scanner](../direct-build/Targets.lean) checks that those modules are available in that package.
+
+Some readers use exact lines of source text to locate declarations. For example, the [printed DNP3 proof](Distribution/examples/jcs18/ESORICS_symmetric_only/dnp3_proven/Dnp3SymmetricPrintedInvariant.lean) uses two doc comments in the [original proof](Distribution/examples/jcs18/ESORICS_symmetric_only/dnp3/Dnp3SymmDYProofs.lean) as delimiters. The phrase “Bob DyLean” in those lines names the DyLean proof methodology. Preserve those delimiters when editing surrounding prose. The first argument to [SharedProofCommands.check](ProofReuse/Commands.lean) supplies a filename for diagnostics, which can differ from the path that supplies the text.
 
 Keep source readers in [`ProofReuse/`](ProofReuse/), outside the `Distribution.+`, `External.+` and `NewModels.+` library globs and the test libraries. This lets Lake track each reader’s file dependencies during bulk builds. For example, the [printed POIDC proof](Distribution/examples/asiaccs20_POIDC/proofs/PROOF_POIDC/AsiaCCS20POIDCPrintedExecutableProofs.lean) imports the [source of the steps](ProofReuse/POIDC/AsiaCCS/POIDCSteps.lean) and rechecks them in its own theory.
 
