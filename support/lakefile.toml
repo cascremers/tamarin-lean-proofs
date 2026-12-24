@@ -392,7 +392,7 @@ globs = ["TamarinCorpus.+"]
 name = "TamarinReplay"
 globs = ["TamarinReplay.+"]
 
-# Proofs about the models of ../corpus/corpus-large (D417). Each case study's theory module is a copy of
+# Proofs about the models of ../corpus/external (D417). Each case study's theory module is a copy of
 # the corpus run's text that its descriptor names (`module`, scripts/gen_variant_copies.py). Not a
 # default target: `lake build CorpusLarge`.
 [[lean_lib]]

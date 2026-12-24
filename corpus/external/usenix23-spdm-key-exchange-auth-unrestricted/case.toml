@@ -21,7 +21,7 @@ module = "CorpusLarge.Usenix23SpdmKeyExchangeAuthUnrestricted.Theory"
 [variant.paper]
 reference = "Cas Cremers, Alexander Dax, Aurora Naska: \"Formal Analysis of SPDM: Security Protocol and Data Model version 1.2\", USENIX Security 2023"
 url = "https://www.usenix.org/conference/usenixsecurity23/presentation/cremers-spdm"
-notes = "The authors' USENIX submission archive records a result for each of the 35 active names in recent_results_key_exchange_auth.spthy.csv using the published recipe (Auth, Secrecy and Sanity, without fast). This reading matches that unrestricted recipe; the companion corpus-large/usenix23-spdm-key-exchange-auth directory reads the same file with fast enabled."
+notes = "The authors' USENIX submission archive records a result for each of the 35 active names in recent_results_key_exchange_auth.spthy.csv using the published recipe (Auth, Secrecy and Sanity, without fast). This reading matches that unrestricted recipe; the companion external/usenix23-spdm-key-exchange-auth directory reads the same file with fast enabled."
 
 [[variant.claim]]
 lemma = "versiontypes"
@@ -271,4 +271,4 @@ url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bcce
 [[skip]]
 file = "key_exchange_auth.spthy"
 flags = ["fast"]
-reason = "not set by the published recipe (case_studies.tamjson); read with fast in corpus-large/usenix23-spdm-key-exchange-auth"
+reason = "not set by the published recipe (case_studies.tamjson); read with fast in external/usenix23-spdm-key-exchange-auth"

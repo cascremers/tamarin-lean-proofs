@@ -39,9 +39,9 @@ python3 fetch_models.py --list
 python3 fetch_models.py ble-sc-pairing
 ```
 
-The [optimized iMessage PQ3 model](corpus/corpus-large/imessage-pq3-optimized/README.md) for the certificate experiment is also available through this script. It carries an MIT licence. Run `python3 fetch_models.py imessage-pq3-optimized` to retrieve it separately from the original PQ3 model.
+The [optimized iMessage PQ3 model](corpus/external/imessage-pq3-optimized/README.md) for the certificate experiment is also available through this script. It carries an MIT licence. Run `python3 fetch_models.py imessage-pq3-optimized` to retrieve it separately from the original PQ3 model.
 
-Use the directory name under `corpus/corpus-large/`. You can give several names. Before a full build, run `python3 fetch_models.py` without arguments. The tutorial below needs no external models.
+Use the directory name under `corpus/external/`. You can give several names. Before a full build, run `python3 fetch_models.py` without arguments. The tutorial below needs no external models.
 
 The [manifest](external-models.tsv) pins each download to an upstream commit. The script checks SHA-256 hashes before writing inputs and generated Lean modules. It reuses matching files and stops on a mismatch. Move any modified file aside before retrying. Run `python3 fetch_models.py --check` to verify all outputs offline. The files are ignored by Git and remain subject to the upstream terms.
 
@@ -87,7 +87,7 @@ lean --run Targets.lean > .lake/direct-targets
 xargs -n 100 lake build < .lake/direct-targets
 ```
 
-The [proof index](proofs/index.tsv) and [signed statement inventory](results/statements.tsv) cover 10,528 results, including 443 for [TLS 1.3 draft 21](corpus/corpus-large/tls13-draft21/README.md).
+The [proof index](proofs/index.tsv) and [signed statement inventory](results/statements.tsv) cover 10,528 results, including 443 for [TLS 1.3 draft 21](corpus/external/tls13-draft21/README.md).
 
 Only [5G EAP-TLS replay](support/CorpusLarge/Model5gEapTls/Replay.lean) retains the historical algebra import in the main study package. Both `support/` and `proofs/` therefore still fetch tamarin-algebra. Of 567 indexed proofs that originally loaded it, 562 have been checked with the import removed. The [five largest certificates](proofs/README.md#large-5g-eap-tls-certificates) still need that check. The full certificate checker is confined to the separate certificate project.
 

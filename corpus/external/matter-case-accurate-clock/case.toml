@@ -13,7 +13,7 @@ sha256 = "da0e753fd1bbedb897a4f1d8f259e920ae13e2e6391386bc3e19b42cb9cb68ad"
 [file.paper]
 reference = "Matter_Case by Nodoame05; no publication found (README: artefact for the SCIS 2027 presentation \"Matter CASE\u30d7\u30ed\u30c8\u30b3\u30eb\u306b\u304a\u3051\u308b\u9375\u6f0f\u6d29\u6761\u4ef6\u306e\u7db2\u7f85\u7684\u691c\u8a3c\u3068\u5b89\u5168\u5883\u754c\u306e\u7279\u5b9a\", authors not stated)"
 url = "https://github.com/Nodoame05/Matter_Case/tree/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f"
-notes = "Plain reading of models/case.spthy without -D=LKGT (the accurate-clock baseline used by scripts/run.sh for 34 lemmas in results/case_out.txt; the LKGT clock-model variant is read separately in corpus-large/matter-case). Individual accurate-clock verdicts from results/case_out.txt have not yet been transcribed into this descriptor."
+notes = "Plain reading of models/case.spthy without -D=LKGT (the accurate-clock baseline used by scripts/run.sh for 34 lemmas in results/case_out.txt; the LKGT clock-model variant is read separately in external/matter-case). Individual accurate-clock verdicts from results/case_out.txt have not yet been transcribed into this descriptor."
 
 [[file.claim]]
 lemma = "case_finished"
@@ -340,4 +340,4 @@ url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff
 [[skip]]
 file = "case.spthy"
 flags = ["LKGT", "SEARCH", "SEARCH_EXP"]
-reason = "LKGT is read separately in corpus-large/matter-case; SEARCH and SEARCH_EXP add witness-search restrictions reserved for exists-trace lemmas"
+reason = "LKGT is read separately in external/matter-case; SEARCH and SEARCH_EXP add witness-search restrictions reserved for exists-trace lemmas"

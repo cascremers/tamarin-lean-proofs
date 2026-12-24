@@ -13,7 +13,7 @@ If a model or its Lean representation is missing, [fetch the external model](../
 
 ## Client authentication in the tutorial
 
-Consider [`Client_auth` in the tutorial](../corpus/corpus-tamarin-distribution/examples/Tutorial.spthy#L321), with no flags. The lemma states that on every trace, if a client sets up a session key with a server, then the server answered the request or its long-term key was revealed before the client set up the key.
+Consider [`Client_auth` in the tutorial](../corpus/distribution/examples/Tutorial.spthy#L321), with no flags. The lemma states that on every trace, if a client sets up a session key with a server, then the server answered the request or its long-term key was revealed before the client set up the key.
 
 1. [`TamarinTests/Tutorial.lean`](TamarinTests/Tutorial.lean) embeds the Tamarin theory in Lean.
 2. [`TamarinTests/TutorialProofs.lean`](TamarinTests/TutorialProofs.lean#L291) proves `Tutorial.client_auth` using DyLean. The proof applies an invariant for the client’s `SessKeyC` action to obtain the two cases above.
@@ -37,7 +37,7 @@ Other proofs establish the trace property directly or replay a trace found by Ta
 | [`TamarinTests`](TamarinTests/) and [`TamarinTestsAlt`](TamarinTestsAlt/) through [`TamarinTestsAlt5`](TamarinTestsAlt5/) | Theories from the Tamarin distribution and their proofs. Separate libraries keep theories with the same name from being imported together. |
 | [`TamarinTests5G`](TamarinTests5G/) | 5G AKA theories and proofs. Lake builds the modules separately because many theories share the same name. |
 | [`TamarinTestsConfig`](TamarinTestsConfig/) | Theories and proofs for particular combinations of `-D` flags. The [case descriptors](../corpus/README.md#case-descriptors) identify the configurations. |
-| [`CorpusLarge`](CorpusLarge/) | Models and proofs for the [external case studies](../corpus/corpus-large/). |
+| [`CorpusLarge`](CorpusLarge/) | Models and proofs for the [external case studies](../corpus/external/). |
 | [`TamarinTestsTrace`](TamarinTestsTrace/) | Direct proofs about traces in Tamarin’s semantics. |
 | [`TamarinCorpus`](TamarinCorpus/) and [`TamarinReplay`](TamarinReplay/) | Each replay imports the Lean representation of its theory from `TamarinCorpus`. The replay module records the trace and checks it in Lean. |
 | [`TamarinSemanticsHolds`](TamarinSemanticsHolds/) | Generated modules that express proof results in Tamarin’s trace semantics, as in the tutorial above. |

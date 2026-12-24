@@ -18,7 +18,7 @@ From the [proof collection root](../../../README.md), run
 
 ```sh
 ./setup.sh
-proof="$PWD/corpus/corpus-new-equational/AES-GCM-GHASH/Proof.lean"
+proof="$PWD/corpus/equational/AES-GCM-GHASH/Proof.lean"
 cd .method/tamarin
 lake build
 lake env lean "$proof"
