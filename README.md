@@ -73,13 +73,13 @@ Rerunning `./setup.sh` verifies the existing `.method` without fetching the libr
 
 | Directory | Command | Coverage |
 |---|---|---|
-| `direct/` | `lake build` | Four examples with just Lean and the base Tamarin package |
+| `direct-build/` | `lake build` | Four examples with just Lean and the base Tamarin package |
 | `support/` | `lake build TamarinTestsAlt.ManualExampleProofs` | Historical DyLean proof |
 | `support/` | `lake build CorpusLarge.Tls13Draft21.UniquenessProofs` | Draft 21 uniqueness proofs, after fetching `tls13-draft21` |
 | `certificates/` | `lake build TamarinTests certcheck` then `.lake/build/bin/certcheck theory Artificial` | Certificate examples, JSON fixtures and a small registry, without DyLean |
-| `algebra-tests/` | `lake build` | DyLean replay with algebraic normalization |
+| `algebra-replay/` | `lake build` | DyLean replay with algebraic normalization |
 
-To check the whole direct subset, run the following in `direct/` after setup and fetching all external models. [Targets.lean](direct/Targets.lean) scans the actual imports of indexed wrappers and their implementations. It currently selects 830. Lake reads the original sources and compatibility imports in place. The build does not fetch DyLean or tamarin-algebra.
+To check the whole direct subset, run the following in `direct-build/` after setup and fetching all external models. [Targets.lean](direct-build/Targets.lean) scans the actual imports of indexed wrappers and their implementations. It currently selects 830. Lake reads the original sources and compatibility imports in place. The build does not fetch DyLean or tamarin-algebra.
 
 ```sh
 lake build
