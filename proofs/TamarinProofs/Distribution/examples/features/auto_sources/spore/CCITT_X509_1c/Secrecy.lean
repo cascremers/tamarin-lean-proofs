@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.spore.CCITT_X509_1c.Proofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.spore.CCITT_X509_1c.Theory
+import Distribution.examples.features.auto_sources.spore.CCITT_X509_1c.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `CcittX509_1c.Secrecy` of `examples/features/auto-sources/spore/CCITT_X509_1c.spthy` holds in Tamarin's trace semantics. -/

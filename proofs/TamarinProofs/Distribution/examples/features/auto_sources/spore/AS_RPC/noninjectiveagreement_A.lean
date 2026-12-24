@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.spore.AS_RPC.BeyondASRPCAutoSrcProofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.spore.AS_RPC.Theory
+import Distribution.examples.features.auto_sources.spore.AS_RPC.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `AndrewSecureRPC.noninjectiveagreement_A` of `examples/features/auto-sources/spore/AS_RPC.spthy` does not hold in Tamarin's trace semantics. -/

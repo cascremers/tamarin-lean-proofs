@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.tamarin_repo.loops.RFID_Simple_without_SL.LoopRFIDSimpleNoSLProofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.tamarin_repo.loops.RFID_Simple_without_SL.LoopRFIDSimpleNoSL
+import Distribution.examples.features.auto_sources.tamarin_repo.loops.RFID_Simple_without_SL.Correspondence.LoopRFIDSimpleNoSL
 import TamarinDyLean.SemanticsHolds
 
 /-- `RFID_Simple.Device_ToBob` of `examples/features/auto-sources/tamarin-repo/loops/RFID_Simple-without-SL.spthy` holds in Tamarin's trace semantics. -/

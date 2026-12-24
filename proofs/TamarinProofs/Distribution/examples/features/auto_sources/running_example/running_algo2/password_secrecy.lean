@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.running_example.running_algo2.Proofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.running_example.running_algo2.Theory
+import Distribution.examples.features.auto_sources.running_example.running_algo2.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `runningAlgo2.password_secrecy` of `examples/features/auto-sources/running-example/running-algo2.spthy` holds in Tamarin's trace semantics. -/

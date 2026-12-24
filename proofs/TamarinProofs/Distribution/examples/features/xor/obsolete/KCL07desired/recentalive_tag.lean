@@ -1,5 +1,5 @@
 import Distribution.examples.features.xor.obsolete.KCL07desired.BeyondXorKCL07DesiredProofs
-import Generated.Correspondence.Distribution.examples.features.xor.obsolete.KCL07desired.BeyondXorKCL07Desired
+import Distribution.examples.features.xor.obsolete.KCL07desired.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `KCL07desired.recentalive_tag` of `examples/features/xor/obsolete/KCL07desired.spthy` holds in Tamarin's trace semantics. -/

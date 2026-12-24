@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.spore.Yahalom.YahalomInitiatorAgreementProofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.spore.Yahalom.Theory
+import Distribution.examples.features.auto_sources.spore.Yahalom.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `Yahalom.noninjectiveagreement_A` of `examples/features/auto-sources/spore/Yahalom.spthy` holds in Tamarin's trace semantics. -/

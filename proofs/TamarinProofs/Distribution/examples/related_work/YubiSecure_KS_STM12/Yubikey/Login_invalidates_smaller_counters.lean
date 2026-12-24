@@ -1,5 +1,5 @@
 import Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey.YubikeyProofs
-import Generated.Correspondence.Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey.Theory
+import Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `Yubikey.Login_invalidates_smaller_counters` of `examples/related_work/YubiSecure_KS_STM12/Yubikey.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_analysed.DaaEccPrintedProofs
-import Generated.Correspondence.Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_analysed.Theory
+import Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_analysed.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `ISOIEC_20008_2013_2_ECC_DAA.user_controlled_independent_link_tokens` of `examples/eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA.analysed.spthy` holds in Tamarin's trace semantics. -/

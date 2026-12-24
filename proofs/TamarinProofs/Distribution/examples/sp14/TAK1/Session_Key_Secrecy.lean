@@ -1,5 +1,5 @@
 import Distribution.examples.sp14.TAK1.Proofs
-import Generated.Correspondence.Distribution.examples.sp14.TAK1.Theory
+import Distribution.examples.sp14.TAK1.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `TAK1.Session_Key_Secrecy` of `examples/sp14/TAK1.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.basic.ndc_nested_4.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.basic.ndc_nested_4.Theory
+import Distribution.examples.sapic.fast.basic.ndc_nested_4.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `nestedNDC3.oneEventAlways` of `examples/sapic/fast/basic/ndc-nested-4.spthy` holds in Tamarin's trace semantics. -/

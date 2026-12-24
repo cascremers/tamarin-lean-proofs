@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.soundness_induction_empty_equality.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.soundness_induction_empty_equality.Theory
+import Distribution.examples.regression.trace.soundness_induction_empty_equality.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SoundnessInductionEmptyEquality.true_induction` of `examples/regression/trace/soundness-induction-empty-equality.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.issue708.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.issue708.Theory
+import Distribution.examples.regression.trace.issue708.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `test_state.AlwaysOldOrNew` of `examples/regression/trace/issue708.spthy` holds in Tamarin's trace semantics. -/

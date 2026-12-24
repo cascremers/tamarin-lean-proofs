@@ -1,5 +1,5 @@
 import Distribution.examples.jcs18.dnp3.Dnp3DYProofs
-import Generated.Correspondence.Distribution.examples.jcs18.dnp3.DyLeanTheory
+import Distribution.examples.jcs18.dnp3.Correspondence.DyLeanTheory
 import TamarinDyLean.SemanticsHolds
 
 /-- `DNP3Asymm.skiup_agreement` of `examples/jcs18/dnp3.spthy` holds in Tamarin's trace semantics. -/

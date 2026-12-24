@@ -1,5 +1,5 @@
 import Distribution.manual.code.InductionExample.Proofs
-import Generated.Correspondence.Distribution.manual.code.InductionExample.Theory
+import Distribution.manual.code.InductionExample.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `InductionExample.AlwaysStarts` of `manual/code/InductionExample.spthy` holds in Tamarin's trace semantics. -/

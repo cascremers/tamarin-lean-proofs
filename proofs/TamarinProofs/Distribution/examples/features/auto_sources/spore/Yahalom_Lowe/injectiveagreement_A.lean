@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.spore.Yahalom_Lowe.YahalomLoweInitiatorInjectiveProofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.spore.Yahalom_Lowe.Theory
+import Distribution.examples.features.auto_sources.spore.Yahalom_Lowe.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `YahalomLowe.injectiveagreement_A` of `examples/features/auto-sources/spore/Yahalom-Lowe.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.basic.design_choices.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.basic.design_choices.Theory
+import Distribution.examples.sapic.fast.basic.design_choices.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `DesignChoices.visit_once` of `examples/sapic/fast/basic/design-choices.spthy` holds in Tamarin's trace semantics. -/

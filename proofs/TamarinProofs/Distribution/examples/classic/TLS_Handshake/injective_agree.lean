@@ -1,5 +1,5 @@
 import Distribution.examples.classic.TLS_Handshake.TLSHandshakeAgreeProofs
-import Generated.Correspondence.Distribution.examples.classic.TLS_Handshake.Theory
+import Distribution.examples.classic.TLS_Handshake.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `TLS_Handshake.injective_agree` of `examples/classic/TLS_Handshake.spthy` holds in Tamarin's trace semantics. -/

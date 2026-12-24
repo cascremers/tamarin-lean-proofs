@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.tamarin_repo.related_work.StatVerif_ARR_CSF11.StatVerif_Security_Device_without_SL.Proofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.tamarin_repo.related_work.StatVerif_ARR_CSF11.StatVerif_Security_Device_without_SL.Theory
+import Distribution.examples.features.auto_sources.tamarin_repo.related_work.StatVerif_ARR_CSF11.StatVerif_Security_Device_without_SL.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `StatVerif_Security_Device.secrecy` of `examples/features/auto-sources/tamarin-repo/related_work/StatVerif_ARR_CSF11/StatVerif_Security_Device-without-SL.spthy` holds in Tamarin's trace semantics. -/

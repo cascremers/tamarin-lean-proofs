@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.soundness_sapic_destructor_generated_binders.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.soundness_sapic_destructor_generated_binders.Theory
+import Distribution.examples.regression.trace.soundness_sapic_destructor_generated_binders.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SoundnessSapicDestructorGeneratedBinders.state_failure_unreachable` of `examples/regression/trace/soundness-sapic-destructor-generated-binders.spthy` holds in Tamarin's trace semantics. -/

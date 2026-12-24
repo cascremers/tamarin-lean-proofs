@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.guarded_connectives.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.guarded_connectives.Theory
+import Distribution.examples.regression.trace.guarded_connectives.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `GuardedConnectives.collapsed_disjunction_wrong_action` of `examples/regression/trace/guarded-connectives.spthy` does not hold in Tamarin's trace semantics. -/

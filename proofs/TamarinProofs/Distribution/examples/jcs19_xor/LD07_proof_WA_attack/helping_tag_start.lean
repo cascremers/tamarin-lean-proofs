@@ -1,5 +1,5 @@
 import Distribution.examples.jcs19_xor.LD07_proof_WA_attack.XorLD07WAAttackProofs
-import Generated.Correspondence.Distribution.examples.jcs19_xor.LD07_proof_WA_attack.XorLD07WAAttack
+import Distribution.examples.jcs19_xor.LD07_proof_WA_attack.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `LD07_WA_attack.helping_tag_start` of `examples/jcs19-xor/LD07_proof-WA-attack.spthy` holds in Tamarin's trace semantics. -/

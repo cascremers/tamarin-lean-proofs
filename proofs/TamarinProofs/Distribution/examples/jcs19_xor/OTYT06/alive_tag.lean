@@ -1,5 +1,5 @@
 import Distribution.examples.jcs19_xor.OTYT06.XorOTYT06Jcs19AliveProofs
-import Generated.Correspondence.Distribution.examples.jcs19_xor.OTYT06.Theory
+import Distribution.examples.jcs19_xor.OTYT06.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `OTYT06.alive_tag` of `examples/jcs19-xor/OTYT06.spthy` holds in Tamarin's trace semantics. -/

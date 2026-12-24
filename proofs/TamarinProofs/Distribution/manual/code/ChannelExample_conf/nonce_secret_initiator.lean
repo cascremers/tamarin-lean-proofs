@@ -1,5 +1,5 @@
 import Distribution.manual.code.ChannelExample_conf.Proofs
-import Generated.Correspondence.Distribution.manual.code.ChannelExample_conf.Theory
+import Distribution.manual.code.ChannelExample_conf.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `ChannelExample_conf.nonce_secret_initiator` of `manual/code/ChannelExample_conf.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.experiments.verify_checksign_test.Proofs
-import Generated.Correspondence.Distribution.examples.experiments.verify_checksign_test.Theory
+import Distribution.examples.experiments.verify_checksign_test.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SignTest.test2` of `examples/experiments/verify_checksign_test.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.feature_ass_immediate.test_channelin.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.feature_ass_immediate.test_channelin.Theory
+import Distribution.examples.sapic.fast.feature_ass_immediate.test_channelin.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `AssImmediateChannelIn.intuitiveTest` of `examples/sapic/fast/feature-ass-immediate/test-channelin.spthy` holds in Tamarin's trace semantics. -/

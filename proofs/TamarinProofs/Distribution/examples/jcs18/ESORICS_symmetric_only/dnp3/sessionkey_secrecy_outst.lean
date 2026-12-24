@@ -1,5 +1,5 @@
 import Distribution.examples.jcs18.ESORICS_symmetric_only.dnp3.Dnp3SymmDYProofs
-import Generated.Correspondence.Distribution.examples.jcs18.ESORICS_symmetric_only.dnp3.DyLeanTheory
+import Distribution.examples.jcs18.ESORICS_symmetric_only.dnp3.Correspondence.DyLeanTheory
 import TamarinDyLean.SemanticsHolds
 
 /-- `DNP3.sessionkey_secrecy_outst` of `examples/jcs18/ESORICS-symmetric-only/dnp3.spthy` holds in Tamarin's trace semantics. -/

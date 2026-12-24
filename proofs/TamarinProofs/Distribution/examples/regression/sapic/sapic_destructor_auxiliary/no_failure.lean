@@ -1,5 +1,5 @@
 import Distribution.examples.regression.sapic.sapic_destructor_auxiliary.Proofs
-import Generated.Correspondence.Distribution.examples.regression.sapic.sapic_destructor_auxiliary.Theory
+import Distribution.examples.regression.sapic.sapic_destructor_auxiliary.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SapicDestructorAuxiliary.no_failure` of `examples/regression/sapic/sapic-destructor-auxiliary.spthy` holds in Tamarin's trace semantics. -/

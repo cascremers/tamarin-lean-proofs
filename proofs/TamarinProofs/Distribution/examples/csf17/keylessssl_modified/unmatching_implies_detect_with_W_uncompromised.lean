@@ -1,5 +1,5 @@
 import Distribution.examples.csf17.keylessssl_modified.Csf17KeylessDetectProofs
-import Generated.Correspondence.Distribution.examples.csf17.keylessssl_modified.LaterMisuseTheory
+import Distribution.examples.csf17.keylessssl_modified.Correspondence.LaterMisuseTheory
 import TamarinDyLean.SemanticsHolds
 
 /-- `Keyless_SSL_Modified.unmatching_implies_detect_with_W_uncompromised` of `examples/csf17/keylessssl-modified.spthy` holds in Tamarin's trace semantics. -/

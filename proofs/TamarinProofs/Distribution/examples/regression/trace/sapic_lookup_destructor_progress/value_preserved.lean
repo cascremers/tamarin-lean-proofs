@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.sapic_lookup_destructor_progress.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.sapic_lookup_destructor_progress.Theory
+import Distribution.examples.regression.trace.sapic_lookup_destructor_progress.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SapicLookupDestructorProgress.value_preserved` of `examples/regression/trace/sapic-lookup-destructor-progress.spthy` holds in Tamarin's trace semantics. -/

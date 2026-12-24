@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.feature_locations.report_condition.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.feature_locations.report_condition.Theory
+import Distribution.examples.sapic.fast.feature_locations.report_condition.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `ReportCondition.attested_comput` of `examples/sapic/fast/feature-locations/report_condition.spthy` holds in Tamarin's trace semantics. -/

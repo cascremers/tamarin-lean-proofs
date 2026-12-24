@@ -1,5 +1,5 @@
 import Distribution.examples.csf26_ac.multiset_UD.YubiSecure_KS_STM12.Yubikey_and_YubiHSM_multiset.ACYubikeyHSMMultisetProofs
-import Generated.Correspondence.Distribution.examples.csf26_ac.multiset_UD.YubiSecure_KS_STM12.Yubikey_and_YubiHSM_multiset.Theory
+import Distribution.examples.csf26_ac.multiset_UD.YubiSecure_KS_STM12.Yubikey_and_YubiHSM_multiset.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `Yubikey_and_YubiHSM_multiset.Login_invalidates_smaller_counters` of `examples/csf26-ac/multiset-UD/YubiSecure_KS_STM12/Yubikey_and_YubiHSM_multiset.spthy` holds in Tamarin's trace semantics. -/

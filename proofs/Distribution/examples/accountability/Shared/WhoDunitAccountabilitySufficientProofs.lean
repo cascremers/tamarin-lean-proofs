@@ -1,4 +1,4 @@
-import Generated.Correspondence.Distribution.examples.accountability.Shared.SapicRWhoDunit
+import Distribution.examples.accountability.Shared.Correspondence
 import TamarinDyLean.Replay.Semantics
 
 #tamarin_dylean WhoDunit.deep as WhoDunit.Replay

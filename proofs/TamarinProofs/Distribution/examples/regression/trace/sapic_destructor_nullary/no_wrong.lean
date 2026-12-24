@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.sapic_destructor_nullary.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.sapic_destructor_nullary.Theory
+import Distribution.examples.regression.trace.sapic_destructor_nullary.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SapicDestructorNullary.no_wrong` of `examples/regression/trace/sapic-destructor-nullary.spthy` holds in Tamarin's trace semantics. -/

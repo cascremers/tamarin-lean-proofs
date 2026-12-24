@@ -1,5 +1,5 @@
 import Distribution.manual.code.auth_signing.Proofs
-import Generated.Correspondence.Distribution.manual.code.auth_signing.Theory
+import Distribution.manual.code.auth_signing.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `auth_signing.message_authentication` of `manual/code/auth-signing.spthy` holds in Tamarin's trace semantics. -/

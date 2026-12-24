@@ -1,5 +1,5 @@
 import Distribution.manual.code.ChannelExample_sec.Proofs
-import Generated.Correspondence.Distribution.manual.code.ChannelExample_sec.Theory
+import Distribution.manual.code.ChannelExample_sec.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `ChannelExample_sec.message_authentication` of `manual/code/ChannelExample_sec.spthy` holds in Tamarin's trace semantics. -/

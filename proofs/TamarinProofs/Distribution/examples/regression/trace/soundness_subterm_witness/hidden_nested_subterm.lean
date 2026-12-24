@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.soundness_subterm_witness.BeyondSoundnessSubtermWitnessProofs
-import Generated.Correspondence.Distribution.examples.regression.trace.soundness_subterm_witness.Theory
+import Distribution.examples.regression.trace.soundness_subterm_witness.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SoundnessSubtermWitness.hidden_nested_subterm` of `examples/regression/trace/soundness-subterm-witness.spthy` does not hold in Tamarin's trace semantics. -/

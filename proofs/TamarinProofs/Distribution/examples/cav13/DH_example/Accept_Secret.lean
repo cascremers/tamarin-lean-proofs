@@ -1,4 +1,4 @@
-import Generated.SemanticResults.Distribution.manual.code.example.Proofs
+import Distribution.manual.code.example.SharedResults
 
 theorem TamarinProofs.Distribution.examples.cav13.DH_example.Accept_Secret.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ex1.deep _root_.ex1.Accept_Secret.deep :=

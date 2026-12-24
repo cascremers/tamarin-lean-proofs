@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.feature_locations.licensing.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.feature_locations.licensing.Theory
+import Distribution.examples.sapic.fast.feature_locations.licensing.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `licensing.attested_comput` of `examples/sapic/fast/feature-locations/licensing.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.testParser.define.Proofs
-import Generated.Correspondence.Distribution.examples.testParser.define.Theory
+import Distribution.examples.testParser.define.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `define.reachDandC` of `examples/testParser/define.spthy` does not hold in Tamarin's trace semantics. -/

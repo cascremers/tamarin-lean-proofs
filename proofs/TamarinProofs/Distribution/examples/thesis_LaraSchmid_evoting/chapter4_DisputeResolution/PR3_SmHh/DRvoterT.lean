@@ -1,5 +1,5 @@
 import Distribution.examples.thesis_LaraSchmid_evoting.chapter4_DisputeResolution.PR3_SmHh.Proofs
-import Generated.Correspondence.Distribution.examples.thesis_LaraSchmid_evoting.chapter4_DisputeResolution.PR3_SmHh.Theory
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter4_DisputeResolution.PR3_SmHh.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `PR3_SmHh.DRvoterT` of `examples/thesis-LaraSchmid-evoting/chapter4_DisputeResolution/PR3_SmHh.spthy` holds in Tamarin's trace semantics. -/

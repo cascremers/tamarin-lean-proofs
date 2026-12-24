@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.nat_subterm_sorts.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.nat_subterm_sorts.Theory
+import Distribution.examples.regression.trace.nat_subterm_sorts.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `NatSubtermSorts.restricted_equality` of `examples/regression/trace/nat-subterm-sorts.spthy` holds in Tamarin's trace semantics. -/

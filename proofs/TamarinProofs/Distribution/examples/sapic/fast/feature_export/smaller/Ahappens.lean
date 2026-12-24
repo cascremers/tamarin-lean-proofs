@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.feature_export.smaller.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.feature_export.smaller.Theory
+import Distribution.examples.sapic.fast.feature_export.smaller.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SmallerSyntax.Ahappens` of `examples/sapic/fast/feature-export/smaller.spthy` holds in Tamarin's trace semantics. -/

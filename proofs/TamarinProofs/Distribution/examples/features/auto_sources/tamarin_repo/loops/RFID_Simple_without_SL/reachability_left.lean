@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.tamarin_repo.loops.RFID_Simple_without_SL.BeyondRFIDSimpleNoSLAutoSrcProofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.tamarin_repo.loops.RFID_Simple_without_SL.BeyondRFIDSimpleNoSL
+import Distribution.examples.features.auto_sources.tamarin_repo.loops.RFID_Simple_without_SL.Correspondence.BeyondRFIDSimpleNoSL
 import TamarinDyLean.SemanticsHolds
 
 /-- `RFID_Simple.reachability_left` of `examples/features/auto-sources/tamarin-repo/loops/RFID_Simple-without-SL.spthy` holds in Tamarin's trace semantics. -/

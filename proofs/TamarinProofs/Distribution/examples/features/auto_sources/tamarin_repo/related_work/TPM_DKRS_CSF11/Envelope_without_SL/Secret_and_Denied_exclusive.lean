@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.tamarin_repo.related_work.TPM_DKRS_CSF11.Envelope_without_SL.Proofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.tamarin_repo.related_work.TPM_DKRS_CSF11.Envelope_without_SL.Theory
+import Distribution.examples.features.auto_sources.tamarin_repo.related_work.TPM_DKRS_CSF11.Envelope_without_SL.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `TPM_Envelope.Secret_and_Denied_exclusive` of `examples/features/auto-sources/tamarin-repo/related_work/TPM_DKRS_CSF11/Envelope-without-SL.spthy` holds in Tamarin's trace semantics. -/

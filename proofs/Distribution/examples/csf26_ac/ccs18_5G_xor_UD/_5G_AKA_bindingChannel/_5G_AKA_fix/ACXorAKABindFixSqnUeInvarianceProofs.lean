@@ -1,4 +1,4 @@
-import Generated.Correspondence.Distribution.examples.csf26_ac.ccs18_5G_xor_UD._5G_AKA_bindingChannel._5G_AKA_fix.Theory
+import Distribution.examples.csf26_ac.ccs18_5G_xor_UD._5G_AKA_bindingChannel._5G_AKA_fix.Correspondence
 import Distribution.examples.csf26_ac.ccs18_5G_xor_UD._5G_AKA_bindingChannel._5G_AKA_fix.ACXorAKABindFixOrigins
 
 open DY Tamarin

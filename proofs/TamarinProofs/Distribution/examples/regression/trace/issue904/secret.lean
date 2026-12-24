@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.issue904.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.issue904.Theory
+import Distribution.examples.regression.trace.issue904.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `MarkerSecrecy.secret` of `examples/regression/trace/issue904.spthy` holds in Tamarin's trace semantics. -/

@@ -1,4 +1,4 @@
-import Generated.Correspondence.Distribution.examples.accountability.Shared.SapicRWhoDunit
+import Distribution.examples.accountability.Shared.Correspondence
 import TamarinDyLean.ProtocolProofs.IndexedBudget
 import TamarinDyLean.ProtocolProofs.QuotientApplication
 import TamarinDyLean.ProtocolProofs.AllocationConclusion

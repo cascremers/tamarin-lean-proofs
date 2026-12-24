@@ -1,5 +1,5 @@
 import Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_vot_ShHh_functional.AletheaDShHhFunctionalEligibility1Proofs
-import Generated.Correspondence.Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_vot_ShHh_functional.Theory
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_vot_ShHh_functional.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `aletheaD_vot_ShHh_functional.EligVerif_1` of `examples/thesis-LaraSchmid-evoting/chapter3_Alethea/aletheaD_vot_ShHh_functional.spthy` holds in Tamarin's trace semantics. -/

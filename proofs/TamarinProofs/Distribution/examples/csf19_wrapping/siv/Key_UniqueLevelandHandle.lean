@@ -1,5 +1,5 @@
 import Distribution.examples.csf19_wrapping.siv.Csf19SivKeyProofs
-import Generated.Correspondence.Distribution.examples.csf19_wrapping.siv.Theory
+import Distribution.examples.csf19_wrapping.siv.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `PKCS11_siv.Key_UniqueLevelandHandle` of `examples/csf19-wrapping/siv.spthy` holds in Tamarin's trace semantics. -/

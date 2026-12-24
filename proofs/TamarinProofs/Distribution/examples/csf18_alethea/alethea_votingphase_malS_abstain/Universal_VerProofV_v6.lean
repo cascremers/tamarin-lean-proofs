@@ -1,5 +1,5 @@
 import Distribution.examples.csf18_alethea.alethea_votingphase_malS_abstain.Proofs
-import Generated.Correspondence.Distribution.examples.csf18_alethea.alethea_votingphase_malS_abstain.Theory
+import Distribution.examples.csf18_alethea.alethea_votingphase_malS_abstain.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `alethea_votingphase_malS_abstain.Universal_VerProofV_v6` of `examples/csf18-alethea/alethea_votingphase_malS_abstain.spthy` holds in Tamarin's trace semantics. -/

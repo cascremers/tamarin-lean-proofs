@@ -1,5 +1,5 @@
 import Distribution.examples.loops.Minimal_HashChain.Proofs
-import Generated.Correspondence.Distribution.examples.loops.Minimal_HashChain.Theory
+import Distribution.examples.loops.Minimal_HashChain.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `Minimal_HashChain.Loop_Success_ord` of `examples/loops/Minimal_HashChain.spthy` holds in Tamarin's trace semantics. -/

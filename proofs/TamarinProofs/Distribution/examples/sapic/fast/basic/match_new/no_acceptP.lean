@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.basic.match_new.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.basic.match_new.Theory
+import Distribution.examples.sapic.fast.basic.match_new.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `Test.no_acceptP` of `examples/sapic/fast/basic/match_new.spthy` holds in Tamarin's trace semantics. -/

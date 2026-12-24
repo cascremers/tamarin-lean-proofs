@@ -1,5 +1,5 @@
 import Distribution.examples.ake.bilinear.TAK1.Proofs
-import Generated.Correspondence.Distribution.examples.ake.bilinear.TAK1.Theory
+import Distribution.examples.ake.bilinear.TAK1.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `TAK1.Session_Key_Secrecy` of `examples/ake/bilinear/TAK1.spthy` holds in Tamarin's trace semantics. -/

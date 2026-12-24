@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_timelinessA.Theory
-import Generated.SemanticResults.Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_timelinessA.BeyondSapicGjmTimelinessAProofs
+import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_timelinessA.SharedResults
 import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.Shared.GjmFairnessCommands
 import TamarinDyLean.ProtocolProofs.EquationModel
 import TamarinDyLean.ProtocolProofs.AllocationSlots

@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.soundness_sapic_let_match_else.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.soundness_sapic_let_match_else.Theory
+import Distribution.examples.regression.trace.soundness_sapic_let_match_else.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SoundnessSapicLetMatchElse.matching_pair_never_fails` of `examples/regression/trace/soundness-sapic-let-match-else.spthy` holds in Tamarin's trace semantics. -/

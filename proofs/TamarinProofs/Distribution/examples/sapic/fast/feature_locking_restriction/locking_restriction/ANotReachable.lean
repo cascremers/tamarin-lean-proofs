@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.feature_locking_restriction.locking_restriction.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.feature_locking_restriction.locking_restriction.Theory
+import Distribution.examples.sapic.fast.feature_locking_restriction.locking_restriction.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `LockingRestriction.ANotReachable` of `examples/sapic/fast/feature-locking-restriction/locking-restriction.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.csf12.NAXOS_eCK.Proofs
-import Generated.Correspondence.Distribution.examples.csf12.NAXOS_eCK.Theory
+import Distribution.examples.csf12.NAXOS_eCK.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `NAXOS_eCK.eCK_key_secrecy` of `examples/csf12/NAXOS_eCK.spthy` holds in Tamarin's trace semantics. -/

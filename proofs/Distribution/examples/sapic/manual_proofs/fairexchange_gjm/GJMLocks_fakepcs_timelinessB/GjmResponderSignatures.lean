@@ -1,4 +1,4 @@
-import Generated.Correspondence.Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_timelinessB.Theory
+import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_timelinessB.Correspondence
 import TamarinDyLean.ProtocolProofs.ExecutionInvariant
 import TamarinDyLean.ProtocolProofs.EquationModel
 

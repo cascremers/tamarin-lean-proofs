@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.statVerifLeftRight.stateverif_left_right.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.statVerifLeftRight.stateverif_left_right.Theory
+import Distribution.examples.sapic.fast.statVerifLeftRight.stateverif_left_right.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `StatVerifSecurityDevice.secrecy` of `examples/sapic/fast/statVerifLeftRight/stateverif_left_right.spthy` holds in Tamarin's trace semantics. -/

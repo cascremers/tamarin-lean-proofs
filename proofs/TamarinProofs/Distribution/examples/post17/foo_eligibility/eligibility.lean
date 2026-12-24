@@ -1,5 +1,5 @@
 import Distribution.examples.post17.foo_eligibility.Proofs
-import Generated.Correspondence.Distribution.examples.post17.foo_eligibility.Theory
+import Distribution.examples.post17.foo_eligibility.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `FOO_Eligibility.eligibility` of `examples/post17/foo_eligibility.spthy` holds in Tamarin's trace semantics. -/

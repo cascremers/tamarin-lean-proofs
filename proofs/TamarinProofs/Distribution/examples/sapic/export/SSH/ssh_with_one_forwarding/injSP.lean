@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.export.SSH.ssh_with_one_forwarding.SshForwardingClientAgreementProofs
-import Generated.Correspondence.Distribution.examples.sapic.export.SSH.ssh_with_one_forwarding.SapicBigSshOneFwd
+import Distribution.examples.sapic.export.SSH.ssh_with_one_forwarding.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SSH.injSP` of `examples/sapic/export/SSH/ssh-with-one-forwarding.spthy` holds in Tamarin's trace semantics. -/

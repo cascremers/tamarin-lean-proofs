@@ -1,7 +1,7 @@
 /- Origin and counter arguments adapted from AKABindPrintedSourcesProofs.
 The counter is a multiset and the signature's other AC operator is xorr.
 Normalization preserves flattened nonempty unions even inside a cancelled sum. -/
-import Generated.Correspondence.Distribution.examples.csf26_ac.ccs18_5G_xor_UD._5G_AKA_bindingChannel._5G_AKA_fix.Theory
+import Distribution.examples.csf26_ac.ccs18_5G_xor_UD._5G_AKA_bindingChannel._5G_AKA_fix.Correspondence
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.Traces.Origin
 import TamarinDyLean.ProtocolProofs.Multiset

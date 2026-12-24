@@ -1,6 +1,6 @@
 import TamarinDyLean.Correspondence.RuleSubset
-import Generated.Correspondence.Distribution.examples.jcs18.dnp3_proven.Theory
-import Generated.SemanticResults.Distribution.examples.jcs18.trace_existence.Dnp3TraceExistsDYProofs
+import Distribution.examples.jcs18.dnp3_proven.Correspondence
+import Distribution.examples.jcs18.trace_existence.SharedResults.Dnp3TraceExistsDYProofs
 
 namespace DNP3AsymmProven
 

@@ -1,5 +1,5 @@
 import Distribution.examples.csf18_xor.LAK06_state.XorLAK06StateCsf18Proofs
-import Generated.Correspondence.Distribution.examples.csf18_xor.LAK06_state.XorLAK06StateCsf18
+import Distribution.examples.csf18_xor.LAK06_state.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `LAK06_state.helpingStackHash` of `examples/csf18-xor/LAK06_state.spthy` holds in Tamarin's trace semantics. -/

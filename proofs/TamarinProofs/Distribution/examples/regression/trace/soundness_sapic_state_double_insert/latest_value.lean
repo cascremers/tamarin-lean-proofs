@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.soundness_sapic_state_double_insert.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.soundness_sapic_state_double_insert.Theory
+import Distribution.examples.regression.trace.soundness_sapic_state_double_insert.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SoundnessSapicStateDoubleInsert.latest_value` of `examples/regression/trace/soundness-sapic-state-double-insert.spthy` holds in Tamarin's trace semantics. -/

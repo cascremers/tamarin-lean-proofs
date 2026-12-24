@@ -1,5 +1,5 @@
 import Distribution.examples.loops.Minimal_Loop_Example.Proofs
-import Generated.Correspondence.Distribution.examples.loops.Minimal_Loop_Example.Theory
+import Distribution.examples.loops.Minimal_Loop_Example.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `Minimal_Loop_Example.Loop_before_Stop` of `examples/loops/Minimal_Loop_Example.spthy` holds in Tamarin's trace semantics. -/

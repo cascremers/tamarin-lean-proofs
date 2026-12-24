@@ -1,5 +1,5 @@
 import Distribution.examples.csf20_disputeResolution.mixvote_SmHh.MixvoteSmHhProofs
-import Generated.Correspondence.Distribution.examples.csf20_disputeResolution.mixvote_SmHh.Theory
+import Distribution.examples.csf20_disputeResolution.mixvote_SmHh.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `mixvote_SmHh.onlyonce9` of `examples/csf20-disputeResolution/mixvote_SmHh.spthy` holds in Tamarin's trace semantics. -/

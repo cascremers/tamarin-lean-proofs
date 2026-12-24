@@ -1,5 +1,5 @@
 import Distribution.examples.ake.dh.UM_three_pass_combined.Proofs
-import Generated.Correspondence.Distribution.examples.ake.dh.UM_three_pass_combined.Theory
+import Distribution.examples.ake.dh.UM_three_pass_combined.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `UM_three_pass_combined.CK_secure_UM3` of `examples/ake/dh/UM_three_pass_combined.spthy` does not hold in Tamarin's trace semantics. -/

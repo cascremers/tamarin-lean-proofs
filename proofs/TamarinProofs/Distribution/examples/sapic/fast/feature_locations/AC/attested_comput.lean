@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.feature_locations.AC.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.feature_locations.AC.Theory
+import Distribution.examples.sapic.fast.feature_locations.AC.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `AttestedComputation.attested_comput` of `examples/sapic/fast/feature-locations/AC.spthy` holds in Tamarin's trace semantics. -/

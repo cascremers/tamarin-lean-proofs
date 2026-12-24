@@ -1,0 +1,8 @@
+import Distribution.examples.sapic.fast.MoedersheimWebService.set_abstr.Theory
+import TamarinDyLean.SemanticsIff
+
+/-! `L.semantics_iff` for the lemmas of `theory SetAbst` (`Distribution.examples.sapic.fast.MoedersheimWebService.set_abstr.Theory`). -/
+
+namespace SetAbst
+#tamarin_semantics_iff
+end SetAbst

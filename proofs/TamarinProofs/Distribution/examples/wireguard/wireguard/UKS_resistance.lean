@@ -1,5 +1,5 @@
 import Distribution.examples.wireguard.wireguard.WireguardProofs
-import Generated.Correspondence.Distribution.examples.wireguard.wireguard.Wireguard
+import Distribution.examples.wireguard.wireguard.Correspondence.Wireguard
 import TamarinDyLean.SemanticsHolds
 
 /-- `WireGuard.UKS_resistance` of `examples/wireguard/wireguard.spthy` holds in Tamarin's trace semantics. -/

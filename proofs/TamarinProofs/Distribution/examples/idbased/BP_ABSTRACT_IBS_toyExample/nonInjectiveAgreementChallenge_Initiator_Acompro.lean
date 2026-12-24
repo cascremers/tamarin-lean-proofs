@@ -1,5 +1,5 @@
 import Distribution.examples.idbased.BP_ABSTRACT_IBS_toyExample.Proofs
-import Generated.Correspondence.Distribution.examples.idbased.BP_ABSTRACT_IBS_toyExample.Theory
+import Distribution.examples.idbased.BP_ABSTRACT_IBS_toyExample.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `BP_ABSTRACT_IBS_toyExample.nonInjectiveAgreementChallenge_Initiator_Acompro` of `examples/idbased/BP_ABSTRACT_IBS_toyExample.spthy` holds in Tamarin's trace semantics. -/

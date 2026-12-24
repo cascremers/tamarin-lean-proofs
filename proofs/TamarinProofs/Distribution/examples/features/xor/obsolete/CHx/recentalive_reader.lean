@@ -1,5 +1,5 @@
 import Distribution.examples.features.xor.obsolete.CHx.Proofs
-import Generated.Correspondence.Distribution.examples.features.xor.obsolete.CHx.Theory
+import Distribution.examples.features.xor.obsolete.CHx.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `CHx.recentalive_reader` of `examples/features/xor/obsolete/CHx.spthy` holds in Tamarin's trace semantics. -/

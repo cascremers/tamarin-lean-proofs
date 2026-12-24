@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.export_restriction_disjunction.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.export_restriction_disjunction.Theory
+import Distribution.examples.regression.trace.export_restriction_disjunction.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `export_restriction_disjunction.no_link_chain` of `examples/regression/trace/export-restriction-disjunction.spthy` holds in Tamarin's trace semantics. -/

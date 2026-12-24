@@ -1,5 +1,5 @@
 import Distribution.examples.csf12.STS_MAC_fix1.Proofs
-import Generated.Correspondence.Distribution.examples.csf12.STS_MAC_fix1.Theory
+import Distribution.examples.csf12.STS_MAC_fix1.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `STS_MAC_fix1.KI_Perfect_Forward_Secrecy_R` of `examples/csf12/STS_MAC_fix1.spthy` holds in Tamarin's trace semantics. -/

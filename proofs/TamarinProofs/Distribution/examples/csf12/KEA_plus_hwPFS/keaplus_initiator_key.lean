@@ -1,5 +1,5 @@
 import Distribution.examples.csf12.KEA_plus_hwPFS.Proofs
-import Generated.Correspondence.Distribution.examples.csf12.KEA_plus_hwPFS.Theory
+import Distribution.examples.csf12.KEA_plus_hwPFS.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `KEA_plus_hwPFS.keaplus_initiator_key` of `examples/csf12/KEA_plus_hwPFS.spthy` holds in Tamarin's trace semantics. -/

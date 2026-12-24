@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.basic.let_pattern.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.basic.let_pattern.Theory
+import Distribution.examples.sapic.fast.basic.let_pattern.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `PatternMatchLet.first` of `examples/sapic/fast/basic/let_pattern.spthy` holds in Tamarin's trace semantics. -/

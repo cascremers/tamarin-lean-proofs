@@ -1,5 +1,5 @@
 import Distribution.examples.jcs18.dnp3_proven.Dnp3PrintedMixedAsduAgreementImpliesModeAgreementProofs
-import Generated.Correspondence.Distribution.examples.jcs18.dnp3_proven.Theory
+import Distribution.examples.jcs18.dnp3_proven.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `DNP3AsymmProven.asdu_agreement_implies_mode_agreement` of `examples/jcs18/dnp3-proven.spthy` holds in Tamarin's trace semantics. -/

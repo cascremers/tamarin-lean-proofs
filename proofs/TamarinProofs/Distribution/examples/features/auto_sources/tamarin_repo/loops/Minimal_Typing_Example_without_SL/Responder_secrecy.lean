@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.tamarin_repo.loops.Minimal_Typing_Example_without_SL.Proofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.tamarin_repo.loops.Minimal_Typing_Example_without_SL.Theory
+import Distribution.examples.features.auto_sources.tamarin_repo.loops.Minimal_Typing_Example_without_SL.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `Minimal_Typing_Example.Responder_secrecy` of `examples/features/auto-sources/tamarin-repo/loops/Minimal_Typing_Example-without-SL.spthy` holds in Tamarin's trace semantics. -/

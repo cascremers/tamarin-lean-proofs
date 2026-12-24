@@ -1,5 +1,5 @@
 import Distribution.examples.ake.bilinear.Scott.Proofs
-import Generated.Correspondence.Distribution.examples.ake.bilinear.Scott.Theory
+import Distribution.examples.ake.bilinear.Scott.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `Scott.key_secrecy` of `examples/ake/bilinear/Scott.spthy` holds in Tamarin's trace semantics. -/

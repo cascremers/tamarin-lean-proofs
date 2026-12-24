@@ -1,4 +1,4 @@
-import Generated.SemanticResults.Distribution.examples.sapic.export.SSH.ssh_with_one_forwarding.SapicBigSshOneFwdProofs
+import Distribution.examples.sapic.export.SSH.ssh_with_one_forwarding.SharedResults
 import TamarinDyLean.ProtocolProofs.ConstructorVerification
 import TamarinDyLean.ProtocolProofs.AllocationCheck
 import TamarinDyLean.ProtocolProofs.ExposureBefore

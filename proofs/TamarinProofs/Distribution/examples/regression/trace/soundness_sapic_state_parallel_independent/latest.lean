@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.soundness_sapic_state_parallel_independent.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.soundness_sapic_state_parallel_independent.Theory
+import Distribution.examples.regression.trace.soundness_sapic_state_parallel_independent.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SoundnessSapicStateParallelIndependent.latest` of `examples/regression/trace/soundness-sapic-state-parallel-independent.spthy` holds in Tamarin's trace semantics. -/

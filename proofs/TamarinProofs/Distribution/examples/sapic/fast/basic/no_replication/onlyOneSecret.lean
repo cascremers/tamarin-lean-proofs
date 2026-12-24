@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.basic.no_replication.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.basic.no_replication.Theory
+import Distribution.examples.sapic.fast.basic.no_replication.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `NoReplication.onlyOneSecret` of `examples/sapic/fast/basic/no-replication.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.csf17.commitment_protocol.Csf17CommitmentInjProofs
-import Generated.Correspondence.Distribution.examples.csf17.commitment_protocol.Theory
+import Distribution.examples.csf17.commitment_protocol.Correspondence.Theory
 import TamarinDyLean.SemanticsHolds
 
 /-- `commitment_example.sessions_injective` of `examples/csf17/commitment-protocol.spthy` holds in Tamarin's trace semantics. -/

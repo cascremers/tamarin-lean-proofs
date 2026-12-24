@@ -1,5 +1,5 @@
 import Distribution.examples.related_work.StatVerif_ARR_CSF11.StatVerif_GM_Contract_Signing.Proofs
-import Generated.Correspondence.Distribution.examples.related_work.StatVerif_ARR_CSF11.StatVerif_GM_Contract_Signing.Theory
+import Distribution.examples.related_work.StatVerif_ARR_CSF11.StatVerif_GM_Contract_Signing.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `StatVerif_GM_Contract_Signing.aborted_and_resolved_exclusive` of `examples/related_work/StatVerif_ARR_CSF11/StatVerif_GM_Contract_Signing.spthy` holds in Tamarin's trace semantics. -/

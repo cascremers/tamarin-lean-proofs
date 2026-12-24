@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.soundness_sapic_unlocked_lookup.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.soundness_sapic_unlocked_lookup.Theory
+import Distribution.examples.regression.trace.soundness_sapic_unlocked_lookup.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SoundnessSapicUnlockedLookup.present` of `examples/regression/trace/soundness-sapic-unlocked-lookup.spthy` holds in Tamarin's trace semantics. -/

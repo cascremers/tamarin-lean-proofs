@@ -1,5 +1,5 @@
 import Distribution.examples.csf26_ac.ccs18_5G_xor_UD._5G_AKA_bindingChannel._5G_AKA.ACXorAKABindUeSeafConfInjProofs
-import Generated.Correspondence.Distribution.examples.csf26_ac.ccs18_5G_xor_UD._5G_AKA_bindingChannel._5G_AKA.Theory
+import Distribution.examples.csf26_ac.ccs18_5G_xor_UD._5G_AKA_bindingChannel._5G_AKA.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `5G_aka.injectiveagreement_ue_seaf_kseaf_keyConf_noKeyRev_noChanRev` of `examples/csf26-ac/ccs18-5G-xor-UD/5G-AKA-bindingChannel/5G_AKA.spthy` holds in Tamarin's trace semantics. -/

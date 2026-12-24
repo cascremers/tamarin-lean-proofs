@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.msr_injective_last.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.msr_injective_last.Theory
+import Distribution.examples.regression.trace.msr_injective_last.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `InjectiveLast.ordered_finals_impossible` of `examples/regression/trace/msr-injective-last.spthy` holds in Tamarin's trace semantics. -/

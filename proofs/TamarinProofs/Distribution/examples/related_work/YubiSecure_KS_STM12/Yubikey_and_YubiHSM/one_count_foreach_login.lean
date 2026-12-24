@@ -1,5 +1,5 @@
 import Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_and_YubiHSM.YubikeyHSMDYProofs
-import Generated.Correspondence.Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_and_YubiHSM.Theory
+import Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_and_YubiHSM.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `YubikeyHSM.one_count_foreach_login` of `examples/related_work/YubiSecure_KS_STM12/Yubikey_and_YubiHSM.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.subterm_witness_public.BeyondSubtermWitnessPublicProofs
-import Generated.Correspondence.Distribution.examples.regression.trace.subterm_witness_public.Theory
+import Distribution.examples.regression.trace.subterm_witness_public.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SubtermWitnessPublic.private_symbol` of `examples/regression/trace/subterm-witness-public.spthy` does not hold in Tamarin's trace semantics. -/

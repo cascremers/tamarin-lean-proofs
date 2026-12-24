@@ -1,5 +1,5 @@
 import Distribution.examples.jcs18.dnp3.Dnp3UniqueProofs
-import Generated.Correspondence.Distribution.examples.jcs18.dnp3.Dnp3
+import Distribution.examples.jcs18.dnp3.Correspondence.Dnp3
 import TamarinDyLean.SemanticsHolds
 
 /-- `DNP3Asymm.asdu_injective_agreement` of `examples/jcs18/dnp3.spthy` holds in Tamarin's trace semantics. -/

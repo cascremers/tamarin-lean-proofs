@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.feature_predicates.decwrap_destr_manual.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.feature_predicates.decwrap_destr_manual.Theory
+import Distribution.examples.sapic.fast.feature_predicates.decwrap_destr_manual.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `DecWrapDestr.cannot_obtain_key` of `examples/sapic/fast/feature-predicates/decwrap-destr-manual.spthy` holds in Tamarin's trace semantics. -/

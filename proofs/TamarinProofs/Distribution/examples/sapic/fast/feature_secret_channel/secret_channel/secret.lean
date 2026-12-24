@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.feature_secret_channel.secret_channel.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.feature_secret_channel.secret_channel.Theory
+import Distribution.examples.sapic.fast.feature_secret_channel.secret_channel.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `ChannelsTestOne.secret` of `examples/sapic/fast/feature-secret-channel/secret-channel.spthy` holds in Tamarin's trace semantics. -/

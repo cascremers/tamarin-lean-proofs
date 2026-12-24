@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.seqdfsneeded.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.seqdfsneeded.Theory
+import Distribution.examples.regression.trace.seqdfsneeded.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `seqdfsneeded.slow` of `examples/regression/trace/seqdfsneeded.spthy` holds in Tamarin's trace semantics. -/

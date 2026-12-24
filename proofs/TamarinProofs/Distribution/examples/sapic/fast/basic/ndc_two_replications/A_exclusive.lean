@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.basic.ndc_two_replications.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.basic.ndc_two_replications.Theory
+import Distribution.examples.sapic.fast.basic.ndc_two_replications.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `NDCTwoReplications.A_exclusive` of `examples/sapic/fast/basic/ndc-two-replications.spthy` holds in Tamarin's trace semantics. -/

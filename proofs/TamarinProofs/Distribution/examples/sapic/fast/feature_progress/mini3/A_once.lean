@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.feature_progress.mini3.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.feature_progress.mini3.Theory
+import Distribution.examples.sapic.fast.feature_progress.mini3.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `mini3.A_once` of `examples/sapic/fast/feature-progress/mini3.spthy` holds in Tamarin's trace semantics. -/

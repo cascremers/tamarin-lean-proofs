@@ -1,5 +1,5 @@
 import Distribution.examples.loops.JCS12_Typing_Example.Proofs
-import Generated.Correspondence.Distribution.examples.loops.JCS12_Typing_Example.Theory
+import Distribution.examples.loops.JCS12_Typing_Example.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `JCS12_Typing_Example.Client_session_key_secrecy` of `examples/loops/JCS12_Typing_Example.spthy` holds in Tamarin's trace semantics. -/

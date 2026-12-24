@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.soundness_sapic_destructor_patterns.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.soundness_sapic_destructor_patterns.Theory
+import Distribution.examples.regression.trace.soundness_sapic_destructor_patterns.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SoundnessSapicDestructorPatterns.absent_no_result` of `examples/regression/trace/soundness-sapic-destructor-patterns.spthy` holds in Tamarin's trace semantics. -/

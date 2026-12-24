@@ -1,5 +1,5 @@
 import Distribution.examples.features.macros.MacroWithRestrictionCRxor.Proofs
-import Generated.Correspondence.Distribution.examples.features.macros.MacroWithRestrictionCRxor.Theory
+import Distribution.examples.features.macros.MacroWithRestrictionCRxor.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `MacroWithRestrictionCRXOR.alive` of `examples/features/macros/MacroWithRestrictionCRxor.spthy` holds in Tamarin's trace semantics. -/

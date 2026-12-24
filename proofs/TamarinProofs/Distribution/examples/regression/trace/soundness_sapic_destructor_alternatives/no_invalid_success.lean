@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.soundness_sapic_destructor_alternatives.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.soundness_sapic_destructor_alternatives.Theory
+import Distribution.examples.regression.trace.soundness_sapic_destructor_alternatives.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SoundnessSapicDestructorAlternatives.no_invalid_success` of `examples/regression/trace/soundness-sapic-destructor-alternatives.spthy` holds in Tamarin's trace semantics. -/

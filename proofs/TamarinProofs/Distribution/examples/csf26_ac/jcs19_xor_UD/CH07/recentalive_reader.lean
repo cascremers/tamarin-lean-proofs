@@ -1,5 +1,5 @@
 import Distribution.examples.csf26_ac.jcs19_xor_UD.CH07.ACXorCH07Proofs
-import Generated.Correspondence.Distribution.examples.csf26_ac.jcs19_xor_UD.CH07.Theory
+import Distribution.examples.csf26_ac.jcs19_xor_UD.CH07.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `CH07.recentalive_reader` of `examples/csf26-ac/jcs19-xor-UD/CH07.spthy` holds in Tamarin's trace semantics. -/

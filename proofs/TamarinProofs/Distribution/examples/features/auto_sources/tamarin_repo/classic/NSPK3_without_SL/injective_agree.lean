@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.tamarin_repo.classic.NSPK3_without_SL.Proofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.tamarin_repo.classic.NSPK3_without_SL.Theory
+import Distribution.examples.features.auto_sources.tamarin_repo.classic.NSPK3_without_SL.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `NSPK3.injective_agree` of `examples/features/auto-sources/tamarin-repo/classic/NSPK3-without-SL.spthy` does not hold in Tamarin's trace semantics. -/

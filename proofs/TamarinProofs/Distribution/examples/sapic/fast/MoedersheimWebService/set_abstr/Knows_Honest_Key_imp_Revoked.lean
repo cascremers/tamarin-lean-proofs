@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.MoedersheimWebService.set_abstr.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.MoedersheimWebService.set_abstr.Theory
+import Distribution.examples.sapic.fast.MoedersheimWebService.set_abstr.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SetAbst.Knows_Honest_Key_imp_Revoked` of `examples/sapic/fast/MoedersheimWebService/set-abstr.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.ake.dh.UM_one_pass_fix.Proofs
-import Generated.Correspondence.Distribution.examples.ake.dh.UM_one_pass_fix.Theory
+import Distribution.examples.ake.dh.UM_one_pass_fix.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `UM_one_pass_fix.CK_secure` of `examples/ake/dh/UM_one_pass_fix.spthy` holds in Tamarin's trace semantics. -/

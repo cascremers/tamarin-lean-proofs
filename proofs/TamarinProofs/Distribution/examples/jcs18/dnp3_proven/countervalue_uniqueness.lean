@@ -1,5 +1,5 @@
 import Distribution.examples.jcs18.dnp3_proven.BeyondDnp3ProvenProofs
-import Generated.Correspondence.Distribution.examples.jcs18.dnp3_proven.Theory
+import Distribution.examples.jcs18.dnp3_proven.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `DNP3AsymmProven.countervalue_uniqueness` of `examples/jcs18/dnp3-proven.spthy` holds in Tamarin's trace semantics. -/

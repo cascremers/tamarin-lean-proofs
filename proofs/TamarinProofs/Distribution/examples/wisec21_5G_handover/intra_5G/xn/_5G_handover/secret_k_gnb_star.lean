@@ -1,5 +1,5 @@
 import Distribution.examples.wisec21_5G_handover.intra_5G.xn._5G_handover.HandoverXnSecretKGnbStarProofs
-import Generated.Correspondence.Distribution.examples.wisec21_5G_handover.intra_5G.xn._5G_handover.HandoverXn
+import Distribution.examples.wisec21_5G_handover.intra_5G.xn._5G_handover.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `5G_xn_handover.secret_k_gnb_star` of `examples/wisec21-5G-handover/intra-5G/xn/5G_handover.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_and_YubiHSM_multiset.YubikeyHSMMultisetProofs
-import Generated.Correspondence.Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_and_YubiHSM_multiset.Theory
+import Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_and_YubiHSM_multiset.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `YubikeyHSMmultiset.no_replay` of `examples/related_work/YubiSecure_KS_STM12/Yubikey_and_YubiHSM_multiset.spthy` holds in Tamarin's trace semantics. -/

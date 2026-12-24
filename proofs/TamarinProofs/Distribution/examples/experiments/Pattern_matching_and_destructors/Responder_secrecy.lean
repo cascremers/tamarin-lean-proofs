@@ -1,5 +1,5 @@
 import Distribution.examples.experiments.Pattern_matching_and_destructors.Proofs
-import Generated.Correspondence.Distribution.examples.experiments.Pattern_matching_and_destructors.Theory
+import Distribution.examples.experiments.Pattern_matching_and_destructors.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `Pattern_matching_and_Destructors.Responder_secrecy` of `examples/experiments/Pattern_matching_and_destructors.spthy` holds in Tamarin's trace semantics. -/

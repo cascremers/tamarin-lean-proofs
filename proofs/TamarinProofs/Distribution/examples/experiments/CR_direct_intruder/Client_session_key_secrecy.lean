@@ -1,5 +1,5 @@
 import Distribution.examples.experiments.CR_direct_intruder.Proofs
-import Generated.Correspondence.Distribution.examples.experiments.CR_direct_intruder.Theory
+import Distribution.examples.experiments.CR_direct_intruder.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `CR_direct_intruder.Client_session_key_secrecy` of `examples/experiments/CR_direct_intruder.spthy` holds in Tamarin's trace semantics. -/

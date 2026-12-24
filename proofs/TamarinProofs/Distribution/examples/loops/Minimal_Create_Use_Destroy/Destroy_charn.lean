@@ -1,5 +1,5 @@
 import Distribution.examples.loops.Minimal_Create_Use_Destroy.Proofs
-import Generated.Correspondence.Distribution.examples.loops.Minimal_Create_Use_Destroy.Theory
+import Distribution.examples.loops.Minimal_Create_Use_Destroy.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `Minimal_Create_Use_Destroy.Destroy_charn` of `examples/loops/Minimal_Create_Use_Destroy.spthy` holds in Tamarin's trace semantics. -/

@@ -5,7 +5,7 @@ design decision D414).
 The flag `ruleBased` adds only restrictions: the configuration has the rules and the signature of
 the file, and it admits only traces that the file admits. So an all-traces lemma that holds of the
 file holds here too (`Tamarin.Semantics.Holds.of_restrictions_sublist`). Each proof takes the file's
-theorem in Tamarin's semantics (`Generated.SemanticResults`), and Lean checks that the rules and the
+theorem in Tamarin's semantics (see the imported shared results), and Lean checks that the rules and the
 signature are the file's (`rfl`), that the file's restrictions are among the configuration's, in
 their order (`restrictions_sublist`), and that the lemma is an all-traces lemma (`rfl`).
 
@@ -16,9 +16,9 @@ trace back through the rule instances that logged its actions and concluded thei
 uses the restrictions; `<lemma>_proof` carries it to Tamarin's semantics with the model's
 `semantics_iff`, which `#tamarin_model_correspondence` proves for this theory. -/
 import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh.Variants.ruleBased.Theory
-import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh.ThAletheaDVotHESmHhBallotProofs
-import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh.ThAletheaDVotHESmHhTallProofs
-import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh.ThAletheaDVotHESmHhProofs
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh.SharedResults.ThAletheaDVotHESmHhBallotProofs
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh.SharedResults.ThAletheaDVotHESmHhTallProofs
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh.SharedResults.ThAletheaDVotHESmHhProofs
 import Tamarin.Proofs.Restrictions
 import TamarinDyLean.DyLeanProof
 import TamarinDyLean.Traces.Origin

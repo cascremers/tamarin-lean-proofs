@@ -1,4 +1,4 @@
-import Generated.Correspondence.Distribution.examples.accountability.masters_thesis_morio.OCSPS.Theory
+import Distribution.examples.accountability.masters_thesis_morio.OCSPS.Correspondence
 import TamarinDyLean.ProtocolProofs.ConstructorFields
 import TamarinDyLean.ProtocolProofs.LocalStateHistory
 import TamarinDyLean.ProtocolProofs.TupleTags

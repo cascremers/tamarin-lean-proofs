@@ -1,5 +1,5 @@
 import Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA_linkability.DaaEccLinkProofs
-import Generated.Correspondence.Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA_linkability.Theory
+import Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA_linkability.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.user_controlled_linkability` of `examples/eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.linkability.spthy` holds in Tamarin's trace semantics. -/

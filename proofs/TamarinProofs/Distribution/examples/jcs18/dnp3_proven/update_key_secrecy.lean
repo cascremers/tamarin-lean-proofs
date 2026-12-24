@@ -1,5 +1,5 @@
 import Distribution.examples.jcs18.dnp3_proven.Dnp3PrintedUpdateKeySecrecyProofs
-import Generated.Correspondence.Distribution.examples.jcs18.dnp3_proven.Theory
+import Distribution.examples.jcs18.dnp3_proven.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `DNP3AsymmProven.update_key_secrecy` of `examples/jcs18/dnp3-proven.spthy` holds in Tamarin's trace semantics. -/

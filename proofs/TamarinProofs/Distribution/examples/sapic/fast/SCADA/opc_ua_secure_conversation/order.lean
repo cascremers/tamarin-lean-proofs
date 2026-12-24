@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.SCADA.opc_ua_secure_conversation.MiscOpcUaOrderProofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.SCADA.opc_ua_secure_conversation.Theory
+import Distribution.examples.sapic.fast.SCADA.opc_ua_secure_conversation.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `OPC_UA_Secure_Communication.order` of `examples/sapic/fast/SCADA/opc_ua_secure_conversation.spthy` holds in Tamarin's trace semantics. -/

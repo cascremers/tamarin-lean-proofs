@@ -1,5 +1,5 @@
 import Distribution.examples.wireguard.wireguard.WireguardSecrecyProofs
-import Generated.Correspondence.Distribution.examples.wireguard.wireguard.SecrecyTheory
+import Distribution.examples.wireguard.wireguard.Correspondence.SecrecyTheory
 import TamarinDyLean.SemanticsHolds
 
 /-- `WireGuard.key_secrecy` of `examples/wireguard/wireguard.spthy` holds in Tamarin's trace semantics. -/

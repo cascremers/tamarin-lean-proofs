@@ -1,5 +1,5 @@
 import Distribution.examples.loops.TESLA_Scheme1.Proofs
-import Generated.Correspondence.Distribution.examples.loops.TESLA_Scheme1.Theory
+import Distribution.examples.loops.TESLA_Scheme1.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `TESLA_Scheme1.authentic` of `examples/loops/TESLA_Scheme1.spthy` holds in Tamarin's trace semantics. -/

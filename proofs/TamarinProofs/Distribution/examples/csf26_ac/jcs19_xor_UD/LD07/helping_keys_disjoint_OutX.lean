@@ -1,5 +1,5 @@
 import Distribution.examples.csf26_ac.jcs19_xor_UD.LD07.BeyondACXorLD07Proofs
-import Generated.Correspondence.Distribution.examples.csf26_ac.jcs19_xor_UD.LD07.BeyondACXorLD07
+import Distribution.examples.csf26_ac.jcs19_xor_UD.LD07.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `LD07.helping_keys_disjoint_OutX` of `examples/csf26-ac/jcs19-xor-UD/LD07.spthy` holds in Tamarin's trace semantics. -/

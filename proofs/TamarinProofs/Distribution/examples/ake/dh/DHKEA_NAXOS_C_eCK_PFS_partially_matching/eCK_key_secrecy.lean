@@ -1,5 +1,5 @@
 import Distribution.examples.ake.dh.DHKEA_NAXOS_C_eCK_PFS_partially_matching.Proofs
-import Generated.Correspondence.Distribution.examples.ake.dh.DHKEA_NAXOS_C_eCK_PFS_partially_matching.Theory
+import Distribution.examples.ake.dh.DHKEA_NAXOS_C_eCK_PFS_partially_matching.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `DHKEA_NAXOS_C_eCK_PFS_partially_matching.eCK_key_secrecy` of `examples/ake/dh/DHKEA_NAXOS_C_eCK_PFS_partially_matching.spthy` holds in Tamarin's trace semantics. -/

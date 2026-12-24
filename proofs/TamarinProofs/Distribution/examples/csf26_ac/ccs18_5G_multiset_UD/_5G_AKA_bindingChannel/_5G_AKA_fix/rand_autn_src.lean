@@ -1,5 +1,5 @@
 import Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_bindingChannel._5G_AKA_fix.ACAKABindFixSourcesProofs
-import Generated.Correspondence.Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_bindingChannel._5G_AKA_fix.Theory
+import Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_bindingChannel._5G_AKA_fix.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `5G_aka_fix.rand_autn_src` of `examples/csf26-ac/ccs18-5G-multiset-UD/5G-AKA-bindingChannel/5G_AKA_fix.spthy` holds in Tamarin's trace semantics. -/

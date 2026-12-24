@@ -1,5 +1,5 @@
 import Distribution.examples.csf23_subterms.YellowTest.BeyondYellowTestProofs
-import Generated.Correspondence.Distribution.examples.csf23_subterms.YellowTest.Theory
+import Distribution.examples.csf23_subterms.YellowTest.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `YellowTest.YellowGreen` of `examples/csf23-subterms/YellowTest.spthy` does not hold in Tamarin's trace semantics. -/

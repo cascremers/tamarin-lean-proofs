@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.basic.reliable_channel.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.basic.reliable_channel.Theory
+import Distribution.examples.sapic.fast.basic.reliable_channel.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `reliableChannels.A_once` of `examples/sapic/fast/basic/reliable-channel.spthy` holds in Tamarin's trace semantics. -/

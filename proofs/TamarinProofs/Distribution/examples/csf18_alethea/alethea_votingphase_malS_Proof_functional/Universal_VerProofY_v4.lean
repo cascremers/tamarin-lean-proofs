@@ -1,5 +1,5 @@
 import Distribution.examples.csf18_alethea.alethea_votingphase_malS_Proof_functional.AletheaVotMalSPFProofs
-import Generated.Correspondence.Distribution.examples.csf18_alethea.alethea_votingphase_malS_Proof_functional.AletheaVotMalSPF
+import Distribution.examples.csf18_alethea.alethea_votingphase_malS_Proof_functional.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `alethea_votingphase_malS_Proof_functional.Universal_VerProofY_v4` of `examples/csf18-alethea/alethea_votingphase_malS_Proof_functional.spthy` holds in Tamarin's trace semantics. -/

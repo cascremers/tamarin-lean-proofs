@@ -1,5 +1,5 @@
 import Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA.BeyondISOIEC2000820132ECCDAAAutoSrcProofs
-import Generated.Correspondence.Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA.BeyondISOIEC2000820132ECCDAA
+import Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA.Correspondence.BeyondISOIEC2000820132ECCDAA
 import TamarinDyLean.SemanticsHolds
 
 /-- `ISOIEC_20008_2013_2_ECC_DAA.functional_correctness_dishonest_send` of `examples/eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.spthy` holds in Tamarin's trace semantics. -/

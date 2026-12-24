@@ -1,5 +1,5 @@
 import Distribution.manual.code.secrecy_asymm_large.Proofs
-import Generated.Correspondence.Distribution.manual.code.secrecy_asymm_large.Theory
+import Distribution.manual.code.secrecy_asymm_large.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `secrecy_template.secret_A` of `manual/code/secrecy-asymm-large.spthy` holds in Tamarin's trace semantics. -/

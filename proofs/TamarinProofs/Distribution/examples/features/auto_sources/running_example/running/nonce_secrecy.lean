@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.running_example.running.Proofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.running_example.running.Theory
+import Distribution.examples.features.auto_sources.running_example.running.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `runningV2.nonce_secrecy` of `examples/features/auto-sources/running-example/running.spthy` holds in Tamarin's trace semantics. -/

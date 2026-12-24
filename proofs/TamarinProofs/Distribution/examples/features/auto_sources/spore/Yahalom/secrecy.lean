@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.spore.Yahalom.YahalomSessionKeyProofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.spore.Yahalom.Theory
+import Distribution.examples.features.auto_sources.spore.Yahalom.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `Yahalom.secrecy` of `examples/features/auto-sources/spore/Yahalom.spthy` holds in Tamarin's trace semantics. -/

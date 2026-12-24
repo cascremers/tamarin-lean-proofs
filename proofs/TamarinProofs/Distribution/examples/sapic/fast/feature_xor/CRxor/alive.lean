@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.feature_xor.CRxor.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.feature_xor.CRxor.Theory
+import Distribution.examples.sapic.fast.feature_xor.CRxor.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `CRXOR.alive` of `examples/sapic/fast/feature-xor/CRxor.spthy` holds in Tamarin's trace semantics. -/

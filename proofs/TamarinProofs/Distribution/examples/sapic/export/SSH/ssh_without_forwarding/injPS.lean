@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.export.SSH.ssh_without_forwarding.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.export.SSH.ssh_without_forwarding.Theory
+import Distribution.examples.sapic.export.SSH.ssh_without_forwarding.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `temp.injPS` of `examples/sapic/export/SSH/ssh-without-forwarding.spthy` holds in Tamarin's trace semantics. -/

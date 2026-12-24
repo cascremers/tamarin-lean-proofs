@@ -1,5 +1,5 @@
 import Distribution.examples.features.macros.MacroWithTacticLAK06_state.MacroStateLAK06TagAgreementProofs
-import Generated.Correspondence.Distribution.examples.features.macros.MacroWithTacticLAK06_state.Theory
+import Distribution.examples.features.macros.MacroWithTacticLAK06_state.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `MacroWithTacticLAK06_state.noninjectiveagreementTAG` of `examples/features/macros/MacroWithTacticLAK06_state.spthy` holds in Tamarin's trace semantics. -/

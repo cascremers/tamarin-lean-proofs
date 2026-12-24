@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.spore.SpliceAS.Proofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.spore.SpliceAS.Theory
+import Distribution.examples.features.auto_sources.spore.SpliceAS.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SpliceAS.injectiveagreement_A` of `examples/features/auto-sources/spore/SpliceAS.spthy` does not hold in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA_fix.AKAFixSourcesProofs
-import Generated.Correspondence.Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA_fix.Theory
+import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA_fix.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `5G_aka_fix.rand_autn_src` of `examples/ccs18-5G/5G-AKA-nonBindingChannel/5G_AKA_fix.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.csf12.Artificial.ArtificialDyLeanProofs
-import Generated.Correspondence.Distribution.examples.csf12.Artificial.Theory
+import Distribution.examples.csf12.Artificial.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `Artificial.Keys_must_be_revealed` of `examples/csf12/Artificial.spthy` holds in Tamarin's trace semantics. -/

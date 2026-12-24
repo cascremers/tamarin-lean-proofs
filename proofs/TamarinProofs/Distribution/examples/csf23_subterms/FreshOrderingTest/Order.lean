@@ -1,5 +1,5 @@
 import Distribution.examples.csf23_subterms.FreshOrderingTest.Proofs
-import Generated.Correspondence.Distribution.examples.csf23_subterms.FreshOrderingTest.Theory
+import Distribution.examples.csf23_subterms.FreshOrderingTest.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `FreshOrderingTest.Order` of `examples/csf23-subterms/FreshOrderingTest.spthy` holds in Tamarin's trace semantics. -/

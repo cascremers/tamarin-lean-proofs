@@ -1,5 +1,5 @@
 import Distribution.examples.ake.bilinear.Joux.Proofs
-import Generated.Correspondence.Distribution.examples.ake.bilinear.Joux.Theory
+import Distribution.examples.ake.bilinear.Joux.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `Joux.Session_Key_Secrecy_PFS` of `examples/ake/bilinear/Joux.spthy` holds in Tamarin's trace semantics. -/

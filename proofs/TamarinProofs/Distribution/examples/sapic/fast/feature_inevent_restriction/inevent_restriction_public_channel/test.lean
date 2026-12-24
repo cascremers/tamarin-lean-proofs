@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.feature_inevent_restriction.inevent_restriction_public_channel.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.feature_inevent_restriction.inevent_restriction_public_channel.Theory
+import Distribution.examples.sapic.fast.feature_inevent_restriction.inevent_restriction_public_channel.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `InEventRestrictionPublicChannel.test` of `examples/sapic/fast/feature-inevent-restriction/inevent-restriction-public-channel.spthy` holds in Tamarin's trace semantics. -/

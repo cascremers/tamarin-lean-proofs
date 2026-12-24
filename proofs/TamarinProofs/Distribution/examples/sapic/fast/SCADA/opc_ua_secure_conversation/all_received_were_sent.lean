@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.SCADA.opc_ua_secure_conversation.SapicROpcUaAuthProofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.SCADA.opc_ua_secure_conversation.Theory
+import Distribution.examples.sapic.fast.SCADA.opc_ua_secure_conversation.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `OPC_UA_Secure_Communication.all_received_were_sent` of `examples/sapic/fast/SCADA/opc_ua_secure_conversation.spthy` holds in Tamarin's trace semantics. -/

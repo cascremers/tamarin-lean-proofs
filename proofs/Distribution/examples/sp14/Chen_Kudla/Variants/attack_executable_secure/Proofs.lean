@@ -6,13 +6,13 @@ design decisions D414, D415).
 `Reveal_session_key` reveals any stored `sessKey` where this one reveals a stored `kdf(sek)`. Each
 instance of this rule is one of that rule, so an all-traces lemma that holds there holds here too
 (`Tamarin.Semantics.Holds.of_rule_instances`). The proof takes that file's theorem in Tamarin's
-semantics (`Generated.SemanticResults`), and Lean checks that the signature is that file's (`rfl`), that
+semantics (see the imported shared results), and Lean checks that the signature is that file's (`rfl`), that
 the rules are its rules or instances of them, in their order (`rfl` for eight rules,
 `reveal_session_key_instance` for `Reveal_session_key`), that its restrictions are among the
 configuration's, in their order (`restrictions_sublist`), and that the lemma is an all-traces lemma
 (`rfl`). -/
 import Distribution.examples.sp14.Chen_Kudla.Variants.attack_executable_secure.Theory
-import Generated.SemanticResults.Distribution.examples.ake.bilinear.Chen_Kudla.Proofs
+import Distribution.examples.ake.bilinear.Chen_Kudla.SharedResults
 import Tamarin.Proofs.Restrictions
 import Tamarin.Proofs.Instances
 

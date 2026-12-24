@@ -2,7 +2,7 @@
 Adapted from AKABindInvSetup, AKABindRulesG1/G2, AKABindInv and AKABindOrigin.
 The exported rules expand local definitions, flatten tuples and permute the
 arguments of XOR and multiset union. Check all obligations in this theory. -/
-import Generated.Correspondence.Distribution.examples.ccs18_5G._5G_AKA_bindingChannel.proofs.Shared.BC_weakagreement_seaf_ue_KeyConf_noChanRev_noAsyKeyRev_noSupiRev_noSqnRev
+import Distribution.examples.ccs18_5G._5G_AKA_bindingChannel.proofs.Shared.Correspondence
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.ProtocolProofs.Multiset
 import TamarinDyLean.ProtocolProofs.XorNormal

@@ -1,5 +1,5 @@
 import Distribution.examples.jcs18.ESORICS_symmetric_only.dnp3.Dnp3SymmUniqueProofs
-import Generated.Correspondence.Distribution.examples.jcs18.ESORICS_symmetric_only.dnp3.Dnp3Symm
+import Distribution.examples.jcs18.ESORICS_symmetric_only.dnp3.Correspondence.Dnp3Symm
 import TamarinDyLean.SemanticsHolds
 
 /-- `DNP3.asdu_injective_agreement` of `examples/jcs18/ESORICS-symmetric-only/dnp3.spthy` holds in Tamarin's trace semantics. -/

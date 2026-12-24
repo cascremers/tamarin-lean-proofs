@@ -1,5 +1,5 @@
 import Distribution.examples.csf26_ac.jcs19_xor_UD.LAK06.ACXorLAK06Proofs
-import Generated.Correspondence.Distribution.examples.csf26_ac.jcs19_xor_UD.LAK06.Theory
+import Distribution.examples.csf26_ac.jcs19_xor_UD.LAK06.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `LAK06.helpingSecrecy` of `examples/csf26-ac/jcs19-xor-UD/LAK06.spthy` holds in Tamarin's trace semantics. -/

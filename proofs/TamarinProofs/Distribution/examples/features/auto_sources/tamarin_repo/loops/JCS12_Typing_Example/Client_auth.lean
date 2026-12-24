@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.tamarin_repo.loops.JCS12_Typing_Example.Proofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.tamarin_repo.loops.JCS12_Typing_Example.Theory
+import Distribution.examples.features.auto_sources.tamarin_repo.loops.JCS12_Typing_Example.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `JCS12_Typing_Example.Client_auth` of `examples/features/auto-sources/tamarin-repo/loops/JCS12_Typing_Example.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.csf17.iso_iec9798_modified.Csf17Iso9798Proofs
-import Generated.Correspondence.Distribution.examples.csf17.iso_iec9798_modified.Theory
+import Distribution.examples.csf17.iso_iec9798_modified.Correspondence.Theory
 import TamarinDyLean.SemanticsHolds
 
 /-- `ISO_IEC9798_3_3_Modified.commit_unique` of `examples/csf17/iso-iec9798-modified.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.spore.Yahalom_Lowe.BeyondYahalomLoweAutoSrcProofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.spore.Yahalom_Lowe.Theory
+import Distribution.examples.features.auto_sources.spore.Yahalom_Lowe.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `YahalomLowe.executability` of `examples/features/auto-sources/spore/Yahalom-Lowe.spthy` holds in Tamarin's trace semantics. -/

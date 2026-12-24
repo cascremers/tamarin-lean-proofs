@@ -1,5 +1,5 @@
 import Distribution.examples.csf17.iso_iec9798_modified.Csf17Iso9798DYProofs
-import Generated.Correspondence.Distribution.examples.csf17.iso_iec9798_modified.DyLeanTheory
+import Distribution.examples.csf17.iso_iec9798_modified.Correspondence.DyLeanTheory
 import TamarinDyLean.SemanticsHolds
 
 /-- `ISO_IEC9798_3_3_Modified.matching_detects_prior_misuse` of `examples/csf17/iso-iec9798-modified.spthy` holds in Tamarin's trace semantics. -/

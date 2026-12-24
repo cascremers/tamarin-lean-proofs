@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.soundness_sapic_state_supported.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.soundness_sapic_state_supported.Theory
+import Distribution.examples.regression.trace.soundness_sapic_state_supported.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SoundnessSapicStateSupported.updated_value` of `examples/regression/trace/soundness-sapic-state-supported.spthy` holds in Tamarin's trace semantics. -/

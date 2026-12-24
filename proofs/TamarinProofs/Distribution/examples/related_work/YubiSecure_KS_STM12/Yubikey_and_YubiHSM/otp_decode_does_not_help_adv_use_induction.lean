@@ -1,5 +1,5 @@
 import Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_and_YubiHSM.YubikeyHSMDYProofs
-import Generated.Correspondence.Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_and_YubiHSM.Theory
+import Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_and_YubiHSM.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `YubikeyHSM.otp_decode_does_not_help_adv_use_induction` of `examples/related_work/YubiSecure_KS_STM12/Yubikey_and_YubiHSM.spthy` holds in Tamarin's trace semantics. -/

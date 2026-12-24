@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.spore.Nssk.NsskSecrecyProofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.spore.Nssk.Theory
+import Distribution.examples.features.auto_sources.spore.Nssk.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `Nssk.Secrecy` of `examples/features/auto-sources/spore/Nssk.spthy` holds in Tamarin's trace semantics. -/

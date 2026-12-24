@@ -1,5 +1,5 @@
 import Distribution.examples.jcs18.trace_existence.BeyondDnp3TraceExistsCSQProofs
-import Generated.Correspondence.Distribution.examples.jcs18.trace_existence.Theory
+import Distribution.examples.jcs18.trace_existence.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `DNP3AsymmTraceExists.CSQ_Uniqueness` of `examples/jcs18/trace-existence.spthy` holds in Tamarin's trace semantics. -/

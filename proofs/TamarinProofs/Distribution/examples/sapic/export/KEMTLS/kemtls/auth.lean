@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.export.KEMTLS.kemtls.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.export.KEMTLS.kemtls.Theory
+import Distribution.examples.sapic.export.KEMTLS.kemtls.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `KEMTLS.auth` of `examples/sapic/export/KEMTLS/kemtls.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.features.macros.MacroExample.Proofs
-import Generated.Correspondence.Distribution.examples.features.macros.MacroExample.Theory
+import Distribution.examples.features.macros.MacroExample.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `MacroExemple.Client_auth` of `examples/features/macros/MacroExample.spthy` holds in Tamarin's trace semantics. -/

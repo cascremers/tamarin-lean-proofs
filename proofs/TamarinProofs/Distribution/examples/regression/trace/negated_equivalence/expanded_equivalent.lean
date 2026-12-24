@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.negated_equivalence.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.negated_equivalence.Theory
+import Distribution.examples.regression.trace.negated_equivalence.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `NegatedEquivalence.expanded_equivalent` of `examples/regression/trace/negated-equivalence.spthy` holds in Tamarin's trace semantics. -/

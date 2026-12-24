@@ -1,5 +1,5 @@
 import Distribution.examples.loops.TESLA_Scheme2_lossless.TeslaScheme2Proofs
-import Generated.Correspondence.Distribution.examples.loops.TESLA_Scheme2_lossless.Theory
+import Distribution.examples.loops.TESLA_Scheme2_lossless.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `TESLA_Scheme2_lossless.chain_keys_unique` of `examples/loops/TESLA_Scheme2_lossless.spthy` holds in Tamarin's trace semantics. -/

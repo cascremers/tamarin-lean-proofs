@@ -1,4 +1,4 @@
-import Generated.SemanticResults.Distribution.examples.ake.bilinear.RYY.Proofs
+import Distribution.examples.ake.bilinear.RYY.SharedResults
 
 theorem TamarinProofs.Distribution.examples.ake.bilinear.RYY.key_secrecy_WPFS.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.RYY.deep _root_.RYY.key_secrecy_WPFS.deep :=

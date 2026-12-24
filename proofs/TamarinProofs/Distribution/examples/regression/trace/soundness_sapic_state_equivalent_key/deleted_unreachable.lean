@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.soundness_sapic_state_equivalent_key.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.soundness_sapic_state_equivalent_key.Theory
+import Distribution.examples.regression.trace.soundness_sapic_state_equivalent_key.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SoundnessSapicStateEquivalentKey.deleted_unreachable` of `examples/regression/trace/soundness-sapic-state-equivalent-key.spthy` holds in Tamarin's trace semantics. -/

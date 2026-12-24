@@ -1,5 +1,5 @@
 import Distribution.examples.features.macros.MacroWithTacticLAK06_state.XorMacroLAK06StateProofs
-import Generated.Correspondence.Distribution.examples.features.macros.MacroWithTacticLAK06_state.Theory
+import Distribution.examples.features.macros.MacroWithTacticLAK06_state.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `MacroWithTacticLAK06_state.helpingStackHash` of `examples/features/macros/MacroWithTacticLAK06_state.spthy` holds in Tamarin's trace semantics. -/

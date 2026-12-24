@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.spore.Wide_Mouthed_Frog_Lowe.WideMouthedFrogLoweInitiatorInjectiveProofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.spore.Wide_Mouthed_Frog_Lowe.Theory
+import Distribution.examples.features.auto_sources.spore.Wide_Mouthed_Frog_Lowe.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `WmFrogLowe.injectiveagreement_A` of `examples/features/auto-sources/spore/Wide_Mouthed_Frog_Lowe.spthy` holds in Tamarin's trace semantics. -/

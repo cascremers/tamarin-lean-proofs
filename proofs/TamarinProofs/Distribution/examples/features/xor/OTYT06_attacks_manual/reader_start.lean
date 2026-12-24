@@ -1,5 +1,5 @@
 import Distribution.examples.features.xor.OTYT06_attacks_manual.XorOTYT06AttacksManualProofs
-import Generated.Correspondence.Distribution.examples.features.xor.OTYT06_attacks_manual.Theory
+import Distribution.examples.features.xor.OTYT06_attacks_manual.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `OTYT06.reader_start` of `examples/features/xor/OTYT06-attacks-manual.spthy` holds in Tamarin's trace semantics. -/

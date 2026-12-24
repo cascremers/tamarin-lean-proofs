@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.basic.running_example.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.basic.running_example.Theory
+import Distribution.examples.sapic.fast.basic.running_example.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `RunningExample.cannot_obtain_key` of `examples/sapic/fast/basic/running-example.spthy` holds in Tamarin's trace semantics. -/

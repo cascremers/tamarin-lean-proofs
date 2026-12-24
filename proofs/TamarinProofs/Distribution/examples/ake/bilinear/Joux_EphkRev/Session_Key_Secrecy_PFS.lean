@@ -1,5 +1,5 @@
 import Distribution.examples.ake.bilinear.Joux_EphkRev.Proofs
-import Generated.Correspondence.Distribution.examples.ake.bilinear.Joux_EphkRev.Theory
+import Distribution.examples.ake.bilinear.Joux_EphkRev.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `Joux_EphkRev.Session_Key_Secrecy_PFS` of `examples/ake/bilinear/Joux_EphkRev.spthy` does not hold in Tamarin's trace semantics. -/

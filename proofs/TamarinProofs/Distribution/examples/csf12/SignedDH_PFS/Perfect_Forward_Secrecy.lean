@@ -1,5 +1,5 @@
 import Distribution.examples.csf12.SignedDH_PFS.Proofs
-import Generated.Correspondence.Distribution.examples.csf12.SignedDH_PFS.Theory
+import Distribution.examples.csf12.SignedDH_PFS.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SignedDH_PFS.Perfect_Forward_Secrecy` of `examples/csf12/SignedDH_PFS.spthy` holds in Tamarin's trace semantics. -/

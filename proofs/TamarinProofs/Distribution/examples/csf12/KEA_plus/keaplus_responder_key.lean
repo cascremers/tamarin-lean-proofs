@@ -1,5 +1,5 @@
 import Distribution.examples.csf12.KEA_plus.Proofs
-import Generated.Correspondence.Distribution.examples.csf12.KEA_plus.Theory
+import Distribution.examples.csf12.KEA_plus.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `KEA_plus.keaplus_responder_key` of `examples/csf12/KEA_plus.spthy` holds in Tamarin's trace semantics. -/

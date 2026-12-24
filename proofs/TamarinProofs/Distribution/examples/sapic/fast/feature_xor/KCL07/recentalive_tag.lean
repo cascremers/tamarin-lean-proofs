@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.feature_xor.KCL07.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.feature_xor.KCL07.Theory
+import Distribution.examples.sapic.fast.feature_xor.KCL07.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `KCL07.recentalive_tag` of `examples/sapic/fast/feature-xor/KCL07.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.csf17.commitment_protocol.Csf17CommitmentLaterProofs
-import Generated.Correspondence.Distribution.examples.csf17.commitment_protocol.LaterMisuseTheory
+import Distribution.examples.csf17.commitment_protocol.Correspondence.LaterMisuseTheory
 import TamarinDyLean.SemanticsHolds
 
 /-- `commitment_example.matching_detects_later_misuse` of `examples/csf17/commitment-protocol.spthy` holds in Tamarin's trace semantics. -/

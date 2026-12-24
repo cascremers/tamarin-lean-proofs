@@ -1,5 +1,5 @@
 import Distribution.examples.csf17.commitment_protocol.Csf17CommitmentDYProofs
-import Generated.Correspondence.Distribution.examples.csf17.commitment_protocol.DyLeanTheory
+import Distribution.examples.csf17.commitment_protocol.Correspondence.DyLeanTheory
 import TamarinDyLean.SemanticsHolds
 
 /-- `commitment_example.correct_dolevyao` of `examples/csf17/commitment-protocol.spthy` holds in Tamarin's trace semantics. -/

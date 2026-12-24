@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.feature_locations.AKE.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.feature_locations.AKE.Theory
+import Distribution.examples.sapic.fast.feature_locations.AKE.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `AKE.sanity3` of `examples/sapic/fast/feature-locations/AKE.spthy` holds in Tamarin's trace semantics. -/

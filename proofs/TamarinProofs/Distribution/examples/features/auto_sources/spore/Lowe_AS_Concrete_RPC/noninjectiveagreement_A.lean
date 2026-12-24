@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.spore.Lowe_AS_Concrete_RPC.LoweAsConcreteRPCProofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.spore.Lowe_AS_Concrete_RPC.Theory
+import Distribution.examples.features.auto_sources.spore.Lowe_AS_Concrete_RPC.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `LoweBanConcreteAndrewSecureRPC.noninjectiveagreement_A` of `examples/features/auto-sources/spore/Lowe_AS_Concrete_RPC.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.csf12.KEA_plus_AdvKey_fix.Proofs
-import Generated.Correspondence.Distribution.examples.csf12.KEA_plus_AdvKey_fix.Theory
+import Distribution.examples.csf12.KEA_plus_AdvKey_fix.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `KEA_plus_AdvKey_fix.keaplus_initiator_key` of `examples/csf12/KEA_plus_AdvKey-fix.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.jcs18.dnp3.Dnp3OriginalMixedAsduAlivenessProofs
-import Generated.Correspondence.Distribution.examples.jcs18.dnp3.Dnp3
+import Distribution.examples.jcs18.dnp3.Correspondence.Dnp3
 import TamarinDyLean.SemanticsHolds
 
 /-- `DNP3Asymm.asdu_aliveness` of `examples/jcs18/dnp3.spthy` holds in Tamarin's trace semantics. -/

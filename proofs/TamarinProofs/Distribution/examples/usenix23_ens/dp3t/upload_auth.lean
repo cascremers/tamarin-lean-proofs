@@ -1,5 +1,5 @@
 import Distribution.examples.usenix23_ens.dp3t.Proofs
-import Generated.Correspondence.Distribution.examples.usenix23_ens.dp3t.Theory
+import Distribution.examples.usenix23_ens.dp3t.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `DP3T.upload_auth` of `examples/usenix23-ens/dp3t.spthy` holds in Tamarin's trace semantics. -/

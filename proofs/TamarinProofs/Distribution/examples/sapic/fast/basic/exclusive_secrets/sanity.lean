@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.basic.exclusive_secrets.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.basic.exclusive_secrets.Theory
+import Distribution.examples.sapic.fast.basic.exclusive_secrets.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `ExclusiveSecrets.sanity` of `examples/sapic/fast/basic/exclusive-secrets.spthy` holds in Tamarin's trace semantics. -/

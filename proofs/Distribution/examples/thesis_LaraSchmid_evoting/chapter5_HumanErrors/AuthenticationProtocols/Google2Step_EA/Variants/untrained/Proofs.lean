@@ -5,11 +5,11 @@ design decision D414).
 The flag `untrained` adds only restrictions: the configuration has the rules and the signature of
 the file, and it admits only traces that the file admits. So an all-traces lemma that holds of the
 file holds here too (`Tamarin.Semantics.Holds.of_restrictions_sublist`). Each proof takes the file's
-theorem in Tamarin's semantics (`Generated.SemanticResults`), and Lean checks that the rules and the
+theorem in Tamarin's semantics (see the imported shared results), and Lean checks that the rules and the
 signature are the file's (`rfl`), that the file's restrictions are among the configuration's, in
 their order (`restrictions_sublist`), and that the lemma is an all-traces lemma (`rfl`). -/
 import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Google2Step_EA.Variants.untrained.Theory
-import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Google2Step_EA.Proofs
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Google2Step_EA.SharedResults
 import Tamarin.Proofs.Restrictions
 
 namespace Google2Step_EA_untrained

@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.soundness_sapic_state_overwrite.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.soundness_sapic_state_overwrite.Theory
+import Distribution.examples.regression.trace.soundness_sapic_state_overwrite.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SoundnessSapicStateOverwrite.latest_value` of `examples/regression/trace/soundness-sapic-state-overwrite.spthy` holds in Tamarin's trace semantics. -/

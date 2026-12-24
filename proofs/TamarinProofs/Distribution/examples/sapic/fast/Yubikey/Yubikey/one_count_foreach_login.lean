@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.Yubikey.Yubikey.SapicSYubikeyProofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.Yubikey.Yubikey.SapicRYubikey
+import Distribution.examples.sapic.fast.Yubikey.Yubikey.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `Yubikey.one_count_foreach_login` of `examples/sapic/fast/Yubikey/Yubikey.spthy` holds in Tamarin's trace semantics. -/

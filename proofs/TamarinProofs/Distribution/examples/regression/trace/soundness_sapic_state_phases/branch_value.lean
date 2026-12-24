@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.soundness_sapic_state_phases.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.soundness_sapic_state_phases.Theory
+import Distribution.examples.regression.trace.soundness_sapic_state_phases.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SoundnessSapicStatePhases.branch_value` of `examples/regression/trace/soundness-sapic-state-phases.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.export_property_instrumentation.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.export_property_instrumentation.Theory
+import Distribution.examples.regression.trace.export_property_instrumentation.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `export_property_instrumentation.completion_required` of `examples/regression/trace/export-property-instrumentation.spthy` holds in Tamarin's trace semantics. -/

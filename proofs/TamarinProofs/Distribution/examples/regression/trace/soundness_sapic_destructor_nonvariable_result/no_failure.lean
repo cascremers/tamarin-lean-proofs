@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.soundness_sapic_destructor_nonvariable_result.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.soundness_sapic_destructor_nonvariable_result.Theory
+import Distribution.examples.regression.trace.soundness_sapic_destructor_nonvariable_result.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SoundnessSapicDestructorNonvariableResult.no_failure` of `examples/regression/trace/soundness-sapic-destructor-nonvariable-result.spthy` holds in Tamarin's trace semantics. -/

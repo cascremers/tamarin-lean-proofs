@@ -1,5 +1,5 @@
 import Distribution.examples.jcs18.trace_existence.Dnp3TraceExistsUniqueProofs
-import Generated.Correspondence.Distribution.examples.jcs18.trace_existence.Theory
+import Distribution.examples.jcs18.trace_existence.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `DNP3AsymmTraceExists.asdu_injective_agreement` of `examples/jcs18/trace-existence.spthy` holds in Tamarin's trace semantics. -/

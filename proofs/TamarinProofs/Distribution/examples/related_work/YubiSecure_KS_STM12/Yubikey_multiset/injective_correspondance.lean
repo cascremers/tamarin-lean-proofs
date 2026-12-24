@@ -1,5 +1,5 @@
 import Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_multiset.YubikeyMultisetDYProofs
-import Generated.Correspondence.Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_multiset.Theory
+import Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_multiset.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `YubikeyMultisets.injective_correspondance` of `examples/related_work/YubiSecure_KS_STM12/Yubikey_multiset.spthy` holds in Tamarin's trace semantics. -/

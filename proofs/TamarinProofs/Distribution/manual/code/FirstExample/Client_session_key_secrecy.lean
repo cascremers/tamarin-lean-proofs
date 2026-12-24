@@ -1,5 +1,5 @@
 import Distribution.manual.code.FirstExample.Proofs
-import Generated.Correspondence.Distribution.manual.code.FirstExample.Theory
+import Distribution.manual.code.FirstExample.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `FirstExample.Client_session_key_secrecy` of `manual/code/FirstExample.spthy` holds in Tamarin's trace semantics. -/

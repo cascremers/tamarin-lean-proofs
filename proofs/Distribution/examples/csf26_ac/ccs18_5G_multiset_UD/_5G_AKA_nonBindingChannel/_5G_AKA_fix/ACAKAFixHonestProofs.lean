@@ -1,4 +1,4 @@
-import Generated.Correspondence.Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_nonBindingChannel._5G_AKA_fix.Theory
+import Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_nonBindingChannel._5G_AKA_fix.Correspondence
 import TamarinDyLean.Replay.Semantics
 import Distribution.examples.ccs18_5G.Shared.AkaTrace
 

@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.basic.operator_precedence_5.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.basic.operator_precedence_5.Theory
+import Distribution.examples.sapic.fast.basic.operator_precedence_5.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `OperatorPrecedenceLetTriple.second_process_covered` of `examples/sapic/fast/basic/operator-precedence-5.spthy` holds in Tamarin's trace semantics. -/

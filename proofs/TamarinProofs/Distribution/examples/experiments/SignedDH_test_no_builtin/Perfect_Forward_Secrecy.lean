@@ -1,5 +1,5 @@
 import Distribution.examples.experiments.SignedDH_test_no_builtin.Proofs
-import Generated.Correspondence.Distribution.examples.experiments.SignedDH_test_no_builtin.Theory
+import Distribution.examples.experiments.SignedDH_test_no_builtin.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SignedDH.Perfect_Forward_Secrecy` of `examples/experiments/SignedDH_test_no_builtin.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.features.injectivity.injectivity.Proofs
-import Generated.Correspondence.Distribution.examples.features.injectivity.injectivity.Theory
+import Distribution.examples.features.injectivity.injectivity.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `injectivity.injectivity_check` of `examples/features/injectivity/injectivity.spthy` holds in Tamarin's trace semantics. -/

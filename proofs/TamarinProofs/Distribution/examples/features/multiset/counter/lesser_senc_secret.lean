@@ -1,5 +1,5 @@
 import Distribution.examples.features.multiset.counter.MultisetCounterDYProofs
-import Generated.Correspondence.Distribution.examples.features.multiset.counter.Theory
+import Distribution.examples.features.multiset.counter.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `counter.lesser_senc_secret` of `examples/features/multiset/counter.spthy` holds in Tamarin's trace semantics. -/

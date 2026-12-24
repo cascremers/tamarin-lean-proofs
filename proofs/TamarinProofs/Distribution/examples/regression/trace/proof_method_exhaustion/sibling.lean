@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.proof_method_exhaustion.RegProofMethodExhaustionProofs
-import Generated.Correspondence.Distribution.examples.regression.trace.proof_method_exhaustion.Theory
+import Distribution.examples.regression.trace.proof_method_exhaustion.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `ProofMethodExhaustion.sibling` of `examples/regression/trace/proof-method-exhaustion.spthy` holds in Tamarin's trace semantics. -/

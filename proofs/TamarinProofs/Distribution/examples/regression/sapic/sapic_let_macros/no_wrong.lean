@@ -1,5 +1,5 @@
 import Distribution.examples.regression.sapic.sapic_let_macros.Proofs
-import Generated.Correspondence.Distribution.examples.regression.sapic.sapic_let_macros.Theory
+import Distribution.examples.regression.sapic.sapic_let_macros.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SapicLetMacros.no_wrong` of `examples/regression/sapic/sapic-let-macros.spthy` holds in Tamarin's trace semantics. -/

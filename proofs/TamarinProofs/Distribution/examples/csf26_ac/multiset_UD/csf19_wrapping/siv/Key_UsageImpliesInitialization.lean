@@ -1,5 +1,5 @@
 import Distribution.examples.csf26_ac.multiset_UD.csf19_wrapping.siv.BeyondACSivProofs
-import Generated.Correspondence.Distribution.examples.csf26_ac.multiset_UD.csf19_wrapping.siv.Theory
+import Distribution.examples.csf26_ac.multiset_UD.csf19_wrapping.siv.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `PKCS11_siv.Key_UsageImpliesInitialization` of `examples/csf26-ac/multiset-UD/csf19-wrapping/siv.spthy` holds in Tamarin's trace semantics. -/

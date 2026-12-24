@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.spore.AS_Modified_RPC.ModifiedAndrewRpcSecrecyProofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.spore.AS_Modified_RPC.Theory
+import Distribution.examples.features.auto_sources.spore.AS_Modified_RPC.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `ModifiedAndrewSecureRPC.secrecy` of `examples/features/auto-sources/spore/AS_Modified_RPC.spthy` holds in Tamarin's trace semantics. -/

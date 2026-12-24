@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.tamarin_repo.sapic.NSL.nsl_no_as_untagged.Proofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.tamarin_repo.sapic.NSL.nsl_no_as_untagged.Theory
+import Distribution.examples.features.auto_sources.tamarin_repo.sapic.NSL.nsl_no_as_untagged.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `NeedhamSchroeder.secrecy` of `examples/features/auto-sources/tamarin-repo/sapic/NSL/nsl-no_as-untagged.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.soundness_sapic_progress_let.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.soundness_sapic_progress_let.Theory
+import Distribution.examples.regression.trace.soundness_sapic_progress_let.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SoundnessSapicProgressLet.success_matches` of `examples/regression/trace/soundness-sapic-progress-let.spthy` holds in Tamarin's trace semantics. -/

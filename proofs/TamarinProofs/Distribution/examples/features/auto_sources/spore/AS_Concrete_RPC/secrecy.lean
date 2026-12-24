@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.spore.AS_Concrete_RPC.Proofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.spore.AS_Concrete_RPC.Theory
+import Distribution.examples.features.auto_sources.spore.AS_Concrete_RPC.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `BanConcreteAndrewSecureRPC.secrecy` of `examples/features/auto-sources/spore/AS_Concrete_RPC.spthy` holds in Tamarin's trace semantics. -/

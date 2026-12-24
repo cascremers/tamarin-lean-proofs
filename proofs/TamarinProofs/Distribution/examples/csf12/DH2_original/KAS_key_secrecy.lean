@@ -1,5 +1,5 @@
 import Distribution.examples.csf12.DH2_original.Proofs
-import Generated.Correspondence.Distribution.examples.csf12.DH2_original.Theory
+import Distribution.examples.csf12.DH2_original.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `DH2_original.KAS_key_secrecy` of `examples/csf12/DH2_original.spthy` holds in Tamarin's trace semantics. -/

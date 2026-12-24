@@ -1,5 +1,5 @@
 import Distribution.examples.wireguard.wireguard.WireguardSecrecyProofs
-import Generated.Correspondence.Distribution.examples.wireguard.wireguard.SecrecyTheory
+import Distribution.examples.wireguard.wireguard.Correspondence.SecrecyTheory
 import TamarinDyLean.SemanticsHolds
 
 /-- `WireGuard.I_disagreement_implies_Sr_or_SiEi_compromise_and_PSK_compromise` of `examples/wireguard/wireguard.spthy` holds in Tamarin's trace semantics. -/

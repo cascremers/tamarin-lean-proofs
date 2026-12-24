@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.spore.SpliceAS_3.SpliceAS3SecrecyProofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.spore.SpliceAS_3.Theory
+import Distribution.examples.features.auto_sources.spore.SpliceAS_3.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SpliceAS_3.Secrecy` of `examples/features/auto-sources/spore/SpliceAS_3.spthy` holds in Tamarin's trace semantics. -/

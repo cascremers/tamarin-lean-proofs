@@ -1,5 +1,5 @@
 import Distribution.examples.features.private_function_symbols.NAXOS_eCK_private.Proofs
-import Generated.Correspondence.Distribution.examples.features.private_function_symbols.NAXOS_eCK_private.Theory
+import Distribution.examples.features.private_function_symbols.NAXOS_eCK_private.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `NAXOS_eCK.eCK_key_secrecy` of `examples/features/private_function_symbols/NAXOS_eCK_private.spthy` holds in Tamarin's trace semantics. -/

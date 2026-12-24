@@ -1,5 +1,5 @@
 import Distribution.examples.csf20_disputeResolution.PR7_SmHh.Proofs
-import Generated.Correspondence.Distribution.examples.csf20_disputeResolution.PR7_SmHh.Theory
+import Distribution.examples.csf20_disputeResolution.PR7_SmHh.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `PR7_SmHh.onlyonce4` of `examples/csf20-disputeResolution/PR7_SmHh.spthy` holds in Tamarin's trace semantics. -/

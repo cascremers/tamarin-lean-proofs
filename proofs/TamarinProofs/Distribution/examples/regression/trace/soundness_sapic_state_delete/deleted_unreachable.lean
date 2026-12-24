@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.soundness_sapic_state_delete.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.soundness_sapic_state_delete.Theory
+import Distribution.examples.regression.trace.soundness_sapic_state_delete.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SoundnessSapicStateDelete.deleted_unreachable` of `examples/regression/trace/soundness-sapic-state-delete.spthy` holds in Tamarin's trace semantics. -/

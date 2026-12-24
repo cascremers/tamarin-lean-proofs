@@ -1,5 +1,5 @@
 import Distribution.examples.csf12.JKL_TS1_2008_KI.Proofs
-import Generated.Correspondence.Distribution.examples.csf12.JKL_TS1_2008_KI.Theory
+import Distribution.examples.csf12.JKL_TS1_2008_KI.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `JKL_TS1_2008_KI.JKL2008_1_responder_key` of `examples/csf12/JKL_TS1_2008_KI.spthy` holds in Tamarin's trace semantics. -/

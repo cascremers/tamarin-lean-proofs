@@ -1,5 +1,5 @@
 import Distribution.examples.accountability.masters_thesis_morio.OCSPS.SapicROCSPSProofs
-import Generated.Correspondence.Distribution.examples.accountability.masters_thesis_morio.OCSPS.Theory
+import Distribution.examples.accountability.masters_thesis_morio.OCSPS.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `OCSPS.acc_blamed_inj` of `examples/accountability/masters-thesis-morio/OCSPS.spthy` holds in Tamarin's trace semantics. -/

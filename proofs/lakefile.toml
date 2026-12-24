@@ -442,10 +442,6 @@ globs = ["Distribution.+"]
 name = "External"
 globs = ["External.+"]
 
-[[lean_lib]]
-name = "Generated"
-globs = ["Generated.+"]
-
 # Use Tests as a source directory to avoid DyLean’s Tests module root.
 [[lean_lib]]
 name = "Regression"

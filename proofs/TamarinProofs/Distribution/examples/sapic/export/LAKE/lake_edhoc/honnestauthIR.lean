@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.export.LAKE.lake_edhoc.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.export.LAKE.lake_edhoc.Theory
+import Distribution.examples.sapic.export.LAKE.lake_edhoc.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `edhoc.honnestauthIR` of `examples/sapic/export/LAKE/lake-edhoc.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.csf18_alethea.alethea_selectionphase_malS.Proofs
-import Generated.Correspondence.Distribution.examples.csf18_alethea.alethea_selectionphase_malS.Theory
+import Distribution.examples.csf18_alethea.alethea_selectionphase_malS.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `alethea_selectionphase_malS.universalVerifiability_sel` of `examples/csf18-alethea/alethea_selectionphase_malS.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.export.States.secure_device.SapicXSecureDeviceProofs
-import Generated.Correspondence.Distribution.examples.sapic.export.States.secure_device.Theory
+import Distribution.examples.sapic.export.States.secure_device.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `StatVerif_Security_Device.initdev3` of `examples/sapic/export/States/secure-device.spthy` holds in Tamarin's trace semantics. -/

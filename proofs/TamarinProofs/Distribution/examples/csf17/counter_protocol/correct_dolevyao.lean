@@ -1,5 +1,5 @@
 import Distribution.examples.csf17.counter_protocol.CounterProtocolDYProofs
-import Generated.Correspondence.Distribution.examples.csf17.counter_protocol.DyLeanTheory
+import Distribution.examples.csf17.counter_protocol.Correspondence.DyLeanTheory
 import TamarinDyLean.SemanticsHolds
 
 /-- `counter_example.correct_dolevyao` of `examples/csf17/counter-protocol.spthy` holds in Tamarin's trace semantics. -/

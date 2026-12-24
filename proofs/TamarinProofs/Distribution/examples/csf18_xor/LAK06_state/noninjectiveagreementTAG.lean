@@ -1,5 +1,5 @@
 import Distribution.examples.csf18_xor.LAK06_state.Csf18StateLAK06TagAgreementProofs
-import Generated.Correspondence.Distribution.examples.csf18_xor.LAK06_state.XorLAK06StateCsf18
+import Distribution.examples.csf18_xor.LAK06_state.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `LAK06_state.noninjectiveagreementTAG` of `examples/csf18-xor/LAK06_state.spthy` holds in Tamarin's trace semantics. -/

@@ -43,7 +43,10 @@ def check_external():
 
 def check_study_imports(index):
     """Follow each public theorem to the implementation and its axiom check."""
-    shared = PROOFS / "Generated/SemanticResults"
+    shared = {p for group in ("Distribution", "External")
+              for p in (PROOFS / group).glob("**/SharedResults.lean")}
+    shared.update(p for group in ("Distribution", "External")
+                  for p in (PROOFS / group).glob("**/SharedResults/*.lean"))
     used = set()
     for row in index.values():
         path = ROOT / row["proof"]
@@ -54,13 +57,16 @@ def check_study_imports(index):
         require(name.endswith("." + row["conclusion"]), f"wrong conclusion in {path}")
         relative = (ROOT / row["implementation"]).relative_to(PROOFS)
         module = ".".join(relative.with_suffix("").parts)
-        result = shared / relative
-        if result.is_file():
-            used.add(result)
-            require(f"import Generated.SemanticResults.{module}" in text.splitlines(),
+        alias = re.search(r"^  _root_\.(\S+)$", text, re.MULTILINE)
+        if alias:
+            folder = PROOFS / relative.parent
+            result = folder / "SharedResults.lean"
+            if result not in shared:
+                result = folder / "SharedResults" / relative.name
+            shared_module = ".".join(result.relative_to(PROOFS).with_suffix("").parts)
+            require(result in shared and f"import {shared_module}" in text.splitlines(),
                     f"wrong shared result import in {path}")
-            alias = re.search(r"^  _root_\.(\S+)$", text, re.MULTILINE)
-            require(alias, f"missing shared theorem in {path}")
+            used.add(result)
             name = alias[1]
             text = result.read_text()
         require(f"import {module}" in text.splitlines(), f"wrong implementation for {path}")
@@ -69,7 +75,7 @@ def check_study_imports(index):
         proofs = [line[len(guard):].replace("«", "").replace("»", "")
                   for line in text.splitlines() if line.startswith(guard)]
         require(proofs == [row["theorem"]], f"wrong axiom check for {path}")
-    require(used == set(shared.rglob("*.lean")), "shared result inventory differs")
+    require(used == shared, "shared result inventory differs")
     print(f"Verified theorem imports and axiom checks including {len(used)} shared modules")
 
 

@@ -1,5 +1,5 @@
 import Distribution.examples.csf26_ac.jcs19_xor_UD.CRxor.Proofs
-import Generated.Correspondence.Distribution.examples.csf26_ac.jcs19_xor_UD.CRxor.Theory
+import Distribution.examples.csf26_ac.jcs19_xor_UD.CRxor.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `CRXOR.alive` of `examples/csf26-ac/jcs19-xor-UD/CRxor.spthy` holds in Tamarin's trace semantics. -/

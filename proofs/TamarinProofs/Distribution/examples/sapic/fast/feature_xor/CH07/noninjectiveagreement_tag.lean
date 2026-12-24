@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.feature_xor.CH07.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.feature_xor.CH07.Theory
+import Distribution.examples.sapic.fast.feature_xor.CH07.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `CH07.noninjectiveagreement_tag` of `examples/sapic/fast/feature-xor/CH07.spthy` holds in Tamarin's trace semantics. -/

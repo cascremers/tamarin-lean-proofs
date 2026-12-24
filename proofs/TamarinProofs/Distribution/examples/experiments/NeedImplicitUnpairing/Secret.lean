@@ -1,5 +1,5 @@
 import Distribution.examples.experiments.NeedImplicitUnpairing.Proofs
-import Generated.Correspondence.Distribution.examples.experiments.NeedImplicitUnpairing.Theory
+import Distribution.examples.experiments.NeedImplicitUnpairing.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `NeedImplicitUnpairing.Secret` of `examples/experiments/NeedImplicitUnpairing.spthy` holds in Tamarin's trace semantics. -/

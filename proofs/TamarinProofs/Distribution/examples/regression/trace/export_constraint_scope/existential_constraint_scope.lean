@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.export_constraint_scope.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.export_constraint_scope.Theory
+import Distribution.examples.regression.trace.export_constraint_scope.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `export_constraint_scope.existential_constraint_scope` of `examples/regression/trace/export-constraint-scope.spthy` holds in Tamarin's trace semantics. -/

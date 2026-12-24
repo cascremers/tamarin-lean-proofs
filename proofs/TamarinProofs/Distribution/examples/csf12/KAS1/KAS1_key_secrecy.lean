@@ -1,5 +1,5 @@
 import Distribution.examples.csf12.KAS1.Proofs
-import Generated.Correspondence.Distribution.examples.csf12.KAS1.Theory
+import Distribution.examples.csf12.KAS1.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `KAS1.KAS1_key_secrecy` of `examples/csf12/KAS1.spthy` holds in Tamarin's trace semantics. -/

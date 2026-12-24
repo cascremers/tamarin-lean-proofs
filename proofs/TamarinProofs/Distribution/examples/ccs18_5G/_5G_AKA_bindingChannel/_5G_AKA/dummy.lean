@@ -1,5 +1,5 @@
 import Distribution.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA.AKABindSourcesProofs
-import Generated.Correspondence.Distribution.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA.Theory
+import Distribution.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `5G_aka.dummy` of `examples/ccs18-5G/5G-AKA-bindingChannel/5G_AKA.spthy` holds in Tamarin's trace semantics. -/

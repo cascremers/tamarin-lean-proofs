@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.slow.PKCS11.pkcs11_templates.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.slow.PKCS11.pkcs11_templates.Theory
+import Distribution.examples.sapic.slow.PKCS11.pkcs11_templates.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `PKCS11TemplatePolicy.cannot_obtain_key` of `examples/sapic/slow/PKCS11/pkcs11-templates.spthy` holds in Tamarin's trace semantics. -/

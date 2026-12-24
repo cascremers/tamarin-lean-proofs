@@ -1,4 +1,4 @@
-import Generated.SemanticResults.Distribution.examples.csf18_xor.LAK06_state_proof_executability.XorLAK06StateProofExecutabilityProofs
+import Distribution.examples.csf18_xor.LAK06_state_proof_executability.SharedResults.XorLAK06StateProofExecutabilityProofs
 
 theorem TamarinProofs.Distribution.examples.csf18_xor.LAK06_state_proof_executability.helpingUpdateKey.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.LAK06_state_proof_executability.deep _root_.LAK06_state_proof_executability.helpingUpdateKey.deep :=

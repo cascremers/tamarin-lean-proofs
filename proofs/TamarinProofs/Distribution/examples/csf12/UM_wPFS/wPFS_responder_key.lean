@@ -1,5 +1,5 @@
 import Distribution.examples.csf12.UM_wPFS.Proofs
-import Generated.Correspondence.Distribution.examples.csf12.UM_wPFS.Theory
+import Distribution.examples.csf12.UM_wPFS.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `UM_wPFS.wPFS_responder_key` of `examples/csf12/UM_wPFS.spthy` holds in Tamarin's trace semantics. -/

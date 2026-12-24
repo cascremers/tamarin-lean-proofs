@@ -1,5 +1,5 @@
 import Distribution.examples.csf19_wrapping.gcm.Csf19GcmProofs
-import Generated.Correspondence.Distribution.examples.csf19_wrapping.gcm.Theory
+import Distribution.examples.csf19_wrapping.gcm.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `PKCS11_aead.IV_Uniqueness` of `examples/csf19-wrapping/gcm.spthy` holds in Tamarin's trace semantics. -/

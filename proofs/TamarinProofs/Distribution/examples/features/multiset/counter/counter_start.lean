@@ -1,5 +1,5 @@
 import Distribution.examples.features.multiset.counter.MultisetCounterProofs
-import Generated.Correspondence.Distribution.examples.features.multiset.counter.Theory
+import Distribution.examples.features.multiset.counter.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `counter.counter_start` of `examples/features/multiset/counter.spthy` holds in Tamarin's trace semantics. -/

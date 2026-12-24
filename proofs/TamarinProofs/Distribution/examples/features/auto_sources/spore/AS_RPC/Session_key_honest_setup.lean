@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.spore.AS_RPC.BeyondASRPCAutoSrcProofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.spore.AS_RPC.Theory
+import Distribution.examples.features.auto_sources.spore.AS_RPC.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `AndrewSecureRPC.Session_key_honest_setup` of `examples/features/auto-sources/spore/AS_RPC.spthy` holds in Tamarin's trace semantics. -/

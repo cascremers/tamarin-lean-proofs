@@ -1,5 +1,5 @@
 import Distribution.manual.code.FirstTimeUser.Proofs
-import Generated.Correspondence.Distribution.manual.code.FirstTimeUser.Theory
+import Distribution.manual.code.FirstTimeUser.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `FirstTimeUser.nonce_secret` of `manual/code/FirstTimeUser.spthy` holds in Tamarin's trace semantics. -/

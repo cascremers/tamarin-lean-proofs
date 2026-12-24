@@ -1,4 +1,4 @@
-import Generated.SemanticResults.Distribution.examples.csf26_ac.Shared.Csf26NSLPK3xorSessionSetupProofs
+import Distribution.examples.csf26_ac.Shared.SharedResults.Csf26NSLPK3xorSessionSetupProofs
 
 theorem TamarinProofs.Distribution.examples.csf26_ac.fast.NSLPK3xor.session_key_setup_possible.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.NSLPK3XOR.deep _root_.NSLPK3XOR.session_key_setup_possible.deep :=

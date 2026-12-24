@@ -1,5 +1,5 @@
 import Distribution.examples.csf17.iso_iec9798_modified.Csf17Iso9798LaterProofs
-import Generated.Correspondence.Distribution.examples.csf17.iso_iec9798_modified.LaterMisuseTheory
+import Distribution.examples.csf17.iso_iec9798_modified.Correspondence.LaterMisuseTheory
 import TamarinDyLean.SemanticsHolds
 
 /-- `ISO_IEC9798_3_3_Modified.matching_detects_later_misuse` of `examples/csf17/iso-iec9798-modified.spthy` holds in Tamarin's trace semantics. -/

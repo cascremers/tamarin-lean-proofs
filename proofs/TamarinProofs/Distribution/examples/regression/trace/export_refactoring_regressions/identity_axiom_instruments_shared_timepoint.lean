@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.export_refactoring_regressions.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.export_refactoring_regressions.Theory
+import Distribution.examples.regression.trace.export_refactoring_regressions.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `export_refactoring_regressions.identity_axiom_instruments_shared_timepoint` of `examples/regression/trace/export-refactoring-regressions.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.csf26_ac.multiset_UD.csf18_alethea.alethea_selectionphase_malS.ACAletheaSelMalSProofs
-import Generated.Correspondence.Distribution.examples.csf26_ac.multiset_UD.csf18_alethea.alethea_selectionphase_malS.ACAletheaSelMalS
+import Distribution.examples.csf26_ac.multiset_UD.csf18_alethea.alethea_selectionphase_malS.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `alethea_selectionphase_malS.individualVerifiability_votercode` of `examples/csf26-ac/multiset-UD/csf18-alethea/alethea_selectionphase_malS.spthy` holds in Tamarin's trace semantics. -/

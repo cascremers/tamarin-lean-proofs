@@ -1,5 +1,5 @@
 import Distribution.examples.related_work.AIF_Moedersheim_CCS10.Keyserver.Proofs
-import Generated.Correspondence.Distribution.examples.related_work.AIF_Moedersheim_CCS10.Keyserver.Theory
+import Distribution.examples.related_work.AIF_Moedersheim_CCS10.Keyserver.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `Keyserver.Knows_Honest_Key_imp_Revoked` of `examples/related_work/AIF_Moedersheim_CCS10/Keyserver.spthy` holds in Tamarin's trace semantics. -/

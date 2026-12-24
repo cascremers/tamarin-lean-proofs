@@ -1,5 +1,5 @@
 import Distribution.examples.features.xor.OTYT06.XorOTYT06Proofs
-import Generated.Correspondence.Distribution.examples.features.xor.OTYT06.Theory
+import Distribution.examples.features.xor.OTYT06.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `OTYT06.reader_start` of `examples/features/xor/OTYT06.spthy` holds in Tamarin's trace semantics. -/

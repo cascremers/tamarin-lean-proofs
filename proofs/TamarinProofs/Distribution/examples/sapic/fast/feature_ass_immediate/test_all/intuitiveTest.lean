@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.feature_ass_immediate.test_all.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.feature_ass_immediate.test_all.Theory
+import Distribution.examples.sapic.fast.feature_ass_immediate.test_all.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `AssImmediateTestAll.intuitiveTest` of `examples/sapic/fast/feature-ass-immediate/test-all.spthy` holds in Tamarin's trace semantics. -/

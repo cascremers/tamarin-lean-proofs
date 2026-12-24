@@ -1,5 +1,5 @@
 import Distribution.examples.csf17.counter_protocol.CounterProtocolProofs
-import Generated.Correspondence.Distribution.examples.csf17.counter_protocol.Theory
+import Distribution.examples.csf17.counter_protocol.Correspondence.Theory
 import TamarinDyLean.SemanticsHolds
 
 /-- `counter_example.invariant_sources` of `examples/csf17/counter-protocol.spthy` holds in Tamarin's trace semantics. -/

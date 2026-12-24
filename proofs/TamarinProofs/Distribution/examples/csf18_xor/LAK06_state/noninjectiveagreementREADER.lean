@@ -1,5 +1,5 @@
 import Distribution.examples.csf18_xor.LAK06_state.Csf18StateLAK06ReaderAgreementProofs
-import Generated.Correspondence.Distribution.examples.csf18_xor.LAK06_state.XorLAK06StateCsf18
+import Distribution.examples.csf18_xor.LAK06_state.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `LAK06_state.noninjectiveagreementREADER` of `examples/csf18-xor/LAK06_state.spthy` does not hold in Tamarin's trace semantics. -/

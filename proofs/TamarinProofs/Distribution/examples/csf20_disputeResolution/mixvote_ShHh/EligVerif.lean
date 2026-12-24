@@ -1,5 +1,5 @@
 import Distribution.examples.csf20_disputeResolution.mixvote_ShHh.MixvoteShHhBallotProofs
-import Generated.Correspondence.Distribution.examples.csf20_disputeResolution.mixvote_ShHh.Theory
+import Distribution.examples.csf20_disputeResolution.mixvote_ShHh.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `mixvote_ShHh.EligVerif` of `examples/csf20-disputeResolution/mixvote_ShHh.spthy` holds in Tamarin's trace semantics. -/

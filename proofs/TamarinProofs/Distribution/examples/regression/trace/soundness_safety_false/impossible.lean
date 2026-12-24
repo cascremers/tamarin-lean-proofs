@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.soundness_safety_false.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.soundness_safety_false.Theory
+import Distribution.examples.regression.trace.soundness_safety_false.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SoundnessSafetyFalse.impossible` of `examples/regression/trace/soundness-safety-false.spthy` does not hold in Tamarin's trace semantics. -/

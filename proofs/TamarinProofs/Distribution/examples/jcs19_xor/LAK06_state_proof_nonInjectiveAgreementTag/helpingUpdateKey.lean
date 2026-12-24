@@ -1,4 +1,4 @@
-import Generated.SemanticResults.Distribution.examples.csf18_xor.LAK06_state_proof_nonInjectiveAgreementTag.XorLAK06StateProofNiagreeTagProofs
+import Distribution.examples.csf18_xor.LAK06_state_proof_nonInjectiveAgreementTag.SharedResults.XorLAK06StateProofNiagreeTagProofs
 
 theorem TamarinProofs.Distribution.examples.jcs19_xor.LAK06_state_proof_nonInjectiveAgreementTag.helpingUpdateKey.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.LAK06_state_proof_niagreeTag.deep _root_.LAK06_state_proof_niagreeTag.helpingUpdateKey.deep :=

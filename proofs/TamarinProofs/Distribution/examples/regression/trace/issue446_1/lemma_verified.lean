@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.issue446_1.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.issue446_1.Theory
+import Distribution.examples.regression.trace.issue446_1.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `lemma_falsified_verified.lemma_verified` of `examples/regression/trace/issue446-1.spthy` holds in Tamarin's trace semantics. -/

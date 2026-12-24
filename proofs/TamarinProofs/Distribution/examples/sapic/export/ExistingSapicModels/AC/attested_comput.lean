@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.export.ExistingSapicModels.AC.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.export.ExistingSapicModels.AC.Theory
+import Distribution.examples.sapic.export.ExistingSapicModels.AC.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `AttestedComputation.attested_comput` of `examples/sapic/export/ExistingSapicModels/AC.spthy` holds in Tamarin's trace semantics. -/

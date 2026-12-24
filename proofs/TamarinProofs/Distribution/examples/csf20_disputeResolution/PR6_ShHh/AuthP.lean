@@ -1,5 +1,5 @@
 import Distribution.examples.csf20_disputeResolution.PR6_ShHh.Proofs
-import Generated.Correspondence.Distribution.examples.csf20_disputeResolution.PR6_ShHh.Theory
+import Distribution.examples.csf20_disputeResolution.PR6_ShHh.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `PR6_ShHh.AuthP` of `examples/csf20-disputeResolution/PR6_ShHh.spthy` holds in Tamarin's trace semantics. -/

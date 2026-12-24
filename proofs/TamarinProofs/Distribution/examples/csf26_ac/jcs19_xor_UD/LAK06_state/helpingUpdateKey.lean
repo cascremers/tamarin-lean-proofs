@@ -1,5 +1,5 @@
 import Distribution.examples.csf26_ac.jcs19_xor_UD.LAK06_state.ACXorLAK06StateProofs
-import Generated.Correspondence.Distribution.examples.csf26_ac.jcs19_xor_UD.LAK06_state.ACXorLAK06State
+import Distribution.examples.csf26_ac.jcs19_xor_UD.LAK06_state.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `LAK06_state.helpingUpdateKey` of `examples/csf26-ac/jcs19-xor-UD/LAK06_state.spthy` holds in Tamarin's trace semantics. -/

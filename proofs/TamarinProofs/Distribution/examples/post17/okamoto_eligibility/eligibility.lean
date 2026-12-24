@@ -1,5 +1,5 @@
 import Distribution.examples.post17.okamoto_eligibility.Proofs
-import Generated.Correspondence.Distribution.examples.post17.okamoto_eligibility.Theory
+import Distribution.examples.post17.okamoto_eligibility.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `Okamoto_Eligibilty.eligibility` of `examples/post17/okamoto_eligibility.spthy` holds in Tamarin's trace semantics. -/

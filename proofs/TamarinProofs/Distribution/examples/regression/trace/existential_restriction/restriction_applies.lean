@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.existential_restriction.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.existential_restriction.Theory
+import Distribution.examples.regression.trace.existential_restriction.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `ExistentialRestriction.restriction_applies` of `examples/regression/trace/existential-restriction.spthy` holds in Tamarin's trace semantics. -/

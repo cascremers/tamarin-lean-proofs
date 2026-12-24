@@ -1,5 +1,5 @@
 import Distribution.examples.csf20_disputeResolution.PR1_ShHh.Proofs
-import Generated.Correspondence.Distribution.examples.csf20_disputeResolution.PR1_ShHh.Theory
+import Distribution.examples.csf20_disputeResolution.PR1_ShHh.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `PR1_ShHh.TimelyP` of `examples/csf20-disputeResolution/PR1_ShHh.spthy` holds in Tamarin's trace semantics. -/

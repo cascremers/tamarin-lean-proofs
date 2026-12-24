@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.basic.destructors.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.basic.destructors.Theory
+import Distribution.examples.sapic.fast.basic.destructors.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `Destructors.main2` of `examples/sapic/fast/basic/destructors.spthy` holds in Tamarin's trace semantics. -/

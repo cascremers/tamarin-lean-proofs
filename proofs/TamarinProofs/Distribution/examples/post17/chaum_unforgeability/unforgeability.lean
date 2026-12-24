@@ -1,5 +1,5 @@
 import Distribution.examples.post17.chaum_unforgeability.Proofs
-import Generated.Correspondence.Distribution.examples.post17.chaum_unforgeability.Theory
+import Distribution.examples.post17.chaum_unforgeability.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `Chaum_Unforgeability.unforgeability` of `examples/post17/chaum_unforgeability.spthy` holds in Tamarin's trace semantics. -/

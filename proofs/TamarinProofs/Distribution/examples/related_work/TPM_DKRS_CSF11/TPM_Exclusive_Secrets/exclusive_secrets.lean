@@ -1,4 +1,4 @@
-import Generated.SemanticResults.Distribution.examples.related_work.TPM_DKRS_CSF11.TPM_Exclusive_Secrets.Proofs
+import Distribution.examples.related_work.TPM_DKRS_CSF11.TPM_Exclusive_Secrets.SharedResults
 
 theorem TamarinProofs.Distribution.examples.related_work.TPM_DKRS_CSF11.TPM_Exclusive_Secrets.exclusive_secrets.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_Exclusive_Secrets.deep _root_.TPM_Exclusive_Secrets.exclusive_secrets.deep :=

@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.msr_source_premise_index.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.msr_source_premise_index.Theory
+import Distribution.examples.regression.trace.msr_source_premise_index.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SourcePremiseIndex.no_witness_second_first` of `examples/regression/trace/msr-source-premise-index.spthy` does not hold in Tamarin's trace semantics. -/

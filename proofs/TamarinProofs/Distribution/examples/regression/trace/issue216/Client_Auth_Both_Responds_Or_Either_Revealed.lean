@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.issue216.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.issue216.Theory
+import Distribution.examples.regression.trace.issue216.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `CTA.Client_Auth_Both_Responds_Or_Either_Revealed` of `examples/regression/trace/issue216.spthy` holds in Tamarin's trace semantics. -/

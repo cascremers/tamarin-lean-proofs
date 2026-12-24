@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.tamarin_repo.csf18_alethea.alethea_votingphase_malS_abstain.BeyondAletheaVotingphaseMalSAbstainAutoSrcProofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.tamarin_repo.csf18_alethea.alethea_votingphase_malS_abstain.BeyondAletheaVotingphaseMalSAbstain
+import Distribution.examples.features.auto_sources.tamarin_repo.csf18_alethea.alethea_votingphase_malS_abstain.Correspondence.BeyondAletheaVotingphaseMalSAbstain
 import TamarinDyLean.SemanticsHolds
 
 /-- `alethea_votingphase_malS_abstain.functional` of `examples/features/auto-sources/tamarin-repo/csf18-alethea/alethea_votingphase_malS_abstain.spthy` holds in Tamarin's trace semantics. -/

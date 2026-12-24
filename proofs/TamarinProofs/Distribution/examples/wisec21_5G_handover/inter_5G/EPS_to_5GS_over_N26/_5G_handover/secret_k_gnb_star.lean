@@ -1,5 +1,5 @@
 import Distribution.examples.wisec21_5G_handover.inter_5G.EPS_to_5GS_over_N26._5G_handover.HandoverEpsTo5gsProofs
-import Generated.Correspondence.Distribution.examples.wisec21_5G_handover.inter_5G.EPS_to_5GS_over_N26._5G_handover.Theory
+import Distribution.examples.wisec21_5G_handover.inter_5G.EPS_to_5GS_over_N26._5G_handover.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `eps_to_5gs_over_n26_handover.secret_k_gnb_star` of `examples/wisec21-5G-handover/inter-5G/EPS_to_5GS_over_N26/5G_handover.spthy` holds in Tamarin's trace semantics. -/

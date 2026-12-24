@@ -1,5 +1,5 @@
 import Distribution.examples.regression.trace.soundness_sapic_nested_destructors.Proofs
-import Generated.Correspondence.Distribution.examples.regression.trace.soundness_sapic_nested_destructors.Theory
+import Distribution.examples.regression.trace.soundness_sapic_nested_destructors.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SoundnessSapicNestedDestructors.nested_result` of `examples/regression/trace/soundness-sapic-nested-destructors.spthy` holds in Tamarin's trace semantics. -/

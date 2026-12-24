@@ -1,5 +1,5 @@
 import Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey.YubikeyDYProofs
-import Generated.Correspondence.Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey.Theory
+import Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `Yubikey.injective_correspondance` of `examples/related_work/YubiSecure_KS_STM12/Yubikey.spthy` holds in Tamarin's trace semantics. -/

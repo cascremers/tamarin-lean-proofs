@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.spore.Nssk_amended.NsskAmendedInitiatorInjectiveProofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.spore.Nssk_amended.Theory
+import Distribution.examples.features.auto_sources.spore.Nssk_amended.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `Nssk_amended.injectiveagreement_A` of `examples/features/auto-sources/spore/Nssk_amended.spthy` holds in Tamarin's trace semantics. -/

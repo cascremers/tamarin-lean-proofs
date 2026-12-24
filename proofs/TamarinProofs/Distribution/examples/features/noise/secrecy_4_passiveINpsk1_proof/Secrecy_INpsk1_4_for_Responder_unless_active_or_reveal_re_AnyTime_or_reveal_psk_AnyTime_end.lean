@@ -1,5 +1,5 @@
 import Distribution.examples.features.noise.secrecy_4_passiveINpsk1_proof.MiscNoisePrintedProofs
-import Generated.Correspondence.Distribution.examples.features.noise.secrecy_4_passiveINpsk1_proof.Theory
+import Distribution.examples.features.noise.secrecy_4_passiveINpsk1_proof.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `secrecy_4_passive_INpsk1.Secrecy_INpsk1_4_for_Responder_unless_active_or_reveal_re_AnyTime_or_reveal_psk_AnyTime_end` of `examples/features/noise/secrecy_4_passiveINpsk1_proof.spthy` holds in Tamarin's trace semantics. -/

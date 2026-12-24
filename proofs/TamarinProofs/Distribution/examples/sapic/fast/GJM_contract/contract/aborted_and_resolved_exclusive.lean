@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.GJM_contract.contract.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.GJM_contract.contract.Theory
+import Distribution.examples.sapic.fast.GJM_contract.contract.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `Contract.aborted_and_resolved_exclusive` of `examples/sapic/fast/GJM-contract/contract.spthy` holds in Tamarin's trace semantics. -/

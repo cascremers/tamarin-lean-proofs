@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.tamarin_repo.loops.JCS12_Typing_Example_without_SL.JCS12TypingExampleNoSLProofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.tamarin_repo.loops.JCS12_Typing_Example_without_SL.JCS12TypingExampleNoSL
+import Distribution.examples.features.auto_sources.tamarin_repo.loops.JCS12_Typing_Example_without_SL.Correspondence.JCS12TypingExampleNoSL
 import TamarinDyLean.SemanticsHolds
 
 /-- `JCS12_Typing_Example.Client_session_key_secrecy` of `examples/features/auto-sources/tamarin-repo/loops/JCS12_Typing_Example-without-SL.spthy` holds in Tamarin's trace semantics. -/

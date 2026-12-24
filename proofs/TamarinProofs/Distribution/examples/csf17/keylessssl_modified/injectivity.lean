@@ -1,5 +1,5 @@
 import Distribution.examples.csf17.keylessssl_modified.Csf17KeylessInjProofs
-import Generated.Correspondence.Distribution.examples.csf17.keylessssl_modified.Theory
+import Distribution.examples.csf17.keylessssl_modified.Correspondence.Theory
 import TamarinDyLean.SemanticsHolds
 
 /-- `Keyless_SSL_Modified.injectivity` of `examples/csf17/keylessssl-modified.spthy` holds in Tamarin's trace semantics. -/

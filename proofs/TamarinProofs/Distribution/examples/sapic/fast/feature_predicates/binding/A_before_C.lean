@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.feature_predicates.binding.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.feature_predicates.binding.Theory
+import Distribution.examples.sapic.fast.feature_predicates.binding.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `PredicatesBinding.A_before_C` of `examples/sapic/fast/feature-predicates/binding.spthy` holds in Tamarin's trace semantics. -/

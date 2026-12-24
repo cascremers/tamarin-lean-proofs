@@ -1,5 +1,5 @@
 import Distribution.examples.jcs19_xor.LD07_proof_recentalive_tag_bounded.BeyondXorLD07RecentaliveTagBoundedProofs
-import Generated.Correspondence.Distribution.examples.jcs19_xor.LD07_proof_recentalive_tag_bounded.XorLD07RecentaliveTagBounded
+import Distribution.examples.jcs19_xor.LD07_proof_recentalive_tag_bounded.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `LD07_proof_recentalive_tag_bounded.helping_reader_start` of `examples/jcs19-xor/LD07_proof-recentalive-tag-bounded.spthy` holds in Tamarin's trace semantics. -/

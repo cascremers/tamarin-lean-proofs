@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.export.ExistingSapicModels.AKE.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.export.ExistingSapicModels.AKE.Theory
+import Distribution.examples.sapic.export.ExistingSapicModels.AKE.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `AKE.sanity3` of `examples/sapic/export/ExistingSapicModels/AKE.spthy` holds in Tamarin's trace semantics. -/

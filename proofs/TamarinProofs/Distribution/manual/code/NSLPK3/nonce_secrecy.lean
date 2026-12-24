@@ -1,5 +1,5 @@
 import Distribution.manual.code.NSLPK3.Proofs
-import Generated.Correspondence.Distribution.manual.code.NSLPK3.Theory
+import Distribution.manual.code.NSLPK3.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `NSLPK3.nonce_secrecy` of `manual/code/NSLPK3.spthy` holds in Tamarin's trace semantics. -/

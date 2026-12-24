@@ -1,5 +1,5 @@
 import Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_FIXED_analysed.Daa3EccFixedPrintedProofs
-import Generated.Correspondence.Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_FIXED_analysed.Theory
+import Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_FIXED_analysed.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `ISOIEC_20008_2013_2_ECC_DAA_FIXED.weak_agreement` of `examples/eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_FIXED.analysed.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.tamarin_repo.classic.NSLPK3_without_SL.Proofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.tamarin_repo.classic.NSLPK3_without_SL.Theory
+import Distribution.examples.features.auto_sources.tamarin_repo.classic.NSLPK3_without_SL.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `NSLPK3.nonce_secrecy` of `examples/features/auto-sources/tamarin-repo/classic/NSLPK3-without-SL.spthy` holds in Tamarin's trace semantics. -/

@@ -1,5 +1,5 @@
 import Distribution.examples.wisec21_5G_handover.intra_5G.xn._5G_handover.HandoverXnAgreeTranUeProofs
-import Generated.Correspondence.Distribution.examples.wisec21_5G_handover.intra_5G.xn._5G_handover.HandoverXn
+import Distribution.examples.wisec21_5G_handover.intra_5G.xn._5G_handover.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `5G_xn_handover.injectiveagreement_tran_ue_k_gnb` of `examples/wisec21-5G-handover/intra-5G/xn/5G_handover.spthy` holds in Tamarin's trace semantics. -/

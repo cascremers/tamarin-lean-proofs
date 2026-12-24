@@ -1,5 +1,5 @@
 import Distribution.examples.features.xor.CR.Proofs
-import Generated.Correspondence.Distribution.examples.features.xor.CR.Theory
+import Distribution.examples.features.xor.CR.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `CR.alive` of `examples/features/xor/CR.spthy` holds in Tamarin's trace semantics. -/

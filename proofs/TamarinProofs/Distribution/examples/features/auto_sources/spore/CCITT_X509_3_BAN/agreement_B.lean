@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.spore.CCITT_X509_3_BAN.Proofs
-import Generated.Correspondence.Distribution.examples.features.auto_sources.spore.CCITT_X509_3_BAN.Theory
+import Distribution.examples.features.auto_sources.spore.CCITT_X509_3_BAN.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `CcittX509_3_BAN.agreement_B` of `examples/features/auto-sources/spore/CCITT_X509_3_BAN.spthy` holds in Tamarin's trace semantics. -/

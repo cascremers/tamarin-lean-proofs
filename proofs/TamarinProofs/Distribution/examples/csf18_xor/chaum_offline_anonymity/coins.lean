@@ -1,5 +1,5 @@
 import Distribution.examples.csf18_xor.chaum_offline_anonymity.Proofs
-import Generated.Correspondence.Distribution.examples.csf18_xor.chaum_offline_anonymity.Theory
+import Distribution.examples.csf18_xor.chaum_offline_anonymity.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `Chaum_Offline_Anonymity.coins` of `examples/csf18-xor/chaum_offline_anonymity.spthy` holds in Tamarin's trace semantics. -/

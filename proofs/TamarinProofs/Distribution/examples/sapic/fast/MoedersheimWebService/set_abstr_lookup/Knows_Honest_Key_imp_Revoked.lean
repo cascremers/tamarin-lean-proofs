@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.fast.MoedersheimWebService.set_abstr_lookup.Proofs
-import Generated.Correspondence.Distribution.examples.sapic.fast.MoedersheimWebService.set_abstr_lookup.Theory
+import Distribution.examples.sapic.fast.MoedersheimWebService.set_abstr_lookup.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `SetAbst.Knows_Honest_Key_imp_Revoked` of `examples/sapic/fast/MoedersheimWebService/set-abstr-lookup.spthy` holds in Tamarin's trace semantics. -/

@@ -1,6 +1,6 @@
-import Generated.Correspondence.Distribution.examples.ccs18_5G._5G_AKA_bindingChannel.proofs.Shared.BC_weakagreement_seaf_ue_KeyConf_noChanRev_noAsyKeyRev_noSupiRev_noSqnRev
+import Distribution.examples.ccs18_5G._5G_AKA_bindingChannel.proofs.Shared.Correspondence
 import Distribution.examples.ccs18_5G._5G_AKA_bindingChannel.proofs.Shared.AkaBindingUe
-import Generated.SemanticResults.Distribution.examples.ccs18_5G._5G_AKA_bindingChannel.proofs.Shared.AKABindPrintedSourcesProofs
+import Distribution.examples.ccs18_5G._5G_AKA_bindingChannel.proofs.Shared.SharedResults.AKABindPrintedSourcesProofs
 
 open DY Tamarin
 open Tamarin.Notation

@@ -1,5 +1,5 @@
 import Distribution.examples.csf26_ac.multiset_UD.csf19_wrapping.gcm.BeyondACGcmProofs
-import Generated.Correspondence.Distribution.examples.csf26_ac.multiset_UD.csf19_wrapping.gcm.Theory
+import Distribution.examples.csf26_ac.multiset_UD.csf19_wrapping.gcm.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `PKCS11_aead.Key_UsageImpliesInitialization` of `examples/csf26-ac/multiset-UD/csf19-wrapping/gcm.spthy` holds in Tamarin's trace semantics. -/

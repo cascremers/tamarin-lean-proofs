@@ -1,6 +1,6 @@
 import Distribution.examples.jcs18.dnp3.Dnp3
 import Distribution.examples.jcs18.dnp3.Dnp3SourceRuleSubset
-import Generated.SemanticResults.Distribution.examples.jcs18.trace_existence.Dnp3TraceAsduAgreementImpliesModeAgreementProofs
+import Distribution.examples.jcs18.trace_existence.SharedResults.Dnp3TraceAsduAgreementImpliesModeAgreementProofs
 
 namespace DNP3Asymm
 

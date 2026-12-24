@@ -1,5 +1,5 @@
 import Distribution.examples.loops.Minimal_Crypto_API.Proofs
-import Generated.Correspondence.Distribution.examples.loops.Minimal_Crypto_API.Theory
+import Distribution.examples.loops.Minimal_Crypto_API.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `Minimal_Crypto_API.NewKey_secrecy` of `examples/loops/Minimal_Crypto_API.spthy` holds in Tamarin's trace semantics. -/

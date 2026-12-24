@@ -1,4 +1,4 @@
-import Generated.SemanticResults.Distribution.examples.csf18_xor.LAK06_state_attack_nonInjectiveAgreementReader.PrintedReaderStateLAK06TagAgreementProofs
+import Distribution.examples.csf18_xor.LAK06_state_attack_nonInjectiveAgreementReader.SharedResults.PrintedReaderStateLAK06TagAgreementProofs
 
 theorem TamarinProofs.Distribution.examples.jcs19_xor.LAK06_state_attack_nonInjectiveAgreementReader.noninjectiveagreementTAG.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.LAK06_state_attack_niagree_Reader.deep _root_.LAK06_state_attack_niagree_Reader.noninjectiveagreementTAG.deep :=

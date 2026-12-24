@@ -1,5 +1,5 @@
 import Distribution.examples.features.noise.secrecy_3_passive_K1X1.BeyondNoiseK1X1Proofs
-import Generated.Correspondence.Distribution.examples.features.noise.secrecy_3_passive_K1X1.Theory
+import Distribution.examples.features.noise.secrecy_3_passive_K1X1.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `secrecy_3_passive_K1X1.Secrecy_K1X1_3_for_Responder_unless_active_or_reveal_e_AnyTime_or_reveal_re_AnyTime_end` of `examples/features/noise/secrecy_3_passive_K1X1.spthy` holds in Tamarin's trace semantics. -/

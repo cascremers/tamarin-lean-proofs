@@ -1,5 +1,5 @@
 import Distribution.examples.experiments.JKL_TS2_2008_KI.Proofs
-import Generated.Correspondence.Distribution.examples.experiments.JKL_TS2_2008_KI.Theory
+import Distribution.examples.experiments.JKL_TS2_2008_KI.Correspondence
 import TamarinDyLean.SemanticsHolds
 
 /-- `JKL_TS2_2008.JKL2008_1_initiator_key` of `examples/experiments/JKL_TS2_2008-KI.spthy` holds in Tamarin's trace semantics. -/
