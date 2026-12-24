@@ -27,7 +27,7 @@ The adversary supplies the header, ciphertext and tag. The receiver derives the 
 
 By `recordOrder`, acceptance of record `succ(n)` requires an earlier acceptance of record `n` under the same key in the same connection and direction. By `once`, the receiver accepts each sequence number at most once under that key. Both properties hold even after compromise. Only `Receive` increments the read counter. `RevealRead` preserves it.
 
-The sender computes GHASH serially. The receiver combines the weighted header and ciphertext before adding the length block. In [Lean](Proof.lean), `twoBlock` proves the identity for arbitrary blocks and mask. The theorem `chunkSplit` gives the corresponding identity for any split of a finite list before masking. In the absence of a timely reveal, the proof of origin uses a table indexed by nonce for a fixed key. Nonce uniqueness makes the table well defined. It occurs only in the proof. The tag selects an earlier send and equality of the two nonces determines the sequence number.
+The sender computes GHASH serially. The receiver combines the weighted header and ciphertext before adding the length block. In [Lean](../../../proofs/NewModels/AES_GCM_GHASH/Proof.lean), `twoBlock` proves the identity for arbitrary blocks and mask. The theorem `chunkSplit` gives the corresponding identity for any split of a finite list before masking. In the absence of a timely reveal, the proof of origin uses a table indexed by nonce for a fixed key. Nonce uniqueness makes the table well defined. It occurs only in the proof. The tag selects an earlier send and equality of the two nonces determines the sequence number.
 
 ## What happens when a nonce repeats?
 

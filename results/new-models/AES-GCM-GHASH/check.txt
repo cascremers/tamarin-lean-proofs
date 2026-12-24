@@ -1,5 +1,5 @@
 AES-GCM-GHASH   leanprover/lean4:v4.37.0-rc1
-From the proof collection root after ./setup.sh, proof="$PWD/new-models/AES-GCM-GHASH/Proof.lean" && (cd .method/tamarin && lake env lean "$proof")
+From the proof collection root after ./setup.sh, (cd proofs && lake build NewModels.AES_GCM_GHASH.Proof)
 No flags. Exit 0. Embedded Ghash.spthy matches byte for byte.
 SHA256 Ghash.spthy 40ce9dd6935ce0b76728153824715bfb01ecaa8c3bbcc36dd60cc243c7a03db7
 SHA256 Proof.lean 3da38c702668efaeac36f2db3c3885f6ee9b0121c6e9a2fc5cd67edc5a5f090e

@@ -1351,6 +1351,11 @@ globs = ["Distribution.+"]
 name = "External"
 globs = ["External.+"]
 
+# Original models are checked separately from the frozen theorem index.
+[[lean_lib]]
+name = "NewModels"
+globs = ["NewModels.+"]
+
 # Use Tests as a source directory to avoid DyLean’s Tests module root.
 [[lean_lib]]
 name = "Regression"

@@ -16,7 +16,7 @@ DIRECT = {"ProofReuse.Commands", "ProofReuse.POIDC.PrivateEncryption", "ProofReu
 def modules():
     for path in sorted((PROOFS / "ProofReuse").rglob("*.lean")):
         yield ".".join(path.relative_to(PROOFS).with_suffix("").parts), path
-    for folder in ("Distribution", "External", "Tests"):
+    for folder in ("Distribution", "External", "NewModels", "Tests"):
         for path in (PROOFS / folder).rglob("*.lean"):
             if b"include_str" in path.read_bytes():
                 raise ValueError(f"{path}: move embedded sources to proofs/ProofReuse/")

@@ -78,6 +78,8 @@ Other proofs establish the trace property directly or replay a trace found by Ta
 
 Start under `Distribution/` for the Tamarin examples and manual, or `External/` for an external case study. Directory names follow the corresponding [corpus](../corpus/) paths, with punctuation converted to underscores and a leading underscore for names that begin with a digit. For example, `corpus/external/tls13-draft21/proofs/uniqueness.spthy` maps to [External/tls13_draft21/proofs/uniqueness/](External/tls13_draft21/proofs/uniqueness/).
 
+For an original model, follow the same naming convention under [NewModels/](NewModels/). For example, [AES-GCM-GHASH](../new-models/AES-GCM-GHASH/) maps to [NewModels/AES_GCM_GHASH/Proof.lean](NewModels/AES_GCM_GHASH/Proof.lean). Run `lake build NewModels.AES_GCM_GHASH.Proof` from this directory to check it. Its [report and check record](../results/new-models/AES-GCM-GHASH/) are separate from the indexed results.
+
 Each study imports its Lean modules directly. A small study typically contains `Theory.lean` and `Proofs.lean`. Larger studies can have several models or proof files. Most public theorems apply the implementation and check its axiom dependencies in the same file. When other proofs import the result or several theories publish it, [shared results](Distribution/examples/jcs18/trace_existence/SharedResults/Dnp3TraceAsduAlivenessProofs.lean) perform that step once.
 
 The [HPagree study](Distribution/examples/thesis_LaraSchmid_evoting/chapter5_HumanErrors/HPagree/) illustrates how `Variants/<name>/` groups the different sets of `-D` flags for one theory. The [case descriptors](../corpus/README.md#case-descriptors) specify the flags. Some proofs apply to several copies or configurations. The index lists the implementing file for each result.
@@ -101,6 +103,7 @@ Each replay imports its study’s `ReplayModel.lean`. For example, the [tutorial
 | [`Distribution/`](Distribution/) | Theories grouped by source path. Compare the [DH](Distribution/examples/ake/dh/NAXOS_eCK/Proofs.lean) and [CSF12](Distribution/examples/csf12/NAXOS_eCK/Proofs.lean) NAXOS proofs. Lake builds each module independently so both theories can retain their original namespace. |
 | [`Theorems/`](Distribution/examples/Tutorial/Theorems/) | Public trace statements and their proofs or refutations, individually buildable. |
 | [`External/`](External/) | Models and proofs for the [external case studies](../corpus/external/). |
+| [`NewModels/`](NewModels/) | Proofs for [original models](../new-models/). Run `lake build NewModels` to check them separately from the indexed collection. |
 | [`Correspondence.lean`](Distribution/examples/Tutorial/Correspondence.lean) | Per-theory equivalences between the DyLean and trace formulations. |
 | [`SharedResults.lean`](Distribution/examples/ake/bilinear/RYY/SharedResults.lean) | Trace results used by other proofs or published for multiple theories. |
 | [`Distribution/Shared/`](Distribution/Shared/) | Models, lemmas and invariants shared across distribution studies. |
@@ -116,7 +119,7 @@ The test libraries use `Tests/` as their source root. Their module names start w
 | [Syntax](Tests/Regression/Syntax/), [equational theories](Tests/Regression/EquationalTheories/) and [semantics](Tests/Regression/Semantics/) | Focused tests of the language and trace model. |
 | [Guide examples](Tests/Regression/GuideExamples/) and [SAPIC](Tests/Regression/SAPIC/) | Worked examples and tests of translated processes. |
 
-The default `TamarinProofs` target lists the `Theorems/` directories in [lakefile.toml](lakefile.toml). When adding or moving a theory, update the sorted list of globs and the index together. Run `python3 check.py` from the repository root to verify them.
+The default `TamarinProofs` target lists the `Theorems/` directories in [lakefile.toml](lakefile.toml). When adding or moving an indexed theory, update the sorted list of globs and the index together. Run `python3 check.py` from the repository root to verify them.
 
 The focused correspondence tests cover [associative and commutative operators](Tests/Correspondence/AssociativeCommutative/), [Diffie–Hellman](Tests/Correspondence/DiffieHellman/), [natural numbers](Tests/Correspondence/NaturalNumbers/), [the subterm relation](Tests/Correspondence/SubtermRelation/), [multisets](Tests/Correspondence/Multiset/) and [convergent theories](Tests/Correspondence/Convergent/). The [observational equivalence examples](Tests/Correspondence/ObservationalEquivalence.lean) check each side of a bi-system separately. They do not prove equivalence of the two sides.
 

@@ -8,20 +8,18 @@ Can a sender restart a sequence number at zero and still protect the records sen
 
 The [TLS 1.3 Tamarin project](https://github.com/tls13tamarin/TLS13Tamarin) studies the handshake. We assume it has installed both application traffic secrets. The [symbolic AEAD models](https://www.alexanderdax.org/assets/AEAD/AEAD.pdf#page=1) describe authenticated encryption at its interface. Here GHASH multiplication distributes over XOR, so the sender and receiver can compute the tag in different orders.
 
-[Lean proof](Proof.lean) · [Threat model and results](report.md) · [Check record](check.txt)
+[Lean proof](../../proofs/NewModels/AES_GCM_GHASH/Proof.lean) · [Threat model and results](../../results/new-models/AES-GCM-GHASH/report.md) · [Check record](../../results/new-models/AES-GCM-GHASH/check.txt)
 
 ## Recheck
 
-[Ghash.spthy](Ghash.spthy) declares all seven equations, including associativity and commutativity of `fieldXor`. [Proof.lean](Proof.lean) embeds the complete theory verbatim. Neither file needs any external `.splib` files or preprocessor flags.
+[Ghash.spthy](Ghash.spthy) declares all seven equations, including associativity and commutativity of `fieldXor`. [Proof.lean](../../proofs/NewModels/AES_GCM_GHASH/Proof.lean) embeds the complete theory verbatim. Neither file needs any external `.splib` files or preprocessor flags.
 
 From the [proof collection root](../../README.md), run
 
 ```sh
 ./setup.sh
-proof="$PWD/new-models/AES-GCM-GHASH/Proof.lean"
-cd .method/tamarin
-lake build
-lake env lean "$proof"
+cd proofs
+lake build NewModels.AES_GCM_GHASH.Proof
 ```
 
-Lean checks 13 `all-traces` lemmas and five `exists-trace` lemmas directly in the trace semantics. [check.txt](check.txt) lists the theorem for each lemma, the four expected warnings about non-subterm-convergent equations (D143), and the axioms used by the proofs.
+Lean checks 13 `all-traces` lemmas and five `exists-trace` lemmas directly in the trace semantics. [check.txt](../../results/new-models/AES-GCM-GHASH/check.txt) lists the theorem for each lemma, the four expected warnings about non-subterm-convergent equations (D143), and the axioms used by the proofs.

@@ -6,7 +6,7 @@ Each `case.toml` gives the upstream source, licence information and input hashes
 
 The proof index uses the [original iMessage PQ3 model](external/imessage-pq3/model.spthy). The separate certificate experiment uses the [optimized model](external/imessage-pq3-optimized/README.md), marked `fetch = true` in its descriptor.
 
-For original models developed in this repository, see [`new-models/`](../new-models/). These standalone studies have their own recheck instructions.
+For original models developed in this repository, see [`new-models/`](../new-models/). Their [Lean proofs](../proofs/NewModels/) have a separate Lake target.
 
 Five saved proofs restore spaces inside quoted tactic arguments that the proof printer removed.
 In [Noise](distribution/examples/features/noise/), the two `_proof.spthy` files and
