@@ -1,4 +1,4 @@
--- The theory of `examples/csf18-alethea/alethea_selectionphase_malS.spthy` for the modules of its replayed lemmas in `TamarinReplay/`
+-- The theory of `examples/csf18-alethea/alethea_selectionphase_malS.spthy` for the modules of its replayed lemmas in `Replay/`
 -- (spthy2lean replay, D398). Regenerate instead of editing.
 /- The spthy file from `alethea_selectionphase_malS.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
 import TamarinDyLean.Replay.Semantics

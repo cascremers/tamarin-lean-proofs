@@ -1,4 +1,4 @@
--- The theory of `examples/regression/sapic/sapic-destructor-auxiliary+PROGRESS.spthy` for the modules of its replayed lemmas in `TamarinReplay/`
+-- The theory of `examples/regression/sapic/sapic-destructor-auxiliary+PROGRESS.spthy` for the modules of its replayed lemmas in `Replay/`
 -- (spthy2lean replay, D398). Regenerate instead of editing.
 /- The spthy file from `sapic-destructor-auxiliary+PROGRESS.msr.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
 import TamarinDyLean.Replay.Semantics

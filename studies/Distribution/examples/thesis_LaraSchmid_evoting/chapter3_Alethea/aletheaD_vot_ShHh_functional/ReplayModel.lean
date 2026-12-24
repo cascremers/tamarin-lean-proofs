@@ -1,4 +1,4 @@
--- The theory of `examples/thesis-LaraSchmid-evoting/chapter3_Alethea/aletheaD_vot_ShHh_functional.spthy` for the modules of its replayed lemmas in `TamarinReplay/`
+-- The theory of `examples/thesis-LaraSchmid-evoting/chapter3_Alethea/aletheaD_vot_ShHh_functional.spthy` for the modules of its replayed lemmas in `Replay/`
 -- (spthy2lean replay, D398). Regenerate instead of editing.
 /- The spthy file from `aletheaD_vot_ShHh_functional.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
 import TamarinDyLean.Replay.Semantics

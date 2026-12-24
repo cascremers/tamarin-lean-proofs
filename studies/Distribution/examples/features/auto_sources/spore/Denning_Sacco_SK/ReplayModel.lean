@@ -1,4 +1,4 @@
--- The theory of `examples/features/auto-sources/spore/Denning-Sacco-SK.spthy` for the modules of its replayed lemmas in `TamarinReplay/`
+-- The theory of `examples/features/auto-sources/spore/Denning-Sacco-SK.spthy` for the modules of its replayed lemmas in `Replay/`
 -- (spthy2lean replay, D398). Regenerate instead of editing.
 /- The spthy file from `Denning-Sacco-SK.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
 import TamarinDyLean.Replay.Semantics
