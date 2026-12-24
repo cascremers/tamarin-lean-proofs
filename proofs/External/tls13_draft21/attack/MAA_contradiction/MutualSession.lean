@@ -1,4 +1,4 @@
-import External.tls13_draft21.Shared.SampleEquations
+import External.tls13_draft21.Shared.ModelChecks.SampleEquations
 import External.tls13_draft21.attack.MAA_contradiction.Theory
 
 set_option maxHeartbeats 16000000

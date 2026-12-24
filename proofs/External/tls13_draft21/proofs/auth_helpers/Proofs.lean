@@ -1,6 +1,6 @@
-import External.tls13_draft21.Shared.Transcript
-import External.tls13_draft21.Shared.Nonces
-import External.tls13_draft21.Shared.Signature
+import External.tls13_draft21.Shared.Handshake.Transcript
+import External.tls13_draft21.Shared.Handshake.Nonces
+import External.tls13_draft21.Shared.Authentication.Signature
 import External.tls13_draft21.proofs.auth_helpers.Theory
 import TamarinDyLean.ProtocolProofs.IndexedBudget
 import TamarinDyLean.ProtocolProofs.FreshAction

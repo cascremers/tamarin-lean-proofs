@@ -135,6 +135,8 @@ Start in the study directory for the indexed result. A local `Shared/` directory
 | RFID | [Challenge ordering](Distribution/Shared/RFID/ChallengeOrder.lean) | Studies import the lemma directly. |
 | SAPIC | [Feature tests](Distribution/Shared/SAPIC/FeatureTests.lean) and [trace lemmas](Distribution/Shared/SAPIC/TraceLemmas.lean) | Studies import the declarations for reasoning about translated processes. |
 
+For [TLS 1.3 draft 21](External/tls13_draft21/), start with [model checks](External/tls13_draft21/Shared/ModelChecks/) or follow the imports for the [handshake](External/tls13_draft21/Shared/Handshake/), [key schedule](External/tls13_draft21/Shared/KeySchedule/), [authentication](External/tls13_draft21/Shared/Authentication/), [secrecy](External/tls13_draft21/Shared/Secrecy/) and [resumption](External/tls13_draft21/Shared/Resumption/). These folders group related proofs. Dependencies can cross folders.
+
 ### Embedded sources and incremental builds
 
 Some proof commands use `include_str` to read Lean declarations as text and check them in another theory. Lake needs explicit file dependencies for these reads. For modules under [`ProofReuse/`](ProofReuse/), [proof_inputs.py](../proof_inputs.py) derives each library’s `needs` from the paths in the module. For example, [Yahalom/SessionKey.lean](ProofReuse/Yahalom/SessionKey.lean) embeds the [session key proof](Distribution/examples/features/auto_sources/spore/Yahalom/YahalomSessionKeyProofs.lean). A change to that proof invalidates the helper and its [consumer](Distribution/examples/features/auto_sources/spore/Shared/YahalomProofCommands.lean).

@@ -1,7 +1,7 @@
-import External.tls13_draft21.Shared.Authentication
-import External.tls13_draft21.Shared.Finished
-import External.tls13_draft21.Shared.Identity
-import External.tls13_draft21.Shared.Order
+import External.tls13_draft21.Shared.Authentication.Authentication
+import External.tls13_draft21.Shared.Handshake.Finished
+import External.tls13_draft21.Shared.Resumption.Identity
+import External.tls13_draft21.Shared.ModelChecks.Order
 import External.tls13_draft21.proofs.secret_helpers_misc.Theory
 import TamarinDyLean.ProtocolProofs.IndexedBudget
 import TamarinDyLean.ProtocolProofs.FreshAction

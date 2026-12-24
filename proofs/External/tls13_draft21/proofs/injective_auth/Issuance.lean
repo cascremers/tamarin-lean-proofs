@@ -1,4 +1,4 @@
-import External.tls13_draft21.Shared.KeyAgreement
+import External.tls13_draft21.Shared.KeySchedule.KeyAgreement
 
 set_option maxHeartbeats 6000000
 set_option maxRecDepth 8192

@@ -1,4 +1,4 @@
-import External.tls13_draft21.Shared.Signature
+import External.tls13_draft21.Shared.Authentication.Signature
 import External.tls13_draft21.proofs.uniqueness.Theory
 import TamarinDyLean.ProtocolProofs.IndexedBudget
 import TamarinDyLean.ProtocolProofs.FreshAction
