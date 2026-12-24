@@ -12,7 +12,9 @@ cd proofs
 lake build Distribution/examples/Tutorial/Theorems/Client_auth.lean
 ```
 
-To recheck any other result, find its theory, flags and lemma in [index.tsv](index.tsv). Pass the path from the `proof` column to `lake build`. Omit the leading `proofs/` because you are already in that directory. Lean checks the theorem and its imports. The `implementation` column points to the file containing the proof.
+For [original models](../new-models/), run `lake build NewModels` from `proofs/` or follow the individual study’s recheck instructions. These proofs live in [`NewModels/`](NewModels/) and are outside the frozen index.
+
+To recheck an indexed result, find its theory, flags and lemma in [index.tsv](index.tsv). Pass the path from the `proof` column to `lake build`. Omit the leading `proofs/` because you are already in that directory. Lean checks the theorem and its imports. The `implementation` column points to the file containing the proof.
 
 To check which axioms the result uses, copy the file you passed to `lake build` (the `proof` column) to `Copy.lean` in the `proofs` directory. Append `#print axioms` followed by the full name that appears after `theorem` in that file. For the example above, run
 
@@ -108,7 +110,8 @@ Each replay imports its study’s `ReplayModel.lean`. For example, the [tutorial
 | [`SharedResults.lean`](Distribution/examples/ake/bilinear/RYY/SharedResults.lean) | Trace results used by other proofs or published for multiple theories. |
 | [`Distribution/Shared/`](Distribution/Shared/) | Models, lemmas and invariants shared across distribution studies. |
 | [`ProofReuse/`](ProofReuse/) | Source text and commands for rechecking proof fragments across models, grouped by protocol family. |
-| [`Tests/Correspondence`](Tests/Correspondence/) | Separate checks of the correspondence between the two formulations for [selected theories](Tests/Correspondence/CorpusSample/modules.tsv). |
+| [`Tests/Regression/`](Tests/Regression/) | Regression tests for Tamarin syntax, semantics and verdicts, grouped by topic alongside their inputs. |
+| [`Tests/Correspondence/`](Tests/Correspondence/) | Separate checks of the correspondence between the two formulations for [selected theories](Tests/Correspondence/CorpusSample/modules.tsv). |
 
 The test libraries use `Tests/` as their source root. Their module names start with `Regression` or `Correspondence`. Run `lake build Regression` from `proofs/` to check the regression cases.
 
@@ -150,6 +153,6 @@ Some proof commands use `include_str` to read Lean declarations as text and chec
 
 After moving a helper or changing the files it reads, run `python3 proof_inputs.py --write` at the repository root and commit the updated Lake configurations. The offline checker verifies both generated sections. The [direct build](../direct-build/lakefile.toml) registers only the helpers its selected proofs use. When a direct proof starts using a new helper, include its module and any imported helpers in `DIRECT` in [proof_inputs.py](../proof_inputs.py) before regenerating. The [target scanner](../direct-build/Targets.lean) checks that those modules are available in that package.
 
-Keep source readers outside the `Distribution.+` and `External.+` library globs so bulk builds also use their dedicated dependencies. For example, the [printed POIDC proof](Distribution/examples/asiaccs20_POIDC/proofs/PROOF_POIDC/AsiaCCS20POIDCPrintedExecutableProofs.lean) imports the [source of the steps](ProofReuse/POIDC/AsiaCCS/POIDCSteps.lean) and rechecks them in its own theory.
+Keep source readers in [`ProofReuse/`](ProofReuse/), outside the `Distribution.+`, `External.+` and `NewModels.+` library globs and the test libraries. This lets Lake track each reader’s file dependencies during bulk builds. For example, the [printed POIDC proof](Distribution/examples/asiaccs20_POIDC/proofs/PROOF_POIDC/AsiaCCS20POIDCPrintedExecutableProofs.lean) imports the [source of the steps](ProofReuse/POIDC/AsiaCCS/POIDCSteps.lean) and rechecks them in its own theory.
 
 The [command elaborator](ProofReuse/Commands.lean) rechecks selected Lean declarations and the [replay helper](ProofReuse/ReplaySteps.lean) rechecks a sequence of steps. Each calling theory is responsible for its own semantic statement.

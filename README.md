@@ -71,7 +71,7 @@ cd proofs
 lake build Distribution/examples/Tutorial/Theorems/Client_auth.lean
 ```
 
-[Check the exact theorem and axioms](proofs/README.md) before relying on a result. A bare `lake build` in `proofs/` requests the entire collection. Several 5G proofs need tens of GB of RAM and can take over an hour each.
+[Check the exact theorem and axioms](proofs/README.md) before relying on a result. In `proofs/`, a bare `lake build` runs the default `TamarinProofs` target, which checks all indexed proofs. Several 5G proofs need tens of GB of RAM and can take over an hour each. The [original models](new-models/) and [test libraries](proofs/README.md#directory-guide) have separate build targets.
 
 ## Use independent checkouts
 
