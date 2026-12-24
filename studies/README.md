@@ -34,6 +34,7 @@ Other proofs establish the trace property directly or replay a trace found by Ta
 
 | Modules | Purpose |
 | --- | --- |
+| [`Distribution/`](Distribution/) | Theories grouped by source path. Compare the [DH](Distribution/examples/ake/dh/NAXOS_eCK/Proofs.lean) and [CSF12](Distribution/examples/csf12/NAXOS_eCK/Proofs.lean) NAXOS proofs. Lake builds each module independently so both theories can retain their original namespace. |
 | [`TamarinTests`](TamarinTests/) and [`TamarinTestsAlt`](TamarinTestsAlt/) through [`TamarinTestsAlt5`](TamarinTestsAlt5/) | Theories from the Tamarin distribution and their proofs. Separate libraries keep theories with the same name from being imported together. |
 | [`TamarinTests5G`](TamarinTests5G/) | 5G AKA theories and proofs. Lake builds the modules separately because many theories share the same name. |
 | [`TamarinTestsConfig`](TamarinTestsConfig/) | Theories and proofs for particular combinations of `-D` flags. The [case descriptors](../corpus/README.md#case-descriptors) identify the configurations. |

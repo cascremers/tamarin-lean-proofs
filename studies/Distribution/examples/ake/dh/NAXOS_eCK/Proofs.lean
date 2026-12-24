@@ -1,30 +1,17 @@
 /-
-  Design document §16 (D68): `eCK_key_secrecy` of `examples/csf12/NAXOS_eCK.spthy` (NAXOS in the
-  eCK model: the exponents are hashes `h1(<esk, lk>)` of an ephemeral and a long-term key), proven
-  with Bob DyLean's methodology.
+  Design document §16 (D70): `eCK_key_secrecy` of `examples/ake/dh/NAXOS_eCK.spthy` (NAXOS in the
+  eCK model, the October 2012 version: `Accept(s, k)` without agents, a session identifier
+  `Sid(s, <own, peer, sent, received, role>)`, and no `Match` action), proven with Bob DyLean's
+  methodology, without hypotheses, as for `examples/csf12/NAXOS_eCK.spthy` (`NAXOSeCKProofs`).
 
-  The labels: long-term keys are corrupt once `LtkRev` of their agent is logged, ephemeral keys
-  once `EphkRev` of them is; an exponent `h1(<esk, lk>)` once both are (the meet of its arguments,
-  as for any free constructor); `h2` is a key derivation whose label is corrupt also once a
-  session that accepted the key revealed it.
-
-  The initiator's key is `h2(<Y^lkI, pkR^x, Y^x, I, R>)` with `x = h1(<eskI, lkI>)` (the
-  responder's is symmetric). If the attacker knows it, either all components are corrupt, or a
-  session that accepted the same key revealed it.
-  * All corrupt: with a matching session (whose half-key is `Y = g^y`), `Y^x = g^(y*x)` needs `x`
-    or `y`, which the eCK conditions on a matching session exclude; without one, `pkR^x` needs the
-    peer's key or `x`, which the conditions without a matching session exclude.
-  * A revealed session with the same key is the test session (equal `pkR^x` give equal `x`), or a
-    responder whose received `X'` and half-key are the test's, so a matching session. An agent may
-    have several keys: if the responder used another key of `R`, then `X'^lkR' = (g^lR)^x` makes
-    `X' = g^(lR*x/lkR')`, which the third component rules out when a session matches, and which the
-    attacker could not have sent otherwise, as `R`'s keys are not revealed (`pub_two_atoms`).
-  The test session's `Match` actions are those of one rule instance (`match_same_event`, from
-  `Linear` and the uniqueness of fresh values), so a matching session matches the test's own.
-
-  Proven for this theory, not assumed (`#tamarin_disjointness`, D70): `BytesDisjoint` (design document §17, item 2); `TraceDisjoint` (§17, item 1).
+  The labels: long-term keys are corrupt once `RevealLtk` of their agent is logged, ephemeral keys
+  once `RevealEphk` of them is; an exponent `h1(<esk, lk>)` once both are; `h2` is a key derivation
+  whose label is corrupt also once a session that accepted the key revealed it. A matching session is
+  one whose `Sid` has the test's agents and half-keys swapped and the other role; the test session's
+  `Sid` actions are those of one rule instance (`sid_same_event`), so the lemma's `Sid` is the test's
+  own. The case analysis is that of `NAXOSeCKProofs`, regrouped along the simplified eCK conditions.
 -/
-import TamarinTests.NAXOSeCK
+import Distribution.examples.ake.dh.NAXOS_eCK.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.Traces.Origin
 import TamarinDyLean.ProtocolProofs.DHNormal
@@ -41,16 +28,16 @@ namespace NAXOS_eCK
 
 /-! ## One instance per session -/
 
-/-- **The `Match` actions of a session are those of one rule instance**: an initiator's (of
+/-- **The `Sid` actions of a session are those of one rule instance**: an initiator's (of
     `Init_2`, which consumes the linear `Init_1` fact of its ephemeral key, stored once) or a
     responder's (of `Resp_1`, which generates its ephemeral key). -/
-theorem match_same_event (hd : TraceDisjoint Fact Action) {tr : ExecTrace} (hr : tr.Reachable transition)
+theorem sid_same_event (hd : TraceDisjoint Fact Action) {tr : ExecTrace} (hr : tr.Reachable transition)
     (hlin : Linear Action tr) {i i' : Nat} {s ms ms' : Bytes}
-    (h : ActionAt tr i (LAction.user (Action.Match s ms))) (h' : ActionAt tr i' (LAction.user (Action.Match s ms'))) :
+    (h : ActionAt tr i (LAction.user (Action.Sid s ms))) (h' : ActionAt tr i' (LAction.user (Action.Sid s ms'))) :
     i = i' := by
   obtain ⟨es, rfl, hes⟩ := build_of_reachable hd hr
   have hl := (linear_build hd es).1 hlin
-  have key : ∀ x ms0, ActionAt (build es) x (.user (Action.Match s ms0)) →
+  have key : ∀ x ms0, ActionAt (build es) x (.user (Action.Sid s ms0)) →
       (∃ pre σ hs, StepAt rules es pre Resp_1 σ hs ∧ x = pre.length + 1 ∧ s = freshValue (pre.length + 0) 32) ∨
       (∃ ri h0 pre0 σ0 hs0, es[x]? = some (.ev ri) ∧ ri.linear[0]? = some h0 ∧
         StepAt rules es pre0 Init_1 σ0 hs0 ∧ h0 = pre0.length + Init_1.nFresh + 1 + 0 ∧ s = freshValue (pre0.length + 0) 32) := by
@@ -61,12 +48,12 @@ theorem match_same_event (hd : TraceDisjoint Fact Action) {tr : ExecTrace} (hr :
     · simp [generate_ltk] at hact
     · simp [Init_1] at hact
     · simp only [Init_2, List.mem_cons, List.not_mem_nil, or_false, reduceCtorEq, false_or,
-        Action.Match.injEq] at hact
+        Action.Sid.injEq] at hact
       obtain ⟨rfl, -⟩ := hact
       have hl3 : hs.length = 3 := by have := hstep.checks.1; simpa [Init_2] using this
       match hs, hl3 with
       | [h1, h2, h3], _ =>
-        obtain ⟨-, hst⟩ := hstep.prem (Prem.linear (.user (Fact.Init_1 σ.eskI σ.I σ.R σ.lkI σ.hkI)), h1)
+        obtain ⟨-, hst⟩ := hstep.prem (Prem.linear (.user (Fact.Init_1 σ.ex σ.A σ.B σ.ea)), h1)
           (by simp [Init_2])
         obtain ⟨pre0, r0, σ0, hs0, c, hc, hstep0, hf, rfl⟩ := fact_origin hes hst
         rcases mem_rules hstep0.mem with rfl | rfl | rfl | rfl | rfl | rfl | rfl
@@ -80,7 +67,7 @@ theorem match_same_event (hd : TraceDisjoint Fact Action) {tr : ExecTrace} (hr :
             simp only [List.getElem_cons_zero, Fact.Init_1.injEq] at hf
             refine .inr ⟨_, _, pre0, σ0, hs0, hri, by simp [Rule.instAt, mkInstance, Init_2, Prem.isLinear],
               hstep0, rfl, ?_⟩
-            (rw [← hf.1]; try dsimp only [Init_1.eskI, Init_1.exI, Init_1.hkI]; rw [freshVec_get _ _ 0 (by decide)])
+            (rw [← hf.1]; try dsimp only [Init_1.X, Init_1.ex]; rw [freshVec_get _ _ 0 (by decide)])
           | 1, _ => simp at hf
         · simp [Init_2] at hc hf
         · simp only [Resp_1, List.length_cons, List.length_nil] at hc hf
@@ -91,7 +78,7 @@ theorem match_same_event (hd : TraceDisjoint Fact Action) {tr : ExecTrace} (hr :
         · simp [Ltk_reveal] at hc
         · simp [Ephk_reveal] at hc
     · simp only [Resp_1, List.mem_cons, List.not_mem_nil, or_false, reduceCtorEq, false_or,
-        Action.Match.injEq] at hact
+        Action.Sid.injEq] at hact
       obtain ⟨rfl, -⟩ := hact
       exact .inl ⟨pre, σ, hs, hstep, rfl, freshVec_get _ _ 0 (by decide)⟩
     · simp [Sessk_reveal] at hact
@@ -110,26 +97,26 @@ theorem match_same_event (hd : TraceDisjoint Fact Action) {tr : ExecTrace} (hr :
 /-! ## Labels, usages and the messages -/
 
 def ltkLabel (A : Bytes) : Label where
-  IsCorrupt tr := ∃ i, ActionAt tr i (LAction.user (Action.LtkRev A))
+  IsCorrupt tr := ∃ i, ActionAt tr i (LAction.user (Action.RevealLtk A))
   isCorrupt_mono _ _ hle := fun ⟨i, h⟩ => ⟨i, actionAt_later hle h⟩
 
 def ltkUsage (A : Bytes) : Usage := { type := "NAXOSLtk", tag := "", data := some A }
 
 def ephLabel (s : Bytes) : Label where
-  IsCorrupt tr := ∃ i, ActionAt tr i (LAction.user (Action.EphkRev s))
+  IsCorrupt tr := ∃ i, ActionAt tr i (LAction.user (Action.RevealEphk s))
   isCorrupt_mono _ _ hle := fun ⟨i, h⟩ => ⟨i, actionAt_later hle h⟩
 
 def ephUsage : Usage := { type := "NAXOSEph", tag := "", data := none }
 
 /-- The session `tid` accepted the key `k`. -/
-def derived (tr : ExecTrace) (tid k : Bytes) : Prop := ∃ j A B, ActionAt tr j (LAction.user (Action.Accept tid A B k))
+def derived (tr : ExecTrace) (tid k : Bytes) : Prop := ∃ j, ActionAt tr j (LAction.user (Action.Accept tid k))
 
 theorem derived_later {tr1 tr2 : ExecTrace} (hle : tr1 ≤ tr2) {tid k : Bytes} (h : derived tr1 tid k) :
     derived tr2 tid k :=
-  let ⟨j, A, B, h⟩ := h; ⟨j, A, B, actionAt_later hle h⟩
+  let ⟨j, h⟩ := h; ⟨j, actionAt_later hle h⟩
 
 def revLabel (k : Bytes) : Label where
-  IsCorrupt tr := ∃ tid i, ActionAt tr i (LAction.user (Action.SesskRev tid)) ∧ derived tr tid k
+  IsCorrupt tr := ∃ tid i, ActionAt tr i (LAction.user (Action.RevealSessk tid)) ∧ derived tr tid k
   isCorrupt_mono _ _ hle := fun ⟨tid, i, hi, hd⟩ => ⟨tid, i, actionAt_later hle hi, derived_later hle hd⟩
 
 instance preds : AppPreds where
@@ -169,32 +156,30 @@ def ephOk (e : Bytes) (tr : ProofTrace) : Prop :=
   e.Invariant tr ∧ e.label tr = ephLabel e ∧ e.HasUsage ephUsage tr
 
 /-- An initiator accepted. -/
-def accI (s I R k : Bytes) (acts : List (LAction Action)) (tr : ProofTrace) : Prop :=
-  k.Invariant tr ∧ ∃ lkI lR Y, ltkOk lkI I tr ∧ isFresh lkI = true ∧ ltkOk lR R tr ∧ isFresh lR = true ∧
+def accI (s k : Bytes) (acts : List (LAction Action)) (tr : ProofTrace) : Prop :=
+  k.Invariant tr ∧ ∃ I R lkI lR Y, ltkOk lkI I tr ∧ isFresh lkI = true ∧ ltkOk lR R tr ∧ isFresh lR = true ∧
     ephOk s tr ∧ isFresh s = true ∧ IsNormal sig Y ∧ Y.Publishable tr ∧ k = keyI Y lkI lR (hx s lkI) I R ∧
-    acts = [LAction.user (Action.Accept s I R k),
-      LAction.user (Action.Sid s ⟪pub "Init", I, R, gx (hx s lkI), Y⟫),
-      LAction.user (Action.Match s ⟪pub "Resp", R, I, gx (hx s lkI), Y⟫)]
+    acts = [LAction.user (Action.Accept s k),
+      LAction.user (Action.Sid s ⟪I, R, gx (hx s lkI), Y, pub "Init"⟫)]
 
 /-- A responder accepted. -/
-def accR (s R I k : Bytes) (acts : List (LAction Action)) (tr : ProofTrace) : Prop :=
-  k.Invariant tr ∧ ∃ lkR lI X, ltkOk lkR R tr ∧ isFresh lkR = true ∧ ltkOk lI I tr ∧ isFresh lI = true ∧
+def accR (s k : Bytes) (acts : List (LAction Action)) (tr : ProofTrace) : Prop :=
+  k.Invariant tr ∧ ∃ R I lkR lI X, ltkOk lkR R tr ∧ isFresh lkR = true ∧ ltkOk lI I tr ∧ isFresh lI = true ∧
     ephOk s tr ∧ isFresh s = true ∧ IsNormal sig X ∧ X.Publishable tr ∧ k = keyR X lkR lI (hx s lkR) I R ∧
-    acts = [LAction.user (Action.Accept s R I k),
-      LAction.user (Action.Sid s ⟪pub "Resp", R, I, X, gx (hx s lkR)⟫),
-      LAction.user (Action.Match s ⟪pub "Init", I, R, X, gx (hx s lkR)⟫)]
+    acts = [LAction.user (Action.Accept s k),
+      LAction.user (Action.Sid s ⟪R, I, gx (hx s lkR), X, pub "Resp"⟫)]
 
 /-- A session's `Sid`: its own half-key is `g^h1(<s, l>)` for a key `l` of its agent. -/
 def sidOk (s ms : Bytes) (tr : ProofTrace) : Prop :=
-  ((∃ I R l Y, ms = ⟪pub "Init", I, R, gx (hx s l), Y⟫ ∧ ltkOk l I tr ∧ isFresh l = true) ∨
-    (∃ R I l X, ms = ⟪pub "Resp", R, I, X, gx (hx s l)⟫ ∧ ltkOk l R tr ∧ isFresh l = true)) ∧
+  ((∃ I R l Y, ms = ⟪I, R, gx (hx s l), Y, pub "Init"⟫ ∧ ltkOk l I tr ∧ isFresh l = true) ∨
+    (∃ R I l X, ms = ⟪R, I, gx (hx s l), X, pub "Resp"⟫ ∧ ltkOk l R tr ∧ isFresh l = true)) ∧
     ephOk s tr ∧ isFresh s = true
 
 instance factInv : FactInv Fact where
   inv f tr := match f with
     | .Ltk A l => ltkOk l A tr
     | .Pk A p => ∃ l, p = gx l ∧ ltkOk l A tr ∧ isFresh l = true
-    | .Init_1 e I _ l hk => ltkOk l I tr ∧ isFresh l = true ∧ ephOk e tr ∧ isFresh e = true ∧ hk = gx (hx e l)
+    | .Init_1 e I _ l => ltkOk l I tr ∧ isFresh l = true ∧ ephOk e tr ∧ isFresh e = true
     | .Ephk s ek => ek = s ∧ ephOk s tr
     | .Sessk tid k => k.Invariant tr ∧ (∃ x, k = node "h2" [x]) ∧ derived tr.erase tid k
   inv_later := by
@@ -203,9 +188,9 @@ instance factInv : FactInv Fact where
     cases f with
     | Ltk A l => exact lift3 hle h
     | Pk A p => obtain ⟨l, rfl, h, hf⟩ := h; exact ⟨l, rfl, lift3 hle h, hf⟩
-    | Init_1 e I R l hk =>
-      obtain ⟨hl, hlf, he', hef, hk⟩ := h
-      exact ⟨lift3 hle hl, hlf, lift3 hle he', hef, hk⟩
+    | Init_1 e I R l =>
+      obtain ⟨hl, hlf, he', hef⟩ := h
+      exact ⟨lift3 hle hl, hlf, lift3 hle he', hef⟩
     | Ephk s ek => obtain ⟨rfl, h⟩ := h; exact ⟨rfl, lift3 hle h⟩
     | Sessk tid k =>
       obtain ⟨hk, hx, hd⟩ := h
@@ -213,7 +198,7 @@ instance factInv : FactInv Fact where
 
 instance actInv : ActInv Action where
   inv a acts tr := match a with
-    | .Accept s A B k => accI s A B k acts tr ∨ accR s A B k acts tr
+    | .Accept s k => accI s k acts tr ∨ accR s k acts tr
     | .Sid s ms => sidOk s ms tr
     | _ => True
 
@@ -399,18 +384,18 @@ theorem generate_ok (hbd : BytesDisjoint) :
 theorem init1_ok (hbd : BytesDisjoint) : RuleInvF Init_1 (fun _ _ => (fun v => ephLabel v, ephUsage)) := ⟨by
   intro σ hs fr tr hwf _ hfr hpos _ hprems
   obtain ⟨-, hlf, -⟩ := hwf
-  have hp := hprems (Prem.persistent (LFact.user (Fact.Ltk σ.I σ.lkI))) (by simp [Init_1])
+  have hp := hprems (Prem.persistent (LFact.user (Fact.Ltk σ.A σ.ea))) (by simp [Init_1])
   simp only [Prem.fact, stateInv_user] at hp
   refine ⟨by simp [eventInv_mkInstance, Init_1], ?_⟩
   intro tr' hle _ _
   have he : ephOk fr[0] tr' := lift3 hle (hfr 0 (by decide))
   have hef := (hpos 0 (by decide)).1
-  have hl : ltkOk σ.lkI σ.I tr' := lift3 hle hp
+  have hl : ltkOk σ.ea σ.A tr' := lift3 hle hp
   refine ⟨?_, ?_⟩
   · intro c hc
     simp only [Init_1, List.mem_cons, List.not_mem_nil, or_false] at hc
     rcases hc with rfl | rfl
-    · exact ⟨hl, hlf, he, hef, rfl⟩
+    · exact ⟨hl, hlf, he, hef⟩
     · exact ⟨rfl, he⟩
   · intro m hm
     simp only [Init_1, List.mem_singleton] at hm
@@ -419,51 +404,50 @@ theorem init1_ok (hbd : BytesDisjoint) : RuleInvF Init_1 (fun _ _ => (fun v => e
 
 theorem init2_ok (hbd : BytesDisjoint) : RuleInv Init_2 (fun _ _ => (fun _ => Label.pub, Usage.nothing)) := ⟨by
   intro σ hs fr tr hwf _ _ _ hprems
-  obtain ⟨-, hI, hR, -, -, -, hYn⟩ := hwf
-  have h1 := hprems (Prem.linear (LFact.user (Fact.Init_1 σ.eskI σ.I σ.R σ.lkI σ.hkI))) (by simp [Init_2])
+  obtain ⟨-, hI, hR, -, -, hYn⟩ := hwf
+  have h1 := hprems (Prem.linear (LFact.user (Fact.Init_1 σ.ex σ.A σ.B σ.ea))) (by simp [Init_2])
   simp only [Prem.fact, stateInv_user] at h1
-  obtain ⟨hl, hlf, he, hef, hhk⟩ := h1
-  have h2 := hprems (Prem.persistent (LFact.user (Fact.Pk σ.R σ.pkR))) (by simp [Init_2])
+  obtain ⟨hl, hlf, he, hef⟩ := h1
+  have h2 := hprems (Prem.persistent (LFact.user (Fact.Pk σ.B σ.KB))) (by simp [Init_2])
   simp only [Prem.fact, stateInv_user] at h2
   obtain ⟨lR, hpk, hlR, hlRf⟩ := h2
   have h3 := hprems (Prem.linear (LFact.In σ.Y)) (by simp [Init_2])
   simp only [Prem.fact, stateInv_In] at h3
   have hxi := hx_Invariant he.1 hl.1
-  have hpki : σ.pkR.Invariant tr := by rw [hpk]; exact (gx_publishable hbd (da_fresh hbd hlRf) hlR.1).1
-  have hk : h2(⟪(σ.Y) ^ₜ (σ.lkI), (σ.pkR) ^ₜ (hx σ.eskI σ.lkI),
-      (σ.Y) ^ₜ (hx σ.eskI σ.lkI), σ.I, σ.R⟫).Invariant tr :=
+  have hpki : σ.KB.Invariant tr := by rw [hpk]; exact (gx_publishable hbd (da_fresh hbd hlRf) hlR.1).1
+  have hk : h2(⟪(σ.Y) ^ₜ (σ.ea), (σ.KB) ^ₜ (hx σ.ex σ.ea),
+      (σ.Y) ^ₜ (hx σ.ex σ.ea), σ.A, σ.B⟫).Invariant tr :=
     key_Invariant (by simp) (by
       simp only [List.mem_cons, List.not_mem_nil, or_false, forall_eq_or_imp, forall_eq]
       exact ⟨exp_Inv h3.1 hl.1, exp_Inv hpki hxi, exp_Inv h3.1 hxi, (isPub_publishable hI tr).1,
         (isPub_publishable hR tr).1⟩)
-  have hacc : accI σ.eskI σ.I σ.R h2(⟪(σ.Y) ^ₜ (σ.lkI),
-      (σ.pkR) ^ₜ (hx σ.eskI σ.lkI), (σ.Y) ^ₜ (hx σ.eskI σ.lkI), σ.I, σ.R⟫)
+  have hacc : accI σ.ex h2(⟪(σ.Y) ^ₜ (σ.ea),
+      (σ.KB) ^ₜ (hx σ.ex σ.ea), (σ.Y) ^ₜ (hx σ.ex σ.ea), σ.A, σ.B⟫)
       ((Init_2.actions σ fr).map LAction.user) tr :=
-    ⟨hk, σ.lkI, lR, σ.Y, hl, hlf, hlR, hlRf, he, hef, hYn, h3, by rw [hpk], by simp [Init_2, hhk]⟩
+    ⟨hk, σ.A, σ.B, σ.ea, lR, σ.Y, hl, hlf, hlR, hlRf, he, hef, hYn, h3, by rw [hpk], by simp [Init_2]⟩
   refine ⟨?_, ?_⟩
   · rw [eventInv_mkInstance]
     intro a ha
     simp only [Init_2, List.mem_cons, List.not_mem_nil, or_false] at ha
-    rcases ha with rfl | rfl | rfl
+    rcases ha with rfl | rfl
     · exact .inl hacc
-    · exact ⟨.inl ⟨σ.I, σ.R, σ.lkI, σ.Y, by rw [hhk], hl, hlf⟩, he, hef⟩
-    · trivial
+    · exact ⟨.inl ⟨σ.A, σ.B, σ.ea, σ.Y, rfl, hl, hlf⟩, he, hef⟩
   intro tr' hle _ hlog
-  obtain ⟨j, hj⟩ := actionAt_of_logged hlog (a := Action.Accept σ.eskI σ.I σ.R h2(tuple sig
-    [(σ.Y) ^ₜ (σ.lkI), (σ.pkR) ^ₜ (hx σ.eskI σ.lkI), (σ.Y) ^ₜ (hx σ.eskI σ.lkI), σ.I, σ.R]))
+  obtain ⟨j, hj⟩ := actionAt_of_logged hlog (a := Action.Accept σ.ex h2(tuple sig
+    [(σ.Y) ^ₜ (σ.ea), (σ.KB) ^ₜ (hx σ.ex σ.ea), (σ.Y) ^ₜ (hx σ.ex σ.ea), σ.A, σ.B]))
     (by simp only [Init_2]; exact List.mem_cons_self)
   refine ⟨?_, by simp [Init_2]⟩
   intro c hc
   simp only [Init_2, List.mem_singleton] at hc
   subst hc
-  exact ⟨Bytes.Invariant.mono_fast _ _ _ hle hk, ⟨_, eh2 _⟩, j, σ.I, σ.R, hj⟩⟩
+  exact ⟨Bytes.Invariant.mono_fast _ _ _ hle hk, ⟨_, eh2 _⟩, j, hj⟩⟩
 
 theorem resp1_ok (hbd : BytesDisjoint) : RuleInvF Resp_1 (fun _ _ => (fun v => ephLabel v, ephUsage)) := ⟨by
   intro σ hs fr tr hwf _ hfr hpos _ hprems
   obtain ⟨hR, hlf, hI, -, hXn⟩ := hwf
-  have h1 := hprems (Prem.persistent (LFact.user (Fact.Ltk σ.R σ.lkR))) (by simp [Resp_1])
+  have h1 := hprems (Prem.persistent (LFact.user (Fact.Ltk σ.B σ.eb))) (by simp [Resp_1])
   simp only [Prem.fact, stateInv_user] at h1
-  have h2 := hprems (Prem.persistent (LFact.user (Fact.Pk σ.I σ.pkI))) (by simp [Resp_1])
+  have h2 := hprems (Prem.persistent (LFact.user (Fact.Pk σ.A σ.KA))) (by simp [Resp_1])
   simp only [Prem.fact, stateInv_user] at h2
   obtain ⟨lI, hpk, hlI, hlIf⟩ := h2
   have h3 := hprems (Prem.linear (LFact.In σ.X)) (by simp [Resp_1])
@@ -471,35 +455,34 @@ theorem resp1_ok (hbd : BytesDisjoint) : RuleInvF Resp_1 (fun _ _ => (fun v => e
   have he : ephOk fr[0] tr := hfr 0 (by decide)
   have hef := (hpos 0 (by decide)).1
   have hyi := hx_Invariant he.1 h1.1
-  have hpki : σ.pkI.Invariant tr := by rw [hpk]; exact (gx_publishable hbd (da_fresh hbd hlIf) hlI.1).1
-  have hk : h2(⟪(σ.pkI) ^ₜ (hx fr[0] σ.lkR), (σ.X) ^ₜ (σ.lkR),
-      (σ.X) ^ₜ (hx fr[0] σ.lkR), σ.I, σ.R⟫).Invariant tr :=
+  have hpki : σ.KA.Invariant tr := by rw [hpk]; exact (gx_publishable hbd (da_fresh hbd hlIf) hlI.1).1
+  have hk : h2(⟪(σ.KA) ^ₜ (hx fr[0] σ.eb), (σ.X) ^ₜ (σ.eb),
+      (σ.X) ^ₜ (hx fr[0] σ.eb), σ.A, σ.B⟫).Invariant tr :=
     key_Invariant (by simp) (by
       simp only [List.mem_cons, List.not_mem_nil, or_false, forall_eq_or_imp, forall_eq]
       exact ⟨exp_Inv hpki hyi, exp_Inv h3.1 h1.1, exp_Inv h3.1 hyi, (isPub_publishable hI tr).1,
         (isPub_publishable hR tr).1⟩)
-  have hacc : accR fr[0] σ.R σ.I h2(⟪(σ.pkI) ^ₜ (hx fr[0] σ.lkR),
-      (σ.X) ^ₜ (σ.lkR), (σ.X) ^ₜ (hx fr[0] σ.lkR), σ.I, σ.R⟫)
+  have hacc : accR fr[0] h2(⟪(σ.KA) ^ₜ (hx fr[0] σ.eb),
+      (σ.X) ^ₜ (σ.eb), (σ.X) ^ₜ (hx fr[0] σ.eb), σ.A, σ.B⟫)
       ((Resp_1.actions σ fr).map LAction.user) tr :=
-    ⟨hk, σ.lkR, lI, σ.X, h1, hlf, hlI, hlIf, he, hef, hXn, h3, by rw [hpk], rfl⟩
+    ⟨hk, σ.B, σ.A, σ.eb, lI, σ.X, h1, hlf, hlI, hlIf, he, hef, hXn, h3, by rw [hpk], rfl⟩
   refine ⟨?_, ?_⟩
   · rw [eventInv_mkInstance]
     intro a ha
     simp only [Resp_1, List.mem_cons, List.not_mem_nil, or_false] at ha
-    rcases ha with rfl | rfl | rfl
+    rcases ha with rfl | rfl
     · exact .inr hacc
-    · exact ⟨.inr ⟨σ.R, σ.I, σ.lkR, σ.X, rfl, h1, hlf⟩, he, hef⟩
-    · trivial
+    · exact ⟨.inr ⟨σ.B, σ.A, σ.eb, σ.X, rfl, h1, hlf⟩, he, hef⟩
   intro tr' hle _ hlog
-  obtain ⟨j, hj⟩ := actionAt_of_logged ⟨_, hlog⟩ (a := Action.Accept fr[0] σ.R σ.I h2(tuple sig
-    [(σ.pkI) ^ₜ (hx fr[0] σ.lkR), (σ.X) ^ₜ (σ.lkR), (σ.X) ^ₜ (hx fr[0] σ.lkR), σ.I, σ.R]))
+  obtain ⟨j, hj⟩ := actionAt_of_logged ⟨_, hlog⟩ (a := Action.Accept fr[0] h2(tuple sig
+    [(σ.KA) ^ₜ (hx fr[0] σ.eb), (σ.X) ^ₜ (σ.eb), (σ.X) ^ₜ (hx fr[0] σ.eb), σ.A, σ.B]))
     (by simp only [Resp_1]; exact List.mem_cons_self)
   refine ⟨?_, ?_⟩
   · intro c hc
     simp only [Resp_1, List.mem_cons, List.not_mem_nil, or_false] at hc
     rcases hc with rfl | rfl
     · exact ⟨rfl, lift3 hle he⟩
-    · exact ⟨Bytes.Invariant.mono_fast _ _ _ hle hk, ⟨_, eh2 _⟩, j, σ.R, σ.I, hj⟩
+    · exact ⟨Bytes.Invariant.mono_fast _ _ _ hle hk, ⟨_, eh2 _⟩, j, hj⟩
   · intro m hm
     simp only [Resp_1, List.mem_singleton] at hm
     subst hm
@@ -507,7 +490,7 @@ theorem resp1_ok (hbd : BytesDisjoint) : RuleInvF Resp_1 (fun _ _ => (fun v => e
 
 theorem sessk_ok : RuleInv Sessk_reveal (fun _ _ => (fun _ => Label.pub, Usage.nothing)) := ⟨by
   intro σ hs fr tr _ _ _ _ hprems
-  have h := hprems (Prem.persistent (LFact.user (Fact.Sessk σ.tid σ.k))) (by simp [Sessk_reveal])
+  have h := hprems (Prem.persistent (LFact.user (Fact.Sessk σ.s σ.k))) (by simp [Sessk_reveal])
   simp only [Prem.fact, stateInv_user] at h
   obtain ⟨hk, ⟨x, hkx⟩, hd⟩ := h
   refine ⟨by simp [eventInv_mkInstance, Sessk_reveal, ActInv.inv], ?_⟩
@@ -517,7 +500,7 @@ theorem sessk_ok : RuleInv Sessk_reveal (fun _ _ => (fun _ => Label.pub, Usage.n
   simp only [Sessk_reveal, List.mem_singleton] at hm
   subst hm
   refine ⟨Bytes.Invariant.mono_fast _ _ _ hle hk, ?_⟩
-  obtain ⟨i, hi⟩ := actionAt_of_logged hlog (a := Action.SesskRev σ.tid) (by simp [Sessk_reveal])
+  obtain ⟨i, hi⟩ := actionAt_of_logged hlog (a := Action.RevealSessk σ.s) (by simp [Sessk_reveal])
   have he := Trace.erase.mono tr tr' hle
   rw [hkx, node_label_kdf kdf_role kdf_nr]
   intro trL hleL _
@@ -525,13 +508,13 @@ theorem sessk_ok : RuleInv Sessk_reveal (fun _ _ => (fun _ => Label.pub, Usage.n
   left
   show (revLabel (node "h2" [x])).IsCorrupt trL
   rw [← hkx]
-  exact ⟨σ.tid, i, actionAt_later hleL hi, derived_later hleL (derived_later he hd)⟩⟩
+  exact ⟨σ.s, i, actionAt_later hleL hi, derived_later hleL (derived_later he hd)⟩⟩
 
 theorem ltk_ok : RuleInv Ltk_reveal (fun _ _ => (fun _ => Label.pub, Usage.nothing)) := ⟨by
   intro σ hs fr tr _ _ _ _ hprems
   refine ⟨by simp [eventInv_mkInstance, Ltk_reveal, ActInv.inv], ?_⟩
   intro tr' hle _ hlog
-  have hp := hprems (Prem.persistent (LFact.user (Fact.Ltk σ.A σ.lkA))) (by simp [Ltk_reveal])
+  have hp := hprems (Prem.persistent (LFact.user (Fact.Ltk σ.A σ.ea))) (by simp [Ltk_reveal])
   simp only [Prem.fact, stateInv_user] at hp
   obtain ⟨hl, hlab, -⟩ := hp
   refine ⟨by simp [Ltk_reveal], ?_⟩
@@ -541,7 +524,7 @@ theorem ltk_ok : RuleInv Ltk_reveal (fun _ _ => (fun _ => Label.pub, Usage.nothi
   have hwf := Bytes.wellFormed_of_invariant _ tr hl
   refine ⟨Bytes.Invariant.mono_fast _ tr tr' hle hl, ?_⟩
   rw [← Bytes.label.mono _ tr tr' hle hwf, hlab]
-  obtain ⟨i, hi⟩ := actionAt_of_logged hlog (a := Action.LtkRev σ.A) (by simp [Ltk_reveal])
+  obtain ⟨i, hi⟩ := actionAt_of_logged hlog (a := Action.RevealLtk σ.A) (by simp [Ltk_reveal])
   intro trL hleL _
   exact ⟨i, actionAt_later hleL hi⟩⟩
 
@@ -560,7 +543,7 @@ theorem ephk_ok : RuleInv Ephk_reveal (fun _ _ => (fun _ => Label.pub, Usage.not
   have hwf := Bytes.wellFormed_of_invariant _ tr hl
   refine ⟨Bytes.Invariant.mono_fast _ tr tr' hle hl, ?_⟩
   rw [← Bytes.label.mono _ tr tr' hle hwf, hlab]
-  obtain ⟨i, hi⟩ := actionAt_of_logged hlog (a := Action.EphkRev σ.s) (by simp [Ephk_reveal])
+  obtain ⟨i, hi⟩ := actionAt_of_logged hlog (a := Action.RevealEphk σ.s) (by simp [Ephk_reveal])
   intro trL hleL _
   exact ⟨i, actionAt_later hleL hi⟩⟩
 
@@ -579,22 +562,22 @@ theorem rules_ok (hbd : BytesDisjoint) :
 /-! ## The lemma -/
 
 theorem eph_rev {trP : ProofTrace} {j : Nat} {e : Bytes} (he : ephOk e (trP.prefix j))
-    (h : (e.label trP).IsCorrupt trP.erase) : ∃ r, ActionAt trP.erase r (LAction.user (Action.EphkRev e)) := by
+    (h : (e.label trP).IsCorrupt trP.erase) : ∃ r, ActionAt trP.erase r (LAction.user (Action.RevealEphk e)) := by
   rw [← label_trP (Bytes.wellFormed_of_invariant _ _ he.1), he.2.1] at h; exact h
 
 theorem ltk_rev {trP : ProofTrace} {j : Nat} {l A : Bytes} (hl : ltkOk l A (trP.prefix j))
-    (h : (l.label trP).IsCorrupt trP.erase) : ∃ r, ActionAt trP.erase r (LAction.user (Action.LtkRev A)) := by
+    (h : (l.label trP).IsCorrupt trP.erase) : ∃ r, ActionAt trP.erase r (LAction.user (Action.RevealLtk A)) := by
   rw [← label_trP (Bytes.wellFormed_of_invariant _ _ hl.1), hl.2.1] at h; exact h
 
 theorem ltk_nc {trP : ProofTrace} {j : Nat} {l A : Bytes} (hl : ltkOk l A (trP.prefix j))
-    (hn : ¬∃ r, ActionAt trP.erase r (LAction.user (Action.LtkRev A))) : ¬ (l.label trP).IsCorrupt trP.erase :=
+    (hn : ¬∃ r, ActionAt trP.erase r (LAction.user (Action.RevealLtk A))) : ¬ (l.label trP).IsCorrupt trP.erase :=
   fun h => hn (ltk_rev hl h)
 
 /-- A corrupt exponent `h1(<e, l>)`: `l`'s agent's key and `e` are revealed. -/
 theorem hx_rev {trP : ProofTrace} {j j' : Nat} {e l A : Bytes} (he : ephOk e (trP.prefix j))
     (hl : ltkOk l A (trP.prefix j')) (h : ((hx e l).label trP).IsCorrupt trP.erase) :
-    (∃ r, ActionAt trP.erase r (LAction.user (Action.LtkRev A))) ∧
-      ∃ r, ActionAt trP.erase r (LAction.user (Action.EphkRev e)) :=
+    (∃ r, ActionAt trP.erase r (LAction.user (Action.RevealLtk A))) ∧
+      ∃ r, ActionAt trP.erase r (LAction.user (Action.RevealEphk e)) :=
   let ⟨h1, h2⟩ := hx_corrupt h; ⟨ltk_rev hl h2, eph_rev he h1⟩
 
 /-- A component of a known key, corrupt with its label on the whole trace. -/
@@ -619,59 +602,58 @@ theorem mult0_ne_one {e0 b : Bytes} (hb : DA b) (h : 0 ≤ fw (dhFactors e0) b) 
 theorem eCK_key_secrecy_proof : eCK_key_secrecy := by
   have hbd : BytesDisjoint := bytes_disjoint
   have hdj : TraceDisjoint Fact Action := trace_disjoint
-  intro tr h hlin _ i1 i2 Test A B k ⟨hi, hK⟩
+  intro tr h hlin _ i1 i2 i3 test A B k sent recvd role ⟨hi, hK, hS⟩
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules (rules_ok hbd) tr h
   refine Classical.byContradiction fun hno => ?_
   simp only [not_or] at hno
-  obtain ⟨h1a, h1b, h2, h3⟩ := hno
+  obtain ⟨h1, h2, h3, h4⟩ := hno
   obtain ⟨ri, hri, hmem⟩ := hi
-  have hev : accI Test A B k ri.actions (trP.prefix i1) ∨ accR Test A B k ri.actions (trP.prefix i1) :=
+  have hev : accI test k ri.actions (trP.prefix i1) ∨ accR test k ri.actions (trP.prefix i1) :=
     Trace.eventInv_of_eventLoggedAt ri i1 trP hinv hri _ hmem
   obtain ⟨hk2, hkc⟩ := known_corrupt hinv hK
-  rcases hev with ⟨-, lkI, lR, Y, hlI, hlIf, hlR, hlRf, he, hef, hYn, hYp, rfl, hacts⟩ |
-      ⟨-, lkR, lI, X, hlR, hlRf, hlI, hlIf, he, hef, hXn, hXp, rfl, hacts⟩
-  · -- the test session is an initiator: `A = I`, `B = R`, `x = h1(<Test, lkI>)`
-    have dx := da_hx Test lkI
+  rcases hev with ⟨-, I, R, lkI, lR, Y, hlI, hlIf, hlR, hlRf, he, hef, hYn, hYp, rfl, hacts⟩ |
+      ⟨-, R, I, lkR, lI, X, hlR, hlRf, hlI, hlIf, he, hef, hXn, hXp, rfl, hacts⟩
+  · -- the test session is an initiator: `A = I`, `B = R`, `x = h1(<test, lkI>)`
+    have hown : ⟪A, B, sent, recvd, role⟫ = ⟪I, R, gx (hx test lkI), Y, pub "Init"⟫ := by
+      obtain rfl := sid_same_event hdj h hlin hS (ms' := ⟪I, R, gx (hx test lkI), Y, pub "Init"⟫)
+        ⟨ri, hri, by rw [hacts]; simp⟩
+      obtain ⟨r3, hr3, hm3⟩ := hS
+      obtain rfl := eventLoggedAt_unique hr3 hri
+      rw [hacts] at hm3
+      simpa using hm3
+    obtain ⟨hA, hB, hs, hr, hro⟩ := tuple5_inj hown
+    have hr' : Y = recvd := hr.symm
+    subst hA hB hs hro hr'
+    have dx := da_hx test lkI
     have dlR := da_fresh hbd hlRf
-    have hM : ActionAt trP.erase i1 (LAction.user (Action.Match Test
-        ⟪pub "Resp", B, A, gx (hx Test lkI), Y⟫)) := ⟨ri, hri, by rw [hacts]; simp⟩
-    -- a matching session matches the test's own `Match`: a responder of `B` whose half-key is `Y`
-    have hms : ∀ MS i3 i4 ms, ActionAt trP.erase i3 (LAction.user (Action.Sid MS ms)) →
-        ActionAt trP.erase i4 (LAction.user (Action.Match Test ms)) →
-        ∃ l, Y = gx (hx MS l) ∧ ltkOk l B (trP.prefix i3) ∧ ephOk MS (trP.prefix i3) := by
-      intro MS i3 i4 ms h3' h4
-      obtain rfl := match_same_event hdj h hlin h4 hM
-      obtain ⟨r4, hr4, hm4⟩ := h4
-      obtain rfl := eventLoggedAt_unique hr4 hri
-      rw [hacts] at hm4
-      simp only [List.mem_cons, List.not_mem_nil, or_false, LAction.user.injEq, reduceCtorEq, false_or,
-        Action.Match.injEq, true_and] at hm4
-      subst hm4
+    -- a matching session: a responder of `B` whose half-key is `Y`
+    have hms : ∀ MS i3' mrole, ActionAt trP.erase i3' (LAction.user (Action.Sid MS
+        ⟪B, A, Y, gx (hx test lkI), mrole⟫)) → ¬ mrole = pub "Init" →
+        ∃ l, Y = gx (hx MS l) ∧ ltkOk l B (trP.prefix i3') ∧ ephOk MS (trP.prefix i3') := by
+      intro MS i3' mrole h3' hmr
       obtain ⟨r3, hr3, hm3⟩ := h3'
-      have hsid : sidOk MS _ (trP.prefix i3) := Trace.eventInv_of_eventLoggedAt r3 i3 trP hinv hr3 _ hm3
+      have hsid : sidOk MS _ (trP.prefix i3') := Trace.eventInv_of_eventLoggedAt r3 i3' trP hinv hr3 _ hm3
       obtain ⟨hf, hMe, -⟩ := hsid
       rcases hf with ⟨I', R', l, Y', hf, -, -⟩ | ⟨R', I', l, X', hf, hl', -⟩
-      · exact absurd (tuple_head hf) resp_ne_init
-      · have := tuple_inj sig_known rfl (by simp) hf
-        simp only [List.cons.injEq, and_true] at this
-        obtain ⟨-, rfl, rfl, -, hY⟩ := this
+      · exact absurd (tuple5_inj hf).2.2.2.2 hmr
+      · obtain ⟨rfl, -, hY, -, -⟩ := tuple5_inj hf
         exact ⟨l, hY, hl', hMe⟩
     simp only [keyI] at hkc hk2
     rw [eh2] at hkc hk2
-    rcases kdf_corrupt kdf_role kdf_nr hkc with ⟨tid, i, hi', j, A', B', hj⟩ | hargs
+    rcases kdf_corrupt kdf_role kdf_nr hkc with ⟨tid, i, hi', j, hj⟩ | hargs
     · -- a revealed session with the test's key
       obtain ⟨rj, hrj, hmj⟩ := hj
-      have hev' : accI tid A' B' _ rj.actions (trP.prefix j) ∨ accR tid A' B' _ rj.actions (trP.prefix j) :=
+      have hev' : accI tid _ rj.actions (trP.prefix j) ∨ accR tid _ rj.actions (trP.prefix j) :=
         Trace.eventInv_of_eventLoggedAt rj j trP hinv hrj _ hmj
-      rcases hev' with ⟨-, lkI', lR', Y', hlI', hlIf', hlR', hlRf', he', hef', hYn', hYp', hke', hacts'⟩ |
-          ⟨-, lkR', lI', X', hlR', hlRf', hlI', hlIf', he', hef', hXn', hXp', hke', hacts'⟩
+      rcases hev' with ⟨-, I', R', lkI', lR', Y', hlI', hlIf', hlR', hlRf', he', hef', hYn', hYp', hke', hacts'⟩ |
+          ⟨-, R', I', lkR', lI', X', hlR', hlRf', hlI', hlIf', he', hef', hXn', hXp', hke', hacts'⟩
       · -- an initiator: equal `(g^lR)^x` give the test session
         have hl := key_inj (by simp) hke'
         simp only [List.cons.injEq, and_true] at hl
         obtain ⟨-, hc2, -, -, -⟩ := hl
         rcases dh2 hbd dlR dx (da_fresh hbd hlRf') (da_hx tid lkI') hc2 with ⟨-, hxx⟩ | ⟨hlx, -⟩
         · obtain ⟨rfl, -⟩ := hx_inj hxx
-          exact h1a ⟨i, hi'⟩
+          exact h1 ⟨i, hi'⟩
         · exact absurd hlx (fresh_ne_hx hbd hlRf)
       · -- a responder: its received `X'` and its half-key are the test's
         have hl := key_inj (by simp) hke'
@@ -681,31 +663,28 @@ theorem eCK_key_secrecy_proof : eCK_key_secrecy := by
         have dlR' := da_fresh hbd hlRf'
         rw [dhe hbd dlR dx, ex] at hc2
         obtain ⟨e0, rfl, hM0, hDe0⟩ := exp_solve' (dhc hbd hXn') dlR'.2
-          (ne_of_fw (a := hx Test lkI) (by
+          (ne_of_fw (a := hx test lkI) (by
             rw [fw_atomic dlR'.1, fw2 dlR dx]; simp [fresh_ne_hx hbd hlRf', fresh_ne_hx hbd hlRf])) hc2.symm
         have hf1 := fw_solve dlR' dlR dx hM0
         by_cases hRR : lkR' = lR
         · subst hRR
-          rw [mkMult_comm lkR' (hx Test lkI)] at hM0
+          rw [mkMult_comm lkR' (hx test lkI)] at hM0
           obtain rfl := normal_atom hDe0 dx (mkMult_cancel hM0)
           rw [dhe0 dy' (mult_ne_one dx dy'), ex] at hc3
           obtain ⟨f0, rfl, hF0, hDf0⟩ := exp_solve' (dhc hbd hYn) dx.2
             (ne_of_fw (a := hx tid lkR') (by
-              rw [fw_atomic dx.1, fw2 dx dy']; by_cases e : hx Test lkI = hx tid lkR' <;> simp [e])) hc3
-          rw [mkMult_comm (hx Test lkI) (hx tid lkR')] at hF0
+              rw [fw_atomic dx.1, fw2 dx dy']; by_cases e : hx test lkI = hx tid lkR' <;> simp [e])) hc3
+          rw [mkMult_comm (hx test lkI) (hx tid lkR')] at hF0
           obtain rfl := normal_atom hDf0 dy' (mkMult_cancel hF0)
-          have hSid : ActionAt trP.erase j (LAction.user (Action.Sid tid ⟪pub "Resp", B, A,
-              node "exp" [pub "g", hx Test lkI], node "exp" [pub "g", hx tid lkR']⟫)) :=
-            ⟨rj, hrj, by rw [hacts']; simp [gxe hbd dy']⟩
-          have hM' : ActionAt trP.erase i1 (LAction.user (Action.Match Test ⟪pub "Resp", B, A,
-              node "exp" [pub "g", hx Test lkI], node "exp" [pub "g", hx tid lkR']⟫)) := by
-            rw [← gxe hbd dx]; exact hM
-          exact h1b ⟨tid, j, i1, _, ⟨hSid, hM'⟩, i, hi'⟩
+          have hSid : ActionAt trP.erase j (LAction.user (Action.Sid tid ⟪B, A,
+              node "exp" [pub "g", hx tid lkR'], gx (hx test lkI), pub "Resp"⟫)) :=
+            ⟨rj, hrj, by rw [hacts']; simp [gxe hbd dy', gxe hbd dx]⟩
+          exact h3 ⟨tid, j, pub "Resp", ⟨hSid, resp_ne_init⟩, .inl ⟨i, hi'⟩⟩
         · -- another key `lkR'` of `R`
-          by_cases hex : ∃ MS i3 i4 ms, ActionAt trP.erase i3 (LAction.user (Action.Sid MS ms)) ∧
-              ActionAt trP.erase i4 (LAction.user (Action.Match Test ms))
-          · obtain ⟨MS, i3, i4, ms, h3', h4⟩ := hex
-            obtain ⟨l, hYe, -, -⟩ := hms MS i3 i4 ms h3' h4
+          by_cases hex : ∃ MS i3' mrole, ActionAt trP.erase i3' (LAction.user (Action.Sid MS
+              ⟪B, A, Y, gx (hx test lkI), mrole⟫)) ∧ ¬ mrole = pub "Init"
+          · obtain ⟨MS, i3', mrole, h3', hmr⟩ := hex
+            obtain ⟨l, hYe, -, -⟩ := hms MS i3' mrole h3' hmr
             have hy0 : 0 ≤ fw (dhFactors e0) (hx tid lkR') := by
               rw [hf1]; simp [fresh_ne_hx hbd hlRf, fresh_ne_hx hbd hlRf']; split <;> omega
             rw [hYe, dhe hbd (da_hx MS l) dx, dhe0 dy' (mult0_ne_one dy' hy0)] at hc3
@@ -716,67 +695,67 @@ theorem eCK_key_secrecy_proof : eCK_key_secrecy := by
               fw_atomic dy'.1] at this
             rw [hf1] at this
             have n1 : hx MS l ≠ lkR' := fun e => fresh_ne_hx hbd hlRf' e.symm
-            have n2 : hx Test lkI ≠ lkR' := fun e => fresh_ne_hx hbd hlRf' e.symm
+            have n2 : hx test lkI ≠ lkR' := fun e => fresh_ne_hx hbd hlRf' e.symm
             have n3 : hx tid lkR' ≠ lkR' := fun e => fresh_ne_hx hbd hlRf' e.symm
             simp [n1, n2, n3, Ne.symm hRR] at this
-          · have hnB : ¬∃ i5, ActionAt trP.erase i5 (LAction.user (Action.LtkRev B)) := fun hb => h3 ⟨hex, .inl hb⟩
-            have n1 : hx Test lkI ≠ lR := fun e => fresh_ne_hx hbd hlRf e.symm
-            have n2 : hx Test lkI ≠ lkR' := fun e => fresh_ne_hx hbd hlRf' e.symm
+          · have hnB : ¬∃ i5, ActionAt trP.erase i5 (LAction.user (Action.RevealLtk B)) := fun hb => h4 ⟨hex, hb⟩
+            have n1 : hx test lkI ≠ lR := fun e => fresh_ne_hx hbd hlRf e.symm
+            have n2 : hx test lkI ≠ lkR' := fun e => fresh_ne_hx hbd hlRf' e.symm
             refine pub_two_atoms hXp' (Ne.symm hRR) (p := lR) (q := lkR') ?_ ?_ (ltk_nc hlR hnB) (ltk_nc hlR' hnB)
             · rw [hf1]; simp [n1, hRR]
             · rw [hf1]; simp [n2, Ne.symm hRR]
     · -- all components are corrupt
       have ht := hargs _ (List.mem_singleton.2 rfl)
-      by_cases hex : ∃ MS i3 i4 ms, ActionAt trP.erase i3 (LAction.user (Action.Sid MS ms)) ∧
-          ActionAt trP.erase i4 (LAction.user (Action.Match Test ms))
-      · obtain ⟨MS, i3, i4, ms, h3', h4⟩ := hex
-        obtain ⟨l, hYe, hlM, hMe⟩ := hms MS i3 i4 ms h3' h4
-        have hc3 := comp_corrupt hk2 ht (Y ^ₜ hx Test lkI) (by simp)
+      by_cases hex : ∃ MS i3' mrole, ActionAt trP.erase i3' (LAction.user (Action.Sid MS
+          ⟪B, A, Y, gx (hx test lkI), mrole⟫)) ∧ ¬ mrole = pub "Init"
+      · obtain ⟨MS, i3', mrole, h3', hmr⟩ := hex
+        obtain ⟨l, hYe, hlM, hMe⟩ := hms MS i3' mrole h3' hmr
+        have hc3 := comp_corrupt hk2 ht (Y ^ₜ hx test lkI) (by simp)
         rw [hYe] at hc3
         rcases dh_corrupt hbd dx (da_hx MS l) hc3 with hxc | hyc
         · obtain ⟨⟨a, ha⟩, ⟨b, hb⟩⟩ := hx_rev he hlI hxc
-          exact h2 ⟨MS, i3, i4, ms, ⟨h3', h4⟩, .inl ⟨a, b, ha, hb⟩⟩
+          exact h2 ⟨a, b, ha, hb⟩
         · obtain ⟨⟨a, ha⟩, ⟨b, hb⟩⟩ := hx_rev hMe hlM hyc
-          exact h2 ⟨MS, i3, i4, ms, ⟨h3', h4⟩, .inr ⟨a, b, ha, hb⟩⟩
-      · have hc2 := comp_corrupt hk2 ht (gx lR ^ₜ hx Test lkI) (by simp)
+          exact h3 ⟨MS, i3', mrole, ⟨h3', hmr⟩, .inr ⟨a, b, ha, hb⟩⟩
+      · have hc2 := comp_corrupt hk2 ht (gx lR ^ₜ hx test lkI) (by simp)
         rcases dh_corrupt hbd dx dlR hc2 with hxc | hlc
         · obtain ⟨⟨a, ha⟩, ⟨b, hb⟩⟩ := hx_rev he hlI hxc
-          exact h3 ⟨hex, .inr ⟨a, b, ha, hb⟩⟩
-        · exact h3 ⟨hex, .inl (ltk_rev hlR hlc)⟩
-  · -- the test session is a responder: `A = R`, `B = I`, `y = h1(<Test, lkR>)`
-    have dy := da_hx Test lkR
+          exact h2 ⟨a, b, ha, hb⟩
+        · exact h4 ⟨hex, ltk_rev hlR hlc⟩
+  · -- the test session is a responder: `A = R`, `B = I`, `y = h1(<test, lkR>)`
+    have hown : ⟪A, B, sent, recvd, role⟫ = ⟪R, I, gx (hx test lkR), X, pub "Resp"⟫ := by
+      obtain rfl := sid_same_event hdj h hlin hS (ms' := ⟪R, I, gx (hx test lkR), X, pub "Resp"⟫)
+        ⟨ri, hri, by rw [hacts]; simp⟩
+      obtain ⟨r3, hr3, hm3⟩ := hS
+      obtain rfl := eventLoggedAt_unique hr3 hri
+      rw [hacts] at hm3
+      simpa using hm3
+    obtain ⟨hA, hB, hs, hr, hro⟩ := tuple5_inj hown
+    have hr' : X = recvd := hr.symm
+    subst hA hB hs hro hr'
+    have dy := da_hx test lkR
     have dlI := da_fresh hbd hlIf
     have dlR := da_fresh hbd hlRf
-    have hM : ActionAt trP.erase i1 (LAction.user (Action.Match Test
-        ⟪pub "Init", B, A, X, gx (hx Test lkR)⟫)) := ⟨ri, hri, by rw [hacts]; simp⟩
-    have hms : ∀ MS i3 i4 ms, ActionAt trP.erase i3 (LAction.user (Action.Sid MS ms)) →
-        ActionAt trP.erase i4 (LAction.user (Action.Match Test ms)) →
-        ∃ l, X = gx (hx MS l) ∧ ltkOk l B (trP.prefix i3) ∧ ephOk MS (trP.prefix i3) := by
-      intro MS i3 i4 ms h3' h4
-      obtain rfl := match_same_event hdj h hlin h4 hM
-      obtain ⟨r4, hr4, hm4⟩ := h4
-      obtain rfl := eventLoggedAt_unique hr4 hri
-      rw [hacts] at hm4
-      simp only [List.mem_cons, List.not_mem_nil, or_false, LAction.user.injEq, reduceCtorEq, false_or,
-        Action.Match.injEq, true_and] at hm4
-      subst hm4
+    -- a matching session: an initiator of `B` whose half-key is `X`
+    have hms : ∀ MS i3' mrole, ActionAt trP.erase i3' (LAction.user (Action.Sid MS
+        ⟪B, A, X, gx (hx test lkR), mrole⟫)) → ¬ mrole = pub "Resp" →
+        ∃ l, X = gx (hx MS l) ∧ ltkOk l B (trP.prefix i3') ∧ ephOk MS (trP.prefix i3') := by
+      intro MS i3' mrole h3' hmr
       obtain ⟨r3, hr3, hm3⟩ := h3'
-      have hsid : sidOk MS _ (trP.prefix i3) := Trace.eventInv_of_eventLoggedAt r3 i3 trP hinv hr3 _ hm3
+      have hsid : sidOk MS _ (trP.prefix i3') := Trace.eventInv_of_eventLoggedAt r3 i3' trP hinv hr3 _ hm3
       obtain ⟨hf, hMe, -⟩ := hsid
       rcases hf with ⟨I', R', l, Y', hf, hl', -⟩ | ⟨R', I', l, X', hf, -, -⟩
-      · have := tuple_inj sig_known rfl (by simp) hf
-        simp only [List.cons.injEq, and_true] at this
-        obtain ⟨-, rfl, rfl, hX, -⟩ := this
+      · obtain ⟨rfl, -, hX, -, -⟩ := tuple5_inj hf
         exact ⟨l, hX, hl', hMe⟩
-      · exact absurd (tuple_head hf).symm resp_ne_init
+      · exact absurd (tuple5_inj hf).2.2.2.2 hmr
     simp only [keyR] at hkc hk2
     rw [eh2] at hkc hk2
-    rcases kdf_corrupt kdf_role kdf_nr hkc with ⟨tid, i, hi', j, A', B', hj⟩ | hargs
+    rcases kdf_corrupt kdf_role kdf_nr hkc with ⟨tid, i, hi', j, hj⟩ | hargs
     · obtain ⟨rj, hrj, hmj⟩ := hj
-      have hev' : accI tid A' B' _ rj.actions (trP.prefix j) ∨ accR tid A' B' _ rj.actions (trP.prefix j) :=
+      have hev' : accI tid _ rj.actions (trP.prefix j) ∨ accR tid _ rj.actions (trP.prefix j) :=
         Trace.eventInv_of_eventLoggedAt rj j trP hinv hrj _ hmj
-      rcases hev' with ⟨-, lkI', lR', Y', hlI', hlIf', hlR', hlRf', he', hef', hYn', hYp', hke', hacts'⟩ |
-          ⟨-, lkR', lI', X', hlR', hlRf', hlI', hlIf', he', hef', hXn', hXp', hke', hacts'⟩
+      rcases hev' with ⟨-, I', R', lkI', lR', Y', hlI', hlIf', hlR', hlRf', he', hef', hYn', hYp', hke', hacts'⟩ |
+          ⟨-, R', I', lkR', lI', X', hlR', hlRf', hlI', hlIf', he', hef', hXn', hXp', hke', hacts'⟩
       · -- an initiator: its received `Y'` and its half-key are the test's
         have hl := key_inj (by simp) hke'
         simp only [List.cons.injEq, and_true] at hl
@@ -786,7 +765,7 @@ theorem eCK_key_secrecy_proof : eCK_key_secrecy := by
         have dlR' := da_fresh hbd hlRf'
         rw [dhe hbd dlI dy, ex] at hc1
         obtain ⟨f0, rfl, hF0, hDf0⟩ := exp_solve' (dhc hbd hYn') dlI'.2
-          (ne_of_fw (a := hx Test lkR) (by
+          (ne_of_fw (a := hx test lkR) (by
             rw [fw_atomic dlI'.1, fw2 dlI dy]; simp [fresh_ne_hx hbd hlIf', fresh_ne_hx hbd hlIf])) hc1.symm
         rw [dhe hbd dlR' dx', ex] at hc2
         obtain ⟨e0, rfl, hE0, hDe0⟩ := exp_solve' (dhc hbd hXn) dlR.2
@@ -794,7 +773,7 @@ theorem eCK_key_secrecy_proof : eCK_key_secrecy := by
             rw [fw_atomic dlR.1, fw2 dlR' dx']; simp [fresh_ne_hx hbd hlRf, fresh_ne_hx hbd hlRf'])) hc2
         have hf1 := fw_solve dlI' dlI dy hF0
         have he1 := fw_solve dlR dlR' dx' hE0
-        have hy0 : 0 ≤ fw (dhFactors e0) (hx Test lkR) := by
+        have hy0 : 0 ≤ fw (dhFactors e0) (hx test lkR) := by
           rw [he1]; simp [fresh_ne_hx hbd hlRf, fresh_ne_hx hbd hlRf']; split <;> omega
         have hx0 : 0 ≤ fw (dhFactors f0) (hx tid lkI') := by
           rw [hf1]; simp [fresh_ne_hx hbd hlIf, fresh_ne_hx hbd hlIf']; split <;> omega
@@ -803,21 +782,18 @@ theorem eCK_key_secrecy_proof : eCK_key_secrecy := by
         simp only [List.cons.injEq, true_and, and_true] at hM3
         by_cases hII : lkI' = lI
         · subst hII
-          rw [mkMult_comm lkI' (hx Test lkR)] at hF0
+          rw [mkMult_comm lkI' (hx test lkR)] at hF0
           obtain rfl := normal_atom hDf0 dy (mkMult_cancel hF0)
-          rw [mkMult_comm (hx Test lkR) (hx tid lkI')] at hM3
+          rw [mkMult_comm (hx test lkR) (hx tid lkI')] at hM3
           obtain rfl := normal_atom hDe0 dx' (mkMult_cancel hM3)
-          have hSid : ActionAt trP.erase j (LAction.user (Action.Sid tid ⟪pub "Init", B, A,
-              node "exp" [pub "g", hx tid lkI'], node "exp" [pub "g", hx Test lkR]⟫)) :=
-            ⟨rj, hrj, by rw [hacts']; simp [gxe hbd dx']⟩
-          have hM' : ActionAt trP.erase i1 (LAction.user (Action.Match Test ⟪pub "Init", B, A,
-              node "exp" [pub "g", hx tid lkI'], node "exp" [pub "g", hx Test lkR]⟫)) := by
-            rw [← gxe hbd dy]; exact hM
-          exact h1b ⟨tid, j, i1, _, ⟨hSid, hM'⟩, i, hi'⟩
-        · by_cases hex : ∃ MS i3 i4 ms, ActionAt trP.erase i3 (LAction.user (Action.Sid MS ms)) ∧
-              ActionAt trP.erase i4 (LAction.user (Action.Match Test ms))
-          · obtain ⟨MS, i3, i4, ms, h3', h4⟩ := hex
-            obtain ⟨l, hXe, -, -⟩ := hms MS i3 i4 ms h3' h4
+          have hSid : ActionAt trP.erase j (LAction.user (Action.Sid tid ⟪B, A,
+              node "exp" [pub "g", hx tid lkI'], gx (hx test lkR), pub "Init"⟫)) :=
+            ⟨rj, hrj, by rw [hacts']; simp [gxe hbd dx', gxe hbd dy]⟩
+          exact h3 ⟨tid, j, pub "Init", ⟨hSid, fun e => resp_ne_init e.symm⟩, .inl ⟨i, hi'⟩⟩
+        · by_cases hex : ∃ MS i3' mrole, ActionAt trP.erase i3' (LAction.user (Action.Sid MS
+              ⟪B, A, node "exp" [pub "g", e0], gx (hx test lkR), mrole⟫)) ∧ ¬ mrole = pub "Resp"
+          · obtain ⟨MS, i3', mrole, h3', hmr⟩ := hex
+            obtain ⟨l, hXe, -, -⟩ := hms MS i3' mrole h3' hmr
             rw [gxe hbd (da_hx MS l)] at hXe
             have he0 := (node_inj hXe).2
             simp only [List.cons.injEq, true_and, and_true] at he0
@@ -827,12 +803,12 @@ theorem eCK_key_secrecy_proof : eCK_key_secrecy := by
               fw_atomic dx'.1, fw_atomic (da_hx MS l).1] at this
             rw [hf1] at this
             have n1 : hx MS l ≠ lkI' := fun e => fresh_ne_hx hbd hlIf' e.symm
-            have n2 : hx Test lkR ≠ lkI' := fun e => fresh_ne_hx hbd hlIf' e.symm
+            have n2 : hx test lkR ≠ lkI' := fun e => fresh_ne_hx hbd hlIf' e.symm
             have n3 : hx tid lkI' ≠ lkI' := fun e => fresh_ne_hx hbd hlIf' e.symm
             simp [n1, n2, n3, Ne.symm hII] at this
-          · have hnB : ¬∃ i5, ActionAt trP.erase i5 (LAction.user (Action.LtkRev B)) := fun hb => h3 ⟨hex, .inl hb⟩
-            have n1 : hx Test lkR ≠ lI := fun e => fresh_ne_hx hbd hlIf e.symm
-            have n2 : hx Test lkR ≠ lkI' := fun e => fresh_ne_hx hbd hlIf' e.symm
+          · have hnB : ¬∃ i5, ActionAt trP.erase i5 (LAction.user (Action.RevealLtk B)) := fun hb => h4 ⟨hex, hb⟩
+            have n1 : hx test lkR ≠ lI := fun e => fresh_ne_hx hbd hlIf e.symm
+            have n2 : hx test lkR ≠ lkI' := fun e => fresh_ne_hx hbd hlIf' e.symm
             refine pub_two_atoms hYp' (Ne.symm hII) (p := lI) (q := lkI') ?_ ?_ (ltk_nc hlI hnB) (ltk_nc hlI' hnB)
             · rw [hf1]; simp [n1, hII]
             · rw [hf1]; simp [n2, Ne.symm hII]
@@ -842,24 +818,24 @@ theorem eCK_key_secrecy_proof : eCK_key_secrecy := by
         obtain ⟨hc1, -, -, -, -⟩ := hl
         rcases dh2 hbd dlI dy (da_fresh hbd hlIf') (da_hx tid lkR') hc1 with ⟨-, hyy⟩ | ⟨hly, -⟩
         · obtain ⟨rfl, -⟩ := hx_inj hyy
-          exact h1a ⟨i, hi'⟩
+          exact h1 ⟨i, hi'⟩
         · exact absurd hly (fresh_ne_hx hbd hlIf)
     · have ht := hargs _ (List.mem_singleton.2 rfl)
-      by_cases hex : ∃ MS i3 i4 ms, ActionAt trP.erase i3 (LAction.user (Action.Sid MS ms)) ∧
-          ActionAt trP.erase i4 (LAction.user (Action.Match Test ms))
-      · obtain ⟨MS, i3, i4, ms, h3', h4⟩ := hex
-        obtain ⟨l, hXe, hlM, hMe⟩ := hms MS i3 i4 ms h3' h4
-        have hc3 := comp_corrupt hk2 ht (X ^ₜ hx Test lkR) (by simp)
+      by_cases hex : ∃ MS i3' mrole, ActionAt trP.erase i3' (LAction.user (Action.Sid MS
+          ⟪B, A, X, gx (hx test lkR), mrole⟫)) ∧ ¬ mrole = pub "Resp"
+      · obtain ⟨MS, i3', mrole, h3', hmr⟩ := hex
+        obtain ⟨l, hXe, hlM, hMe⟩ := hms MS i3' mrole h3' hmr
+        have hc3 := comp_corrupt hk2 ht (X ^ₜ hx test lkR) (by simp)
         rw [hXe] at hc3
         rcases dh_corrupt hbd dy (da_hx MS l) hc3 with hyc | hxc
         · obtain ⟨⟨a, ha⟩, ⟨b, hb⟩⟩ := hx_rev he hlR hyc
-          exact h2 ⟨MS, i3, i4, ms, ⟨h3', h4⟩, .inl ⟨a, b, ha, hb⟩⟩
+          exact h2 ⟨a, b, ha, hb⟩
         · obtain ⟨⟨a, ha⟩, ⟨b, hb⟩⟩ := hx_rev hMe hlM hxc
-          exact h2 ⟨MS, i3, i4, ms, ⟨h3', h4⟩, .inr ⟨a, b, ha, hb⟩⟩
-      · have hc1 := comp_corrupt hk2 ht (gx lI ^ₜ hx Test lkR) (by simp)
+          exact h3 ⟨MS, i3', mrole, ⟨h3', hmr⟩, .inr ⟨a, b, ha, hb⟩⟩
+      · have hc1 := comp_corrupt hk2 ht (gx lI ^ₜ hx test lkR) (by simp)
         rcases dh_corrupt hbd dy dlI hc1 with hyc | hlc
         · obtain ⟨⟨a, ha⟩, ⟨b, hb⟩⟩ := hx_rev he hlR hyc
-          exact h3 ⟨hex, .inr ⟨a, b, ha, hb⟩⟩
-        · exact h3 ⟨hex, .inl (ltk_rev hlI hlc)⟩
+          exact h2 ⟨a, b, ha, hb⟩
+        · exact h4 ⟨hex, ltk_rev hlI hlc⟩
 
 end NAXOS_eCK

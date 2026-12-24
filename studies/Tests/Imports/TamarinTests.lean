@@ -222,8 +222,8 @@ import TamarinTests.DH2original
 import TamarinTests.DH2originalProofs
 import TamarinTests.STSMACfix1
 import TamarinTests.STSMACfix1Proofs
-import TamarinTests.NAXOSeCK
-import TamarinTests.NAXOSeCKProofs
+import Distribution.examples.csf12.NAXOS_eCK.Theory
+import Distribution.examples.csf12.NAXOS_eCK.Proofs
 import TamarinTests.AletheaSelSmHh
 import TamarinTests.AletheaSelSmHhProofs
 import TamarinTests.AletheaSelShHh

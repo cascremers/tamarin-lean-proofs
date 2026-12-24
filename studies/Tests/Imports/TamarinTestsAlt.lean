@@ -65,8 +65,8 @@ import TamarinTestsAlt.ThAletheaDRShHhAuthProofs
 import TamarinTestsAlt.MixvoteShHmAuthProofs
 import TamarinTestsAlt.MixvoteShHhAuthProofs
 import TamarinTestsAlt.TLSHandshakeAgreeProofs
-import TamarinTestsAlt.NAXOSeCKdh
-import TamarinTestsAlt.NAXOSeCKdhProofs
+import Distribution.examples.ake.dh.NAXOS_eCK.Theory
+import Distribution.examples.ake.dh.NAXOS_eCK.Proofs
 import TamarinTestsAlt.LoweAsConcreteRPCInjProofs
 import TamarinTestsAlt.Dnp3Symm
 import TamarinTestsAlt.Dnp3SymmDYProofs

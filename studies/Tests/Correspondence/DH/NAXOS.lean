@@ -6,7 +6,7 @@
   the theory, `L.semantics_iff`. One module has one use of the command, since the command creates the
   DyLean instances of the theory's model.
 -/
-import TamarinTests.NAXOSeCK
+import Distribution.examples.csf12.NAXOS_eCK.Theory
 import TamarinDyLean.SemanticsIff
 
 open Tamarin

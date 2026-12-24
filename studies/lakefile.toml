@@ -1,6 +1,6 @@
 name = "tamarin-studies"
 version = "0.1.0"
-defaultTargets = ["TamarinTests", "TamarinTests5G", "TamarinTestsAlt", "TamarinTestsAlt2", "TamarinTestsAlt3", "TamarinTestsAlt4", "TamarinTestsAlt5", "TamarinTestsConfig", "TamarinTestsTrace", "Regression"]
+defaultTargets = ["Distribution", "TamarinTests", "TamarinTests5G", "TamarinTestsAlt", "TamarinTestsAlt2", "TamarinTestsAlt3", "TamarinTestsAlt4", "TamarinTestsAlt5", "TamarinTestsConfig", "TamarinTestsTrace", "Regression"]
 
 [[require]]
 name = "tamarindylean"
@@ -348,6 +348,10 @@ needs = ["ibsProofFiles"]
 [[lean_lib]]
 name = "CorpusLarge"
 globs = ["CorpusLarge.+"]
+
+[[lean_lib]]
+name = "Distribution"
+globs = ["Distribution.+"]
 
 [[lean_lib]]
 name = "TamarinCorpus"

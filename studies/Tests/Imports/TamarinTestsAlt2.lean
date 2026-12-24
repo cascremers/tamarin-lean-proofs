@@ -4,8 +4,8 @@
 -/
 import TamarinTestsAlt2.JCS12TypingExample
 import TamarinTestsAlt2.JCS12TypingExampleProofs
-import TamarinTestsAlt2.NAXOSeCKPrivate
-import TamarinTestsAlt2.NAXOSeCKPrivateProofs
+import Distribution.examples.features.private_function_symbols.NAXOS_eCK_private.Theory
+import Distribution.examples.features.private_function_symbols.NAXOS_eCK_private.Proofs
 import TamarinTestsAlt2.Csf17Commitment
 import TamarinTestsAlt2.Csf17CommitmentLaterProofs
 import TamarinTestsAlt2.Csf17Iso9798
