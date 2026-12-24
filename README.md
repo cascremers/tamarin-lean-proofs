@@ -6,6 +6,14 @@ The upstream sources for 19 case studies specify no licence, so this repository 
 
 The [proof index](proofs/index.tsv) records one theorem per lemma and configuration. Paths in the index start in this directory. [How the proofs are organised](studies/README.md) shows how to find the implementation behind each theorem. The [corpus guide](corpus/README.md) explains how to identify variants. [The summary](results/summary.tsv) groups current results by validation, trust and conclusion.
 
+For example, the Diffie–Hellman version of NAXOS has three entry points.
+
+| Purpose | File |
+|---|---|
+| Read the protocol and its security property | [Tamarin model](corpus/distribution/examples/ake/dh/NAXOS_eCK.spthy) |
+| Follow the Lean argument | [Proof implementation](studies/Distribution/examples/ake/dh/NAXOS_eCK/Proofs.lean) |
+| Recheck the individual result | [Public theorem](proofs/TamarinProofs/Distribution/examples/ake/dh/NAXOS_eCK/eCK_key_secrecy.lean) |
+
 ## Citing the paper
 
 If you use these case studies or proofs, please cite the accompanying paper.
@@ -28,7 +36,9 @@ If you have the archive, unpack it and enter `tamarin-lean-proofs/` instead. Run
 
 ## Verify the archived files offline
 
-Run `python3 check.py` with Python 3.10 or later. This checks paths and statement hashes in the index against the frozen [statement manifest](results/statements.tsv), verifies the [replay digests](results/replay.tsv), and hashes the [archived fixtures](results/proof-fixtures.tsv) and [input files](results/fixture-sources.tsv). It works before setup using the standard library. For external models it checks every file present and reports missing files. For an absent replay input it uses the recorded model hash. To verify the model itself, fetch it as described below.
+Run `python3 check.py` with Python 3.10 or later. It checks paths and statement hashes in the index against the frozen [statement manifest](results/statements.tsv), follows each public wrapper’s imports through the generated result to the implementation, verifies the [replay digests](results/replay.tsv), and hashes the [archived fixtures](results/proof-fixtures.tsv) and [input files](results/fixture-sources.tsv).
+
+This offline check uses the standard library and runs before setup. It checks every external file present and reports missing files. For an absent replay input it uses the recorded model hash. To verify the model itself, fetch it as described below. To check a proof in Lean, follow [Recheck a result](#recheck-a-result).
 
 ## Fetch external models
 

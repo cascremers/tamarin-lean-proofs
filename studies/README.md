@@ -32,6 +32,10 @@ Other proofs establish the trace property directly or replay a trace found by Ta
 
 ## Source paths and variants
 
+Start under `Distribution/` for the Tamarin examples and manual, or `External/` for an external case study. Directory names follow the corresponding [corpus](../corpus/) paths, with punctuation converted to underscores and a leading underscore for names that begin with a digit. For example, `corpus/external/tls13-draft21/proofs/uniqueness.spthy` maps to [External/tls13_draft21/proofs/uniqueness/](External/tls13_draft21/proofs/uniqueness/).
+
+Each study imports its Lean modules directly. A small study typically contains `Theory.lean` and `Proofs.lean`. Larger studies can have several models or proof files. The generated result for an implementation has the same relative path under [Generated/SemanticResults/](Generated/SemanticResults/). The public wrappers retain their published names, including the `Large` prefix for external studies. Some generated headers record the names of historical generators and their input tables. The current [proof index](../proofs/index.tsv) gives the paths in this collection.
+
 The [HPagree study](Distribution/examples/thesis_LaraSchmid_evoting/chapter5_HumanErrors/HPagree/) illustrates how `Variants/<name>/` groups the different sets of `-D` flags for one theory. The [case descriptors](../corpus/README.md#case-descriptors) specify the flags. Some proofs apply to several copies or configurations. The index lists the implementing file for each result.
 
 The [5G AKA studies](Distribution/examples/ccs18_5G/) use `Shared/` directories for proofs reused by several printed copies of the same theory.

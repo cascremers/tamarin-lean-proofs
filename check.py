@@ -39,6 +39,25 @@ def check_external():
     return missing
 
 
+def check_study_imports(index):
+    """Check both import edges of each published result without running Lean."""
+    generated = STUDIES / "Generated/SemanticResults"
+    checked = set()
+    for row in index.values():
+        relative = (ROOT / row["implementation"]).relative_to(STUDIES)
+        module = ".".join(relative.with_suffix("").parts)
+        result = generated / relative
+        if result not in checked:
+            require(f"import {module}".encode() in result.read_bytes().splitlines(),
+                    f"wrong implementation import in {result}")
+            checked.add(result)
+        wrapper = ROOT / row["proof"]
+        require(f"import Generated.SemanticResults.{module}".encode() in wrapper.read_bytes().splitlines(),
+                f"wrong result import in {wrapper}")
+    require(checked == set(generated.rglob("*.lean")), "semantic result inventory differs")
+    print(f"Verified imports through {len(checked)} semantic result modules")
+
+
 def check_index(missing):
     index = {}
     wrappers = set()
@@ -108,6 +127,8 @@ if __name__ == "__main__":
     try:
         check_fixtures()
         missing = check_external()
-        check_replays(check_index(missing), missing)
+        index = check_index(missing)
+        check_study_imports(index)
+        check_replays(index, missing)
     except (OSError, KeyError, ValueError) as error:
         sys.exit(f"Study check failed: {error}")
