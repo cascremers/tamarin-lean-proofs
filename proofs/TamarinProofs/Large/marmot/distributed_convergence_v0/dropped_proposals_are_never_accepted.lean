@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.marmot.distributed_convergence_v0.dropped_proposals_are_never_accepted
+import External.marmot.distributed_convergence_v0.dropped_proposals_are_never_accepted
+import TamarinDyLean.SemanticsHolds
 
+/-- `distributed_convergence_v0.dropped_proposals_are_never_accepted` of `corpus-large/marmot/distributed_convergence_v0.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.marmot.distributed_convergence_v0.dropped_proposals_are_never_accepted.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.dropped_proposals_are_never_accepted.deep :=
-  _root_.distributed_convergence_v0.dropped_proposals_are_never_accepted.holds
+  distributed_convergence_v0.dropped_proposals_are_never_accepted.proof
+#semantics_holds_axioms TamarinProofs.Large.marmot.distributed_convergence_v0.dropped_proposals_are_never_accepted.holds via distributed_convergence_v0.dropped_proposals_are_never_accepted.proof

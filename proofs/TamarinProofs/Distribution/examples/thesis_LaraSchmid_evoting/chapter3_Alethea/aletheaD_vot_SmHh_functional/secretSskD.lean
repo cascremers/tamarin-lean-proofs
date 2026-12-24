@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_vot_SmHh_functional.ThAletheaDVotSmHhFSecretProofs
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_vot_SmHh_functional.ThAletheaDVotSmHhFSecretProofs
+import Generated.Correspondence.Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_vot_SmHh_functional.ThAletheaDVotSmHhF
+import TamarinDyLean.SemanticsHolds
 
+/-- `aletheaD_vot_SmHh_functional.secretSskD` of `examples/thesis-LaraSchmid-evoting/chapter3_Alethea/aletheaD_vot_SmHh_functional.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_vot_SmHh_functional.secretSskD.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.aletheaD_vot_SmHh_functional.deep _root_.aletheaD_vot_SmHh_functional.secretSskD.deep :=
-  _root_.aletheaD_vot_SmHh_functional.secretSskD.holds
+  aletheaD_vot_SmHh_functional.secretSskD.semantics_iff.2 aletheaD_vot_SmHh_functional.secretSskD_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_vot_SmHh_functional.secretSskD.holds via aletheaD_vot_SmHh_functional.secretSskD_proof

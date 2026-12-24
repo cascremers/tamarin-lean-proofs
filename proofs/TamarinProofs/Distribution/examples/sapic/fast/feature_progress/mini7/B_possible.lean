@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.sapic.fast.feature_progress.mini7.Replay.B_possible
+import Distribution.examples.sapic.fast.feature_progress.mini7.Replay.B_possible
+import TamarinDyLean.SemanticsHolds
 
+/-- `mini7.B_possible` of `examples/sapic/fast/feature-progress/mini7.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.sapic.fast.feature_progress.mini7.B_possible.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.mini7.deep _root_.mini7.B_possible.deep :=
-  _root_.mini7.B_possible.holds
+  mini7.Replay.proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.sapic.fast.feature_progress.mini7.B_possible.holds via mini7.Replay.proof

@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINoLegPINio.Proofs
+import Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINoLegPINio.Proofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `BluetoothClassicPairing_LegPINoLegPINio.legPINo_legPINio_double_impersonation` of `examples/esorics23-bluetooth/models/bredr+LegPINoLegPINio.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_LegPINoLegPINio.legPINo_legPINio_double_impersonation.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothClassicPairing_LegPINoLegPINio.deep _root_.BluetoothClassicPairing_LegPINoLegPINio.legPINo_legPINio_double_impersonation.deep :=
-  _root_.BluetoothClassicPairing_LegPINoLegPINio.legPINo_legPINio_double_impersonation.fails
+  BluetoothClassicPairing_LegPINoLegPINio.legPINo_legPINio_double_impersonation_refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_LegPINoLegPINio.legPINo_legPINio_double_impersonation.fails via BluetoothClassicPairing_LegPINoLegPINio.legPINo_legPINio_double_impersonation_refutation

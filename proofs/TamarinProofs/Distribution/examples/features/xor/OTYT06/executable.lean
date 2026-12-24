@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.features.xor.OTYT06.Replay.executable
+import Distribution.examples.features.xor.OTYT06.Replay.executable
+import TamarinDyLean.SemanticsHolds
 
+/-- `OTYT06.executable` of `examples/features/xor/OTYT06.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.features.xor.OTYT06.executable.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.OTYT06.deep _root_.OTYT06.executable.deep :=
-  _root_.OTYT06.executable.holds
+  OTYT06.Replay.proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.features.xor.OTYT06.executable.holds via OTYT06.Replay.proof

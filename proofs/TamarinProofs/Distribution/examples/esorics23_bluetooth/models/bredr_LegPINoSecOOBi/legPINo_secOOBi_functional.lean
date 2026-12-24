@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINoSecOOBi.BluetoothBredrLegPINoSecOOBiFunctionalProofs
+import Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINoSecOOBi.BluetoothBredrLegPINoSecOOBiFunctionalProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `BluetoothClassicPairing_LegPINoSecOOBi.legPINo_secOOBi_functional` of `examples/esorics23-bluetooth/models/bredr+LegPINoSecOOBi.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_LegPINoSecOOBi.legPINo_secOOBi_functional.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothClassicPairing_LegPINoSecOOBi.deep _root_.BluetoothClassicPairing_LegPINoSecOOBi.legPINo_secOOBi_functional.deep :=
-  _root_.BluetoothClassicPairing_LegPINoSecOOBi.legPINo_secOOBi_functional.fails
+  BluetoothClassicPairing_LegPINoSecOOBi.legPINo_secOOBi_functional_refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_LegPINoSecOOBi.legPINo_secOOBi_functional.fails via BluetoothClassicPairing_LegPINoSecOOBi.legPINo_secOOBi_functional_refutation

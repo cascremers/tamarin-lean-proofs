@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_timelinessB.Replay.sanity_a4b3
+import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_timelinessB.Replay.sanity_a4b3
+import TamarinDyLean.SemanticsHolds
 
+/-- `GJMLocks.sanity_a4b3` of `examples/sapic/manual-proofs/fairexchange-gjm/GJMLocks_fakepcs_timelinessB.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_timelinessB.sanity_a4b3.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.GJMLocks.deep _root_.GJMLocks.sanity_a4b3.deep :=
-  _root_.GJMLocks.sanity_a4b3.holds
+  GJMLocks.Replay.proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_timelinessB.sanity_a4b3.holds via GJMLocks.Replay.proof

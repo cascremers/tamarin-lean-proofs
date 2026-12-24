@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.usenix23_spdm_key_exchange_auth.key_exchange_auth.Variants.Auth_Sanity_Secrecy_fast.UniqueThreadsInit
+import External.usenix23_spdm_key_exchange_auth.key_exchange_auth.Variants.Auth_Sanity_Secrecy_fast.UniqueThreadsInit
+import TamarinDyLean.SemanticsHolds
 
+/-- `spdm_kex.UniqueThreadsInit` of `corpus-large/usenix23-spdm-key-exchange-auth/key_exchange_auth+Auth+Sanity+Secrecy+fast.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.usenix23_spdm_key_exchange_auth.key_exchange_auth_Auth_Sanity_Secrecy_fast.UniqueThreadsInit.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.spdm_kex.deep _root_.spdm_kex.UniqueThreadsInit.deep :=
-  _root_.spdm_kex.UniqueThreadsInit.holds
+  spdm_kex.UniqueThreadsInit.proof
+#semantics_holds_axioms TamarinProofs.Large.usenix23_spdm_key_exchange_auth.key_exchange_auth_Auth_Sanity_Secrecy_fast.UniqueThreadsInit.holds via spdm_kex.UniqueThreadsInit.proof

@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.pcs_impossibility.Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.Replay.SANITY_RatchetASender
+import External.pcs_impossibility.Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.Replay.SANITY_RatchetASender
+import TamarinDyLean.SemanticsHolds
 
+/-- `Proposal.SANITY_RatchetASender` of `corpus-large/pcs-impossibility/Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.pcs_impossibility.Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.SANITY_RatchetASender.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Proposal.deep _root_.Proposal.SANITY_RatchetASender.deep :=
-  _root_.Proposal.SANITY_RatchetASender.holds
+  Proposal.Replay.proof
+#semantics_holds_axioms TamarinProofs.Large.pcs_impossibility.Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.SANITY_RatchetASender.holds via Proposal.Replay.proof

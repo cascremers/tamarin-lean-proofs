@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_bindingChannel._5G_AKA_fix.ACAKABindFixHonestKeyConfProofs
+import Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_bindingChannel._5G_AKA_fix.ACAKABindFixHonestKeyConfProofs
+import Generated.Correspondence.Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_bindingChannel._5G_AKA_fix.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `5G_aka_fix.executability_keyConf_honest` of `examples/csf26-ac/ccs18-5G-multiset-UD/5G-AKA-bindingChannel/5G_AKA_fix.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_bindingChannel._5G_AKA_fix.executability_keyConf_honest.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.«5G_aka_fix».deep _root_.«5G_aka_fix».executability_keyConf_honest.deep :=
-  _root_.«5G_aka_fix».executability_keyConf_honest.holds
+  «5G_aka_fix».executability_keyConf_honest.semantics_iff.2 «5G_aka_fix».Replay.executability_keyConf_honest_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_bindingChannel._5G_AKA_fix.executability_keyConf_honest.holds via «5G_aka_fix».Replay.executability_keyConf_honest_proof

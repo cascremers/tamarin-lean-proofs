@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.csf17.iso_iec9798_modified.Csf17Iso9798Proofs
+import Distribution.examples.csf17.iso_iec9798_modified.Csf17Iso9798Proofs
+import Generated.Correspondence.Distribution.examples.csf17.iso_iec9798_modified.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `ISO_IEC9798_3_3_Modified.commit_unique` of `examples/csf17/iso-iec9798-modified.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.csf17.iso_iec9798_modified.commit_unique.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ISO_IEC9798_3_3_Modified.deep _root_.ISO_IEC9798_3_3_Modified.commit_unique.deep :=
-  _root_.ISO_IEC9798_3_3_Modified.commit_unique.holds
+  ISO_IEC9798_3_3_Modified.commit_unique.semantics_iff.2 ISO_IEC9798_3_3_Modified.commit_unique_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.csf17.iso_iec9798_modified.commit_unique.holds via ISO_IEC9798_3_3_Modified.commit_unique_proof

@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBoLegJW.BluetoothBleSecOOBoLegJWAttackProofs
+import Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBoLegJW.BluetoothBleSecOOBoLegJWAttackProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `BluetoothLowEnergyPairing_SecOOBoLegJW.secOOBo_legJW_weaksecret_resp` of `examples/esorics23-bluetooth/models/ble+SecOOBoLegJW.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.ble_SecOOBoLegJW.secOOBo_legJW_weaksecret_resp.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothLowEnergyPairing_SecOOBoLegJW.deep _root_.BluetoothLowEnergyPairing_SecOOBoLegJW.secOOBo_legJW_weaksecret_resp.deep :=
-  _root_.BluetoothLowEnergyPairing_SecOOBoLegJW.secOOBo_legJW_weaksecret_resp.fails
+  BluetoothLowEnergyPairing_SecOOBoLegJW.secOOBo_legJW_weaksecret_resp_refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.esorics23_bluetooth.models.ble_SecOOBoLegJW.secOOBo_legJW_weaksecret_resp.fails via BluetoothLowEnergyPairing_SecOOBoLegJW.secOOBo_legJW_weaksecret_resp_refutation

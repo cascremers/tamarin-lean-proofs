@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.regression.trace.msr_source_premise_index.Proofs
+import Distribution.examples.regression.trace.msr_source_premise_index.Proofs
+import Generated.Correspondence.Distribution.examples.regression.trace.msr_source_premise_index.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `SourcePremiseIndex.impossible_third_first` of `examples/regression/trace/msr-source-premise-index.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.regression.trace.msr_source_premise_index.impossible_third_first.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SourcePremiseIndex.deep _root_.SourcePremiseIndex.impossible_third_first.deep :=
-  _root_.SourcePremiseIndex.impossible_third_first.holds
+  SourcePremiseIndex.impossible_third_first.semantics_iff.2 SourcePremiseIndex.impossible_third_first_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.regression.trace.msr_source_premise_index.impossible_third_first.holds via SourcePremiseIndex.impossible_third_first_proof

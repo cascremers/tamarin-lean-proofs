@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.tls13_draft21.proofs.lemmas_1.Proofs
+import External.tls13_draft21.proofs.lemmas_1.Proofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `TLS_13_lemmas.S2d_vs_S2d_PSK` of `corpus-large/tls13-draft21/proofs/lemmas.1.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.tls13_draft21.proofs.lemmas_1.S2d_vs_S2d_PSK.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TLS_13_lemmas.deep _root_.TLS_13_lemmas.S2d_vs_S2d_PSK.deep :=
-  _root_.TLS_13_lemmas.S2d_vs_S2d_PSK.holds
+  TLS_13_lemmas.S2d_vs_S2d_PSK.proof
+#semantics_holds_axioms TamarinProofs.Large.tls13_draft21.proofs.lemmas_1.S2d_vs_S2d_PSK.holds via TLS_13_lemmas.S2d_vs_S2d_PSK.proof

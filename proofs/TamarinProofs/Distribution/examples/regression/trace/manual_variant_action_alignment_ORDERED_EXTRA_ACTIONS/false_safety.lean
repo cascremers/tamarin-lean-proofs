@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.regression.trace.manual_variant_action_alignment.Variants.ORDERED_EXTRA_ACTIONS.Proofs
+import Distribution.examples.regression.trace.manual_variant_action_alignment.Variants.ORDERED_EXTRA_ACTIONS.Proofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `ManualVariantActionAlignment_ORDERED_EXTRA_ACTIONS.false_safety` of `examples/regression/trace/manual-variant-action-alignment+ORDERED_EXTRA_ACTIONS.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.regression.trace.manual_variant_action_alignment_ORDERED_EXTRA_ACTIONS.false_safety.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ManualVariantActionAlignment_ORDERED_EXTRA_ACTIONS.deep _root_.ManualVariantActionAlignment_ORDERED_EXTRA_ACTIONS.false_safety.deep :=
-  _root_.ManualVariantActionAlignment_ORDERED_EXTRA_ACTIONS.false_safety.fails
+  ManualVariantActionAlignment_ORDERED_EXTRA_ACTIONS.false_safety_refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.regression.trace.manual_variant_action_alignment_ORDERED_EXTRA_ACTIONS.false_safety.fails via ManualVariantActionAlignment_ORDERED_EXTRA_ACTIONS.false_safety_refutation

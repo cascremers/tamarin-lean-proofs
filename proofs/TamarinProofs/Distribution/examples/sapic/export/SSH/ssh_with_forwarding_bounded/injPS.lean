@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.sapic.export.SSH.ssh_with_forwarding_bounded.SshBoundedServerAgreementProofs
+import Distribution.examples.sapic.export.SSH.ssh_with_forwarding_bounded.SshBoundedServerAgreementProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `SSH.injPS` of `examples/sapic/export/SSH/ssh-with-forwarding-bounded.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.sapic.export.SSH.ssh_with_forwarding_bounded.injPS.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SSH.deep _root_.SSH.injPS.deep :=
-  _root_.SSH.injPS.holds
+  SSH.injPS_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.sapic.export.SSH.ssh_with_forwarding_bounded.injPS.holds via SSH.injPS_proof

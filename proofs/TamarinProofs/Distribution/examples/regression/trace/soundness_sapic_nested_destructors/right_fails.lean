@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.regression.trace.soundness_sapic_nested_destructors.Replay.right_fails
+import Distribution.examples.regression.trace.soundness_sapic_nested_destructors.Replay.right_fails
+import TamarinDyLean.SemanticsHolds
 
+/-- `SoundnessSapicNestedDestructors.right_fails` of `examples/regression/trace/soundness-sapic-nested-destructors.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_nested_destructors.right_fails.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessSapicNestedDestructors.deep _root_.SoundnessSapicNestedDestructors.right_fails.deep :=
-  _root_.SoundnessSapicNestedDestructors.right_fails.holds
+  SoundnessSapicNestedDestructors.Replay.proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_nested_destructors.right_fails.holds via SoundnessSapicNestedDestructors.Replay.proof

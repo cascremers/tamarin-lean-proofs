@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.ssi_reference.ss_theory.CS25_5_accepted_presentation_requires_checked_request_binding
+import External.ssi_reference.ss_theory.CS25_5_accepted_presentation_requires_checked_request_binding
+import TamarinDyLean.SemanticsHolds
 
+/-- `Reference_SSI.CS25_5_accepted_presentation_requires_checked_request_binding` of `corpus-large/ssi-reference/ss_theory.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.ssi_reference.ss_theory.CS25_5_accepted_presentation_requires_checked_request_binding.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.CS25_5_accepted_presentation_requires_checked_request_binding.deep :=
-  _root_.Reference_SSI.CS25_5_accepted_presentation_requires_checked_request_binding.holds
+  Reference_SSI.CS25_5_accepted_presentation_requires_checked_request_binding.proof
+#semantics_holds_axioms TamarinProofs.Large.ssi_reference.ss_theory.CS25_5_accepted_presentation_requires_checked_request_binding.holds via Reference_SSI.CS25_5_accepted_presentation_requires_checked_request_binding.proof

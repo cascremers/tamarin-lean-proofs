@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.thesis_SvenHammann_POIDC.Pairwise_POIDC_enc_A.Proofs
+import Distribution.examples.thesis_SvenHammann_POIDC.Pairwise_POIDC_enc_A.Proofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `Pairwise_POIDC_enc_A.User_Authentication` of `examples/thesis-SvenHammann-POIDC/Pairwise_POIDC_enc_A.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.thesis_SvenHammann_POIDC.Pairwise_POIDC_enc_A.User_Authentication.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Pairwise_POIDC_enc_A.deep _root_.Pairwise_POIDC_enc_A.User_Authentication.deep :=
-  _root_.Pairwise_POIDC_enc_A.User_Authentication.holds
+  Pairwise_POIDC_enc_A.User_Authentication_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.thesis_SvenHammann_POIDC.Pairwise_POIDC_enc_A.User_Authentication.holds via Pairwise_POIDC_enc_A.User_Authentication_proof

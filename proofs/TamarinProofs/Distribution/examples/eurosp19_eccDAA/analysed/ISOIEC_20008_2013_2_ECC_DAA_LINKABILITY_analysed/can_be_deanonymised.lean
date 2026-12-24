@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY_analysed.Replay.can_be_deanonymised
+import Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY_analysed.Replay.can_be_deanonymised
+import TamarinDyLean.SemanticsHolds
 
+/-- `ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.can_be_deanonymised` of `examples/eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.analysed.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY_analysed.can_be_deanonymised.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.deep _root_.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.can_be_deanonymised.deep :=
-  _root_.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.can_be_deanonymised.holds
+  ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.Replay.proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY_analysed.can_be_deanonymised.holds via ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.Replay.proof

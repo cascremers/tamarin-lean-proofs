@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_nonBindingChannel._5G_AKA_fix.ACAKAFixSourcesProofs
+import Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_nonBindingChannel._5G_AKA_fix.ACAKAFixSourcesProofs
+import Generated.Correspondence.Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_nonBindingChannel._5G_AKA_fix.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `5G_aka_fix.sqn_hss_invariance` of `examples/csf26-ac/ccs18-5G-multiset-UD/5G-AKA-nonBindingChannel/5G_AKA_fix.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_nonBindingChannel._5G_AKA_fix.sqn_hss_invariance.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.«5G_aka_fix».deep _root_.«5G_aka_fix».sqn_hss_invariance.deep :=
-  _root_.«5G_aka_fix».sqn_hss_invariance.holds
+  «5G_aka_fix».sqn_hss_invariance.semantics_iff.2 «5G_aka_fix».sqn_hss_invariance_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_nonBindingChannel._5G_AKA_fix.sqn_hss_invariance.holds via «5G_aka_fix».sqn_hss_invariance_proof

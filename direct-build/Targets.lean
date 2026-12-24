@@ -1,7 +1,7 @@
 import Lean.Elab.Import
 
-/- List indexed wrappers whose entire import closure is available in this
-   project. Run in direct-build/ after setup. Compiling those wrappers remains the
+/- List indexed theorems whose entire import closure is available in this
+   project. Run in direct-build/ after setup. Compiling those theorems remains the
    test for elaborator, tactic and other non-import dependencies. -/
 open Lean System
 

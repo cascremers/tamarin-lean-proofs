@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA.AKABindSourcesProofs
+import Distribution.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA.AKABindSourcesProofs
+import Generated.Correspondence.Distribution.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `5G_aka.rand_autn_src` of `examples/ccs18-5G/5G-AKA-bindingChannel/5G_AKA.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA.rand_autn_src.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.«5G_aka».deep _root_.«5G_aka».rand_autn_src.deep :=
-  _root_.«5G_aka».rand_autn_src.holds
+  «5G_aka».rand_autn_src.semantics_iff.2 «5G_aka».rand_autn_src_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA.rand_autn_src.holds via «5G_aka».rand_autn_src_proof

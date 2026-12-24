@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.classic.NSPK3.Replay.injective_agree
+import Distribution.examples.classic.NSPK3.Replay.injective_agree
+import TamarinDyLean.SemanticsHolds
 
+/-- `NSPK3.injective_agree` of `examples/classic/NSPK3.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.classic.NSPK3.injective_agree.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.NSPK3.deep _root_.NSPK3.injective_agree.deep :=
-  _root_.NSPK3.injective_agree.fails
+  NSPK3.Replay.refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.classic.NSPK3.injective_agree.fails via NSPK3.Replay.refutation

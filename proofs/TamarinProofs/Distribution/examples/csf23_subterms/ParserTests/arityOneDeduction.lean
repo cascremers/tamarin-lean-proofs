@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.csf23_subterms.ParserTests.Proofs
+import Distribution.examples.csf23_subterms.ParserTests.Proofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `ParserTests.arityOneDeduction` of `examples/csf23-subterms/ParserTests.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.csf23_subterms.ParserTests.arityOneDeduction.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ParserTests.deep _root_.ParserTests.arityOneDeduction.deep :=
-  _root_.ParserTests.arityOneDeduction.holds
+  ParserTests.Model.hash_below
+#semantics_holds_axioms TamarinProofs.Distribution.examples.csf23_subterms.ParserTests.arityOneDeduction.holds via ParserTests.Model.hash_below

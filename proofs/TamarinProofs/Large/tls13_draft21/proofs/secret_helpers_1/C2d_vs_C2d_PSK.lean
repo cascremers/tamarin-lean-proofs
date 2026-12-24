@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.tls13_draft21.proofs.secret_helpers_1.Proofs
+import External.tls13_draft21.proofs.secret_helpers_1.Proofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `TLS_13_secret_helpers.C2d_vs_C2d_PSK` of `corpus-large/tls13-draft21/proofs/secret_helpers.1.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.tls13_draft21.proofs.secret_helpers_1.C2d_vs_C2d_PSK.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TLS_13_secret_helpers.deep _root_.TLS_13_secret_helpers.C2d_vs_C2d_PSK.deep :=
-  _root_.TLS_13_secret_helpers.C2d_vs_C2d_PSK.holds
+  TLS_13_secret_helpers.C2d_vs_C2d_PSK.proof
+#semantics_holds_axioms TamarinProofs.Large.tls13_draft21.proofs.secret_helpers_1.C2d_vs_C2d_PSK.holds via TLS_13_secret_helpers.C2d_vs_C2d_PSK.proof

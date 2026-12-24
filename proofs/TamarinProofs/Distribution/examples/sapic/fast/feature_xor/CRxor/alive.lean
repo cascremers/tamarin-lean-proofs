@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.sapic.fast.feature_xor.CRxor.Proofs
+import Distribution.examples.sapic.fast.feature_xor.CRxor.Proofs
+import Generated.Correspondence.Distribution.examples.sapic.fast.feature_xor.CRxor.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `CRXOR.alive` of `examples/sapic/fast/feature-xor/CRxor.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.sapic.fast.feature_xor.CRxor.alive.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.CRXOR.deep _root_.CRXOR.alive.deep :=
-  _root_.CRXOR.alive.holds
+  CRXOR.alive.semantics_iff.2 CRXOR.alive_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.sapic.fast.feature_xor.CRxor.alive.holds via CRXOR.alive_proof

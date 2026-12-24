@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.idbased.BP_ABSTRACT_IBE_toyExample.Replay.nonInjectiveAgreementChallenge_Initiator_ABcompro
+import Distribution.examples.idbased.BP_ABSTRACT_IBE_toyExample.Replay.nonInjectiveAgreementChallenge_Initiator_ABcompro
+import TamarinDyLean.SemanticsHolds
 
+/-- `BP_ABSTRACT_IBE_toyExample.nonInjectiveAgreementChallenge_Initiator_ABcompro` of `examples/idbased/BP_ABSTRACT_IBE_toyExample.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.idbased.BP_ABSTRACT_IBE_toyExample.nonInjectiveAgreementChallenge_Initiator_ABcompro.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BP_ABSTRACT_IBE_toyExample.deep _root_.BP_ABSTRACT_IBE_toyExample.nonInjectiveAgreementChallenge_Initiator_ABcompro.deep :=
-  _root_.BP_ABSTRACT_IBE_toyExample.nonInjectiveAgreementChallenge_Initiator_ABcompro.fails
+  BP_ABSTRACT_IBE_toyExample.Replay.refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.idbased.BP_ABSTRACT_IBE_toyExample.nonInjectiveAgreementChallenge_Initiator_ABcompro.fails via BP_ABSTRACT_IBE_toyExample.Replay.refutation

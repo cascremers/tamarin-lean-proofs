@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA_linkability.Daa2EccLinkProofs
+import Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA_linkability.Daa2EccLinkProofs
+import Generated.Correspondence.Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA_linkability.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.aliveness` of `examples/eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.linkability.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA_linkability.aliveness.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.deep _root_.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.aliveness.deep :=
-  _root_.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.aliveness.holds
+  ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.aliveness.semantics_iff.2 ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.Auth.aliveness_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA_linkability.aliveness.holds via ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.Auth.aliveness_proof

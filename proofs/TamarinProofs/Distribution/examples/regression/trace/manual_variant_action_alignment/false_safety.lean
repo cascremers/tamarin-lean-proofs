@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.regression.trace.manual_variant_action_alignment.Replay.false_safety
+import Distribution.examples.regression.trace.manual_variant_action_alignment.Replay.false_safety
+import TamarinDyLean.SemanticsHolds
 
+/-- `ManualVariantActionAlignment.false_safety` of `examples/regression/trace/manual-variant-action-alignment.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.regression.trace.manual_variant_action_alignment.false_safety.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ManualVariantActionAlignment.deep _root_.ManualVariantActionAlignment.false_safety.deep :=
-  _root_.ManualVariantActionAlignment.false_safety.fails
+  ManualVariantActionAlignment.Replay.refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.regression.trace.manual_variant_action_alignment.false_safety.fails via ManualVariantActionAlignment.Replay.refutation

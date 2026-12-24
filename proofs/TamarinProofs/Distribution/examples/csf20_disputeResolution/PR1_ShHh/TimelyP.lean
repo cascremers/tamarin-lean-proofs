@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.csf20_disputeResolution.PR1_ShHh.Proofs
+import Distribution.examples.csf20_disputeResolution.PR1_ShHh.Proofs
+import Generated.Correspondence.Distribution.examples.csf20_disputeResolution.PR1_ShHh.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `PR1_ShHh.TimelyP` of `examples/csf20-disputeResolution/PR1_ShHh.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.csf20_disputeResolution.PR1_ShHh.TimelyP.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.PR1_ShHh.deep _root_.PR1_ShHh.TimelyP.deep :=
-  _root_.PR1_ShHh.TimelyP.holds
+  PR1_ShHh.TimelyP.semantics_iff.2 PR1_ShHh.TimelyP_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.csf20_disputeResolution.PR1_ShHh.TimelyP.holds via PR1_ShHh.TimelyP_proof

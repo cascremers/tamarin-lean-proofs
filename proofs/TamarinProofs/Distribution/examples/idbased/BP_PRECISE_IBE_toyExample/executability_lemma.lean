@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.idbased.BP_PRECISE_IBE_toyExample.IdBasedIbeExampleExecutableProofs
+import Distribution.examples.idbased.BP_PRECISE_IBE_toyExample.IdBasedIbeExampleExecutableProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `BP_PRECISE_IBE_toyExample.executability_lemma` of `examples/idbased/BP_PRECISE_IBE_toyExample.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.idbased.BP_PRECISE_IBE_toyExample.executability_lemma.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BP_PRECISE_IBE_toyExample.deep _root_.BP_PRECISE_IBE_toyExample.executability_lemma.deep :=
-  _root_.BP_PRECISE_IBE_toyExample.executability_lemma.holds
+  BP_PRECISE_IBE_toyExample.Replay.executability_lemma_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.idbased.BP_PRECISE_IBE_toyExample.executability_lemma.holds via BP_PRECISE_IBE_toyExample.Replay.executability_lemma_proof

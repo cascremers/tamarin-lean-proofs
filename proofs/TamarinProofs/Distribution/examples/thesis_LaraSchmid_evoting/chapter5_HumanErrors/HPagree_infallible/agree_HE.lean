@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.HPagree.Variants.infallible.Proofs
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.HPagree.Variants.infallible.Proofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `HPagree_infallible.agree_HE` of `examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/HPagree+infallible.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.HPagree_infallible.agree_HE.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.HPagree_infallible.deep _root_.HPagree_infallible.agree_HE.deep :=
-  _root_.HPagree_infallible.agree_HE.holds
+  HPagree_infallible.agree_HE_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.HPagree_infallible.agree_HE.holds via HPagree_infallible.agree_HE_proof

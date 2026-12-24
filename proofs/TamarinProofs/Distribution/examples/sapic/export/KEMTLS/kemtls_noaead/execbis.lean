@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.sapic.export.KEMTLS.kemtls_noaead.Replay.execbis
+import Distribution.examples.sapic.export.KEMTLS.kemtls_noaead.Replay.execbis
+import TamarinDyLean.SemanticsHolds
 
+/-- `KEMTLS.execbis` of `examples/sapic/export/KEMTLS/kemtls-noaead.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.sapic.export.KEMTLS.kemtls_noaead.execbis.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.KEMTLS.deep _root_.KEMTLS.execbis.deep :=
-  _root_.KEMTLS.execbis.holds
+  KEMTLS.Replay.proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.sapic.export.KEMTLS.kemtls_noaead.execbis.holds via KEMTLS.Replay.proof

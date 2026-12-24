@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.regression.trace.export_property_instrumentation.Proofs
+import Distribution.examples.regression.trace.export_property_instrumentation.Proofs
+import Generated.Correspondence.Distribution.examples.regression.trace.export_property_instrumentation.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `export_property_instrumentation.mixed_quantifier_negated_disjunct` of `examples/regression/trace/export-property-instrumentation.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.regression.trace.export_property_instrumentation.mixed_quantifier_negated_disjunct.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.export_property_instrumentation.deep _root_.export_property_instrumentation.mixed_quantifier_negated_disjunct.deep :=
-  _root_.export_property_instrumentation.mixed_quantifier_negated_disjunct.holds
+  export_property_instrumentation.mixed_quantifier_negated_disjunct.semantics_iff.2 export_property_instrumentation.mixed_quantifier_negated_disjunct_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.regression.trace.export_property_instrumentation.mixed_quantifier_negated_disjunct.holds via export_property_instrumentation.mixed_quantifier_negated_disjunct_proof

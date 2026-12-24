@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.jcs19_xor.LD07_proof_WA_attack.BeyondXorLD07WAAttackProofs
+import Distribution.examples.jcs19_xor.LD07_proof_WA_attack.BeyondXorLD07WAAttackProofs
+import Generated.Correspondence.Distribution.examples.jcs19_xor.LD07_proof_WA_attack.XorLD07WAAttack
+import TamarinDyLean.SemanticsHolds
 
+/-- `LD07_WA_attack.helping_keys_disjoint_XX` of `examples/jcs19-xor/LD07_proof-WA-attack.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.jcs19_xor.LD07_proof_WA_attack.helping_keys_disjoint_XX.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.LD07_WA_attack.deep _root_.LD07_WA_attack.helping_keys_disjoint_XX.deep :=
-  _root_.LD07_WA_attack.helping_keys_disjoint_XX.holds
+  LD07_WA_attack.helping_keys_disjoint_XX.semantics_iff.2 LD07_WA_attack.helping_keys_disjoint_XX_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.jcs19_xor.LD07_proof_WA_attack.helping_keys_disjoint_XX.holds via LD07_WA_attack.helping_keys_disjoint_XX_proof

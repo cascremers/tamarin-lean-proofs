@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_multiset.YubikeyMultisetProofs
+import Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_multiset.YubikeyMultisetProofs
+import Generated.Correspondence.Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_multiset.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `YubikeyMultisets.Login_invalidates_smaller_counters` of `examples/related_work/YubiSecure_KS_STM12/Yubikey_multiset.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_multiset.Login_invalidates_smaller_counters.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.YubikeyMultisets.deep _root_.YubikeyMultisets.Login_invalidates_smaller_counters.deep :=
-  _root_.YubikeyMultisets.Login_invalidates_smaller_counters.holds
+  YubikeyMultisets.Login_invalidates_smaller_counters.semantics_iff.2 YubikeyMultisets.Login_invalidates_smaller_counters_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_multiset.Login_invalidates_smaller_counters.holds via YubikeyMultisets.Login_invalidates_smaller_counters_proof

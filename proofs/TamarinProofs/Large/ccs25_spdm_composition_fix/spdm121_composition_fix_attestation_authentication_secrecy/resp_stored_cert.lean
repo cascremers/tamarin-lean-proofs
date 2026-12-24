@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.ccs25_spdm_composition_fix.spdm121_composition_fix.Variants.attestation_authentication_secrecy.StoredDigest
+import External.ccs25_spdm_composition_fix.spdm121_composition_fix.Variants.attestation_authentication_secrecy.StoredDigest
+import TamarinDyLean.SemanticsHolds
 
+/-- `composition_spdm_fix.resp_stored_cert` of `corpus-large/ccs25-spdm-composition-fix/spdm121_composition_fix+attestation+authentication+secrecy.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.ccs25_spdm_composition_fix.spdm121_composition_fix_attestation_authentication_secrecy.resp_stored_cert.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.composition_spdm_fix.deep _root_.composition_spdm_fix.resp_stored_cert.deep :=
-  _root_.composition_spdm_fix.resp_stored_cert.holds
+  composition_spdm_fix.Stored.resp_stored_cert.proof
+#semantics_holds_axioms TamarinProofs.Large.ccs25_spdm_composition_fix.spdm121_composition_fix_attestation_authentication_secrecy.resp_stored_cert.holds via composition_spdm_fix.Stored.resp_stored_cert.proof

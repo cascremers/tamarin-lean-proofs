@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.related_work.TPM_DKRS_CSF11.TPM_Exclusive_Secrets.Replay.left_reachable
+import Distribution.examples.related_work.TPM_DKRS_CSF11.TPM_Exclusive_Secrets.Replay.left_reachable
+import TamarinDyLean.SemanticsHolds
 
+/-- `TPM_Exclusive_Secrets.left_reachable` of `examples/related_work/TPM_DKRS_CSF11/TPM_Exclusive_Secrets.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.related_work.TPM_DKRS_CSF11.TPM_Exclusive_Secrets.left_reachable.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_Exclusive_Secrets.deep _root_.TPM_Exclusive_Secrets.left_reachable.deep :=
-  _root_.TPM_Exclusive_Secrets.left_reachable.holds
+  TPM_Exclusive_Secrets.Replay.proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.related_work.TPM_DKRS_CSF11.TPM_Exclusive_Secrets.left_reachable.holds via TPM_Exclusive_Secrets.Replay.proof

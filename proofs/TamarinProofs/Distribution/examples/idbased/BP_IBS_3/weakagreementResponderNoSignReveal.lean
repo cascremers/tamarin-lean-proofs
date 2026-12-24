@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.idbased.BP_IBS_3.IdBasedIBS3RedirectProofs
+import Distribution.examples.idbased.BP_IBS_3.IdBasedIBS3RedirectProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `BP_IBS_3.weakagreementResponderNoSignReveal` of `examples/idbased/BP_IBS_3.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.idbased.BP_IBS_3.weakagreementResponderNoSignReveal.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BP_IBS_3.deep _root_.BP_IBS_3.weakagreementResponderNoSignReveal.deep :=
-  _root_.BP_IBS_3.weakagreementResponderNoSignReveal.fails
+  BP_IBS_3.Redirect.weakagreementResponderNoSignReveal_refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.idbased.BP_IBS_3.weakagreementResponderNoSignReveal.fails via BP_IBS_3.Redirect.weakagreementResponderNoSignReveal_refutation

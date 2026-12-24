@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Cronto_MA.Variants.infallible.Proofs
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Cronto_MA.Variants.infallible.Proofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `Cronto_MA_infallible.message_authentication` of `examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Cronto_MA+infallible.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Cronto_MA_infallible.message_authentication.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Cronto_MA_infallible.deep _root_.Cronto_MA_infallible.message_authentication.deep :=
-  _root_.Cronto_MA_infallible.message_authentication.holds
+  Cronto_MA_infallible.message_authentication_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Cronto_MA_infallible.message_authentication.holds via Cronto_MA_infallible.message_authentication_proof

@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External._5g_eap_tls.pk_ausf_source.Non_inject_agreement_UDM_AUSF_idSN_noRev
+import External._5g_eap_tls.pk_ausf_source.Non_inject_agreement_UDM_AUSF_idSN_noRev
+import TamarinDyLean.SemanticsHolds
 
+/-- `5G_EAP_TLS.Non_inject_agreement_UDM_AUSF_idSN_noRev` of `corpus-large/5g-eap-tls/pk_ausf_source.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large._5g_eap_tls.pk_ausf_source.Non_inject_agreement_UDM_AUSF_idSN_noRev.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.«5G_EAP_TLS».deep _root_.«5G_EAP_TLS».Non_inject_agreement_UDM_AUSF_idSN_noRev.deep :=
-  _root_.«5G_EAP_TLS».Non_inject_agreement_UDM_AUSF_idSN_noRev.holds
+  «5G_EAP_TLS».Non_inject_agreement_UDM_AUSF_idSN_noRev.proof
+#semantics_holds_axioms TamarinProofs.Large._5g_eap_tls.pk_ausf_source.Non_inject_agreement_UDM_AUSF_idSN_noRev.holds via «5G_EAP_TLS».Non_inject_agreement_UDM_AUSF_idSN_noRev.proof

@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.features.xor.LAK06_state_proof_secrecy.Proofs
+import Distribution.examples.features.xor.LAK06_state_proof_secrecy.Proofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `LAK06_state.executable` of `examples/features/xor/LAK06_state_proof-secrecy.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.features.xor.LAK06_state_proof_secrecy.executable.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.LAK06_state.deep _root_.LAK06_state.executable.deep :=
-  _root_.LAK06_state.executable.holds
+  LAK06_state.Replay.executable_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.features.xor.LAK06_state_proof_secrecy.executable.holds via LAK06_state.Replay.executable_proof

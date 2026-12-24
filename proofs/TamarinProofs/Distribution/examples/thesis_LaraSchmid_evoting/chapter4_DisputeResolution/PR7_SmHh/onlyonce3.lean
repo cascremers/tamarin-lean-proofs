@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter4_DisputeResolution.PR7_SmHh.Proofs
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter4_DisputeResolution.PR7_SmHh.Proofs
+import Generated.Correspondence.Distribution.examples.thesis_LaraSchmid_evoting.chapter4_DisputeResolution.PR7_SmHh.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `PR7_SmHh.onlyonce3` of `examples/thesis-LaraSchmid-evoting/chapter4_DisputeResolution/PR7_SmHh.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter4_DisputeResolution.PR7_SmHh.onlyonce3.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.PR7_SmHh.deep _root_.PR7_SmHh.onlyonce3.deep :=
-  _root_.PR7_SmHh.onlyonce3.holds
+  PR7_SmHh.onlyonce3.semantics_iff.2 PR7_SmHh.onlyonce3_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter4_DisputeResolution.PR7_SmHh.onlyonce3.holds via PR7_SmHh.onlyonce3_proof

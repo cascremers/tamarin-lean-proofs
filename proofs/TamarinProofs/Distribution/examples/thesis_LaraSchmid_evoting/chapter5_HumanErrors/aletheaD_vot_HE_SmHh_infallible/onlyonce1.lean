@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh.Variants.infallible.Proofs
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh.Variants.infallible.Proofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `aletheaD_vot_HE_SmHh_infallible.onlyonce1` of `examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/aletheaD_vot_HE_SmHh+infallible.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh_infallible.onlyonce1.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.aletheaD_vot_HE_SmHh_infallible.deep _root_.aletheaD_vot_HE_SmHh_infallible.onlyonce1.deep :=
-  _root_.aletheaD_vot_HE_SmHh_infallible.onlyonce1.holds
+  aletheaD_vot_HE_SmHh_infallible.onlyonce1_of_file
+#semantics_holds_axioms TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh_infallible.onlyonce1.holds via aletheaD_vot_HE_SmHh_infallible.onlyonce1_of_file

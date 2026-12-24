@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.lb_rcppa.lbrcppa02.P2_session_period_uniqueness
+import External.lb_rcppa.lbrcppa02.P2_session_period_uniqueness
+import TamarinDyLean.SemanticsHolds
 
+/-- `LB_RCPPA.P2_session_period_uniqueness` of `corpus-large/lb-rcppa/lbrcppa02.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.lb_rcppa.lbrcppa02.P2_session_period_uniqueness.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.LB_RCPPA.deep _root_.LB_RCPPA.P2_session_period_uniqueness.deep :=
-  _root_.LB_RCPPA.P2_session_period_uniqueness.holds
+  LB_RCPPA.P2_session_period_uniqueness.proof
+#semantics_holds_axioms TamarinProofs.Large.lb_rcppa.lbrcppa02.P2_session_period_uniqueness.holds via LB_RCPPA.P2_session_period_uniqueness.proof

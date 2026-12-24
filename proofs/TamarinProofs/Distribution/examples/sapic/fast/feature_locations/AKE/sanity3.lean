@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.sapic.fast.feature_locations.AKE.Proofs
+import Distribution.examples.sapic.fast.feature_locations.AKE.Proofs
+import Generated.Correspondence.Distribution.examples.sapic.fast.feature_locations.AKE.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `AKE.sanity3` of `examples/sapic/fast/feature-locations/AKE.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.sapic.fast.feature_locations.AKE.sanity3.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.AKE.deep _root_.AKE.sanity3.deep :=
-  _root_.AKE.sanity3.holds
+  AKE.sanity3.semantics_iff.2 AKE.sanity3_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.sapic.fast.feature_locations.AKE.sanity3.holds via AKE.sanity3_proof

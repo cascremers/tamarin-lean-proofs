@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.csf26_ac.fast.UM_three_pass_combined.Replay.key_agreement_reachable
+import Distribution.examples.csf26_ac.fast.UM_three_pass_combined.Replay.key_agreement_reachable
+import TamarinDyLean.SemanticsHolds
 
+/-- `UM_three_pass_combined.key_agreement_reachable` of `examples/csf26-ac/fast/UM_three_pass_combined.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.csf26_ac.fast.UM_three_pass_combined.key_agreement_reachable.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.UM_three_pass_combined.deep _root_.UM_three_pass_combined.key_agreement_reachable.deep :=
-  _root_.UM_three_pass_combined.key_agreement_reachable.holds
+  UM_three_pass_combined.Replay.proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.csf26_ac.fast.UM_three_pass_combined.key_agreement_reachable.holds via UM_three_pass_combined.Replay.proof

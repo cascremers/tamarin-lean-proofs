@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.jcs18.ESORICS_symmetric_only.dnp3_proven.Dnp3SymmetricPrintedUpdateKeySecrecyProofs
+import Distribution.examples.jcs18.ESORICS_symmetric_only.dnp3_proven.Dnp3SymmetricPrintedUpdateKeySecrecyProofs
+import Generated.Correspondence.Distribution.examples.jcs18.ESORICS_symmetric_only.dnp3_proven.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `DNP3_proven.update_key_secrecy` of `examples/jcs18/ESORICS-symmetric-only/dnp3-proven.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.jcs18.ESORICS_symmetric_only.dnp3_proven.update_key_secrecy.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.DNP3_proven.deep _root_.DNP3_proven.update_key_secrecy.deep :=
-  _root_.DNP3_proven.update_key_secrecy.holds
+  DNP3_proven.update_key_secrecy.semantics_iff.2 DNP3_proven.update_key_secrecy_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.jcs18.ESORICS_symmetric_only.dnp3_proven.update_key_secrecy.holds via DNP3_proven.update_key_secrecy_proof

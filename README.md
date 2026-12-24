@@ -36,7 +36,7 @@ If you have the archive, unpack it and enter `tamarin-lean-proofs/` instead. Run
 
 ## Verify the archived files offline
 
-Run `python3 check.py` with Python 3.10 or later. It checks paths and statement hashes in the index against the frozen [statement manifest](results/statements.tsv), follows each public wrapper’s imports through the generated result to the implementation, verifies the [replay digests](results/replay.tsv), and hashes the [archived fixtures](results/proof-fixtures.tsv) and [input files](results/fixture-sources.tsv).
+Run `python3 check.py` with Python 3.10 or later. It checks paths and statement hashes in the index against the frozen [statement manifest](results/statements.tsv), compares the summary with current results, follows each public theorem to its implementation and checks the named axiom guard, verifies the [replay digests](results/replay.tsv), and hashes the [archived fixtures](results/proof-fixtures.tsv) and [input files](results/fixture-sources.tsv).
 
 This offline check uses the standard library and runs before setup. It checks every external file present and reports missing files. For an absent replay input it uses the recorded model hash. To verify the model itself, fetch it as described below. To check a proof in Lean, follow [Recheck a result](#recheck-a-result).
 
@@ -89,7 +89,7 @@ Rerunning `./setup.sh` verifies the existing `.method` without fetching the libr
 | `certificates/` | `lake build TamarinTests certcheck` then `.lake/build/bin/certcheck theory Artificial` | Certificate examples, JSON fixtures and a small registry, without DyLean |
 | `algebra-replay/` | `lake build` | DyLean replay with algebraic normalization |
 
-To check the whole direct subset, run the following in `direct-build/` after setup and fetching all external models. [Targets.lean](direct-build/Targets.lean) scans the actual imports of indexed wrappers and their implementations. It currently selects 830. Lake reads the original sources and compatibility imports in place. The build does not fetch DyLean or tamarin-algebra.
+To check the whole direct subset, run the following in `direct-build/` after setup and fetching all external models. [Targets.lean](direct-build/Targets.lean) scans the actual imports of indexed theorems and their implementations. It currently selects 830. Lake reads the original sources and compatibility imports in place. The build does not fetch DyLean or tamarin-algebra.
 
 ```sh
 lake build

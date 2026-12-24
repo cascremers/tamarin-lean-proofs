@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.regression.trace.export_property_instrumentation.Proofs
+import Distribution.examples.regression.trace.export_property_instrumentation.Proofs
+import Generated.Correspondence.Distribution.examples.regression.trace.export_property_instrumentation.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `export_property_instrumentation.completion_not_required_for_same_fact` of `examples/regression/trace/export-property-instrumentation.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.regression.trace.export_property_instrumentation.completion_not_required_for_same_fact.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.export_property_instrumentation.deep _root_.export_property_instrumentation.completion_not_required_for_same_fact.deep :=
-  _root_.export_property_instrumentation.completion_not_required_for_same_fact.holds
+  export_property_instrumentation.completion_not_required_for_same_fact.semantics_iff.2 export_property_instrumentation.completion_not_required_for_same_fact_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.regression.trace.export_property_instrumentation.completion_not_required_for_same_fact.holds via export_property_instrumentation.completion_not_required_for_same_fact_proof

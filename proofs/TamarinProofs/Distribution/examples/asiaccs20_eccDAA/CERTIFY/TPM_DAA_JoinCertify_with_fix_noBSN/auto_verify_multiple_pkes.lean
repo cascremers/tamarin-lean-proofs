@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.asiaccs20_eccDAA.CERTIFY.TPM_DAA_JoinCertify_with_fix_noBSN.Replay.auto_verify_multiple_pkes
+import Distribution.examples.asiaccs20_eccDAA.CERTIFY.TPM_DAA_JoinCertify_with_fix_noBSN.Replay.auto_verify_multiple_pkes
+import TamarinDyLean.SemanticsHolds
 
+/-- `TPM_DAA_JoinCertify_with_fix_noBSN.auto_verify_multiple_pkes` of `examples/asiaccs20-eccDAA/CERTIFY/TPM_DAA_JoinCertify_with_fix_noBSN.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.CERTIFY.TPM_DAA_JoinCertify_with_fix_noBSN.auto_verify_multiple_pkes.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinCertify_with_fix_noBSN.deep _root_.TPM_DAA_JoinCertify_with_fix_noBSN.auto_verify_multiple_pkes.deep :=
-  _root_.TPM_DAA_JoinCertify_with_fix_noBSN.auto_verify_multiple_pkes.holds
+  TPM_DAA_JoinCertify_with_fix_noBSN.Replay.proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.asiaccs20_eccDAA.CERTIFY.TPM_DAA_JoinCertify_with_fix_noBSN.auto_verify_multiple_pkes.holds via TPM_DAA_JoinCertify_with_fix_noBSN.Replay.proof

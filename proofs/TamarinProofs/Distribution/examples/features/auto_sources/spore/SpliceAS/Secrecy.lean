@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.features.auto_sources.spore.SpliceAS.Replay.Secrecy
+import Distribution.examples.features.auto_sources.spore.SpliceAS.Replay.Secrecy
+import TamarinDyLean.SemanticsHolds
 
+/-- `SpliceAS.Secrecy` of `examples/features/auto-sources/spore/SpliceAS.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.features.auto_sources.spore.SpliceAS.Secrecy.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SpliceAS.deep _root_.SpliceAS.Secrecy.deep :=
-  _root_.SpliceAS.Secrecy.fails
+  SpliceAS.Replay.refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.features.auto_sources.spore.SpliceAS.Secrecy.fails via SpliceAS.Replay.refutation

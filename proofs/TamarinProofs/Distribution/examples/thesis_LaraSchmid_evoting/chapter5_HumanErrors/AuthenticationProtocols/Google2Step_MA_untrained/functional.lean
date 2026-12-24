@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Google2Step_MA.Variants.untrained.Replay.functional
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Google2Step_MA.Variants.untrained.Replay.functional
+import TamarinDyLean.SemanticsHolds
 
+/-- `Google2Step_MA_untrained.functional` of `examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Google2Step_MA+untrained.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Google2Step_MA_untrained.functional.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Google2Step_MA_untrained.deep _root_.Google2Step_MA_untrained.functional.deep :=
-  _root_.Google2Step_MA_untrained.functional.holds
+  Google2Step_MA_untrained.Replay.proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Google2Step_MA_untrained.functional.holds via Google2Step_MA_untrained.Replay.proof

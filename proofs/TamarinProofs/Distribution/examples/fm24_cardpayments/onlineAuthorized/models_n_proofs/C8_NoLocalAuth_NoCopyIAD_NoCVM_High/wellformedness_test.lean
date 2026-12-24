@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_NoLocalAuth_NoCopyIAD_NoCVM_High.Replay.wellformedness_test
+import Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_NoLocalAuth_NoCopyIAD_NoCVM_High.Replay.wellformedness_test
+import TamarinDyLean.SemanticsHolds
 
+/-- `C8_NoLocalAuth_NoCopyIAD_NoCVM_High.wellformedness_test` of `examples/fm24-cardpayments/onlineAuthorized/models-n-proofs/C8_NoLocalAuth_NoCopyIAD_NoCVM_High.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_NoLocalAuth_NoCopyIAD_NoCVM_High.wellformedness_test.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.C8_NoLocalAuth_NoCopyIAD_NoCVM_High.deep _root_.C8_NoLocalAuth_NoCopyIAD_NoCVM_High.wellformedness_test.deep :=
-  _root_.C8_NoLocalAuth_NoCopyIAD_NoCVM_High.wellformedness_test.holds
+  C8_NoLocalAuth_NoCopyIAD_NoCVM_High.Replay.proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_NoLocalAuth_NoCopyIAD_NoCVM_High.wellformedness_test.holds via C8_NoLocalAuth_NoCopyIAD_NoCVM_High.Replay.proof

@@ -1,7 +1,9 @@
 """Verify the frozen study files offline with the Python standard library."""
+from collections import Counter
 import csv
 import hashlib
 from pathlib import Path
+import re
 import sys
 
 from fetch_models import manifest
@@ -40,41 +42,69 @@ def check_external():
 
 
 def check_study_imports(index):
-    """Check both import edges of each published result without running Lean."""
-    generated = PROOFS / "Generated/SemanticResults"
-    checked = set()
+    """Follow each public theorem to the implementation and its axiom check."""
+    shared = PROOFS / "Generated/SemanticResults"
+    used = set()
     for row in index.values():
+        path = ROOT / row["proof"]
+        text = path.read_text()
+        declaration = re.search(r"^theorem (\S+) :", text, re.MULTILINE)
+        require(declaration, f"missing theorem in {path}")
+        name = declaration[1]
+        require(name.endswith("." + row["conclusion"]), f"wrong conclusion in {path}")
         relative = (ROOT / row["implementation"]).relative_to(PROOFS)
         module = ".".join(relative.with_suffix("").parts)
-        result = generated / relative
-        if result not in checked:
-            require(f"import {module}".encode() in result.read_bytes().splitlines(),
-                    f"wrong implementation import in {result}")
-            checked.add(result)
-        wrapper = ROOT / row["proof"]
-        require(f"import Generated.SemanticResults.{module}".encode() in wrapper.read_bytes().splitlines(),
-                f"wrong result import in {wrapper}")
-    require(checked == set(generated.rglob("*.lean")), "semantic result inventory differs")
-    print(f"Verified imports through {len(checked)} semantic result modules")
+        result = shared / relative
+        if result.is_file():
+            used.add(result)
+            require(f"import Generated.SemanticResults.{module}" in text.splitlines(),
+                    f"wrong shared result import in {path}")
+            alias = re.search(r"^  _root_\.(\S+)$", text, re.MULTILINE)
+            require(alias, f"missing shared theorem in {path}")
+            name = alias[1]
+            text = result.read_text()
+        require(f"import {module}" in text.splitlines(), f"wrong implementation for {path}")
+        guard = f"#semantics_holds_axioms {name} via "
+        # Index entries use unquoted Lean identifiers, including names starting with digits.
+        proofs = [line[len(guard):].replace("«", "").replace("»", "")
+                  for line in text.splitlines() if line.startswith(guard)]
+        require(proofs == [row["theorem"]], f"wrong axiom check for {path}")
+    require(used == set(shared.rglob("*.lean")), "shared result inventory differs")
+    print(f"Verified theorem imports and axiom checks including {len(used)} shared modules")
+
+
+def check_summary(index):
+    counts = Counter()
+    for (theory, _), row in index.items():
+        if row["scope"] == "current":
+            collection = "Large" if theory.startswith("corpus-large/") else "Distribution"
+            counts[collection, row["validation"], row["trust"], row["conclusion"]] += 1
+    with (ROOT / "results/summary.tsv").open(encoding="utf-8", newline="") as stream:
+        for row in csv.DictReader(stream, delimiter="\t"):
+            group = row["collection"], row["validation"], row["trust"]
+            for field, conclusion in (("proved", "holds"), ("refuted", "fails"), ("open", "open")):
+                require(counts.pop((*group, conclusion), 0) == int(row[field]),
+                        f"wrong {field} count for {group}")
+    require(not counts, f"missing summary groups {counts}")
 
 
 def check_index(missing):
     index = {}
-    wrappers = set()
+    theorems = set()
     with (ROOT / "proofs/index.tsv").open(encoding="utf-8", newline="") as stream:
         for row in csv.DictReader(stream, delimiter="\t"):
             key = row["theory"], row["lemma"]
             proof = row["proof"]
-            require(key not in index and proof not in wrappers, f"duplicate result or proof for {key}")
+            require(key not in index and proof not in theorems, f"duplicate result or proof for {key}")
             index[key] = row
-            wrappers.add(proof)
+            theorems.add(proof)
             paths = [row["source"], proof, row["implementation"]]
             if row["other_coverage_files"] != "-":
                 paths.extend(row["other_coverage_files"].split(","))
             for path in paths:
                 require(path in missing or (ROOT / path).is_file(), f"missing {path} for {key}")
     actual = {f.relative_to(ROOT).as_posix() for f in (ROOT / "proofs/TamarinProofs").rglob("*.lean")}
-    require(wrappers and actual == wrappers, "wrapper tree differs from the index")
+    require(theorems and actual == theorems, "theorem tree differs from the index")
     pending = set(index)
     for theory, lemma, expected, _ in records("statements.tsv"):
         key = theory, lemma
@@ -128,6 +158,7 @@ if __name__ == "__main__":
         check_fixtures()
         missing = check_external()
         index = check_index(missing)
+        check_summary(index)
         check_study_imports(index)
         check_replays(index, missing)
     except (OSError, KeyError, ValueError) as error:

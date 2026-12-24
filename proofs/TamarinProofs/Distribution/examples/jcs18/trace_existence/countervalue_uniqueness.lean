@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.jcs18.trace_existence.Dnp3TraceExistsProofs
+import Distribution.examples.jcs18.trace_existence.Dnp3TraceExistsProofs
+import Generated.Correspondence.Distribution.examples.jcs18.trace_existence.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `DNP3AsymmTraceExists.countervalue_uniqueness` of `examples/jcs18/trace-existence.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.jcs18.trace_existence.countervalue_uniqueness.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.DNP3AsymmTraceExists.deep _root_.DNP3AsymmTraceExists.countervalue_uniqueness.deep :=
-  _root_.DNP3AsymmTraceExists.countervalue_uniqueness.holds
+  DNP3AsymmTraceExists.countervalue_uniqueness.semantics_iff.2 DNP3AsymmTraceExists.countervalue_uniqueness_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.jcs18.trace_existence.countervalue_uniqueness.holds via DNP3AsymmTraceExists.countervalue_uniqueness_proof

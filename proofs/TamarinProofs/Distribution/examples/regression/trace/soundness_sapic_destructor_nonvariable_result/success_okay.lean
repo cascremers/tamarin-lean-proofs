@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.regression.trace.soundness_sapic_destructor_nonvariable_result.Proofs
+import Distribution.examples.regression.trace.soundness_sapic_destructor_nonvariable_result.Proofs
+import Generated.Correspondence.Distribution.examples.regression.trace.soundness_sapic_destructor_nonvariable_result.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `SoundnessSapicDestructorNonvariableResult.success_okay` of `examples/regression/trace/soundness-sapic-destructor-nonvariable-result.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_destructor_nonvariable_result.success_okay.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessSapicDestructorNonvariableResult.deep _root_.SoundnessSapicDestructorNonvariableResult.success_okay.deep :=
-  _root_.SoundnessSapicDestructorNonvariableResult.success_okay.holds
+  SoundnessSapicDestructorNonvariableResult.success_okay.semantics_iff.2 SoundnessSapicDestructorNonvariableResult.success_okay_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_destructor_nonvariable_result.success_okay.holds via SoundnessSapicDestructorNonvariableResult.success_okay_proof

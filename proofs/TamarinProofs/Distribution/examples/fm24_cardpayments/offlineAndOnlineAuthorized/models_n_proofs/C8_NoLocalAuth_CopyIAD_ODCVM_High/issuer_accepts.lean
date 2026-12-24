@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_NoLocalAuth_CopyIAD_ODCVM_High.CardBothC8NoLocalAuthCopyIADODCVMHighAttackProofs
+import Distribution.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_NoLocalAuth_CopyIAD_ODCVM_High.CardBothC8NoLocalAuthCopyIADODCVMHighAttackProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `C8_NoLocalAuth_CopyIAD_ODCVM_High.issuer_accepts` of `examples/fm24-cardpayments/offlineAndOnlineAuthorized/models-n-proofs/C8_NoLocalAuth_CopyIAD_ODCVM_High.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_NoLocalAuth_CopyIAD_ODCVM_High.issuer_accepts.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.C8_NoLocalAuth_CopyIAD_ODCVM_High.deep _root_.C8_NoLocalAuth_CopyIAD_ODCVM_High.issuer_accepts.deep :=
-  _root_.C8_NoLocalAuth_CopyIAD_ODCVM_High.issuer_accepts.fails
+  C8_NoLocalAuth_CopyIAD_ODCVM_High.Replay.issuer_accepts_refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_NoLocalAuth_CopyIAD_ODCVM_High.issuer_accepts.fails via C8_NoLocalAuth_CopyIAD_ODCVM_High.Replay.issuer_accepts_refutation

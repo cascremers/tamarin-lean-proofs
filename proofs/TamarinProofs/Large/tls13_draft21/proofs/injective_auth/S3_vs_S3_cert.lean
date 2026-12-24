@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.tls13_draft21.proofs.injective_auth.Proofs
+import External.tls13_draft21.proofs.injective_auth.Proofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `TLS_13_lemmas.S3_vs_S3_cert` of `corpus-large/tls13-draft21/proofs/injective_auth.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.tls13_draft21.proofs.injective_auth.S3_vs_S3_cert.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TLS_13_lemmas.deep _root_.TLS_13_lemmas.S3_vs_S3_cert.deep :=
-  _root_.TLS_13_lemmas.S3_vs_S3_cert.holds
+  TLS_13_lemmas.S3_vs_S3_cert.proof
+#semantics_holds_axioms TamarinProofs.Large.tls13_draft21.proofs.injective_auth.S3_vs_S3_cert.holds via TLS_13_lemmas.S3_vs_S3_cert.proof

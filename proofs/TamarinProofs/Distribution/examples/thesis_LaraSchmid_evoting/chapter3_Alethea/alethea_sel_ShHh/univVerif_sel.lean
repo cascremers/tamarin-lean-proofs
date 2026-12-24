@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.alethea_sel_ShHh.Proofs
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.alethea_sel_ShHh.Proofs
+import Generated.Correspondence.Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.alethea_sel_ShHh.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `alethea_sel_ShHh.univVerif_sel` of `examples/thesis-LaraSchmid-evoting/chapter3_Alethea/alethea_sel_ShHh.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.alethea_sel_ShHh.univVerif_sel.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.alethea_sel_ShHh.deep _root_.alethea_sel_ShHh.univVerif_sel.deep :=
-  _root_.alethea_sel_ShHh.univVerif_sel.holds
+  alethea_sel_ShHh.univVerif_sel.semantics_iff.2 alethea_sel_ShHh.univVerif_sel_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.alethea_sel_ShHh.univVerif_sel.holds via alethea_sel_ShHh.univVerif_sel_proof

@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh.Variants.untrained.Replay.functional
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh.Variants.untrained.Replay.functional
+import TamarinDyLean.SemanticsHolds
 
+/-- `aletheaD_vot_HE_SmHh_untrained.functional` of `examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/aletheaD_vot_HE_SmHh+untrained.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh_untrained.functional.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.aletheaD_vot_HE_SmHh_untrained.deep _root_.aletheaD_vot_HE_SmHh_untrained.functional.deep :=
-  _root_.aletheaD_vot_HE_SmHh_untrained.functional.holds
+  aletheaD_vot_HE_SmHh_untrained.Replay.proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh_untrained.functional.holds via aletheaD_vot_HE_SmHh_untrained.Replay.proof

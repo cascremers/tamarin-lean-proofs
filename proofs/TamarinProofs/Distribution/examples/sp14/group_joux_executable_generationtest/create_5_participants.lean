@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.sp14.group_joux.Variants.executable_generationtest.GroupJouxParticipants5Proofs
+import Distribution.examples.sp14.group_joux.Variants.executable_generationtest.GroupJouxParticipants5Proofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `group_joux_executable_generationtest.create_5_participants` of `examples/sp14/group_joux+executable+generationtest.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.sp14.group_joux_executable_generationtest.create_5_participants.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.group_joux_executable_generationtest.deep _root_.group_joux_executable_generationtest.create_5_participants.deep :=
-  _root_.group_joux_executable_generationtest.create_5_participants.holds
+  group_joux_executable_generationtest.Replay.create_5_participants_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.sp14.group_joux_executable_generationtest.create_5_participants.holds via group_joux_executable_generationtest.Replay.create_5_participants_proof

@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.sapic.fast.basic.channels2.Proofs
+import Distribution.examples.sapic.fast.basic.channels2.Proofs
+import Generated.Correspondence.Distribution.examples.sapic.fast.basic.channels2.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `ChannelTestTwo.received` of `examples/sapic/fast/basic/channels2.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.sapic.fast.basic.channels2.received.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ChannelTestTwo.deep _root_.ChannelTestTwo.received.deep :=
-  _root_.ChannelTestTwo.received.holds
+  ChannelTestTwo.received.semantics_iff.2 ChannelTestTwo.received_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.sapic.fast.basic.channels2.received.holds via ChannelTestTwo.received_proof

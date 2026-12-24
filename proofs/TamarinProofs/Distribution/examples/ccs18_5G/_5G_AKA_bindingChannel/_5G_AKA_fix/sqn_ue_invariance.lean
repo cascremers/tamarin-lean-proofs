@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA_fix.AKABindFixSourcesProofs
+import Distribution.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA_fix.AKABindFixSourcesProofs
+import Generated.Correspondence.Distribution.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA_fix.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `5G_aka_fix.sqn_ue_invariance` of `examples/ccs18-5G/5G-AKA-bindingChannel/5G_AKA_fix.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA_fix.sqn_ue_invariance.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.«5G_aka_fix».deep _root_.«5G_aka_fix».sqn_ue_invariance.deep :=
-  _root_.«5G_aka_fix».sqn_ue_invariance.holds
+  «5G_aka_fix».sqn_ue_invariance.semantics_iff.2 «5G_aka_fix».sqn_ue_invariance_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA_fix.sqn_ue_invariance.holds via «5G_aka_fix».sqn_ue_invariance_proof

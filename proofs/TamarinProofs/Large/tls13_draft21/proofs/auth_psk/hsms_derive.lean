@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.tls13_draft21.proofs.auth_psk.Proofs
+import External.tls13_draft21.proofs.auth_psk.Proofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `TLS_13_secret_helpers.hsms_derive` of `corpus-large/tls13-draft21/proofs/auth_psk.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.tls13_draft21.proofs.auth_psk.hsms_derive.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TLS_13_secret_helpers.deep _root_.TLS_13_secret_helpers.hsms_derive.deep :=
-  _root_.TLS_13_secret_helpers.hsms_derive.holds
+  TLS_13_secret_helpers.hsms_derive.proof
+#semantics_holds_axioms TamarinProofs.Large.tls13_draft21.proofs.auth_psk.hsms_derive.holds via TLS_13_secret_helpers.hsms_derive.proof

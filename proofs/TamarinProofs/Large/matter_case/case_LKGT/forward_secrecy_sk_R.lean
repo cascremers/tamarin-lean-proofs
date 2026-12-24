@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.matter_case.case.Variants.LKGT.forward_secrecy_sk_R
+import External.matter_case.case.Variants.LKGT.forward_secrecy_sk_R
+import TamarinDyLean.SemanticsHolds
 
+/-- `MatterCASE.forward_secrecy_sk_R` of `corpus-large/matter-case/case+LKGT.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.matter_case.case_LKGT.forward_secrecy_sk_R.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.MatterCASE.deep _root_.MatterCASE.forward_secrecy_sk_R.deep :=
-  _root_.MatterCASE.forward_secrecy_sk_R.holds
+  MatterCASE.forward_secrecy_sk_R.proof
+#semantics_holds_axioms TamarinProofs.Large.matter_case.case_LKGT.forward_secrecy_sk_R.holds via MatterCASE.forward_secrecy_sk_R.proof

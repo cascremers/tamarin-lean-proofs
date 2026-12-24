@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.features.xor.basicfunctionality.testConstructor.Replay.secret3
+import Distribution.examples.features.xor.basicfunctionality.testConstructor.Replay.secret3
+import TamarinDyLean.SemanticsHolds
 
+/-- `testConstructor.secret3` of `examples/features/xor/basicfunctionality/testConstructor.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.features.xor.basicfunctionality.testConstructor.secret3.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.testConstructor.deep _root_.testConstructor.secret3.deep :=
-  _root_.testConstructor.secret3.fails
+  testConstructor.Replay.refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.features.xor.basicfunctionality.testConstructor.secret3.fails via testConstructor.Replay.refutation

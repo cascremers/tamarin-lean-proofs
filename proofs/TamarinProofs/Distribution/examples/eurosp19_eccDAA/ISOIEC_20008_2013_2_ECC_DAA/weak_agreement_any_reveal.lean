@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA.Daa2EccProofs
+import Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA.Daa2EccProofs
+import Generated.Correspondence.Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA.DaaEcc
+import TamarinDyLean.SemanticsHolds
 
+/-- `ISOIEC_20008_2013_2_ECC_DAA.weak_agreement_any_reveal` of `examples/eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA.weak_agreement_any_reveal.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ISOIEC_20008_2013_2_ECC_DAA.deep _root_.ISOIEC_20008_2013_2_ECC_DAA.weak_agreement_any_reveal.deep :=
-  _root_.ISOIEC_20008_2013_2_ECC_DAA.weak_agreement_any_reveal.holds
+  ISOIEC_20008_2013_2_ECC_DAA.weak_agreement_any_reveal.semantics_iff.2 ISOIEC_20008_2013_2_ECC_DAA.Auth.weak_agreement_any_reveal_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA.weak_agreement_any_reveal.holds via ISOIEC_20008_2013_2_ECC_DAA.Auth.weak_agreement_any_reveal_proof

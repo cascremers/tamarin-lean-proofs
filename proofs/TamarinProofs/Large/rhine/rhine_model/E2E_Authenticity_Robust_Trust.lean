@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.rhine.rhine_model.E2E_Authenticity_Robust_Trust
+import External.rhine.rhine_model.E2E_Authenticity_Robust_Trust
+import TamarinDyLean.SemanticsHolds
 
+/-- `RHINE_Protocol_NSDI23_Revision.E2E_Authenticity_Robust_Trust` of `corpus-large/rhine/rhine-model.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.rhine.rhine_model.E2E_Authenticity_Robust_Trust.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.RHINE_Protocol_NSDI23_Revision.deep _root_.RHINE_Protocol_NSDI23_Revision.E2E_Authenticity_Robust_Trust.deep :=
-  _root_.RHINE_Protocol_NSDI23_Revision.E2E_Authenticity_Robust_Trust.fails
+  RHINE_Protocol_NSDI23_Revision.E2E_Authenticity_Robust_Trust.refutation
+#semantics_holds_axioms TamarinProofs.Large.rhine.rhine_model.E2E_Authenticity_Robust_Trust.fails via RHINE_Protocol_NSDI23_Revision.E2E_Authenticity_Robust_Trust.refutation

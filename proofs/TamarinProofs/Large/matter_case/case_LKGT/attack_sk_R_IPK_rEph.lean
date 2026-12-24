@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.matter_case.case.Variants.LKGT.Replay.attack_sk_R_IPK_rEph
+import External.matter_case.case.Variants.LKGT.Replay.attack_sk_R_IPK_rEph
+import TamarinDyLean.SemanticsHolds
 
+/-- `MatterCASE.attack_sk_R_IPK_rEph` of `corpus-large/matter-case/case+LKGT.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.matter_case.case_LKGT.attack_sk_R_IPK_rEph.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.MatterCASE.deep _root_.MatterCASE.attack_sk_R_IPK_rEph.deep :=
-  _root_.MatterCASE.attack_sk_R_IPK_rEph.holds
+  MatterCASE.Replay.proof
+#semantics_holds_axioms TamarinProofs.Large.matter_case.case_LKGT.attack_sk_R_IPK_rEph.holds via MatterCASE.Replay.proof

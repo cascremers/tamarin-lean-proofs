@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.mpinspector_gcp.gcptamarin.aliveness_serv_dev_PUBLISH
+import External.mpinspector_gcp.gcptamarin.aliveness_serv_dev_PUBLISH
+import TamarinDyLean.SemanticsHolds
 
+/-- `GCPIOT.aliveness_serv_dev_PUBLISH` of `corpus-large/mpinspector-gcp/gcptamarin.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.mpinspector_gcp.gcptamarin.aliveness_serv_dev_PUBLISH.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.GCPIOT.deep _root_.GCPIOT.aliveness_serv_dev_PUBLISH.deep :=
-  _root_.GCPIOT.aliveness_serv_dev_PUBLISH.fails
+  GCPIOT.aliveness_serv_dev_PUBLISH.refutation
+#semantics_holds_axioms TamarinProofs.Large.mpinspector_gcp.gcptamarin.aliveness_serv_dev_PUBLISH.fails via GCPIOT.aliveness_serv_dev_PUBLISH.refutation

@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.csf12.KEA_plus.Proofs
+import Distribution.examples.csf12.KEA_plus.Proofs
+import Generated.Correspondence.Distribution.examples.csf12.KEA_plus.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `KEA_plus.keaplus_initiator_key` of `examples/csf12/KEA_plus.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.csf12.KEA_plus.keaplus_initiator_key.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.KEA_plus.deep _root_.KEA_plus.keaplus_initiator_key.deep :=
-  _root_.KEA_plus.keaplus_initiator_key.holds
+  KEA_plus.keaplus_initiator_key.semantics_iff.2 KEA_plus.keaplus_initiator_key_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.csf12.KEA_plus.keaplus_initiator_key.holds via KEA_plus.keaplus_initiator_key_proof

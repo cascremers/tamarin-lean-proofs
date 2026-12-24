@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.marmot.distributed_convergence_v0.delivery_reordered_clients_select_same_branch
+import External.marmot.distributed_convergence_v0.delivery_reordered_clients_select_same_branch
+import TamarinDyLean.SemanticsHolds
 
+/-- `distributed_convergence_v0.delivery_reordered_clients_select_same_branch` of `corpus-large/marmot/distributed_convergence_v0.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.marmot.distributed_convergence_v0.delivery_reordered_clients_select_same_branch.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.delivery_reordered_clients_select_same_branch.deep :=
-  _root_.distributed_convergence_v0.delivery_reordered_clients_select_same_branch.holds
+  distributed_convergence_v0.delivery_reordered_clients_select_same_branch.proof
+#semantics_holds_axioms TamarinProofs.Large.marmot.distributed_convergence_v0.delivery_reordered_clients_select_same_branch.holds via distributed_convergence_v0.delivery_reordered_clients_select_same_branch.proof

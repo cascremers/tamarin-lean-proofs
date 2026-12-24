@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.sp14.Joux_EphkRev.Proofs
+import Distribution.examples.sp14.Joux_EphkRev.Proofs
+import Generated.Correspondence.Distribution.examples.sp14.Joux_EphkRev.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `Joux_EphkRev.Session_Key_Secrecy_PFS` of `examples/sp14/Joux_EphkRev.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.sp14.Joux_EphkRev.Session_Key_Secrecy_PFS.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Joux_EphkRev.deep _root_.Joux_EphkRev.Session_Key_Secrecy_PFS.deep :=
-  _root_.Joux_EphkRev.Session_Key_Secrecy_PFS.fails
+  fun h => Joux_EphkRev.Session_Key_Secrecy_PFS_refuted (Joux_EphkRev.Session_Key_Secrecy_PFS.semantics_iff.1 h)
+#semantics_holds_axioms TamarinProofs.Distribution.examples.sp14.Joux_EphkRev.Session_Key_Secrecy_PFS.fails via Joux_EphkRev.Session_Key_Secrecy_PFS_refuted

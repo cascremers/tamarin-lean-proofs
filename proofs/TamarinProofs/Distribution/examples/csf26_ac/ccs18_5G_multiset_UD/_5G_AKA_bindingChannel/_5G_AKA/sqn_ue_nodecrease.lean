@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_bindingChannel._5G_AKA.ACAKABindCounterProofs
+import Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_bindingChannel._5G_AKA.ACAKABindCounterProofs
+import Generated.Correspondence.Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_bindingChannel._5G_AKA.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `5G_aka.sqn_ue_nodecrease` of `examples/csf26-ac/ccs18-5G-multiset-UD/5G-AKA-bindingChannel/5G_AKA.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_bindingChannel._5G_AKA.sqn_ue_nodecrease.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.«5G_aka».deep _root_.«5G_aka».sqn_ue_nodecrease.deep :=
-  _root_.«5G_aka».sqn_ue_nodecrease.holds
+  «5G_aka».sqn_ue_nodecrease.semantics_iff.2 «5G_aka».sqn_ue_nodecrease_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_bindingChannel._5G_AKA.sqn_ue_nodecrease.holds via «5G_aka».sqn_ue_nodecrease_proof

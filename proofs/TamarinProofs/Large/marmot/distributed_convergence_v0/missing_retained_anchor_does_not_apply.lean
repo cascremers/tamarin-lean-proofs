@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.marmot.distributed_convergence_v0.missing_retained_anchor_does_not_apply
+import External.marmot.distributed_convergence_v0.missing_retained_anchor_does_not_apply
+import TamarinDyLean.SemanticsHolds
 
+/-- `distributed_convergence_v0.missing_retained_anchor_does_not_apply` of `corpus-large/marmot/distributed_convergence_v0.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.marmot.distributed_convergence_v0.missing_retained_anchor_does_not_apply.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.missing_retained_anchor_does_not_apply.deep :=
-  _root_.distributed_convergence_v0.missing_retained_anchor_does_not_apply.holds
+  distributed_convergence_v0.missing_retained_anchor_does_not_apply.proof
+#semantics_holds_axioms TamarinProofs.Large.marmot.distributed_convergence_v0.missing_retained_anchor_does_not_apply.holds via distributed_convergence_v0.missing_retained_anchor_does_not_apply.proof

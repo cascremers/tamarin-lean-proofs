@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.features.multiset.NumberSubtermTests.Proofs
+import Distribution.examples.features.multiset.NumberSubtermTests.Proofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `NumberSubtermTests.SACRecurse` of `examples/features/multiset/NumberSubtermTests.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.features.multiset.NumberSubtermTests.SACRecurse.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.NumberSubtermTests.deep _root_.NumberSubtermTests.SACRecurse.deep :=
-  _root_.NumberSubtermTests.SACRecurse.holds
+  NumberSubtermTests.no_larger_bag
+#semantics_holds_axioms TamarinProofs.Distribution.examples.features.multiset.NumberSubtermTests.SACRecurse.holds via NumberSubtermTests.no_larger_bag

@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.csf18_xor.CRxor.Replay.recentalive_tag
+import Distribution.examples.csf18_xor.CRxor.Replay.recentalive_tag
+import TamarinDyLean.SemanticsHolds
 
+/-- `CRXOR.recentalive_tag` of `examples/csf18-xor/CRxor.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.csf18_xor.CRxor.recentalive_tag.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.CRXOR.deep _root_.CRXOR.recentalive_tag.deep :=
-  _root_.CRXOR.recentalive_tag.fails
+  CRXOR.Replay.refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.csf18_xor.CRxor.recentalive_tag.fails via CRXOR.Replay.refutation

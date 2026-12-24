@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.idbased.proofs.BP_IBS_4_Full.IdBasedPrintedIBS4AlivenessResponderProofs
+import Distribution.examples.idbased.proofs.BP_IBS_4_Full.IdBasedPrintedIBS4AlivenessResponderProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `BP_IBS_4.alivenessResponderNoSignReveal` of `examples/idbased/proofs/BP_IBS_4_Full.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.idbased.proofs.BP_IBS_4_Full.alivenessResponderNoSignReveal.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BP_IBS_4.deep _root_.BP_IBS_4.alivenessResponderNoSignReveal.deep :=
-  _root_.BP_IBS_4.alivenessResponderNoSignReveal.holds
+  BP_IBS_4.alivenessResponderNoSignReveal_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.idbased.proofs.BP_IBS_4_Full.alivenessResponderNoSignReveal.holds via BP_IBS_4.alivenessResponderNoSignReveal_proof

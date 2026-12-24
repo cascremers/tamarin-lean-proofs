@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.one_for_all.output_cases_generated.TooManySignatures
+import External.one_for_all.output_cases_generated.TooManySignatures
+import TamarinDyLean.SemanticsHolds
 
+/-- `testcases.TooManySignatures` of `corpus-large/one-for-all/output_cases_generated.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.one_for_all.output_cases_generated.TooManySignatures.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.testcases.deep _root_.testcases.TooManySignatures.deep :=
-  _root_.testcases.TooManySignatures.holds
+  testcases.TooManySignatures.proof
+#semantics_holds_axioms TamarinProofs.Large.one_for_all.output_cases_generated.TooManySignatures.holds via testcases.TooManySignatures.proof

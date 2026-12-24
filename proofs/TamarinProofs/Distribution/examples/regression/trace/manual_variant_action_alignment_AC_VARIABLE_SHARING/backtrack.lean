@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.regression.trace.manual_variant_action_alignment.Variants.AC_VARIABLE_SHARING.Proofs
+import Distribution.examples.regression.trace.manual_variant_action_alignment.Variants.AC_VARIABLE_SHARING.Proofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `ManualVariantActionAlignment_AC_VARIABLE_SHARING.backtrack` of `examples/regression/trace/manual-variant-action-alignment+AC_VARIABLE_SHARING.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.regression.trace.manual_variant_action_alignment_AC_VARIABLE_SHARING.backtrack.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ManualVariantActionAlignment_AC_VARIABLE_SHARING.deep _root_.ManualVariantActionAlignment_AC_VARIABLE_SHARING.backtrack.deep :=
-  _root_.ManualVariantActionAlignment_AC_VARIABLE_SHARING.backtrack.holds
+  ManualVariantActionAlignment_AC_VARIABLE_SHARING.backtrack_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.regression.trace.manual_variant_action_alignment_AC_VARIABLE_SHARING.backtrack.holds via ManualVariantActionAlignment_AC_VARIABLE_SHARING.backtrack_proof

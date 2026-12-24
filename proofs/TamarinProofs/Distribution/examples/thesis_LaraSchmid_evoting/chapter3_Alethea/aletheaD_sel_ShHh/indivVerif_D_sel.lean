@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_sel_ShHh.Proofs
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_sel_ShHh.Proofs
+import Generated.Correspondence.Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_sel_ShHh.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `aletheaD_sel_ShHh.indivVerif_D_sel` of `examples/thesis-LaraSchmid-evoting/chapter3_Alethea/aletheaD_sel_ShHh.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_sel_ShHh.indivVerif_D_sel.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.aletheaD_sel_ShHh.deep _root_.aletheaD_sel_ShHh.indivVerif_D_sel.deep :=
-  _root_.aletheaD_sel_ShHh.indivVerif_D_sel.holds
+  aletheaD_sel_ShHh.indivVerif_D_sel.semantics_iff.2 aletheaD_sel_ShHh.indivVerif_D_sel_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_sel_ShHh.indivVerif_D_sel.holds via aletheaD_sel_ShHh.indivVerif_D_sel_proof

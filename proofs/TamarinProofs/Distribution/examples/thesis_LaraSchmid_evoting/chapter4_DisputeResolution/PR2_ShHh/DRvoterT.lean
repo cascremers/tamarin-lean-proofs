@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter4_DisputeResolution.PR2_ShHh.Proofs
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter4_DisputeResolution.PR2_ShHh.Proofs
+import Generated.Correspondence.Distribution.examples.thesis_LaraSchmid_evoting.chapter4_DisputeResolution.PR2_ShHh.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `PR2_ShHh.DRvoterT` of `examples/thesis-LaraSchmid-evoting/chapter4_DisputeResolution/PR2_ShHh.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter4_DisputeResolution.PR2_ShHh.DRvoterT.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.PR2_ShHh.deep _root_.PR2_ShHh.DRvoterT.deep :=
-  _root_.PR2_ShHh.DRvoterT.holds
+  PR2_ShHh.DRvoterT.semantics_iff.2 PR2_ShHh.DRvoterT_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter4_DisputeResolution.PR2_ShHh.DRvoterT.holds via PR2_ShHh.DRvoterT_proof

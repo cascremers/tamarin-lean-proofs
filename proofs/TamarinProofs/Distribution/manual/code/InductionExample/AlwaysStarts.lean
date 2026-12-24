@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.manual.code.InductionExample.Proofs
+import Distribution.manual.code.InductionExample.Proofs
+import Generated.Correspondence.Distribution.manual.code.InductionExample.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `InductionExample.AlwaysStarts` of `manual/code/InductionExample.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.manual.code.InductionExample.AlwaysStarts.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.InductionExample.deep _root_.InductionExample.AlwaysStarts.deep :=
-  _root_.InductionExample.AlwaysStarts.holds
+  InductionExample.AlwaysStarts.semantics_iff.2 InductionExample.AlwaysStarts_proof
+#semantics_holds_axioms TamarinProofs.Distribution.manual.code.InductionExample.AlwaysStarts.holds via InductionExample.AlwaysStarts_proof

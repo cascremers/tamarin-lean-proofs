@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.regression.trace.manual_variant_action_alignment.Variants.AC_BACKTRACK.Proofs
+import Distribution.examples.regression.trace.manual_variant_action_alignment.Variants.AC_BACKTRACK.Proofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `ManualVariantActionAlignment_AC_BACKTRACK.late` of `examples/regression/trace/manual-variant-action-alignment+AC_BACKTRACK.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.regression.trace.manual_variant_action_alignment_AC_BACKTRACK.late.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ManualVariantActionAlignment_AC_BACKTRACK.deep _root_.ManualVariantActionAlignment_AC_BACKTRACK.late.deep :=
-  _root_.ManualVariantActionAlignment_AC_BACKTRACK.late.holds
+  ManualVariantActionAlignment_AC_BACKTRACK.late_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.regression.trace.manual_variant_action_alignment_AC_BACKTRACK.late.holds via ManualVariantActionAlignment_AC_BACKTRACK.late_proof

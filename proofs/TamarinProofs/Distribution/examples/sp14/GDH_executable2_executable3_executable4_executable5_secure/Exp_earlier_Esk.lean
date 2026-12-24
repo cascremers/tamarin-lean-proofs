@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.sp14.GDH.Variants.executable2_executable3_executable4_executable5_secure.GDHFactorProofs
+import Distribution.examples.sp14.GDH.Variants.executable2_executable3_executable4_executable5_secure.GDHFactorProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `GDH_executable2_executable3_executable4_executable5_secure.Exp_earlier_Esk` of `examples/sp14/GDH+executable2+executable3+executable4+executable5+secure.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.sp14.GDH_executable2_executable3_executable4_executable5_secure.Exp_earlier_Esk.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.GDH_executable2_executable3_executable4_executable5_secure.deep _root_.GDH_executable2_executable3_executable4_executable5_secure.Exp_earlier_Esk.deep :=
-  _root_.GDH_executable2_executable3_executable4_executable5_secure.Exp_earlier_Esk.fails
+  GDH_executable2_executable3_executable4_executable5_secure.Exp_earlier_Esk_refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.sp14.GDH_executable2_executable3_executable4_executable5_secure.Exp_earlier_Esk.fails via GDH_executable2_executable3_executable4_executable5_secure.Exp_earlier_Esk_refutation

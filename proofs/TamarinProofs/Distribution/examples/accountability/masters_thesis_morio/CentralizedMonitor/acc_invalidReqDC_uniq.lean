@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.accountability.masters_thesis_morio.CentralizedMonitor.MonitorDCUniqProofs
+import Distribution.examples.accountability.masters_thesis_morio.CentralizedMonitor.MonitorDCUniqProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `CentralizedMonitor.acc_invalidReqDC_uniq` of `examples/accountability/masters-thesis-morio/CentralizedMonitor.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.accountability.masters_thesis_morio.CentralizedMonitor.acc_invalidReqDC_uniq.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.CentralizedMonitor.deep _root_.CentralizedMonitor.acc_invalidReqDC_uniq.deep :=
-  _root_.CentralizedMonitor.acc_invalidReqDC_uniq.holds
+  CentralizedMonitor.acc_invalidReqDC_uniq_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.accountability.masters_thesis_morio.CentralizedMonitor.acc_invalidReqDC_uniq.holds via CentralizedMonitor.acc_invalidReqDC_uniq_proof

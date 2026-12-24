@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.post17.chaum_unforgeability.Proofs
+import Distribution.examples.post17.chaum_unforgeability.Proofs
+import Generated.Correspondence.Distribution.examples.post17.chaum_unforgeability.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `Chaum_Unforgeability.unforgeability` of `examples/post17/chaum_unforgeability.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.post17.chaum_unforgeability.unforgeability.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Chaum_Unforgeability.deep _root_.Chaum_Unforgeability.unforgeability.deep :=
-  _root_.Chaum_Unforgeability.unforgeability.holds
+  Chaum_Unforgeability.unforgeability.semantics_iff.2 Chaum_Unforgeability.Unforge.unforgeability_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.post17.chaum_unforgeability.unforgeability.holds via Chaum_Unforgeability.Unforge.unforgeability_proof

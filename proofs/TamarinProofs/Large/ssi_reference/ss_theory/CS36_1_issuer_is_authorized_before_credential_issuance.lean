@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.ssi_reference.ss_theory.CS36_1_issuer_is_authorized_before_credential_issuance
+import External.ssi_reference.ss_theory.CS36_1_issuer_is_authorized_before_credential_issuance
+import TamarinDyLean.SemanticsHolds
 
+/-- `Reference_SSI.CS36_1_issuer_is_authorized_before_credential_issuance` of `corpus-large/ssi-reference/ss_theory.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.ssi_reference.ss_theory.CS36_1_issuer_is_authorized_before_credential_issuance.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.CS36_1_issuer_is_authorized_before_credential_issuance.deep :=
-  _root_.Reference_SSI.CS36_1_issuer_is_authorized_before_credential_issuance.holds
+  Reference_SSI.CS36_1_issuer_is_authorized_before_credential_issuance.proof
+#semantics_holds_axioms TamarinProofs.Large.ssi_reference.ss_theory.CS36_1_issuer_is_authorized_before_credential_issuance.holds via Reference_SSI.CS36_1_issuer_is_authorized_before_credential_issuance.proof

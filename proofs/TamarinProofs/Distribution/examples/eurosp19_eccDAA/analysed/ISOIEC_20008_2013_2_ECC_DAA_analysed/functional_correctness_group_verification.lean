@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_analysed.Replay.functional_correctness_group_verification
+import Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_analysed.Replay.functional_correctness_group_verification
+import TamarinDyLean.SemanticsHolds
 
+/-- `ISOIEC_20008_2013_2_ECC_DAA.functional_correctness_group_verification` of `examples/eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA.analysed.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_analysed.functional_correctness_group_verification.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ISOIEC_20008_2013_2_ECC_DAA.deep _root_.ISOIEC_20008_2013_2_ECC_DAA.functional_correctness_group_verification.deep :=
-  _root_.ISOIEC_20008_2013_2_ECC_DAA.functional_correctness_group_verification.holds
+  ISOIEC_20008_2013_2_ECC_DAA.Replay.proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_analysed.functional_correctness_group_verification.holds via ISOIEC_20008_2013_2_ECC_DAA.Replay.proof

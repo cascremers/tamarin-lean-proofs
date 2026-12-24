@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.sapic.manual_proofs.encWrapDecUnwrap.no_key_is_wrap_dec_complete.Replay.can_set_wrap
+import Distribution.examples.sapic.manual_proofs.encWrapDecUnwrap.no_key_is_wrap_dec_complete.Replay.can_set_wrap
+import TamarinDyLean.SemanticsHolds
 
+/-- `EncWrapDecUnwrap.can_set_wrap` of `examples/sapic/manual-proofs/encWrapDecUnwrap/no_key_is_wrap_dec_complete.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.sapic.manual_proofs.encWrapDecUnwrap.no_key_is_wrap_dec_complete.can_set_wrap.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.EncWrapDecUnwrap.deep _root_.EncWrapDecUnwrap.can_set_wrap.deep :=
-  _root_.EncWrapDecUnwrap.can_set_wrap.holds
+  EncWrapDecUnwrap.Replay.proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.sapic.manual_proofs.encWrapDecUnwrap.no_key_is_wrap_dec_complete.can_set_wrap.holds via EncWrapDecUnwrap.Replay.proof

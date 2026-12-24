@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.sp14.GDH.Variants.executable2_executable3_executable4_executable5_secure.GDHProofs
+import Distribution.examples.sp14.GDH.Variants.executable2_executable3_executable4_executable5_secure.GDHProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `GDH_executable2_executable3_executable4_executable5_secure.Esk_fresh_name` of `examples/sp14/GDH+executable2+executable3+executable4+executable5+secure.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.sp14.GDH_executable2_executable3_executable4_executable5_secure.Esk_fresh_name.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.GDH_executable2_executable3_executable4_executable5_secure.deep _root_.GDH_executable2_executable3_executable4_executable5_secure.Esk_fresh_name.deep :=
-  _root_.GDH_executable2_executable3_executable4_executable5_secure.Esk_fresh_name.holds
+  GDH_executable2_executable3_executable4_executable5_secure.Esk_fresh_name_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.sp14.GDH_executable2_executable3_executable4_executable5_secure.Esk_fresh_name.holds via GDH_executable2_executable3_executable4_executable5_secure.Esk_fresh_name_proof

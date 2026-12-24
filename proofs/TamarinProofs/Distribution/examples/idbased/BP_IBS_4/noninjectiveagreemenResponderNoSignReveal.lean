@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.idbased.BP_IBS_4.IdBasedIBS4NoninjectiveResponderProofs
+import Distribution.examples.idbased.BP_IBS_4.IdBasedIBS4NoninjectiveResponderProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `BP_IBS_4.noninjectiveagreemenResponderNoSignReveal` of `examples/idbased/BP_IBS_4.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.idbased.BP_IBS_4.noninjectiveagreemenResponderNoSignReveal.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BP_IBS_4.deep _root_.BP_IBS_4.noninjectiveagreemenResponderNoSignReveal.deep :=
-  _root_.BP_IBS_4.noninjectiveagreemenResponderNoSignReveal.holds
+  BP_IBS_4.noninjectiveagreemenResponderNoSignReveal_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.idbased.BP_IBS_4.noninjectiveagreemenResponderNoSignReveal.holds via BP_IBS_4.noninjectiveagreemenResponderNoSignReveal_proof

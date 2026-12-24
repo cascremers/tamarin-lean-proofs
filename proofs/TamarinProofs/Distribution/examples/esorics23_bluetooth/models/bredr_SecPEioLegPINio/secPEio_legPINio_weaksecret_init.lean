@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEioLegPINio.BluetoothBredrSecPEioLegPINioAttackProofs
+import Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEioLegPINio.BluetoothBredrSecPEioLegPINioAttackProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `BluetoothClassicPairing_SecPEioLegPINio.secPEio_legPINio_weaksecret_init` of `examples/esorics23-bluetooth/models/bredr+SecPEioLegPINio.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_SecPEioLegPINio.secPEio_legPINio_weaksecret_init.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothClassicPairing_SecPEioLegPINio.deep _root_.BluetoothClassicPairing_SecPEioLegPINio.secPEio_legPINio_weaksecret_init.deep :=
-  _root_.BluetoothClassicPairing_SecPEioLegPINio.secPEio_legPINio_weaksecret_init.fails
+  BluetoothClassicPairing_SecPEioLegPINio.secPEio_legPINio_weaksecret_init_refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_SecPEioLegPINio.secPEio_legPINio_weaksecret_init.fails via BluetoothClassicPairing_SecPEioLegPINio.secPEio_legPINio_weaksecret_init_refutation

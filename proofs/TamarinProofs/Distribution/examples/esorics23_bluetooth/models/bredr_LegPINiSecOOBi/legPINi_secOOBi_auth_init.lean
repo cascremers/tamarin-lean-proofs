@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINiSecOOBi.BluetoothBredrLegPINiSecOOBiSafetyProofs
+import Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINiSecOOBi.BluetoothBredrLegPINiSecOOBiSafetyProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `BluetoothClassicPairing_LegPINiSecOOBi.legPINi_secOOBi_auth_init` of `examples/esorics23-bluetooth/models/bredr+LegPINiSecOOBi.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_LegPINiSecOOBi.legPINi_secOOBi_auth_init.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothClassicPairing_LegPINiSecOOBi.deep _root_.BluetoothClassicPairing_LegPINiSecOOBi.legPINi_secOOBi_auth_init.deep :=
-  _root_.BluetoothClassicPairing_LegPINiSecOOBi.legPINi_secOOBi_auth_init.holds
+  BluetoothClassicPairing_LegPINiSecOOBi.legPINi_secOOBi_auth_init_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_LegPINiSecOOBi.legPINi_secOOBi_auth_init.holds via BluetoothClassicPairing_LegPINiSecOOBi.legPINi_secOOBi_auth_init_proof

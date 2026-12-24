@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_and_YubiHSM_multiset.YubikeyHSMMultisetDYProofs
+import Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_and_YubiHSM_multiset.YubikeyHSMMultisetDYProofs
+import Generated.Correspondence.Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_and_YubiHSM_multiset.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `YubikeyHSMmultiset.injective_correspondance` of `examples/related_work/YubiSecure_KS_STM12/Yubikey_and_YubiHSM_multiset.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_and_YubiHSM_multiset.injective_correspondance.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.YubikeyHSMmultiset.deep _root_.YubikeyHSMmultiset.injective_correspondance.deep :=
-  _root_.YubikeyHSMmultiset.injective_correspondance.holds
+  YubikeyHSMmultiset.injective_correspondance.semantics_iff.2 YubikeyHSMmultiset.injective_correspondance_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_and_YubiHSM_multiset.injective_correspondance.holds via YubikeyHSMmultiset.injective_correspondance_proof

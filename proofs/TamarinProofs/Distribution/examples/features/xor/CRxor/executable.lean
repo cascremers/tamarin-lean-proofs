@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.features.xor.CRxor.Replay.executable
+import Distribution.examples.features.xor.CRxor.Replay.executable
+import TamarinDyLean.SemanticsHolds
 
+/-- `CRXOR.executable` of `examples/features/xor/CRxor.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.features.xor.CRxor.executable.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.CRXOR.deep _root_.CRXOR.executable.deep :=
-  _root_.CRXOR.executable.holds
+  CRXOR.Replay.proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.features.xor.CRxor.executable.holds via CRXOR.Replay.proof

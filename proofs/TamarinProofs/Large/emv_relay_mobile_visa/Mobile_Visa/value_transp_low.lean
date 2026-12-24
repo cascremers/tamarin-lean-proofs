@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.emv_relay_mobile_visa.Mobile_Visa.Replay.value_transp_low
+import External.emv_relay_mobile_visa.Mobile_Visa.Replay.value_transp_low
+import TamarinDyLean.SemanticsHolds
 
+/-- `Mobile_Visa_EMV_with_MagicBytes.value_transp_low` of `corpus-large/emv-relay-mobile-visa/Mobile_Visa.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.emv_relay_mobile_visa.Mobile_Visa.value_transp_low.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Mobile_Visa_EMV_with_MagicBytes.deep _root_.Mobile_Visa_EMV_with_MagicBytes.value_transp_low.deep :=
-  _root_.Mobile_Visa_EMV_with_MagicBytes.value_transp_low.holds
+  Mobile_Visa_EMV_with_MagicBytes.Replay.proof
+#semantics_holds_axioms TamarinProofs.Large.emv_relay_mobile_visa.Mobile_Visa.value_transp_low.holds via Mobile_Visa_EMV_with_MagicBytes.Replay.proof

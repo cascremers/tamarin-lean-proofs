@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA_linkability.Replay.secrecy_cre
+import Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA_linkability.Replay.secrecy_cre
+import TamarinDyLean.SemanticsHolds
 
+/-- `ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.secrecy_cre` of `examples/eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.linkability.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA_linkability.secrecy_cre.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.deep _root_.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.secrecy_cre.deep :=
-  _root_.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.secrecy_cre.fails
+  ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.Replay.refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA_linkability.secrecy_cre.fails via ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.Replay.refutation

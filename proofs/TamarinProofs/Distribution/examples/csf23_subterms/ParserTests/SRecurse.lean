@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.csf23_subterms.ParserTests.Proofs
+import Distribution.examples.csf23_subterms.ParserTests.Proofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `ParserTests.SRecurse` of `examples/csf23-subterms/ParserTests.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.csf23_subterms.ParserTests.SRecurse.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ParserTests.deep _root_.ParserTests.SRecurse.deep :=
-  _root_.ParserTests.SRecurse.holds
+  ParserTests.Model.no_larger_pair
+#semantics_holds_axioms TamarinProofs.Distribution.examples.csf23_subterms.ParserTests.SRecurse.holds via ParserTests.Model.no_larger_pair

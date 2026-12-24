@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.features.auto_sources.spore.Wide_Mouthed_Frog_Lowe.WideMouthedFrogLoweResponderAgreementProofs
+import Distribution.examples.features.auto_sources.spore.Wide_Mouthed_Frog_Lowe.WideMouthedFrogLoweResponderAgreementProofs
+import Generated.Correspondence.Distribution.examples.features.auto_sources.spore.Wide_Mouthed_Frog_Lowe.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `WmFrogLowe.agreement_B` of `examples/features/auto-sources/spore/Wide_Mouthed_Frog_Lowe.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.features.auto_sources.spore.Wide_Mouthed_Frog_Lowe.agreement_B.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.WmFrogLowe.deep _root_.WmFrogLowe.agreement_B.deep :=
-  _root_.WmFrogLowe.agreement_B.holds
+  WmFrogLowe.agreement_B.semantics_iff.2 WmFrogLowe.agreement_B_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.features.auto_sources.spore.Wide_Mouthed_Frog_Lowe.agreement_B.holds via WmFrogLowe.agreement_B_proof

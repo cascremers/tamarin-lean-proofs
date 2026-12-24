@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.rhine.rhine_model.Normal_Resolution_All
+import External.rhine.rhine_model.Normal_Resolution_All
+import TamarinDyLean.SemanticsHolds
 
+/-- `RHINE_Protocol_NSDI23_Revision.Normal_Resolution_All` of `corpus-large/rhine/rhine-model.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.rhine.rhine_model.Normal_Resolution_All.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.RHINE_Protocol_NSDI23_Revision.deep _root_.RHINE_Protocol_NSDI23_Revision.Normal_Resolution_All.deep :=
-  _root_.RHINE_Protocol_NSDI23_Revision.Normal_Resolution_All.fails
+  RHINE_Protocol_NSDI23_Revision.Normal_Resolution_All.refutation
+#semantics_holds_axioms TamarinProofs.Large.rhine.rhine_model.Normal_Resolution_All.fails via RHINE_Protocol_NSDI23_Revision.Normal_Resolution_All.refutation

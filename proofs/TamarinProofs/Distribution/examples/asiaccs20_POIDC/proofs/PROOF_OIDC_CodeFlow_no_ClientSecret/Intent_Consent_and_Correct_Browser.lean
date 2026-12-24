@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.asiaccs20_POIDC.proofs.PROOF_OIDC_CodeFlow_no_ClientSecret.CodeFlowAsiaPrintedBrowserProofs
+import Distribution.examples.asiaccs20_POIDC.proofs.PROOF_OIDC_CodeFlow_no_ClientSecret.CodeFlowAsiaPrintedBrowserProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `OIDC_CodeFlow_no_ClientSecret.Intent_Consent_and_Correct_Browser` of `examples/asiaccs20-POIDC/proofs/PROOF_OIDC_CodeFlow_no_ClientSecret.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.asiaccs20_POIDC.proofs.PROOF_OIDC_CodeFlow_no_ClientSecret.Intent_Consent_and_Correct_Browser.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.OIDC_CodeFlow_no_ClientSecret.deep _root_.OIDC_CodeFlow_no_ClientSecret.Intent_Consent_and_Correct_Browser.deep :=
-  _root_.OIDC_CodeFlow_no_ClientSecret.Intent_Consent_and_Correct_Browser.holds
+  OIDC_CodeFlow_no_ClientSecret.Intent_Consent_and_Correct_Browser_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.asiaccs20_POIDC.proofs.PROOF_OIDC_CodeFlow_no_ClientSecret.Intent_Consent_and_Correct_Browser.holds via OIDC_CodeFlow_no_ClientSecret.Intent_Consent_and_Correct_Browser_proof

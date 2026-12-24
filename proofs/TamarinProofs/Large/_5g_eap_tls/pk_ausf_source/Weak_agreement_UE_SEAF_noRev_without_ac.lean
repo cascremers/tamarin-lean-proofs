@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External._5g_eap_tls.pk_ausf_source.Weak_agreement_UE_SEAF_noRev_without_ac
+import External._5g_eap_tls.pk_ausf_source.Weak_agreement_UE_SEAF_noRev_without_ac
+import TamarinDyLean.SemanticsHolds
 
+/-- `5G_EAP_TLS.Weak_agreement_UE_SEAF_noRev_without_ac` of `corpus-large/5g-eap-tls/pk_ausf_source.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large._5g_eap_tls.pk_ausf_source.Weak_agreement_UE_SEAF_noRev_without_ac.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.«5G_EAP_TLS».deep _root_.«5G_EAP_TLS».Weak_agreement_UE_SEAF_noRev_without_ac.deep :=
-  _root_.«5G_EAP_TLS».Weak_agreement_UE_SEAF_noRev_without_ac.fails
+  «5G_EAP_TLS».Weak_agreement_UE_SEAF_noRev_without_ac.refutation
+#semantics_holds_axioms TamarinProofs.Large._5g_eap_tls.pk_ausf_source.Weak_agreement_UE_SEAF_noRev_without_ac.fails via «5G_EAP_TLS».Weak_agreement_UE_SEAF_noRev_without_ac.refutation

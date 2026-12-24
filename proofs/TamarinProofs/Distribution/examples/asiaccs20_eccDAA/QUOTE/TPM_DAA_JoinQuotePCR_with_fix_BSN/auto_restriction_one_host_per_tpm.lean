@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN.DaaQuoteBsnHostUniqueProofs
+import Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN.DaaQuoteBsnHostUniqueProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `TPM_DAA_JoinQuote_with_fix_BSN.auto_restriction_one_host_per_tpm` of `examples/asiaccs20-eccDAA/QUOTE/TPM_DAA_JoinQuotePCR_with_fix_BSN.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN.auto_restriction_one_host_per_tpm.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinQuote_with_fix_BSN.deep _root_.TPM_DAA_JoinQuote_with_fix_BSN.auto_restriction_one_host_per_tpm.deep :=
-  _root_.TPM_DAA_JoinQuote_with_fix_BSN.auto_restriction_one_host_per_tpm.holds
+  TPM_DAA_JoinQuote_with_fix_BSN.auto_restriction_one_host_per_tpm_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN.auto_restriction_one_host_per_tpm.holds via TPM_DAA_JoinQuote_with_fix_BSN.auto_restriction_one_host_per_tpm_proof

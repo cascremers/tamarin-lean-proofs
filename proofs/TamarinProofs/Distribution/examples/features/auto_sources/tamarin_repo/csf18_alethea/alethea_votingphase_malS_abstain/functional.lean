@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.features.auto_sources.tamarin_repo.csf18_alethea.alethea_votingphase_malS_abstain.BeyondAletheaVotingphaseMalSAbstainAutoSrcProofs
+import Distribution.examples.features.auto_sources.tamarin_repo.csf18_alethea.alethea_votingphase_malS_abstain.BeyondAletheaVotingphaseMalSAbstainAutoSrcProofs
+import Generated.Correspondence.Distribution.examples.features.auto_sources.tamarin_repo.csf18_alethea.alethea_votingphase_malS_abstain.BeyondAletheaVotingphaseMalSAbstain
+import TamarinDyLean.SemanticsHolds
 
+/-- `alethea_votingphase_malS_abstain.functional` of `examples/features/auto-sources/tamarin-repo/csf18-alethea/alethea_votingphase_malS_abstain.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.features.auto_sources.tamarin_repo.csf18_alethea.alethea_votingphase_malS_abstain.functional.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.alethea_votingphase_malS_abstain.deep _root_.alethea_votingphase_malS_abstain.functional.deep :=
-  _root_.alethea_votingphase_malS_abstain.functional.holds
+  alethea_votingphase_malS_abstain.functional.semantics_iff.2 alethea_votingphase_malS_abstain.functional_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.features.auto_sources.tamarin_repo.csf18_alethea.alethea_votingphase_malS_abstain.functional.holds via alethea_votingphase_malS_abstain.functional_proof

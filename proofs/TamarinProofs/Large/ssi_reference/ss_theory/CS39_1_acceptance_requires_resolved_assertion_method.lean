@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.ssi_reference.ss_theory.CS39_1_acceptance_requires_resolved_assertion_method
+import External.ssi_reference.ss_theory.CS39_1_acceptance_requires_resolved_assertion_method
+import TamarinDyLean.SemanticsHolds
 
+/-- `Reference_SSI.CS39_1_acceptance_requires_resolved_assertion_method` of `corpus-large/ssi-reference/ss_theory.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.ssi_reference.ss_theory.CS39_1_acceptance_requires_resolved_assertion_method.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.CS39_1_acceptance_requires_resolved_assertion_method.deep :=
-  _root_.Reference_SSI.CS39_1_acceptance_requires_resolved_assertion_method.holds
+  Reference_SSI.CS39_1_acceptance_requires_resolved_assertion_method.proof
+#semantics_holds_axioms TamarinProofs.Large.ssi_reference.ss_theory.CS39_1_acceptance_requires_resolved_assertion_method.holds via Reference_SSI.CS39_1_acceptance_requires_resolved_assertion_method.proof

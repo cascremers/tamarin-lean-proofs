@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.csf26_ac.multiset_UD.dh.DHKEA_NAXOS_C_eCK_PFS_partially_matching.Replay.execution_match_same_key_NAXOS
+import Distribution.examples.csf26_ac.multiset_UD.dh.DHKEA_NAXOS_C_eCK_PFS_partially_matching.Replay.execution_match_same_key_NAXOS
+import TamarinDyLean.SemanticsHolds
 
+/-- `DHKEA_NAXOS_C_eCK_PFS_partially_matching.execution_match_same_key_NAXOS` of `examples/csf26-ac/multiset-UD/dh/DHKEA_NAXOS_C_eCK_PFS_partially_matching.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.csf26_ac.multiset_UD.dh.DHKEA_NAXOS_C_eCK_PFS_partially_matching.execution_match_same_key_NAXOS.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.DHKEA_NAXOS_C_eCK_PFS_partially_matching.deep _root_.DHKEA_NAXOS_C_eCK_PFS_partially_matching.execution_match_same_key_NAXOS.deep :=
-  _root_.DHKEA_NAXOS_C_eCK_PFS_partially_matching.execution_match_same_key_NAXOS.holds
+  DHKEA_NAXOS_C_eCK_PFS_partially_matching.Replay.proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.csf26_ac.multiset_UD.dh.DHKEA_NAXOS_C_eCK_PFS_partially_matching.execution_match_same_key_NAXOS.holds via DHKEA_NAXOS_C_eCK_PFS_partially_matching.Replay.proof

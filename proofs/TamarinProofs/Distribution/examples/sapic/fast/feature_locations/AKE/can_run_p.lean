@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.sapic.fast.feature_locations.AKE.Replay.can_run_p
+import Distribution.examples.sapic.fast.feature_locations.AKE.Replay.can_run_p
+import TamarinDyLean.SemanticsHolds
 
+/-- `AKE.can_run_p` of `examples/sapic/fast/feature-locations/AKE.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.sapic.fast.feature_locations.AKE.can_run_p.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.AKE.deep _root_.AKE.can_run_p.deep :=
-  _root_.AKE.can_run_p.holds
+  AKE.Replay.proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.sapic.fast.feature_locations.AKE.can_run_p.holds via AKE.Replay.proof

@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.ssi_reference.ss_theory.CS24_4_credential_result_is_signed_by_registered_issuer
+import External.ssi_reference.ss_theory.CS24_4_credential_result_is_signed_by_registered_issuer
+import TamarinDyLean.SemanticsHolds
 
+/-- `Reference_SSI.CS24_4_credential_result_is_signed_by_registered_issuer` of `corpus-large/ssi-reference/ss_theory.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.ssi_reference.ss_theory.CS24_4_credential_result_is_signed_by_registered_issuer.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.CS24_4_credential_result_is_signed_by_registered_issuer.deep :=
-  _root_.Reference_SSI.CS24_4_credential_result_is_signed_by_registered_issuer.holds
+  Reference_SSI.CS24_4_credential_result_is_signed_by_registered_issuer.proof
+#semantics_holds_axioms TamarinProofs.Large.ssi_reference.ss_theory.CS24_4_credential_result_is_signed_by_registered_issuer.holds via Reference_SSI.CS24_4_credential_result_is_signed_by_registered_issuer.proof

@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.features.xor.obsolete.CHx.Proofs
+import Distribution.examples.features.xor.obsolete.CHx.Proofs
+import Generated.Correspondence.Distribution.examples.features.xor.obsolete.CHx.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `CHx.recentalive_reader` of `examples/features/xor/obsolete/CHx.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.features.xor.obsolete.CHx.recentalive_reader.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.CHx.deep _root_.CHx.recentalive_reader.deep :=
-  _root_.CHx.recentalive_reader.holds
+  CHx.recentalive_reader.semantics_iff.2 CHx.recentalive_reader_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.features.xor.obsolete.CHx.recentalive_reader.holds via CHx.recentalive_reader_proof

@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.features.auto_sources.spore.CCITT_X509_1c.Proofs
+import Distribution.examples.features.auto_sources.spore.CCITT_X509_1c.Proofs
+import Generated.Correspondence.Distribution.examples.features.auto_sources.spore.CCITT_X509_1c.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `CcittX509_1c.Secrecy` of `examples/features/auto-sources/spore/CCITT_X509_1c.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.features.auto_sources.spore.CCITT_X509_1c.Secrecy.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.CcittX509_1c.deep _root_.CcittX509_1c.Secrecy.deep :=
-  _root_.CcittX509_1c.Secrecy.holds
+  CcittX509_1c.Secrecy.semantics_iff.2 CcittX509_1c.secrecy_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.features.auto_sources.spore.CCITT_X509_1c.Secrecy.holds via CcittX509_1c.secrecy_proof

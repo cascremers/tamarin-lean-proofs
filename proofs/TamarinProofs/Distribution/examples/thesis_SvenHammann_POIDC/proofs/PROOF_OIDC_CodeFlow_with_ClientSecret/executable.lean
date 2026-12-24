@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_OIDC_CodeFlow_with_ClientSecret.ThesisOIDCCodeFlowwithClientSecretPrintedExecutableProofs
+import Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_OIDC_CodeFlow_with_ClientSecret.ThesisOIDCCodeFlowwithClientSecretPrintedExecutableProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `OIDC_CodeFlow_with_ClientSecret.executable` of `examples/thesis-SvenHammann-POIDC/proofs/PROOF_OIDC_CodeFlow_with_ClientSecret.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_OIDC_CodeFlow_with_ClientSecret.executable.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.OIDC_CodeFlow_with_ClientSecret.deep _root_.OIDC_CodeFlow_with_ClientSecret.executable.deep :=
-  _root_.OIDC_CodeFlow_with_ClientSecret.executable.holds
+  OIDC_CodeFlow_with_ClientSecret.Replay.executable_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_OIDC_CodeFlow_with_ClientSecret.executable.holds via OIDC_CodeFlow_with_ClientSecret.Replay.executable_proof

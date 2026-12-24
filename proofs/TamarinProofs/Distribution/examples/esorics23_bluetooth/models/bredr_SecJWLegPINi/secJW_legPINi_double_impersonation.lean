@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecJWLegPINi.BluetoothBredrSecJWLegPINiSafetyProofs
+import Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecJWLegPINi.BluetoothBredrSecJWLegPINiSafetyProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `BluetoothClassicPairing_SecJWLegPINi.secJW_legPINi_double_impersonation` of `examples/esorics23-bluetooth/models/bredr+SecJWLegPINi.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_SecJWLegPINi.secJW_legPINi_double_impersonation.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothClassicPairing_SecJWLegPINi.deep _root_.BluetoothClassicPairing_SecJWLegPINi.secJW_legPINi_double_impersonation.deep :=
-  _root_.BluetoothClassicPairing_SecJWLegPINi.secJW_legPINi_double_impersonation.holds
+  BluetoothClassicPairing_SecJWLegPINi.secJW_legPINi_double_impersonation_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_SecJWLegPINi.secJW_legPINi_double_impersonation.holds via BluetoothClassicPairing_SecJWLegPINi.secJW_legPINi_double_impersonation_proof

@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.loops.Minimal_HashChain.Proofs
+import Distribution.examples.loops.Minimal_HashChain.Proofs
+import Generated.Correspondence.Distribution.examples.loops.Minimal_HashChain.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `Minimal_HashChain.Helper_Success_charn` of `examples/loops/Minimal_HashChain.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.loops.Minimal_HashChain.Helper_Success_charn.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Minimal_HashChain.deep _root_.Minimal_HashChain.Helper_Success_charn.deep :=
-  _root_.Minimal_HashChain.Helper_Success_charn.holds
+  Minimal_HashChain.Helper_Success_charn.semantics_iff.2 Minimal_HashChain.Helper_Success_charn_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.loops.Minimal_HashChain.Helper_Success_charn.holds via Minimal_HashChain.Helper_Success_charn_proof

@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.idbased.proofs.BP_IBS_2_Full.IdBasedPrintedIBS2PeerProofs
+import Distribution.examples.idbased.proofs.BP_IBS_2_Full.IdBasedPrintedIBS2PeerProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `BP_IBS_2.weakagreementInitiatorNoSignReveal` of `examples/idbased/proofs/BP_IBS_2_Full.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.idbased.proofs.BP_IBS_2_Full.weakagreementInitiatorNoSignReveal.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BP_IBS_2.deep _root_.BP_IBS_2.weakagreementInitiatorNoSignReveal.deep :=
-  _root_.BP_IBS_2.weakagreementInitiatorNoSignReveal.fails
+  BP_IBS_2.Peer.weakagreementInitiatorNoSignReveal_refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.idbased.proofs.BP_IBS_2_Full.weakagreementInitiatorNoSignReveal.fails via BP_IBS_2.Peer.weakagreementInitiatorNoSignReveal_refutation

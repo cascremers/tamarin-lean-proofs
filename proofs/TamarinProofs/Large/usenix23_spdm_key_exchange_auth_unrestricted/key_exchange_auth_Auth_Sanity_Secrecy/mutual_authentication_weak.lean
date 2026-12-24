@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.usenix23_spdm_key_exchange_auth_unrestricted.key_exchange_auth.Variants.Auth_Sanity_Secrecy.mutual_authentication_weak
+import External.usenix23_spdm_key_exchange_auth_unrestricted.key_exchange_auth.Variants.Auth_Sanity_Secrecy.mutual_authentication_weak
+import TamarinDyLean.SemanticsHolds
 
+/-- `spdm_kex_unrestricted.mutual_authentication_weak` of `corpus-large/usenix23-spdm-key-exchange-auth-unrestricted/key_exchange_auth+Auth+Sanity+Secrecy.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.usenix23_spdm_key_exchange_auth_unrestricted.key_exchange_auth_Auth_Sanity_Secrecy.mutual_authentication_weak.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.spdm_kex_unrestricted.deep _root_.spdm_kex_unrestricted.mutual_authentication_weak.deep :=
-  _root_.spdm_kex_unrestricted.mutual_authentication_weak.holds
+  spdm_kex_unrestricted.mutual_authentication_weak.proof
+#semantics_holds_axioms TamarinProofs.Large.usenix23_spdm_key_exchange_auth_unrestricted.key_exchange_auth_Auth_Sanity_Secrecy.mutual_authentication_weak.holds via spdm_kex_unrestricted.mutual_authentication_weak.proof

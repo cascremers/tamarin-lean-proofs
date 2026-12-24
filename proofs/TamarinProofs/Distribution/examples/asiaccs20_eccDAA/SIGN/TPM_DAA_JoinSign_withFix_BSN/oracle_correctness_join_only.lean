@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_BSN.DaaSignBsnJoinOnlyProofs
+import Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_BSN.DaaSignBsnJoinOnlyProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `TPM_DAA_JoinSign_withFix_BSN.oracle_correctness_join_only` of `examples/asiaccs20-eccDAA/SIGN/TPM_DAA_JoinSign_withFix_BSN.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_BSN.oracle_correctness_join_only.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinSign_withFix_BSN.deep _root_.TPM_DAA_JoinSign_withFix_BSN.oracle_correctness_join_only.deep :=
-  _root_.TPM_DAA_JoinSign_withFix_BSN.oracle_correctness_join_only.holds
+  TPM_DAA_JoinSign_withFix_BSN.Replay.oracle_correctness_join_only_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_BSN.oracle_correctness_join_only.holds via TPM_DAA_JoinSign_withFix_BSN.Replay.oracle_correctness_join_only_proof

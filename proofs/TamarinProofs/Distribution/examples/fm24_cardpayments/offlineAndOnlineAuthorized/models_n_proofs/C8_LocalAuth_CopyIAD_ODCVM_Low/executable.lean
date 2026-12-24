@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_LocalAuth_CopyIAD_ODCVM_Low.CardBothC8LocalAuthCopyIADODCVMLowExecutableProofs
+import Distribution.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_LocalAuth_CopyIAD_ODCVM_Low.CardBothC8LocalAuthCopyIADODCVMLowExecutableProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `C8_LocalAuth_CopyIAD_ODCVM_Low.executable` of `examples/fm24-cardpayments/offlineAndOnlineAuthorized/models-n-proofs/C8_LocalAuth_CopyIAD_ODCVM_Low.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_LocalAuth_CopyIAD_ODCVM_Low.executable.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.C8_LocalAuth_CopyIAD_ODCVM_Low.deep _root_.C8_LocalAuth_CopyIAD_ODCVM_Low.executable.deep :=
-  _root_.C8_LocalAuth_CopyIAD_ODCVM_Low.executable.holds
+  C8_LocalAuth_CopyIAD_ODCVM_Low.Replay.executable_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_LocalAuth_CopyIAD_ODCVM_Low.executable.holds via C8_LocalAuth_CopyIAD_ODCVM_Low.Replay.executable_proof

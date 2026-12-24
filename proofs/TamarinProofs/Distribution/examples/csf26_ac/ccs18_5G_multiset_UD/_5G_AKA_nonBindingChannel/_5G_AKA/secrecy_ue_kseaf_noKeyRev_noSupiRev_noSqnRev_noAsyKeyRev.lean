@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_nonBindingChannel._5G_AKA.ACAKAChannelUeProofs
+import Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_nonBindingChannel._5G_AKA.ACAKAChannelUeProofs
+import Generated.Correspondence.Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_nonBindingChannel._5G_AKA.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `5G_aka.secrecy_ue_kseaf_noKeyRev_noSupiRev_noSqnRev_noAsyKeyRev` of `examples/csf26-ac/ccs18-5G-multiset-UD/5G-AKA-nonBindingChannel/5G_AKA.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_nonBindingChannel._5G_AKA.secrecy_ue_kseaf_noKeyRev_noSupiRev_noSqnRev_noAsyKeyRev.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.«5G_aka».deep _root_.«5G_aka».secrecy_ue_kseaf_noKeyRev_noSupiRev_noSqnRev_noAsyKeyRev.deep :=
-  _root_.«5G_aka».secrecy_ue_kseaf_noKeyRev_noSupiRev_noSqnRev_noAsyKeyRev.fails
+  fun h => «5G_aka».Replay.refute_secrecy_ue_kseaf_noKeyRev_noSupiRev_noSqnRev_noAsyKeyRev («5G_aka».secrecy_ue_kseaf_noKeyRev_noSupiRev_noSqnRev_noAsyKeyRev.semantics_iff.1 h)
+#semantics_holds_axioms TamarinProofs.Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_nonBindingChannel._5G_AKA.secrecy_ue_kseaf_noKeyRev_noSupiRev_noSqnRev_noAsyKeyRev.fails via «5G_aka».Replay.refute_secrecy_ue_kseaf_noKeyRev_noSupiRev_noSqnRev_noAsyKeyRev

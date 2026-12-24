@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.saml_sso.SAML_signed_norelaystate_weakid_corpus.Variants.Executables.executable_honest_all
+import External.saml_sso.SAML_signed_norelaystate_weakid_corpus.Variants.Executables.executable_honest_all
+import TamarinDyLean.SemanticsHolds
 
+/-- `SAML_signed_norelaystate_weakid_Executables.executable_honest_all` of `corpus-large/saml-sso/SAML_signed_norelaystate_weakid_corpus+Executables.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.saml_sso.SAML_signed_norelaystate_weakid_corpus_Executables.executable_honest_all.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SAML_signed_norelaystate_weakid_Executables.deep _root_.SAML_signed_norelaystate_weakid_Executables.executable_honest_all.deep :=
-  _root_.SAML_signed_norelaystate_weakid_Executables.executable_honest_all.holds
+  SAML_signed_norelaystate_weakid.executable_honest_all.proof
+#semantics_holds_axioms TamarinProofs.Large.saml_sso.SAML_signed_norelaystate_weakid_corpus_Executables.executable_honest_all.holds via SAML_signed_norelaystate_weakid.executable_honest_all.proof

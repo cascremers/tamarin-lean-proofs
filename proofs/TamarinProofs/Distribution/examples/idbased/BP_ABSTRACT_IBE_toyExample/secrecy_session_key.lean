@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.idbased.BP_ABSTRACT_IBE_toyExample.Proofs
+import Distribution.examples.idbased.BP_ABSTRACT_IBE_toyExample.Proofs
+import Generated.Correspondence.Distribution.examples.idbased.BP_ABSTRACT_IBE_toyExample.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `BP_ABSTRACT_IBE_toyExample.secrecy_session_key` of `examples/idbased/BP_ABSTRACT_IBE_toyExample.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.idbased.BP_ABSTRACT_IBE_toyExample.secrecy_session_key.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BP_ABSTRACT_IBE_toyExample.deep _root_.BP_ABSTRACT_IBE_toyExample.secrecy_session_key.deep :=
-  _root_.BP_ABSTRACT_IBE_toyExample.secrecy_session_key.holds
+  BP_ABSTRACT_IBE_toyExample.secrecy_session_key.semantics_iff.2 BP_ABSTRACT_IBE_toyExample.secrecy_session_key_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.idbased.BP_ABSTRACT_IBE_toyExample.secrecy_session_key.holds via BP_ABSTRACT_IBE_toyExample.secrecy_session_key_proof

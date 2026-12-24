@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.idbased.proofs.BP_IBS_1_full_without_secrecy.IdBasedPrintedIBS1InitiatorProofs
+import Distribution.examples.idbased.proofs.BP_IBS_1_full_without_secrecy.IdBasedPrintedIBS1InitiatorProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `BP_IBS_1__BPIBS_1_ORACLE_auth_4004.noninjectiveagreemenInitiatorNoSignReveal` of `examples/idbased/proofs/BP_IBS_1_full-without-secrecy.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.idbased.proofs.BP_IBS_1_full_without_secrecy.noninjectiveagreemenInitiatorNoSignReveal.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BP_IBS_1__BPIBS_1_ORACLE_auth_4004.deep _root_.BP_IBS_1__BPIBS_1_ORACLE_auth_4004.noninjectiveagreemenInitiatorNoSignReveal.deep :=
-  _root_.BP_IBS_1__BPIBS_1_ORACLE_auth_4004.noninjectiveagreemenInitiatorNoSignReveal.fails
+  BP_IBS_1__BPIBS_1_ORACLE_auth_4004.Initiator.At14.noninjectiveagreemenInitiatorNoSignReveal_refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.idbased.proofs.BP_IBS_1_full_without_secrecy.noninjectiveagreemenInitiatorNoSignReveal.fails via BP_IBS_1__BPIBS_1_ORACLE_auth_4004.Initiator.At14.noninjectiveagreemenInitiatorNoSignReveal_refutation

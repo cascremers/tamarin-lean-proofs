@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.asiaccs20_eccDAA.CERTIFY.TPM_DAA_JoinCertify_with_fix_noBSN.Replay.oracle_correctness_no_verify
+import Distribution.examples.asiaccs20_eccDAA.CERTIFY.TPM_DAA_JoinCertify_with_fix_noBSN.Replay.oracle_correctness_no_verify
+import TamarinDyLean.SemanticsHolds
 
+/-- `TPM_DAA_JoinCertify_with_fix_noBSN.oracle_correctness_no_verify` of `examples/asiaccs20-eccDAA/CERTIFY/TPM_DAA_JoinCertify_with_fix_noBSN.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.CERTIFY.TPM_DAA_JoinCertify_with_fix_noBSN.oracle_correctness_no_verify.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinCertify_with_fix_noBSN.deep _root_.TPM_DAA_JoinCertify_with_fix_noBSN.oracle_correctness_no_verify.deep :=
-  _root_.TPM_DAA_JoinCertify_with_fix_noBSN.oracle_correctness_no_verify.holds
+  TPM_DAA_JoinCertify_with_fix_noBSN.Replay.proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.asiaccs20_eccDAA.CERTIFY.TPM_DAA_JoinCertify_with_fix_noBSN.oracle_correctness_no_verify.holds via TPM_DAA_JoinCertify_with_fix_noBSN.Replay.proof

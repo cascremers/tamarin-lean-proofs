@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.loops.Minimal_Loop_Example.Proofs
+import Distribution.examples.loops.Minimal_Loop_Example.Proofs
+import Generated.Correspondence.Distribution.examples.loops.Minimal_Loop_Example.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `Minimal_Loop_Example.Stop_unique` of `examples/loops/Minimal_Loop_Example.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.loops.Minimal_Loop_Example.Stop_unique.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Minimal_Loop_Example.deep _root_.Minimal_Loop_Example.Stop_unique.deep :=
-  _root_.Minimal_Loop_Example.Stop_unique.holds
+  Minimal_Loop_Example.Stop_unique.semantics_iff.2 Minimal_Loop_Example.Stop_unique_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.loops.Minimal_Loop_Example.Stop_unique.holds via Minimal_Loop_Example.Stop_unique_proof

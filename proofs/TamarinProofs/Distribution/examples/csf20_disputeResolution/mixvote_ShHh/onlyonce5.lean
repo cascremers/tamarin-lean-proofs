@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.csf20_disputeResolution.mixvote_ShHh.MixvoteShHhProofs
+import Distribution.examples.csf20_disputeResolution.mixvote_ShHh.MixvoteShHhProofs
+import Generated.Correspondence.Distribution.examples.csf20_disputeResolution.mixvote_ShHh.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `mixvote_ShHh.onlyonce5` of `examples/csf20-disputeResolution/mixvote_ShHh.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.csf20_disputeResolution.mixvote_ShHh.onlyonce5.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.mixvote_ShHh.deep _root_.mixvote_ShHh.onlyonce5.deep :=
-  _root_.mixvote_ShHh.onlyonce5.holds
+  mixvote_ShHh.onlyonce5.semantics_iff.2 mixvote_ShHh.onlyonce5_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.csf20_disputeResolution.mixvote_ShHh.onlyonce5.holds via mixvote_ShHh.onlyonce5_proof

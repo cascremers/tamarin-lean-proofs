@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN.DaaQuoteBsnLinkabilityProofs
+import Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN.DaaQuoteBsnLinkabilityProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `TPM_DAA_JoinQuote_with_fix_BSN.auto_SP2_UserControlledLinkability` of `examples/asiaccs20-eccDAA/QUOTE/TPM_DAA_JoinQuotePCR_with_fix_BSN.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN.auto_SP2_UserControlledLinkability.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinQuote_with_fix_BSN.deep _root_.TPM_DAA_JoinQuote_with_fix_BSN.auto_SP2_UserControlledLinkability.deep :=
-  _root_.TPM_DAA_JoinQuote_with_fix_BSN.auto_SP2_UserControlledLinkability.holds
+  TPM_DAA_JoinQuote_with_fix_BSN.auto_SP2_UserControlledLinkability_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN.auto_SP2_UserControlledLinkability.holds via TPM_DAA_JoinQuote_with_fix_BSN.auto_SP2_UserControlledLinkability_proof

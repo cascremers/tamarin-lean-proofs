@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEoSecOOBio.BluetoothBleSecPEoSecOOBioFunctionalProofs
+import Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEoSecOOBio.BluetoothBleSecPEoSecOOBioFunctionalProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `BluetoothLowEnergyPairing_SecPEoSecOOBio.secPEo_secOOBio_functional` of `examples/esorics23-bluetooth/models/ble+SecPEoSecOOBio.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.ble_SecPEoSecOOBio.secPEo_secOOBio_functional.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothLowEnergyPairing_SecPEoSecOOBio.deep _root_.BluetoothLowEnergyPairing_SecPEoSecOOBio.secPEo_secOOBio_functional.deep :=
-  _root_.BluetoothLowEnergyPairing_SecPEoSecOOBio.secPEo_secOOBio_functional.fails
+  BluetoothLowEnergyPairing_SecPEoSecOOBio.secPEo_secOOBio_functional_refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.esorics23_bluetooth.models.ble_SecPEoSecOOBio.secPEo_secOOBio_functional.fails via BluetoothLowEnergyPairing_SecPEoSecOOBio.secPEo_secOOBio_functional_refutation

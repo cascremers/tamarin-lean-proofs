@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.experiments.MTI_C0.Replay.Secrecy_wrt_sesskRev_and_ltk_rev_Initiator
+import Distribution.examples.experiments.MTI_C0.Replay.Secrecy_wrt_sesskRev_and_ltk_rev_Initiator
+import TamarinDyLean.SemanticsHolds
 
+/-- `MTI_C0.Secrecy_wrt_sesskRev_and_ltk_rev_Initiator` of `examples/experiments/MTI_C0.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.experiments.MTI_C0.Secrecy_wrt_sesskRev_and_ltk_rev_Initiator.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.MTI_C0.deep _root_.MTI_C0.Secrecy_wrt_sesskRev_and_ltk_rev_Initiator.deep :=
-  _root_.MTI_C0.Secrecy_wrt_sesskRev_and_ltk_rev_Initiator.fails
+  MTI_C0.Replay.refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.experiments.MTI_C0.Secrecy_wrt_sesskRev_and_ltk_rev_Initiator.fails via MTI_C0.Replay.refutation

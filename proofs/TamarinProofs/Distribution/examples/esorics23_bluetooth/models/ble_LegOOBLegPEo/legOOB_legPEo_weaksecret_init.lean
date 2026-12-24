@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegOOBLegPEo.BluetoothBleLegOOBLegPEoLegacySafetyProofs
+import Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegOOBLegPEo.BluetoothBleLegOOBLegPEoLegacySafetyProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `BluetoothLowEnergyPairing_LegOOBLegPEo.legOOB_legPEo_weaksecret_init` of `examples/esorics23-bluetooth/models/ble+LegOOBLegPEo.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.ble_LegOOBLegPEo.legOOB_legPEo_weaksecret_init.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothLowEnergyPairing_LegOOBLegPEo.deep _root_.BluetoothLowEnergyPairing_LegOOBLegPEo.legOOB_legPEo_weaksecret_init.deep :=
-  _root_.BluetoothLowEnergyPairing_LegOOBLegPEo.legOOB_legPEo_weaksecret_init.holds
+  BluetoothLowEnergyPairing_LegOOBLegPEo.legOOB_legPEo_weaksecret_init_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.esorics23_bluetooth.models.ble_LegOOBLegPEo.legOOB_legPEo_weaksecret_init.holds via BluetoothLowEnergyPairing_LegOOBLegPEo.legOOB_legPEo_weaksecret_init_proof

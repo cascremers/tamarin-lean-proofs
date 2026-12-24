@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.csf26_ac.multiset_UD.YubiSecure_KS_STM12.Yubikey_and_YubiHSM_multiset.AcYubiHsmLoginProofs
+import Distribution.examples.csf26_ac.multiset_UD.YubiSecure_KS_STM12.Yubikey_and_YubiHSM_multiset.AcYubiHsmLoginProofs
+import Generated.Correspondence.Distribution.examples.csf26_ac.multiset_UD.YubiSecure_KS_STM12.Yubikey_and_YubiHSM_multiset.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `Yubikey_and_YubiHSM_multiset.injective_correspondance` of `examples/csf26-ac/multiset-UD/YubiSecure_KS_STM12/Yubikey_and_YubiHSM_multiset.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.csf26_ac.multiset_UD.YubiSecure_KS_STM12.Yubikey_and_YubiHSM_multiset.injective_correspondance.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Yubikey_and_YubiHSM_multiset.deep _root_.Yubikey_and_YubiHSM_multiset.injective_correspondance.deep :=
-  _root_.Yubikey_and_YubiHSM_multiset.injective_correspondance.holds
+  Yubikey_and_YubiHSM_multiset.injective_correspondance.semantics_iff.2 Yubikey_and_YubiHSM_multiset.injective_correspondance_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.csf26_ac.multiset_UD.YubiSecure_KS_STM12.Yubikey_and_YubiHSM_multiset.injective_correspondance.holds via Yubikey_and_YubiHSM_multiset.injective_correspondance_proof

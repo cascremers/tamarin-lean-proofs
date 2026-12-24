@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.ssi_reference.ss_theory.Replay.executable_P5_store_credential
+import External.ssi_reference.ss_theory.Replay.executable_P5_store_credential
+import TamarinDyLean.SemanticsHolds
 
+/-- `Reference_SSI.executable_P5_store_credential` of `corpus-large/ssi-reference/ss_theory.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.ssi_reference.ss_theory.executable_P5_store_credential.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.executable_P5_store_credential.deep :=
-  _root_.Reference_SSI.executable_P5_store_credential.holds
+  Reference_SSI.Replay.proof
+#semantics_holds_axioms TamarinProofs.Large.ssi_reference.ss_theory.executable_P5_store_credential.holds via Reference_SSI.Replay.proof

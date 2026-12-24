@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.matter_case.case.Variants.LKGT.boundary_eph_R
+import External.matter_case.case.Variants.LKGT.boundary_eph_R
+import TamarinDyLean.SemanticsHolds
 
+/-- `MatterCASE.boundary_eph_R` of `corpus-large/matter-case/case+LKGT.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.matter_case.case_LKGT.boundary_eph_R.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.MatterCASE.deep _root_.MatterCASE.boundary_eph_R.deep :=
-  _root_.MatterCASE.boundary_eph_R.holds
+  MatterCASE.boundary_eph_R.proof
+#semantics_holds_axioms TamarinProofs.Large.matter_case.case_LKGT.boundary_eph_R.holds via MatterCASE.boundary_eph_R.proof

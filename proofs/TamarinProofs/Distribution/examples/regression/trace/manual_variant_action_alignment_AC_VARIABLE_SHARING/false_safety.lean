@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.regression.trace.manual_variant_action_alignment.Variants.AC_VARIABLE_SHARING.Proofs
+import Distribution.examples.regression.trace.manual_variant_action_alignment.Variants.AC_VARIABLE_SHARING.Proofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `ManualVariantActionAlignment_AC_VARIABLE_SHARING.false_safety` of `examples/regression/trace/manual-variant-action-alignment+AC_VARIABLE_SHARING.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.regression.trace.manual_variant_action_alignment_AC_VARIABLE_SHARING.false_safety.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ManualVariantActionAlignment_AC_VARIABLE_SHARING.deep _root_.ManualVariantActionAlignment_AC_VARIABLE_SHARING.false_safety.deep :=
-  _root_.ManualVariantActionAlignment_AC_VARIABLE_SHARING.false_safety.fails
+  ManualVariantActionAlignment_AC_VARIABLE_SHARING.false_safety_refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.regression.trace.manual_variant_action_alignment_AC_VARIABLE_SHARING.false_safety.fails via ManualVariantActionAlignment_AC_VARIABLE_SHARING.false_safety_refutation

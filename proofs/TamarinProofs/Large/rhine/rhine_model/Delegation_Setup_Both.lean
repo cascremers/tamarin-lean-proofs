@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.rhine.rhine_model.Delegation_Setup_Both
+import External.rhine.rhine_model.Delegation_Setup_Both
+import TamarinDyLean.SemanticsHolds
 
+/-- `RHINE_Protocol_NSDI23_Revision.Delegation_Setup_Both` of `corpus-large/rhine/rhine-model.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.rhine.rhine_model.Delegation_Setup_Both.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.RHINE_Protocol_NSDI23_Revision.deep _root_.RHINE_Protocol_NSDI23_Revision.Delegation_Setup_Both.deep :=
-  _root_.RHINE_Protocol_NSDI23_Revision.Delegation_Setup_Both.holds
+  RHINE_Protocol_NSDI23_Revision.Delegation_Setup_Both.proof
+#semantics_holds_axioms TamarinProofs.Large.rhine.rhine_model.Delegation_Setup_Both.holds via RHINE_Protocol_NSDI23_Revision.Delegation_Setup_Both.proof

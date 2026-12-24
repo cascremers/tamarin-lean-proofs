@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.regression.trace.soundness_sapic_destructor_alternatives.Proofs
+import Distribution.examples.regression.trace.soundness_sapic_destructor_alternatives.Proofs
+import Generated.Correspondence.Distribution.examples.regression.trace.soundness_sapic_destructor_alternatives.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `SoundnessSapicDestructorAlternatives.no_invalid_success` of `examples/regression/trace/soundness-sapic-destructor-alternatives.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_destructor_alternatives.no_invalid_success.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessSapicDestructorAlternatives.deep _root_.SoundnessSapicDestructorAlternatives.no_invalid_success.deep :=
-  _root_.SoundnessSapicDestructorAlternatives.no_invalid_success.holds
+  SoundnessSapicDestructorAlternatives.no_invalid_success.semantics_iff.2 SoundnessSapicDestructorAlternatives.no_invalid_success_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_destructor_alternatives.no_invalid_success.holds via SoundnessSapicDestructorAlternatives.no_invalid_success_proof

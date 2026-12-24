@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.matter_case.case.Variants.LKGT.Replay.no_commit_after_own_expiry_I
+import External.matter_case.case.Variants.LKGT.Replay.no_commit_after_own_expiry_I
+import TamarinDyLean.SemanticsHolds
 
+/-- `MatterCASE.no_commit_after_own_expiry_I` of `corpus-large/matter-case/case+LKGT.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.matter_case.case_LKGT.no_commit_after_own_expiry_I.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.MatterCASE.deep _root_.MatterCASE.no_commit_after_own_expiry_I.deep :=
-  _root_.MatterCASE.no_commit_after_own_expiry_I.fails
+  MatterCASE.Replay.refutation
+#semantics_holds_axioms TamarinProofs.Large.matter_case.case_LKGT.no_commit_after_own_expiry_I.fails via MatterCASE.Replay.refutation

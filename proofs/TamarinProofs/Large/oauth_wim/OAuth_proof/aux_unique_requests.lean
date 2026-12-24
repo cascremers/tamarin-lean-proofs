@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.oauth_wim.OAuth_proof.aux_unique_requests
+import External.oauth_wim.OAuth_proof.aux_unique_requests
+import TamarinDyLean.SemanticsHolds
 
+/-- `OAuth.aux_unique_requests` of `corpus-large/oauth-wim/OAuth_proof.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.oauth_wim.OAuth_proof.aux_unique_requests.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.OAuth.deep _root_.OAuth.aux_unique_requests.deep :=
-  _root_.OAuth.aux_unique_requests.holds
+  OAuth.aux_unique_requests.proof
+#semantics_holds_axioms TamarinProofs.Large.oauth_wim.OAuth_proof.aux_unique_requests.holds via OAuth.aux_unique_requests.proof

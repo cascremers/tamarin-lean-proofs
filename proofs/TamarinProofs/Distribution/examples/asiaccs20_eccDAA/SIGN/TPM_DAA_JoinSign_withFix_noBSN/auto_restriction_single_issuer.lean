@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.DaaSignNoBsnIssuerProofs
+import Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.DaaSignNoBsnIssuerProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `TPM_DAA_JoinSign_withFix_NoBSN.auto_restriction_single_issuer` of `examples/asiaccs20-eccDAA/SIGN/TPM_DAA_JoinSign_withFix_noBSN.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.auto_restriction_single_issuer.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinSign_withFix_NoBSN.deep _root_.TPM_DAA_JoinSign_withFix_NoBSN.auto_restriction_single_issuer.deep :=
-  _root_.TPM_DAA_JoinSign_withFix_NoBSN.auto_restriction_single_issuer.holds
+  TPM_DAA_JoinSign_withFix_NoBSN.auto_restriction_single_issuer_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.auto_restriction_single_issuer.holds via TPM_DAA_JoinSign_withFix_NoBSN.auto_restriction_single_issuer_proof

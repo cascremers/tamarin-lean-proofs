@@ -1,5 +1,9 @@
-import Generated.SemanticResults.Distribution.examples.csf12.KAS1.Proofs
+import Distribution.examples.csf12.KAS1.Proofs
+import Generated.Correspondence.Distribution.examples.csf12.KAS1.Theory
+import TamarinDyLean.SemanticsHolds
 
+/-- `KAS1.KAS1_key_secrecy` of `examples/csf12/KAS1.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.csf12.KAS1.KAS1_key_secrecy.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.KAS1.deep _root_.KAS1.KAS1_key_secrecy.deep :=
-  _root_.KAS1.KAS1_key_secrecy.holds
+  KAS1.KAS1_key_secrecy.semantics_iff.2 KAS1.KAS1_key_secrecy_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.csf12.KAS1.KAS1_key_secrecy.holds via KAS1.KAS1_key_secrecy_proof

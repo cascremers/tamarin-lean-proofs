@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.usenix23_spdm_key_exchange_auth.key_exchange_auth.Variants.Auth_Sanity_Secrecy_fast.receiver_finish_without_init
+import External.usenix23_spdm_key_exchange_auth.key_exchange_auth.Variants.Auth_Sanity_Secrecy_fast.receiver_finish_without_init
+import TamarinDyLean.SemanticsHolds
 
+/-- `spdm_kex.receiver_finish_without_init` of `corpus-large/usenix23-spdm-key-exchange-auth/key_exchange_auth+Auth+Sanity+Secrecy+fast.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.usenix23_spdm_key_exchange_auth.key_exchange_auth_Auth_Sanity_Secrecy_fast.receiver_finish_without_init.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.spdm_kex.deep _root_.spdm_kex.receiver_finish_without_init.deep :=
-  _root_.spdm_kex.receiver_finish_without_init.holds
+  spdm_kex.receiver_finish_without_init.proof
+#semantics_holds_axioms TamarinProofs.Large.usenix23_spdm_key_exchange_auth.key_exchange_auth_Auth_Sanity_Secrecy_fast.receiver_finish_without_init.holds via spdm_kex.receiver_finish_without_init.proof

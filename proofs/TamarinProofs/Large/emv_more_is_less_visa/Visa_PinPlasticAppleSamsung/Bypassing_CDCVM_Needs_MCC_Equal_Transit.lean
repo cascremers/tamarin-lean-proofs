@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.Bypassing_CDCVM_Needs_MCC_Equal_Transit
+import External.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.Bypassing_CDCVM_Needs_MCC_Equal_Transit
+import TamarinDyLean.SemanticsHolds
 
+/-- `Visa_PinPlasticAppleSamsung.Bypassing_CDCVM_Needs_MCC_Equal_Transit` of `corpus-large/emv-more-is-less-visa/Visa_PinPlasticAppleSamsung.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.Bypassing_CDCVM_Needs_MCC_Equal_Transit.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Visa_PinPlasticAppleSamsung.deep _root_.Visa_PinPlasticAppleSamsung.Bypassing_CDCVM_Needs_MCC_Equal_Transit.deep :=
-  _root_.Visa_PinPlasticAppleSamsung.Bypassing_CDCVM_Needs_MCC_Equal_Transit.fails
+  Visa_PinPlasticAppleSamsung.Bypassing_CDCVM_Needs_MCC_Equal_Transit.refutation
+#semantics_holds_axioms TamarinProofs.Large.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.Bypassing_CDCVM_Needs_MCC_Equal_Transit.fails via Visa_PinPlasticAppleSamsung.Bypassing_CDCVM_Needs_MCC_Equal_Transit.refutation

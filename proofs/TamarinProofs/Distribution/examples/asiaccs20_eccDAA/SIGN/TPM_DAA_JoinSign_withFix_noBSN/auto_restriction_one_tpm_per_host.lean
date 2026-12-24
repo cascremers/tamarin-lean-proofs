@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.DaaSignNoBsnTPMUniqueProofs
+import Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.DaaSignNoBsnTPMUniqueProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `TPM_DAA_JoinSign_withFix_NoBSN.auto_restriction_one_tpm_per_host` of `examples/asiaccs20-eccDAA/SIGN/TPM_DAA_JoinSign_withFix_noBSN.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.auto_restriction_one_tpm_per_host.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinSign_withFix_NoBSN.deep _root_.TPM_DAA_JoinSign_withFix_NoBSN.auto_restriction_one_tpm_per_host.deep :=
-  _root_.TPM_DAA_JoinSign_withFix_NoBSN.auto_restriction_one_tpm_per_host.holds
+  TPM_DAA_JoinSign_withFix_NoBSN.auto_restriction_one_tpm_per_host_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.auto_restriction_one_tpm_per_host.holds via TPM_DAA_JoinSign_withFix_NoBSN.auto_restriction_one_tpm_per_host_proof

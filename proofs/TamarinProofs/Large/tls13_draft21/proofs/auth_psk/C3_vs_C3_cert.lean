@@ -1,5 +1,8 @@
-import Generated.SemanticResults.External.tls13_draft21.proofs.auth_psk.Proofs
+import External.tls13_draft21.proofs.auth_psk.Proofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `TLS_13_secret_helpers.C3_vs_C3_cert` of `corpus-large/tls13-draft21/proofs/auth_psk.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Large.tls13_draft21.proofs.auth_psk.C3_vs_C3_cert.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TLS_13_secret_helpers.deep _root_.TLS_13_secret_helpers.C3_vs_C3_cert.deep :=
-  _root_.TLS_13_secret_helpers.C3_vs_C3_cert.holds
+  TLS_13_secret_helpers.C3_vs_C3_cert.proof
+#semantics_holds_axioms TamarinProofs.Large.tls13_draft21.proofs.auth_psk.C3_vs_C3_cert.holds via TLS_13_secret_helpers.C3_vs_C3_cert.proof

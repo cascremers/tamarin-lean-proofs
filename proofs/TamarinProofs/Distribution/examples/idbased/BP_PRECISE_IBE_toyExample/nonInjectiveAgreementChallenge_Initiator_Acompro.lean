@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.idbased.BP_PRECISE_IBE_toyExample.IbeInitiatorAgreementProofs
+import Distribution.examples.idbased.BP_PRECISE_IBE_toyExample.IbeInitiatorAgreementProofs
+import TamarinDyLean.SemanticsHolds
 
+/-- `BP_PRECISE_IBE_toyExample.nonInjectiveAgreementChallenge_Initiator_Acompro` of `examples/idbased/BP_PRECISE_IBE_toyExample.spthy` holds in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.idbased.BP_PRECISE_IBE_toyExample.nonInjectiveAgreementChallenge_Initiator_Acompro.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BP_PRECISE_IBE_toyExample.deep _root_.BP_PRECISE_IBE_toyExample.nonInjectiveAgreementChallenge_Initiator_Acompro.deep :=
-  _root_.BP_PRECISE_IBE_toyExample.nonInjectiveAgreementChallenge_Initiator_Acompro.holds
+  BP_PRECISE_IBE_toyExample.nonInjectiveAgreementChallenge_Initiator_Acompro_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.idbased.BP_PRECISE_IBE_toyExample.nonInjectiveAgreementChallenge_Initiator_Acompro.holds via BP_PRECISE_IBE_toyExample.nonInjectiveAgreementChallenge_Initiator_Acompro_proof

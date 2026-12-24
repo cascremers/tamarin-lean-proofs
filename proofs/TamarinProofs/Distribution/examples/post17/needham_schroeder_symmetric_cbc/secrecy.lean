@@ -1,5 +1,8 @@
-import Generated.SemanticResults.Distribution.examples.post17.needham_schroeder_symmetric_cbc.Replay.secrecy
+import Distribution.examples.post17.needham_schroeder_symmetric_cbc.Replay.secrecy
+import TamarinDyLean.SemanticsHolds
 
+/-- `nsscbc.secrecy` of `examples/post17/needham_schroeder_symmetric_cbc.spthy` does not hold in Tamarin's trace semantics. -/
 theorem TamarinProofs.Distribution.examples.post17.needham_schroeder_symmetric_cbc.secrecy.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.nsscbc.deep _root_.nsscbc.secrecy.deep :=
-  _root_.nsscbc.secrecy.fails
+  nsscbc.Replay.refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.post17.needham_schroeder_symmetric_cbc.secrecy.fails via nsscbc.Replay.refutation
