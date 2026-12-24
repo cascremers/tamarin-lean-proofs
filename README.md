@@ -6,6 +6,8 @@ The upstream sources for 19 case studies specify no licence, so this repository 
 
 The [proof index](proofs/index.tsv) records one theorem per lemma and configuration. Paths in the index start in this directory. [How the proofs are organised](proofs/README.md#how-the-proofs-are-organised) shows how to find the implementation behind each theorem. The [corpus guide](corpus/README.md) explains how to identify variants. [The summary](results/summary.tsv) groups current results by validation, trust and conclusion.
 
+The [new models](new-models/) directory contains standalone case studies developed in this repository. Each study has its own recheck instructions and sits outside the frozen proof index.
+
 For the Diffie–Hellman version of NAXOS, start with the source model or open the [NAXOS proof directory](proofs/Distribution/examples/ake/dh/NAXOS_eCK/).
 
 | Purpose | File |
@@ -90,6 +92,7 @@ Rerunning `./setup.sh` verifies the existing `.method` without fetching the libr
 | `proofs/` | `lake build External.tls13_draft21.proofs.uniqueness.Proofs` | Draft 21 uniqueness proofs, after fetching `tls13-draft21` |
 | `certificates/` | `lake build TamarinTests certcheck` then `.lake/build/bin/certcheck theory Artificial` | Certificate examples, JSON fixtures and a small registry, without DyLean |
 | `algebra-replay/` | `lake build` | DyLean replay with algebraic normalization |
+| [`new-models/AES-GCM-GHASH/`](new-models/AES-GCM-GHASH/) | Follow the [recheck instructions](new-models/AES-GCM-GHASH/README.md#recheck) from the repository root | Standalone AES-GCM GHASH study |
 
 To check the whole direct subset, run the following in `direct-build/` after setup and fetching all external models. [Targets.lean](direct-build/Targets.lean) scans the actual imports of indexed theorems and their implementations. It currently selects 830. Lake reads the original sources and compatibility imports in place. The build does not fetch DyLean or tamarin-algebra.
 

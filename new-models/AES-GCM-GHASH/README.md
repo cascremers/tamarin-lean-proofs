@@ -14,11 +14,11 @@ The [TLS 1.3 Tamarin project](https://github.com/tls13tamarin/TLS13Tamarin) stud
 
 [Ghash.spthy](Ghash.spthy) declares all seven equations, including associativity and commutativity of `fieldXor`. [Proof.lean](Proof.lean) embeds the complete theory verbatim. Neither file needs any external `.splib` files or preprocessor flags.
 
-From the [proof collection root](../../../README.md), run
+From the [proof collection root](../../README.md), run
 
 ```sh
 ./setup.sh
-proof="$PWD/corpus/equational-theories/AES-GCM-GHASH/Proof.lean"
+proof="$PWD/new-models/AES-GCM-GHASH/Proof.lean"
 cd .method/tamarin
 lake build
 lake env lean "$proof"
