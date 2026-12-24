@@ -5,7 +5,7 @@
   the theory, `L.semantics_iff`. One module has one use of the command, since the command creates the
   DyLean instances of the theory's model.
 -/
-import TamarinTests5G.NC_cleanAttack_secrecy_seaf_supi_noRev
+import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs.Shared.NC_cleanAttack_secrecy_seaf_supi_noRev
 import TamarinDyLean.SemanticsIff
 
 open Tamarin

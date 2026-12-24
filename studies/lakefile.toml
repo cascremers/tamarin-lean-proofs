@@ -1,6 +1,6 @@
 name = "tamarin-studies"
 version = "0.1.0"
-defaultTargets = ["Distribution", "TamarinTests5G", "TamarinTestsTrace", "Regression"]
+defaultTargets = ["Distribution", "Regression"]
 
 [[require]]
 name = "tamarindylean"
@@ -853,14 +853,6 @@ globs = ["TamarinReplay.+"]
 [[lean_lib]]
 name = "TamarinSemanticsHolds"
 globs = ["TamarinSemanticsHolds.+"]
-
-[[lean_lib]]
-name = "TamarinTests5G"
-globs = ["TamarinTests5G.+"]
-
-[[lean_lib]]
-name = "TamarinTestsTrace"
-globs = ["TamarinTestsTrace.+"]
 
 [[lean_lib]]
 name = "Regression"
