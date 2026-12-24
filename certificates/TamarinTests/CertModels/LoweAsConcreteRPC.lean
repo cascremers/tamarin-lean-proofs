@@ -1,5 +1,5 @@
--- The theory of `examples/features/auto-sources/spore/Lowe_AS_Concrete_RPC.spthy` for the checker's tests (scripts/gen_cert_models.py).
-/- The spthy file from `Lowe_AS_Concrete_RPC.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+-- The theory of `examples/features/auto-sources/spore/Lowe_AS_Concrete_RPC.spthy` for the checker's tests.
+/- The spthy file from `Lowe_AS_Concrete_RPC.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

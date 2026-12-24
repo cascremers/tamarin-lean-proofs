@@ -1,4 +1,4 @@
-/- The spthy file from `toy_voting_system_not_diff.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `toy_voting_system_not_diff.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

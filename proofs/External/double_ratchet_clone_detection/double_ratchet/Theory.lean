@@ -1,4 +1,4 @@
-/- The spthy file from `double_ratchet.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `double_ratchet.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

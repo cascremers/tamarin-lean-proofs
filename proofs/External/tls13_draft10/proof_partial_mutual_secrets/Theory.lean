@@ -1,4 +1,4 @@
-/- The spthy file from `proof-partial-mutual_secrets.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `proof-partial-mutual_secrets.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

@@ -1,4 +1,4 @@
-/- The spthy file from `model_used_in_proofs.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `model_used_in_proofs.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

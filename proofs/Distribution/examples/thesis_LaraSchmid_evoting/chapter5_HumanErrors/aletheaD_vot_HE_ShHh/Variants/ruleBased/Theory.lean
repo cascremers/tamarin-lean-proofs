@@ -1,4 +1,4 @@
-/- The spthy file from `aletheaD_vot_HE_ShHh.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `aletheaD_vot_HE_ShHh.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

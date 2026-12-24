@@ -1,5 +1,5 @@
--- The theory of `manual/code/secrecy-asymm.spthy` for the checker's tests (scripts/gen_cert_models.py).
-/- The spthy file from `secrecy-asymm.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+-- The theory of `manual/code/secrecy-asymm.spthy` for the checker's tests.
+/- The spthy file from `secrecy-asymm.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

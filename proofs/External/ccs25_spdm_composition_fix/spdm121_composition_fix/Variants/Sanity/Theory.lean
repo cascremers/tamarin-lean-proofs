@@ -1,4 +1,4 @@
-/- The spthy file from `spdm121_composition_fix.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `spdm121_composition_fix.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

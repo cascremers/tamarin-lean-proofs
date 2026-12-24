@@ -542,10 +542,9 @@ def fFact (w : Var) (μw : TheoryTerm) (A : Alt) : Option Alt :=
 
 /-! ## Induction (`Cert/Induction.lean`): `Minimal_Loop_Example`, lemma `Start_before_Loop`
 
-  Compared with Tamarin's induction cases as the exporter writes them
-  (`tamarin-rs-cert/target/induction-build/out/loops/plain/
-  Minimal_Loop_Example.Start_before_Loop.json`, the root `induction` events `f`, `neg`, `ih`),
-  transcribed by hand from de Bruijn indices to names: the builder's formula decoder has no
+  The comparison uses the three root events `f`, `neg` and `ih` from Tamarin's exported
+  induction cases for `Start_before_Loop`. We transcribed their de Bruijn indices to names
+  by hand because the builder's formula decoder has no
   `last` atom. `last(#t)` is `#t = ℓ` and `¬last(#t)` is `¬(ℓ = #t)`. -/
 
 def lX : TheoryTerm := .var ⟨"x", .msg⟩
