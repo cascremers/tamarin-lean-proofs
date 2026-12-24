@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `execution_match_same_key_NAXOS` of `examples/csf26-ac/fast/DHKEA_NAXOS_C_eCK_PFS_keyreg_partially_matching.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.csf26_ac.fast.DHKEA_NAXOS_C_eCK_PFS_keyreg_partially_matching.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `execution_match_same_key_NAXOS` of `examples/csf26-ac/fast/DHKEA_NAXOS_C_eCK_PFS_keyreg_partially_matching.spthy`.
+-- The trace and its checks use `Distribution.examples.csf26_ac.fast.DHKEA_NAXOS_C_eCK_PFS_keyreg_partially_matching.ReplayModel`.
 import Distribution.examples.csf26_ac.fast.DHKEA_NAXOS_C_eCK_PFS_keyreg_partially_matching.ReplayModel
 
 set_option tamarin.corpusLemmas true

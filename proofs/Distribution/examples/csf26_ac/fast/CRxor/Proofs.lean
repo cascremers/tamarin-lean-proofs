@@ -1,14 +1,14 @@
 /-
-  Design document §14 item 38 (D204–D206): `alive` of `examples/csf26-ac/fast/CRxor.spthy` (the copy that declares `xorr/2 [AC,NDC]`), the copy
-  whose exclusive or is the user-defined AC symbol `xorr` with unit `zeroo`, with Bob DyLean's labels: the
+  `alive` of `examples/csf26-ac/fast/CRxor.spthy` (the copy that declares `xorr/2 [AC,NDC]`), the copy
+  whose exclusive or is the user-defined AC symbol `xorr` with unit `zeroo`, with DyLean's labels: the
   proof of `Distribution/examples/csf18_xor/CRxor/Proofs.lean` ported (`XorNormal.lean`'s counting lemmas for `xorr`,
   `TamarinDyLean/ProtocolProofs/ACXorNormal.lean`; `KnownEqsAC` and the `_ac` proof setup; a sum of `xorr` is a generic node).
   The printed rules order the elements of the sums differently (`xorr(~k, ~nb, na)`), which the predicate
   `responded` and the counting follow. The original's description follows.
 -/
 /-
-  Design document §16: the lemma `alive` of `examples/features/xor/CRxor.spthy`, a challenge-response
-  protocol whose response is `h(na ⊕ k ⊕ nb)`, proven with Bob DyLean's methodology, without
+  The lemma `alive` of `examples/features/xor/CRxor.spthy`, a challenge-response
+  protocol whose response is `h(na ⊕ k ⊕ nb)`, proven with DyLean's methodology, without
   hypotheses.
 
   The keys of `Setup` are secret. The hash predicate says that `h(x)` hashes `na' ⊕ k' ⊕ nb'` for the
@@ -33,7 +33,7 @@ namespace CRXOR
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-- `x` is `na ⊕ k ⊕ nb` for a responder step at `j`: `Response(k)`, `Neq(na, zero)`, and its fresh
@@ -91,7 +91,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant_ac
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit_ac
 
 theorem hh (x : Bytes) : h(x) = node "h" [x] := TamarinDyLean.app_of_freeSym sig (by decide) _
@@ -322,7 +322,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`alive`**, proven with Bob DyLean's methodology: the initiator's check `Eq(h(na ⊕ k ⊕ nb), m)`
+/-- **`alive`**, proven with DyLean's methodology: the initiator's check `Eq(h(na ⊕ k ⊕ nb), m)`
     holds (a restriction), and an accepted hash comes from a responder with the key `k`. -/
 theorem alive_proof : alive := by
   intro tr h _ hres x y i hi

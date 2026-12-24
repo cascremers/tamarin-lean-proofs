@@ -1,5 +1,5 @@
 /-
-  A conflicting verdict (`Tests/Regression/VerdictComparisons/TraceProperties/MiscPrivGround.spthy`; scan 2, track misc).
+  A conflicting verdict (`Tests/Regression/VerdictComparisons/TraceProperties/MiscPrivGround.spthy`).
 
   Tamarin (`--prove`, default options): `got_reach (exists-trace): falsified - no trace found`,
   `got_never (all-traces): verified`. Both are wrong: the attacker builds `c(z)` (public `c`,

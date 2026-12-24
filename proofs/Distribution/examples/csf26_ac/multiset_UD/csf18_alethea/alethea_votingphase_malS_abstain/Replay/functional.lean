@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `functional` of `examples/csf26-ac/multiset-UD/csf18-alethea/alethea_votingphase_malS_abstain.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.csf26_ac.multiset_UD.csf18_alethea.alethea_votingphase_malS_abstain.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `functional` of `examples/csf26-ac/multiset-UD/csf18-alethea/alethea_votingphase_malS_abstain.spthy`.
+-- The trace and its checks use `Distribution.examples.csf26_ac.multiset_UD.csf18_alethea.alethea_votingphase_malS_abstain.ReplayModel`.
 import Distribution.examples.csf26_ac.multiset_UD.csf18_alethea.alethea_votingphase_malS_abstain.ReplayModel
 
 set_option tamarin.corpusLemmas true

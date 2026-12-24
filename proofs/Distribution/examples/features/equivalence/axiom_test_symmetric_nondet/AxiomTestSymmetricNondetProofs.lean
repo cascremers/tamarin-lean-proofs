@@ -1,6 +1,6 @@
 /-
   `features/equivalence/axiom_test_symmetric_nondet` (diff mode): Tamarin finds an attack on observational equivalence (found trace, 4 steps);
-  Lean refutes the equivalence (decision D103).
+  Lean refutes the equivalence.
 
   The mirror image of `axiom_test_symmetric`: `crazy [right]` forbids the only rule on the
   right, and the left outputs `enc(~k, ~k, ~n1)` and `enc(~k, ~k, ~n2)`.

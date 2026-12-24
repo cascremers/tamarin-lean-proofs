@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31 (D99): `received` of `examples/sapic/fast/basic/channels2.spthy`, on
+  `received` of `examples/sapic/fast/basic/channels2.spthy`, on
   Tamarin's translation of the process `new c; new a; out(c, a); event Reached()` (a private channel
   `c` without a receiver).
 

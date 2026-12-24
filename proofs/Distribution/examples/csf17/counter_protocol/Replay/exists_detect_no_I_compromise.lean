@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `exists_detect_no_I_compromise` of `examples/csf17/counter-protocol.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.csf17.counter_protocol.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `exists_detect_no_I_compromise` of `examples/csf17/counter-protocol.spthy`.
+-- The trace and its checks use `Distribution.examples.csf17.counter_protocol.ReplayModel`.
 import Distribution.examples.csf17.counter_protocol.ReplayModel
 
 set_option tamarin.corpusLemmas true

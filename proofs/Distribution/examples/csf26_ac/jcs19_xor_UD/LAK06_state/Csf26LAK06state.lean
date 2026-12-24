@@ -1,4 +1,4 @@
-/- The spthy file from `LAK06_state.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `LAK06_state.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

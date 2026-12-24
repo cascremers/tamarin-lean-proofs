@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `read_reachable` of `examples/regression/trace/soundness-sapic-unlocked-lookup.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.regression.trace.soundness_sapic_unlocked_lookup.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `read_reachable` of `examples/regression/trace/soundness-sapic-unlocked-lookup.spthy`.
+-- The trace and its checks use `Distribution.examples.regression.trace.soundness_sapic_unlocked_lookup.ReplayModel`.
 import Distribution.examples.regression.trace.soundness_sapic_unlocked_lookup.ReplayModel
 
 set_option tamarin.corpusLemmas true

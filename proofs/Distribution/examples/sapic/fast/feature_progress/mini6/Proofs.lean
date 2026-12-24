@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31 (D99): `B_impossible` of
+  `B_impossible` of
   `examples/sapic/fast/feature-progress/mini6.spthy`, on Tamarin's translation of the process
   `new a; !(if a = a then in('r', m); event A() else event B())`.
 

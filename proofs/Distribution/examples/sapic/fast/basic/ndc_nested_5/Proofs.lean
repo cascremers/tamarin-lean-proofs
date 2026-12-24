@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31 (D99): `oneEventAlways` of `examples/sapic/fast/basic/ndc-nested-5.spthy`,
+  `oneEventAlways` of `examples/sapic/fast/basic/ndc-nested-5.spthy`,
   on Tamarin's translation of the process `(event A() + (!event B())) + ((!event C()) + (!event D() + (!event E())))` with progress.
 
   `Init` (restriction `progressInit`) logs `ProgressFrom_(prog)`; its progress restriction gives

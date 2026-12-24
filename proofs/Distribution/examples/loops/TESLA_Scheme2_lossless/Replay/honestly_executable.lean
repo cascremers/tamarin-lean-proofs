@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `honestly_executable` of `examples/loops/TESLA_Scheme2_lossless.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.loops.TESLA_Scheme2_lossless.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `honestly_executable` of `examples/loops/TESLA_Scheme2_lossless.spthy`.
+-- The trace and its checks use `Distribution.examples.loops.TESLA_Scheme2_lossless.ReplayModel`.
 import Distribution.examples.loops.TESLA_Scheme2_lossless.ReplayModel
 
 set_option tamarin.corpusLemmas true

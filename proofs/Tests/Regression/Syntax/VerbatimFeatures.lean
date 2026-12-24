@@ -3,9 +3,8 @@ import TamarinDyLean.ProofFixture
 #tamarin_proof_fixture
 
 /*
-   A theory that uses Tamarin's spelling wherever the DSL's differs (verbatim spthy, D305).
-   Written verbatim below `import TamarinDyLean` and `open Tamarin.DSL`, it must elaborate
-   to the same declarations as the converter's output (tests/test_verbatim.py).
+   A theory that uses Tamarin's spelling wherever the DSL's differs.
+   The fixture checks that the DSL accepts these constructs without rewriting the input.
    It is a test of the syntax; it models no protocol.
 */
 // A line comment before the theory.

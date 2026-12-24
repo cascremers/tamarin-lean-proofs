@@ -1,4 +1,4 @@
-/- The spthy file from `ssh-with-forwarding-bounded.msr.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `ssh-with-forwarding-bounded.msr.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

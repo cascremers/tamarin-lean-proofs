@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31 (D99): `A_before_C` of `examples/sapic/fast/feature-predicates/binding.spthy`,
+  `A_before_C` of `examples/sapic/fast/feature-predicates/binding.spthy`,
   on Tamarin's translation of the process `new a; (event A(a) | if Added(a) then event C())` with the
   predicate `Added(x) <=> Ex #a. A(x)@a & #a < #NOW`.
 

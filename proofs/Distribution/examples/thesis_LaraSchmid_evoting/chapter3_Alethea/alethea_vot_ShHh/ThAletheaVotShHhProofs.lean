@@ -1,12 +1,12 @@
 /-
-  Design document §16 (D70, D71): `Tall_As_Rec_1…8` of
+  `Tall_As_Rec_1…8` of
   `examples/thesis-LaraSchmid-evoting/chapter3_Alethea/alethea_vot_ShHh.spthy`, without hypotheses.
 
   The auditor `A_1` reads the bulletin board `BB` over the authentic channel: the lists `b` and `v`
   from the single `BB` step (`OneSetup`, `Linear`), and `spkDSG` from `Setup`, which logs
   `BB_pskDs`. Its patterns give the witnesses: the ballots `sg(bPrimea, sskDa) + sg(bPrimeb, sskDb)`,
   the votes `va + vb`, and, from `VerifyA2`, `bPrimea = encp(x, r, pk(sk))`. The witnesses below `+`
-  must be normal (D71): `va`, `vb`, `sskDa`, `sskDb` are, as the auditor's values, and `r` is the
+  must be normal: `va`, `vb`, `sskDa`, `sskDb` are, as the auditor's values, and `r` is the
   randomness of a ballot that the server `S_1` posted (the `BB` step read the ballots from it), since a
   union of two normal forms determines its elements up to order (`union2_eq`). The variants permute
   the arguments of the proof; the votes are then the union in the other order (`mkUnion_comm`).
@@ -576,7 +576,7 @@ theorem Tall_As_Rec_8_proof : Tall_As_Rec_8 := by
     | exact hnva | exact hnvb | exact hra _ _ _ rfl | exact hrb _ _ _ rfl | exact hvotes
     | (rw [hvotes, app_union, app_union, mkUnion_comm])
 
-/-! ## `indivVerif_b` (D71) -/
+/-! ## `indivVerif_b` -/
 
 theorem tuple4_inj {a b c d a' b' c' d' : Bytes} (h : ⟪a, b, c, d⟫ = ⟪a', b', c', d'⟫) :
     a = a' ∧ b = b' ∧ c = c' ∧ d = d' := by
@@ -667,7 +667,7 @@ theorem indivVerif_b_proof : indivVerif_b := by
     rw [hm.2.2, hu]
     exact act_of_step hb1 (by simp [BB])
 
-/-! ## `indivVerif_v` (D71) -/
+/-! ## `indivVerif_v` -/
 
 section Device
 

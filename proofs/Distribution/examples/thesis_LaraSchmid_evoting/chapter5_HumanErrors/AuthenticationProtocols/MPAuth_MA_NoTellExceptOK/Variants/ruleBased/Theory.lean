@@ -1,4 +1,4 @@
-/- The spthy file from `MPAuth_MA_NoTellExceptOK.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `MPAuth_MA_NoTellExceptOK.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

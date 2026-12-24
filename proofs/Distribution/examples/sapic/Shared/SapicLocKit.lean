@@ -1,6 +1,6 @@
 /-
   Helpers for the proofs of the SAPIC location lemmas that need secrecy (`feature-locations/SOC`,
-  `licensing`; design document §14 item 31, D148, D203).
+  `licensing`).
 
   As in `SapicXKit`, the lemmas are proven on the attacker's knowledge itself, DyLean's least
   fixpoint, with an invariant that the messages on the network have and the attacker's rules keep.

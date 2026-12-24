@@ -2,7 +2,7 @@ import Distribution.examples.csf26_ac.Shared.BpBaseACTAK1Proofs
 import Distribution.examples.csf26_ac.Shared.Correspondence.BpBaseACTAK1
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.csf26_ac.Shared.BpBaseACTAK1Proofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.csf26_ac.Shared.BpBaseACTAK1Proofs` as statements of Tamarin's trace semantics. -/
 
 /-- `TAK1.Session_Key_Secrecy` of `examples/csf26-ac/fast/TAK1.spthy`, `examples/csf26-ac/multiset-UD/bilinear/TAK1.spthy` holds in Tamarin's trace semantics. -/
 theorem TAK1.Session_Key_Secrecy.holds :

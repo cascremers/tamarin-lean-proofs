@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D70): the counterexample to `weakagreement_ue_hss_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev`
+  The counterexample to `weakagreement_ue_hss_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev`
   of `examples/ccs18-5G/5G-AKA-nonBindingChannel/5G_AKA.spthy` (Tamarin falsifies it, 16 steps), on
-  the trace of the replay (design document §14, item 25; 10 steps: the UE's key is revealed, the
+  the trace of the replay (10 steps: the UE's key is revealed, the
   attacker answers the UE's challenge itself, and the UE commits to the HSS without a `Running`).
   The replay cannot prove the refutation: the restriction `greater_or_equal_than`
   (`not (Ex z. x + z = y)`, multisets) has no decidable evaluation, so here it is proven directly on

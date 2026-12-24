@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 38 (D204–D206): `recentalive_reader` of
+  `recentalive_reader` of
   `examples/csf26-ac/jcs19-xor-UD/CH07_pair.spthy`, the copy of `CH07` with the user-defined AC
   symbol `xorr` (unit `zeroo`) whose `Running`/`Commit` claims carry the tuple `<k, r1, r2>`
   instead of the sum `k ⊕ r1 ⊕ r2`. The proof is `Distribution/examples/csf26_ac/jcs19_xor_UD/CH07/ACXorCH07Proofs.lean`'s with the
@@ -19,10 +19,10 @@ open Tamarin.Notation
 
 namespace CH07
 
--- `lh` and `rh` are one-way functions (design document §16, D86)
+-- `lh` and `rh` are one-way functions
 #tamarin_proof_traces roles [("lh", .hash), ("rh", .hash)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-- `z` is a tag's: a tag step at `j` logged `Challenge(y, 'Tag')`, and `z = rot(id, h(c)) ⊕ h(c)`
@@ -100,7 +100,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant_ac
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit_ac
 
 theorem hh (x : Bytes) : h(x) = node "h" [x] := TamarinDyLean.app_of_freeSym sig (by decide) _
@@ -411,7 +411,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 theorem eq_holds {tr : ExecTrace} (hres : Restrictions tr) {a b : Bytes} {j : Nat}
     (h : ActionAt tr j (LAction.user (Action.Eq a b))) : a = b := hres.1 a b j h
 
-/-- **`recentalive_reader`**, proven with Bob DyLean's methodology: the `rh(z)` that the tag accepts
+/-- **`recentalive_reader`**, proven with DyLean's methodology: the `rh(z)` that the tag accepts
     was a reader's (`rot(id, H)` is secret), whose check held (a restriction), so a tag's
     `Challenge` came before the reader's `Response`, with the tag's key. -/
 theorem recentalive_reader_proof : recentalive_reader := by

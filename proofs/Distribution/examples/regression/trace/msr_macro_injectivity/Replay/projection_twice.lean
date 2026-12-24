@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `projection_twice` of `examples/regression/trace/msr-macro-injectivity.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.regression.trace.msr_macro_injectivity.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `projection_twice` of `examples/regression/trace/msr-macro-injectivity.spthy`.
+-- The trace and its checks use `Distribution.examples.regression.trace.msr_macro_injectivity.ReplayModel`.
 import Distribution.examples.regression.trace.msr_macro_injectivity.ReplayModel
 
 set_option tamarin.corpusLemmas true

@@ -1,6 +1,6 @@
 /-
-  Design document §16 (D70): the lemma `authentic` of `examples/loops/TESLA_Scheme1.spthy`, proven
-  with Bob DyLean's methodology, without hypotheses.
+  The lemma `authentic` of `examples/loops/TESLA_Scheme1.spthy`, proven
+  with DyLean's methodology, without hypotheses.
 
   TESLA releases each MAC key after use. The labels follow the release: a sender key `k` is
   corrupt once `CommitExpired(f(k))` is logged (`expLabel`), a long-term key once `RevealLtk` is.
@@ -567,7 +567,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`authentic`**, proven with Bob DyLean's methodology: a receiver's claim comes from a state whose
+/-- **`authentic`**, proven with DyLean's methodology: a receiver's claim comes from a state whose
     MAC verified under an honest commitment, so the sender sent the data; or the sender's long-term
     key was revealed before the receiver's set-up; or a key was released before the receiver
     assumed its commitment unexpired. -/

@@ -1,6 +1,6 @@
 /-
   Tests: a theory may use Tamarin's rule arrows `--[ … ]->` and `-->`, although `--` starts a
-  comment in Lean (design document §7.1, §14 item 22). The DSL's `-[ … ]->` and `->` still
+  comment in Lean. The DSL's `-[ … ]->` and `->` still
   work, comments stay comments, and string literals are not changed.
 -/
 import TamarinDyLean.ProofFixture

@@ -1,5 +1,5 @@
 /-
-  Helpers for `SapicGjmFairnessBProofs` (design document §14 item 31): the proof setup, the origin lemmas of
+  Helpers for `SapicGjmFairnessBProofs`: the proof setup, the origin lemmas of
   the state facts that the proof follows back, and the theory's terms.
 -/
 import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_fairnessB.Theory
@@ -17,10 +17,10 @@ namespace GJMLocks
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
--- origin lemmas of the state facts that the proof follows back (D82, D216)
+-- origin lemmas of the state facts that the proof follows back
 #tamarin_origin_kit origin_State_1111111 origin_State_111111 origin_State_11111 origin_State_1111 origin_State_111 origin_State_11111111 origin_State_111111111 origin_State_1111111111 origin_State_111111111111 origin_State_1111111111111 origin_State_111111111111111 origin_State_1111111111111111 origin_State_1111111111211 origin_State_11111111112111 origin_State_1111111111211111 origin_State_11111111112111111 origin_State_1111111111111211 origin_State_11111111111112111 origin_State_11111111112111211 origin_State_111111111121112111 origin_State_111111111122121 origin_State_1111111111221211 origin_State_111111111122111 origin_State_1111111111221111 origin_State_1111121111 origin_State_111112111 origin_State_11111211 origin_State_1111122111 origin_State_111112211 origin_State_11111222111111 origin_State_11111222111121 origin_State_211111 origin_Semistate_211111 origin_State_21111 origin_State_2111 origin_State_11111121111121 origin_State_111111211111 origin_State_11111121111 origin_State_1111112111 origin_State_11111122111121 origin_State_111111221111 origin_State_11111122111 origin_State_1111112211 origin_State_11111221111 same_State_11111111_5
 
 /-! ## Terms -/

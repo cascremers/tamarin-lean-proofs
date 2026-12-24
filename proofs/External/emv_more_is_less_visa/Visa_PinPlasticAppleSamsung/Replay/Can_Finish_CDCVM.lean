@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `Can_Finish_CDCVM` of `corpus-large/emv-more-is-less-visa/Visa_PinPlasticAppleSamsung.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `External.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `Can_Finish_CDCVM` of `corpus-large/emv-more-is-less-visa/Visa_PinPlasticAppleSamsung.spthy`.
+-- The trace and its checks use `External.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.ReplayModel`.
 import External.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.ReplayModel
 
 set_option tamarin.corpusLemmas true

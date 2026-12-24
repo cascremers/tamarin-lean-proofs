@@ -1,16 +1,16 @@
 /-
-  Design document §14 item 38 (D204, D205): `Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/proofs/Shared/AKAPrintedInvSetup.lean` ported to
+  `Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/proofs/Shared/PrintedModels/AKAPrintedInvSetup.lean` ported to
   `examples/csf26-ac/ccs18-5G-multiset-UD/5G-AKA-nonBindingChannel/5G_AKA.spthy`, the copy of 5G AKA whose
-  multiset union is the user-defined AC symbol `add` (`scripts/port_ac_multiset.py`; the label theory for
+  multiset union is the user-defined AC symbol `add` (the label theory for
   user multisets, `TamarinDyLean/ProtocolProofs/ACLabels.lean`, and the `_ac` proof setup, `TamarinDyLean/ProtocolProofs/ACProofSetup.lean`,
   in place of `KnownEqs`). The original's description follows.
 -/
 /-
-  Design document §16: the invariant for the secrecy and agreement lemmas of
-  `examples/ccs18-5G/5G-AKA-nonBindingChannel/5G_AKA.spthy` (5G AKA, Basin et al., CCS'18), with Bob
+  The invariant for the secrecy and agreement lemmas of
+  `examples/ccs18-5G/5G-AKA-nonBindingChannel/5G_AKA.spthy` (5G AKA, Basin et al., CCS'18), with
   DyLean's methodology: labels, predicates and the invariants of facts and actions. The rule
-  obligations are in `AKAInvRules*.lean`, the lemmas in `AKASecrecyProofs.lean` and
-  `AKAAgreeProofs.lean`.
+  obligations are split across the rule modules. See the implementation column of
+  `proofs/index.tsv` for the secrecy and agreement lemmas of this configuration.
 
   Roles: `f1` is a MAC (its predicate: an HSS step with `Running(idHN, supi, <'UE','HSS',<'supi',
   supi>>)` for the subscriber of the key); `f2`, `f3`, `f4` are key derivations (as secret as the key
@@ -46,7 +46,7 @@ namespace «5G_aka»
   ("f4", Tamarin.Role.kdf), ("f5", Tamarin.Role.kdf), ("f1_star", Tamarin.Role.kdf),
   ("f5_star", Tamarin.Role.kdf), ("KDF", Tamarin.Role.kdf), ("SHA256", Tamarin.Role.kdf)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Terms -/
@@ -403,7 +403,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant_ac
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit_ac
 
 /-! ## The labels of fresh values (`RuleInvF`) -/

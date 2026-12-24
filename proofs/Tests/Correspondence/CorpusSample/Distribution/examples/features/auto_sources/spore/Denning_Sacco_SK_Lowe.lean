@@ -1,4 +1,4 @@
-/- The spthy file from `Denning-Sacco-SK-Lowe.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `Denning-Sacco-SK-Lowe.spthy`, verbatim. -/
 import TamarinDyLean.DyLeanProof
 
 open Tamarin.DSL

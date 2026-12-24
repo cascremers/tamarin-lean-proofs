@@ -1,11 +1,11 @@
 /-
   A conflicting verdict with a user-defined AC symbol (`Tests/Regression/VerdictComparisons/TraceProperties/ContraXorUD.spthy`).
 
-  `ContraXor` of the first scan (`Tests/Regression/VerdictComparisons/TraceProperties/`) with the exclusive or declared by the user,
+  `ContraXor` (`Tests/Regression/VerdictComparisons/TraceProperties/`) with the exclusive or declared by the user,
   `xorr/2 [AC]` with unit `zeroo`, as in `examples/csf26-ac`. With its default options Tamarin reports
   both exists-trace lemmas as verified and falsifies `queried_first`, with the same non-trace as for the
-  builtin `xor`; with `--no-ndc`, the option of the gatekeeper and the replay for AC symbols (D159), it
-  does not terminate, so the pipeline sees no verdict. Lean proves the opposite verdicts of the three
+  builtin `xor`; with `--no-ndc`, the option of the gatekeeper and the replay for AC symbols, it
+  does not terminate, so the run gives no verdict. Lean proves the opposite verdicts of the three
   lemmas, without hypotheses, with the label theory for user AC symbols (`TamarinDyLean/ProtocolProofs/ACLabels.lean`).
 
   The argument is `ContraXor`'s: a key's label is corrupt once the trace has a `Resp(y, k)` with
@@ -24,7 +24,7 @@ namespace ContraXorUD
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 instance preds : AppPreds where
@@ -64,7 +64,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant_ac
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit_ac
 
 /-- A user exclusive or of publishable values is publishable (`mkAC_publishable`). -/

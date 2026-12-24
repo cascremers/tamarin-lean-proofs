@@ -1,15 +1,15 @@
 /-
-  Design document §16 (D70): `eCK_key_secrecy` of `examples/ake/dh/NAXOS_eCK.spthy` (NAXOS in the
+  `eCK_key_secrecy` of `examples/ake/dh/NAXOS_eCK.spthy` (NAXOS in the
   eCK model, the October 2012 version: `Accept(s, k)` without agents, a session identifier
-  `Sid(s, <own, peer, sent, received, role>)`, and no `Match` action), proven with Bob DyLean's
-  methodology, without hypotheses, as for `examples/csf12/NAXOS_eCK.spthy` (`NAXOSeCKProofs`).
+  `Sid(s, <own, peer, sent, received, role>)`, and no `Match` action), proven with DyLean's
+  methodology, without hypotheses, as for `examples/csf12/NAXOS_eCK.spthy` (`Distribution/examples/csf12/NAXOS_eCK/Proofs.lean`).
 
   The labels: long-term keys are corrupt once `RevealLtk` of their agent is logged, ephemeral keys
   once `RevealEphk` of them is; an exponent `h1(<esk, lk>)` once both are; `h2` is a key derivation
   whose label is corrupt also once a session that accepted the key revealed it. A matching session is
   one whose `Sid` has the test's agents and half-keys swapped and the other role; the test session's
   `Sid` actions are those of one rule instance (`sid_same_event`), so the lemma's `Sid` is the test's
-  own. The case analysis is that of `NAXOSeCKProofs`, regrouped along the simplified eCK conditions.
+  own. The case analysis is that of `Distribution/examples/csf12/NAXOS_eCK/Proofs.lean`, regrouped along the simplified eCK conditions.
 -/
 import Distribution.examples.ake.dh.NAXOS_eCK.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup
@@ -23,7 +23,7 @@ namespace NAXOS_eCK
 
 #tamarin_proof_traces roles [("h2", Tamarin.Role.kdf)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## One instance per session -/
@@ -204,7 +204,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages and Diffie-Hellman values -/
 
@@ -598,7 +598,7 @@ theorem mult0_ne_one {e0 b : Bytes} (hb : DA b) (h : 0 ≤ fw (dhFactors e0) b) 
     simp only [fw_mkMult, List.flatMap_cons, List.flatMap_nil, List.append_nil, fw_append, fw_atomic hb.1]
     simp only [↓reduceIte]; omega)
 
-/-- **`eCK_key_secrecy`**, proven with Bob DyLean's methodology. -/
+/-- **`eCK_key_secrecy`**, proven with DyLean's methodology. -/
 theorem eCK_key_secrecy_proof : eCK_key_secrecy := by
   have hbd : BytesDisjoint := bytes_disjoint
   have hdj : TraceDisjoint Fact Action := trace_disjoint

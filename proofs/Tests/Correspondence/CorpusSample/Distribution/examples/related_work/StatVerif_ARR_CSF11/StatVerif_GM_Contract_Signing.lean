@@ -1,4 +1,4 @@
-/- The spthy file from `StatVerif_GM_Contract_Signing.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `StatVerif_GM_Contract_Signing.spthy`, verbatim. -/
 import TamarinDyLean.DyLeanProof
 
 open Tamarin.DSL

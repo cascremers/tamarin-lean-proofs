@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `TalliedAsRecorded`, `indivVerif` of
+  `TalliedAsRecorded`, `indivVerif` of
   `examples/csf20-disputeResolution/mixvote_SmHh.spthy`, without
   hypotheses.
 

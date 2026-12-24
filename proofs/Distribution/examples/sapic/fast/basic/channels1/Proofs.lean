@@ -1,7 +1,7 @@
 /-
-  Design document §14 item 31 (D99): `secret` of `examples/sapic/fast/basic/channels1.spthy`, on
+  `secret` of `examples/sapic/fast/basic/channels1.spthy`, on
   Tamarin's translation of the process `new c; ((new a; event Secret(a); out(c, a); out(c)) ||
-  (in(c, x); event Received(x)))`, with Bob DyLean's methodology and the origin lemmas.
+  (in(c, x); event Received(x)))`, with DyLean's methodology and the origin lemmas.
 
   The channel `c` is sent after `a` was sent on it; so the translation has, besides the private
   communication (`Message`/`Ack`), the public variant `outca_0_11111` of `out(c, a)`, which sends
@@ -227,7 +227,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
--- helpers on actions, known values and labels (design document §16)
+-- helpers on actions, known values and labels
 #tamarin_proof_kit
 
 #tamarin_disjointness

@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31, §16 (D70): `latest_value` of
+  `latest_value` of
   `examples/regression/trace/soundness-sapic-state-double-insert.spthy`, on Tamarin's translation
   of the process `new s; insert s,'0'; lock s; lookup s as v in insert s,'1'; insert s,'2';
   unlock s; event Done(); lock s; lookup s as w in event Value(w); insert s,w; unlock s`, without

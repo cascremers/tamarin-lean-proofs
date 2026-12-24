@@ -1,7 +1,7 @@
 /-
-  Design document §14 item 31, §16 (D70, D152): `cannot_obtain_key` of
+  `cannot_obtain_key` of
   `examples/sapic/fast/feature-predicates/decwrap-destr-restrict-variant.spthy`, on Tamarin's
-  translation of the processes, proven with Bob DyLean's methodology, without hypotheses.
+  translation of the processes, proven with DyLean's methodology, without hypotheses.
 
   The theory is `basic/running-example.spthy` with a lock around the attacker's `insert <'att', h>,
   'wrap'` and the check `if EncSucc(c, k)` (a predicate: `∃ m. senc(m, k) = c`) in the decryption
@@ -20,7 +20,7 @@ namespace DecWrapDestr
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the encryption predicate -/
@@ -154,10 +154,10 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
--- origin and uniqueness lemmas, and the stored premises of rule steps (D82)
+-- origin and uniqueness lemmas, and the stored premises of rule steps
 #sapic_origin_kit
 
 /-! ## Messages -/
@@ -608,7 +608,7 @@ local macro "rule_cases " h:ident hm:ident : tactic => `(tactic| (
     pair_inj, pub_eq_pub] at $hm:ident; done)))
 
 /-- **Each handle gets the attribute `dec` once**: only the step that creates the handle inserts
-    it, and two such steps with the same (fresh) handle are one (`unique_h.1`, D82). -/
+    it, and two such steps with the same (fresh) handle are one (`unique_h.1`). -/
 theorem decOnce {tr : ExecTrace} (h : tr.Reachable transition) (hlin : Linear Action tr) : DecOnce tr := by
   obtain ⟨es, rfl, hes⟩ := build_of_reachable trace_disjoint h
   have hl := (linear_build trace_disjoint es).1 hlin

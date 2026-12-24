@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `count_unique` of `examples/csf17/keylessssl-modified.spthy`, without
+  `count_unique` of `examples/csf17/keylessssl-modified.spthy`, without
   hypotheses.
 
   As for `counter-protocol` (`CounterProtocolCountProofs.lean`): the client's states `St_C(id, …)`

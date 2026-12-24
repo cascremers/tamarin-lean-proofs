@@ -2,7 +2,7 @@ import Distribution.examples.csf26_ac.Shared.ACJouxEphkRevReplayProofs
 import Distribution.examples.csf26_ac.Shared.Correspondence.ACJouxEphkRev
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.csf26_ac.Shared.ACJouxEphkRevReplayProofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.csf26_ac.Shared.ACJouxEphkRevReplayProofs` as statements of Tamarin's trace semantics. -/
 
 /-- `Joux_EphkRev.Session_Key_Secrecy_PFS` of `examples/csf26-ac/fast/Joux_EphkRev.spthy`, `examples/csf26-ac/multiset-UD/bilinear/Joux_EphkRev.spthy` does not hold in Tamarin's trace semantics. -/
 theorem Joux_EphkRev.Session_Key_Secrecy_PFS.fails :

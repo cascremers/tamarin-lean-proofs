@@ -1,15 +1,15 @@
 /-
-  Design document §14 item 38 (D204): the counterexample to `CK_secure_UM3` of
+  The counterexample to `CK_secure_UM3` of
   `examples/csf26-ac/multiset-UD/dh/UM_three_pass_combined.spthy` (and its identical copy in `fast/`), the
   copy whose multiset union is the user-defined AC symbol `add`, on the trace of the replay
-  (`.corpus/…/UM_three_pass_combined.replay.CK_secure_UM3.lean`), as for the original
+  (lemma `CK_secure_UM3`), as for the original
   (`Distribution/examples/ake/dh/UM_three_pass_combined/Proofs.lean`). The printed rule `I_Complete` has no `let`s, so the
   session identifier and key are written out (`sidC`, `keyC`). The original's description follows.
 -/
 /-
-  Design document §16 (D70): the counterexample to `CK_secure_UM3` of
+  The counterexample to `CK_secure_UM3` of
   `examples/ake/dh/UM_three_pass_combined.spthy`, an all-traces lemma that Tamarin falsifies, on the
-  trace of the replay (design document §14, items 25 and 26). The replay cannot refute it: its
+  trace of the replay. The replay cannot refute it: its
   formula contains `Ex rest. matchingComm + rest = comm`, a pattern modulo AC that
   `TamarinDyLean.ev` does not decide. The refutation does not need it: on the trace, `$A` completes
   a session `s = <'UM3', $A, $B, comm>` whose key the attacker knows; the trace has no

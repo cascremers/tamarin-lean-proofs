@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31 (D99): `second_process_covered` of
+  `second_process_covered` of
   `examples/sapic/fast/basic/operator-precedence-4.spthy`, on Tamarin's translation of the process
   `let pat_x = '1' in in(=pat_x); event E(pat_x) | in(=pat_x); event E(pat_x)`.
 

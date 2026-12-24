@@ -1,8 +1,7 @@
 /-
-  Design document §16: the lemma `alive_tag` of `examples/jcs19-xor/OTYT06.spthy` (the journal's model of
+  The lemma `alive_tag` of `examples/jcs19-xor/OTYT06.spthy` (the journal's model of
   the RFID protocol OTYT06: the reader answers a tag with `kp ⊕ k1`, its secret current key and the next
-  one), proven with Bob DyLean's methodology, without hypotheses, with one-time pads (design
-  document §16, D87).
+  one), proven with DyLean's methodology, without hypotheses, with one-time pads.
 
   The reader's keys (the key of `Setup` and the fresh `k1` of each `reader2` step) are pads of one group,
   with the secret label: a sum of two of them, `kp ⊕ k1`, holds an even number of pads, and is
@@ -25,10 +24,10 @@ open OTYT06
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
-/-- The usage of the reader's keys: pads of one group (D87). -/
+/-- The usage of the reader's keys: pads of one group. -/
 def padU : Usage := { type := "pad", tag := "", data := some (pub "readerKeys") }
 
 /-- `Setup(k)` was logged. -/
@@ -103,7 +102,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 theorem hh (x : Bytes) : h(x) = node "h" [x] := app_free sig_known rfl (by decide)

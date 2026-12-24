@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `Executable` of `examples/sapic/fast/SCADA/opc_ua_secure_conversation.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sapic.fast.SCADA.opc_ua_secure_conversation.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `Executable` of `examples/sapic/fast/SCADA/opc_ua_secure_conversation.spthy`.
+-- The trace and its checks use `Distribution.examples.sapic.fast.SCADA.opc_ua_secure_conversation.ReplayModel`.
 import Distribution.examples.sapic.fast.SCADA.opc_ua_secure_conversation.ReplayModel
 
 set_option tamarin.corpusLemmas true

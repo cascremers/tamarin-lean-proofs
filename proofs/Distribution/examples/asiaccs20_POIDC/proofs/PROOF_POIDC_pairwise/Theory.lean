@@ -1,4 +1,4 @@
-/- The spthy file from `PROOF_POIDC_pairwise.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `PROOF_POIDC_pairwise.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

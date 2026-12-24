@@ -1,4 +1,4 @@
-/- The spthy file from `DHKEA_NAXOS_C_eCK_PFS_keyreg_partially_matching.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `DHKEA_NAXOS_C_eCK_PFS_keyreg_partially_matching.spthy`, verbatim. -/
 import TamarinDyLean.DyLeanProof
 
 open Tamarin.DSL

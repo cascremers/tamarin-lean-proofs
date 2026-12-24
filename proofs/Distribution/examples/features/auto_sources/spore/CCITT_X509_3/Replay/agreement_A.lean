@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `agreement_A` of `examples/features/auto-sources/spore/CCITT_X509_3.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.features.auto_sources.spore.CCITT_X509_3.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `agreement_A` of `examples/features/auto-sources/spore/CCITT_X509_3.spthy`.
+-- The trace and its checks use `Distribution.examples.features.auto_sources.spore.CCITT_X509_3.ReplayModel`.
 import Distribution.examples.features.auto_sources.spore.CCITT_X509_3.ReplayModel
 
 set_option tamarin.corpusLemmas true

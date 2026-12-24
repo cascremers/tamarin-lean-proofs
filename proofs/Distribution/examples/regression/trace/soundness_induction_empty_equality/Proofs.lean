@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `true_direct`, `true_induction`, `action_conjunction` and `action_conjunction_induction`: `B` is only logged as `B('a')`, `C` only as `C('b')` of `examples/regression/trace/soundness-induction-empty-equality.spthy`, without hypotheses; and the negation of the exists-trace lemma `impossible`, which Tamarin falsifies.
+  `true_direct`, `true_induction`, `action_conjunction` and `action_conjunction_induction`: `B` is only logged as `B('a')`, `C` only as `C('b')` of `examples/regression/trace/soundness-induction-empty-equality.spthy`, without hypotheses; and the negation of the exists-trace lemma `impossible`, which Tamarin falsifies.
 -/
 import Distribution.examples.regression.trace.soundness_induction_empty_equality.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup

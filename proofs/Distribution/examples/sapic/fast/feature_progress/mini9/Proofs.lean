@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31 (D99): `A_or_B` of
+  `A_or_B` of
   `examples/sapic/fast/feature-progress/mini9.spthy`, on Tamarin's translation of the process
   `event Start(); ((out('r', 'Help') + (in('c', m); event B())) || (in('r', 'Help'); event A()))`
   with progress and a reliable channel `'r'`.

@@ -1,7 +1,7 @@
 /-
-  Design document §16: the agreements of the UE with the HSS of
+  The agreements of the UE with the HSS of
   examples/ccs18-5G/5G-AKA-nonBindingChannel/5G_AKA_fix.spthy (5G AKA with the fix, CCS'18), proven with
-  Bob DyLean's methodology, without hypotheses: on the serving network (`noninjectiveagreement_ue_hss_snname_noKeyRev`)
+  DyLean's methodology, without hypotheses: on the serving network (`noninjectiveagreement_ue_hss_snname_noKeyRev`)
   and, injectively, on `K_seaf` (`injectiveagreement_ue_hss_kseaf_noKeyRev`).
 
   The invariant is `AKAFixInvSetup`, the one of `AKAInvSetup` with the fix: the MAC's message
@@ -135,13 +135,13 @@ theorem sqn_xor_cancel {S S' k R : Bytes} {L L' : List Bytes} (hS : S = node "un
 
 /-! ## The lemmas -/
 
-/-- **`noninjectiveagreement_ue_hss_snname_noKeyRev`**, with Bob DyLean's methodology. -/
+/-- **`noninjectiveagreement_ue_hss_snname_noKeyRev`**, with DyLean's methodology. -/
 theorem noninjectiveagreement_ue_hss_snname_noKeyRev_proof : noninjectiveagreement_ue_hss_snname_noKeyRev := by
   intro tr h _ _ a b t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h
   exact commit_snname hinv hi
 
-/-- **`injectiveagreement_ue_hss_kseaf_noKeyRev`**, with Bob DyLean's methodology: the HSS's `Running`
+/-- **`injectiveagreement_ue_hss_kseaf_noKeyRev`**, with DyLean's methodology: the HSS's `Running`
     from the MAC, before the commit; another commit on the same `K_seaf` used the same counter value of the
     same subscription, which is one step (`sqn_ue_unique`). -/
 theorem injectiveagreement_ue_hss_kseaf_noKeyRev_proof : injectiveagreement_ue_hss_kseaf_noKeyRev := by

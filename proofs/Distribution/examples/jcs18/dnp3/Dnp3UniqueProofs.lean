@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `sessions_unique` and `asdu_injective_agreement` of
+  `sessions_unique` and `asdu_injective_agreement` of
   `examples/jcs18/dnp3.spthy`, from the origin lemmas and `Linear`, without
   hypotheses and without labels.
 

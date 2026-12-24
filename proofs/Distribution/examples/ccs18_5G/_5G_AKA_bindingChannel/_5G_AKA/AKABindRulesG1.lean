@@ -1,5 +1,5 @@
 /-
-  Design document §16: the rule obligations of the channels, initialisation, subscriptions, reveals,
+  The rule obligations of the channels, initialisation, subscriptions, reveals,
   sequence numbers and of the steps that only pass public values, of
   `examples/ccs18-5G/5G-AKA-bindingChannel/5G_AKA.spthy`, for the invariant of `AKABindInvSetup.lean`.
 -/

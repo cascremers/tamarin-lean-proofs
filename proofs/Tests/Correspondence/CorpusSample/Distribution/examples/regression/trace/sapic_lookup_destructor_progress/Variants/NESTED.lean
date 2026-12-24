@@ -1,4 +1,4 @@
-/- The spthy file from `sapic-lookup-destructor-progress+NESTED.msr.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `sapic-lookup-destructor-progress+NESTED.msr.spthy`, verbatim. -/
 import TamarinDyLean.DyLeanProof
 
 open Tamarin.DSL

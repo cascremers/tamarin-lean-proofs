@@ -1,15 +1,15 @@
 /-
-  Design document §14 item 38 (D204, D205): `injective_correspondance` of
+  `injective_correspondance` of
   `examples/csf26-ac/multiset-UD/YubiSecure_KS_STM12/Yubikey_multiset.spthy` (and its identical copy in
-  `fast/`), the copy whose multiset union is the user-defined AC symbol `add`, with Bob DyLean's labels:
-  the proof of `Distribution/examples/related_work/YubiSecure_KS_STM12/Yubikey_multiset/YubikeyMultisetDYProofs.lean` ported (`scripts/port_ac_multiset.py`), with
+  `fast/`), the copy whose multiset union is the user-defined AC symbol `add`, with DyLean's labels:
+  the proof of `Distribution/examples/related_work/YubiSecure_KS_STM12/Yubikey_multiset/YubikeyMultisetDYProofs.lean` ported, with
   the label theory for user multisets (`TamarinDyLean/ProtocolProofs/ACLabels.lean`: `KnownEqsAC`,
   `App.attackerPublishableAC`, the tuple lemmas) in place of `KnownEqs`. The original's description
   follows.
 -/
 /-
-  Design document §16 (D70): the lemma `injective_correspondance` of
-  `examples/related_work/YubiSecure_KS_STM12/Yubikey_multiset.spthy`, proven with Bob DyLean's
+  The lemma `injective_correspondance` of
+  `examples/related_work/YubiSecure_KS_STM12/Yubikey_multiset.spthy`, proven with DyLean's
   methodology (and `no_replay`, `YubikeyMultisetProofs`), without hypotheses.
 
   A Yubikey's key `k` is secret; its usage names the Yubikey's public identifier `pid`, the next
@@ -85,7 +85,7 @@ instance actInv : ActInv Action where
     | _ => True
 
 -- `#tamarin_proof_invariant`, with `KnownEqsAC` for the user multiset `add` (`KnownEqs` excludes user AC
--- symbols; design document §14 item 38, D205)
+-- symbols)
 #combine +toplevel into Trace.Invariant, Trace.publishable_of_baseAttackerKnows from
   DY.Network, DY.Random,
   DY.PersistentGlobalState.State (Tamarin.LFact Fact),
@@ -248,7 +248,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`injective_correspondance`**, proven with Bob DyLean's methodology and `no_replay`: the
+/-- **`injective_correspondance`**, proven with DyLean's methodology and `no_replay`: the
     server's login with counter `x` came after the Yubikey `pid` pressed its button with `x`, and
     no other login of `pid`, `sid` and `x` exists. -/
 theorem injective_correspondance_proof : injective_correspondance := by

@@ -1,8 +1,8 @@
 /-
-  Design document §16, dispute resolution (D55): the lemmas `onlyonce3`, `onlyonce4`,
+  The lemmas `onlyonce3`, `onlyonce4`,
   `onlyonce5`, `onlyonce7` and `AuthP` of `examples/csf20-disputeResolution/PR4_ShHm.spthy`
   (protocol PR4 with an honest server and a malicious voter, modelled by the attacker),
-  proven with Bob DyLean's methodology, as for `PR4_ShHh` (`PR4ShHhProofs.lean`), without the
+  proven with DyLean's methodology, as for `PR4_ShHh` (`../PR4_ShHh/Proofs.lean`), without the
   voter's rules. All use `TraceDisjoint`, for the uniqueness of the steps.
 -/
 import Distribution.examples.csf20_disputeResolution.PR4_ShHm.Theory
@@ -16,7 +16,7 @@ namespace PR4_ShHm
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and predicates -/
@@ -113,7 +113,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -621,7 +621,7 @@ theorem bbPk_prefix {sk : Bytes} {trP : ProofTrace} {i : Nat} (h : bbPk sk (trP.
   rw [Trace.erase_prefix] at hm
   exact ⟨m, (actionAt_prefix hm).2⟩
 
-/-- **`AuthP`**, proven with Bob DyLean's methodology: evidence `sg(b, skS)` for the key of
+/-- **`AuthP`**, proven with DyLean's methodology: evidence `sg(b, skS)` for the key of
     `BBpkS` was signed by `S_1` for the ballot `b` (the key is secret), a recorded ballot was
     received by `S_1`, and `S_1` runs once. -/
 theorem AuthP_proof : AuthP := by

@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `test_lemma` of `examples/features/configuration/configuration.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.features.configuration.configuration.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `test_lemma` of `examples/features/configuration/configuration.spthy`.
+-- The trace and its checks use `Distribution.examples.features.configuration.configuration.ReplayModel`.
 import Distribution.examples.features.configuration.configuration.ReplayModel
 
 set_option tamarin.corpusLemmas true

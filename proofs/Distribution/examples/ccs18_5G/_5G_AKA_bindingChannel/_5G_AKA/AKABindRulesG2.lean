@@ -1,5 +1,5 @@
 /-
-  Design document §16: the rule obligations of the authentication steps of
+  The rule obligations of the authentication steps of
   `examples/ccs18-5G/5G-AKA-bindingChannel/5G_AKA.spthy`, for the invariant of `AKABindInvSetup.lean`: the
   HSS sends `aia` (`hss_receive_air_send_aia`), the SEAF receives it (`seaf_receive_aia_send_authReq`),
   the UE checks the MAC and publishes `RES_star` (`ue_receive_authReq_freshness_success_send_authResp`), the

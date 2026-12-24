@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `executable` of `examples/features/auto-sources/tamarin-repo/thesis-SvenHammann-POIDC/OIDC_Implicit-without-SL.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.features.auto_sources.tamarin_repo.thesis_SvenHammann_POIDC.OIDC_Implicit_without_SL.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `executable` of `examples/features/auto-sources/tamarin-repo/thesis-SvenHammann-POIDC/OIDC_Implicit-without-SL.spthy`.
+-- The trace and its checks use `Distribution.examples.features.auto_sources.tamarin_repo.thesis_SvenHammann_POIDC.OIDC_Implicit_without_SL.ReplayModel`.
 import Distribution.examples.features.auto_sources.tamarin_repo.thesis_SvenHammann_POIDC.OIDC_Implicit_without_SL.ReplayModel
 
 set_option tamarin.corpusLemmas true

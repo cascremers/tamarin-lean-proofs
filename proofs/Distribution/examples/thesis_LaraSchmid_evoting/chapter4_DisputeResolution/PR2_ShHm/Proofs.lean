@@ -1,10 +1,10 @@
 /-
   (The thesis's copy of the CSF'20 theory, with the lemmas `TimelyP` and `AuthP` renamed `DRvoterT` and
   `DRauth`; the proofs are those of `Distribution/examples/csf20_disputeResolution/PR2_ShHm/Proofs.lean`.)
-  Design document §16, dispute resolution (D55): the lemma `DRauth` of
+  The lemma `DRauth` of
   `examples/thesis-LaraSchmid-evoting/chapter4_DisputeResolution/PR2_ShHm.spthy` (protocol PR2 with an honest server and a
-  malicious voter, modelled by the attacker), proven with Bob DyLean's methodology, as for
-  `PR2_ShHh` (`PR2ShHhProofs.lean`), without the voter's rules: only `P` logs `Pub`, with
+  malicious voter, modelled by the attacker), proven with DyLean's methodology, as for
+  `PR2_ShHh` (`../PR2_ShHh/Proofs.lean`), without the voter's rules: only `P` logs `Pub`, with
   `Receive_U`. `DRauth` needs that `S_1` runs once (`TraceDisjoint`).
 -/
 import Distribution.examples.thesis_LaraSchmid_evoting.chapter4_DisputeResolution.PR2_ShHm.Theory
@@ -18,7 +18,7 @@ namespace PR2_ShHm
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 instance preds : AppPreds where
@@ -86,7 +86,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -345,7 +345,7 @@ theorem pub_received {trP : ProofTrace} (hinv : trP.Invariant) {hres : Restricti
   obtain ⟨j', hj'⟩ := hres.1 Q S b j ⟨rj, hrj, hs⟩
   exact ⟨j', Q, S, hj'⟩
 
-/-- **`DRauth`**, proven with Bob DyLean's methodology: a recorded ballot and a published
+/-- **`DRauth`**, proven with DyLean's methodology: a recorded ballot and a published
     ballot were both received by `S_1`, which runs once. -/
 theorem DRauth_proof : DRauth := by
   have hd : TraceDisjoint Fact Action := trace_disjoint

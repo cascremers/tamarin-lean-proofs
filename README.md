@@ -59,6 +59,8 @@ Use the directory name under `corpus/external/`. You can give several names. Bef
 
 The [manifest](external-models.tsv) pins each download to an upstream commit. The script checks SHA-256 hashes before writing inputs and generated Lean modules. It reuses matching files and stops on a mismatch. Move any modified file aside before retrying. Run `python3 fetch_models.py --check` to verify all outputs offline. The files are ignored by Git and remain subject to the upstream terms.
 
+If a checkout update changes a generated Lean header, an older local `.lean` file can fail this check even when its model still matches. Move the reported generated file aside and rerun `python3 fetch_models.py` for that case. The script combines the local model with its tracked `.lean.in` template. Keep the model itself unchanged.
+
 ## Recheck a result
 
 Install Git and [elan](https://github.com/leanprover/elan). In a standalone checkout, `./setup.sh` fetches the pinned library into `.method/` and checks its contents. You need read access to the library for the first fetch. If you have a local copy, see [Use independent checkouts](#use-independent-checkouts).

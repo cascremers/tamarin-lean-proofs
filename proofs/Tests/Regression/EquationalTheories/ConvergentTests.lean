@@ -1,5 +1,5 @@
 /-
-  Tests of equations that are not subterm-convergent (`equations [convergent]:`, D143): the
+  Tests of equations that are not subterm-convergent (`equations [convergent]:`): the
   values that `app` builds are the normal forms of Tamarin's rewrite system, where a right-hand
   side can be reducible again; the derived rules that make this so are not equations of the
   theory (`sig.spthy` does not print them).

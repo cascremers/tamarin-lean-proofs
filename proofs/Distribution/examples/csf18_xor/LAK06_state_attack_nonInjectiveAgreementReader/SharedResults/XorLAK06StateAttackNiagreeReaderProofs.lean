@@ -2,7 +2,7 @@ import Distribution.examples.csf18_xor.LAK06_state_attack_nonInjectiveAgreementR
 import Distribution.examples.csf18_xor.LAK06_state_attack_nonInjectiveAgreementReader.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.csf18_xor.LAK06_state_attack_nonInjectiveAgreementReader.XorLAK06StateAttackNiagreeReaderProofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.csf18_xor.LAK06_state_attack_nonInjectiveAgreementReader.XorLAK06StateAttackNiagreeReaderProofs` as statements of Tamarin's trace semantics. -/
 
 /-- `LAK06_state_attack_niagree_Reader.helpingStackHash` of `examples/csf18-xor/LAK06_state_attack-nonInjectiveAgreementReader.spthy`, `examples/jcs19-xor/LAK06_state_attack-nonInjectiveAgreementReader.spthy` holds in Tamarin's trace semantics. -/
 theorem LAK06_state_attack_niagree_Reader.helpingStackHash.holds :

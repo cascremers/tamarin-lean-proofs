@@ -1,7 +1,7 @@
 /-
   A rule with one fresh variable in two `Fr` premises never fires: two Fresh instances
   would produce the same fresh value, which condition (E3) of the book forbids. Tamarin
-  falsifies the exists-trace lemma; so does the DSL (design document §15.6, item 2).
+  falsifies the exists-trace lemma; so does the DSL.
 -/
 import TamarinDyLean.ProofFixture
 

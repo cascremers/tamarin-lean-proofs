@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `injectiveagreement_B` of `examples/features/auto-sources/spore/AS_RPC.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.features.auto_sources.spore.AS_RPC.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `injectiveagreement_B` of `examples/features/auto-sources/spore/AS_RPC.spthy`.
+-- The trace and its checks use `Distribution.examples.features.auto_sources.spore.AS_RPC.ReplayModel`.
 import Distribution.examples.features.auto_sources.spore.AS_RPC.ReplayModel
 
 set_option tamarin.corpusLemmas true

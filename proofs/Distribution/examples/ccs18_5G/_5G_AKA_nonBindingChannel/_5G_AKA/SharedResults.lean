@@ -2,7 +2,7 @@ import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA.AKALabel
 import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA.AKALabelProofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA.AKALabelProofs` as statements of Tamarin's trace semantics. -/
 
 /-- `5G_aka.injectiveagreement_hss_seaf_kseaf_noChanRev` of `examples/ccs18-5G/5G-AKA-nonBindingChannel/5G_AKA.spthy` holds in Tamarin's trace semantics. -/
 theorem «5G_aka».injectiveagreement_hss_seaf_kseaf_noChanRev.holds :

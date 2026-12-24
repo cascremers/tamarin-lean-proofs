@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `nonce_secret_receiver` of `manual/code/ChannelExample.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.manual.code.ChannelExample.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `nonce_secret_receiver` of `manual/code/ChannelExample.spthy`.
+-- The trace and its checks use `Distribution.manual.code.ChannelExample.ReplayModel`.
 import Distribution.manual.code.ChannelExample.ReplayModel
 
 set_option tamarin.corpusLemmas true

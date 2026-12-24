@@ -1,9 +1,9 @@
 /-
-  Design document §16 (D70): `Use_charn` and `Destroy_charn` of
+  `Use_charn` and `Destroy_charn` of
   `examples/loops/Minimal_Create_Use_Destroy.spthy`, without hypotheses.
 
   `Create` stores a token `Object(x)` for its fresh `x`; `Use` consumes it and stores it again;
-  `Destroy` consumes it. As in `LoopMinimalLoopProofs.lean`: `Create(x)` comes before every token
+  `Destroy` consumes it. As in `Distribution/examples/loops/Minimal_Loop_Example/Proofs.lean`: `Create(x)` comes before every token
   (induction on its position), and the tokens form one chain (`chain_order`, with `Linear`), so
   `Destroy` consumes the last token, after every `Use`, and is unique.
 -/

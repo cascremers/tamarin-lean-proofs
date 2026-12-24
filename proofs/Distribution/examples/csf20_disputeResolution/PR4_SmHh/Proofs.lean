@@ -1,9 +1,9 @@
 /-
-  Design document §16, dispute resolution (D55): the lemmas `onlyonce1`–`onlyonce7` and
+  The lemmas `onlyonce1`–`onlyonce7` and
   `TimelyP` of `examples/csf20-disputeResolution/PR4_SmHh.spthy` (protocol PR4 with a
   malicious server: `Setup` publishes its key, `S_1` only answers through `P`, and the board
-  reads from the attacker), proven with Bob DyLean's methodology, as for `PR4_ShHh`
-  (`PR4ShHhProofs.lean`). The keys are public here (`keyOf` only asks a publishable key). All
+  reads from the attacker), proven with DyLean's methodology, as for `PR4_ShHh`
+  (`../PR4_ShHh/Proofs.lean`). The keys are public here (`keyOf` only asks a publishable key). All
   use `TraceDisjoint`, for the uniqueness of the steps.
 -/
 import Distribution.examples.csf20_disputeResolution.PR4_SmHh.Theory
@@ -17,7 +17,7 @@ namespace PR4_SmHh
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and predicates -/
@@ -121,7 +121,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -792,7 +792,7 @@ theorem sentBy_prefix {H b : Bytes} {trP : ProofTrace} {i : Nat} (h : sentBy H b
   rw [Trace.erase_prefix] at hj
   exact ⟨P, j, (actionAt_prefix hj).2⟩
 
-/-- **`TimelyP`**, proven with Bob DyLean's methodology: the voter's ballot reaches `P` and
+/-- **`TimelyP`**, proven with DyLean's methodology: the voter's ballot reaches `P` and
     `S_1`, whose signature reaches the voter through `P`; the voter logs evidence for its own
     ballot, which reached `P` too, and `P` runs once, so it is the same ballot. -/
 theorem TimelyP_proof : TimelyP := by

@@ -15,7 +15,7 @@ theorem noninjectiveagreement_seaf_ue_supi_noKeyRev_noChanRev_semantics :
   · exact .inl (.inl (h1 t rfl))
   · exact or_assoc.mpr (.inr h2)
 
--- The corpus audit also checks the original named proposition.
+-- This theorem checks the original named proposition.
 theorem noninjectiveagreement_seaf_ue_supi_noKeyRev_noChanRev_proof : noninjectiveagreement_seaf_ue_supi_noKeyRev_noChanRev :=
   noninjectiveagreement_seaf_ue_supi_noKeyRev_noChanRev.semantics_iff.1 noninjectiveagreement_seaf_ue_supi_noKeyRev_noChanRev_semantics
 

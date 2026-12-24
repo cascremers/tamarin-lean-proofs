@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `sanity` of `examples/sapic/fast/regression-tests/issue731-clustering-by-role.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sapic.fast.regression_tests.issue731_clustering_by_role.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `sanity` of `examples/sapic/fast/regression-tests/issue731-clustering-by-role.spthy`.
+-- The trace and its checks use `Distribution.examples.sapic.fast.regression_tests.issue731_clustering_by_role.ReplayModel`.
 import Distribution.examples.sapic.fast.regression_tests.issue731_clustering_by_role.ReplayModel
 
 set_option tamarin.corpusLemmas true

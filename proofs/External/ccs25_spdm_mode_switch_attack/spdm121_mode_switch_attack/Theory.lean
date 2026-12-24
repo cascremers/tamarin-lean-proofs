@@ -1,4 +1,4 @@
-/- The spthy file from `spdm121_mode_switch_attack.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `spdm121_mode_switch_attack.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

@@ -1,9 +1,9 @@
 /-
-  Design document §14 items 31 and 34, D148: `attested_comput` of
+  `attested_comput` of
   `examples/sapic/fast/feature-locations/AC.spthy` (attested computation with `locations-report`
   and the store), on Tamarin's translation of the processes, without hypotheses.
 
-  As in `SapicXReportConditionProofs.lean`: every report `rep(m, 'loc')` that the attacker knows has
+  As in `Distribution/examples/sapic/fast/feature_locations/report_condition/Proofs.lean`: every report `rep(m, 'loc')` that the attacker knows has
   its `Remote(m, 'loc')`, and no `check_rep(…)` is stuck (`RepOk`, for every subterm). The remote
   server's output `<o, rep(<o, i, lio>, 'loc')>` contains the input `i` and the value `lio` that it
   looked up in the store, so the invariant also covers the store: every value inserted
@@ -141,7 +141,7 @@ theorem repOk_app {es : List (Entry Fact Action)} {f : String} {args : List Byte
     · obtain ⟨m, y, rfl, hb⟩ := rewrite_transp2 hrw
       rw [hb]; exact (h (node "rep" [m, y]) (by simp)).arg (by simp)
 
--- `whole_cases` and `base_cases` (D148), proven for this theory
+-- `whole_cases` and `base_cases`, proven for this theory
 #tamarin_attacker_cases
 
 /-- A message on the network of a prefix of `es` is a message on the network of `es`. -/

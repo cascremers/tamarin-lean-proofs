@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `executable` of `examples/features/xor/obsolete/KCL07-manualproof.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.features.xor.obsolete.KCL07_manualproof.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `executable` of `examples/features/xor/obsolete/KCL07-manualproof.spthy`.
+-- The trace and its checks use `Distribution.examples.features.xor.obsolete.KCL07_manualproof.ReplayModel`.
 import Distribution.examples.features.xor.obsolete.KCL07_manualproof.ReplayModel
 
 set_option tamarin.corpusLemmas true

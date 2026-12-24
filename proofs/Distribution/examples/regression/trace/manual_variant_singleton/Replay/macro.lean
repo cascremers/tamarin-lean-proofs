@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `macro` of `examples/regression/trace/manual-variant-singleton.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.regression.trace.manual_variant_singleton.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `macro` of `examples/regression/trace/manual-variant-singleton.spthy`.
+-- The trace and its checks use `Distribution.examples.regression.trace.manual_variant_singleton.ReplayModel`.
 import Distribution.examples.regression.trace.manual_variant_singleton.ReplayModel
 
 set_option tamarin.corpusLemmas true

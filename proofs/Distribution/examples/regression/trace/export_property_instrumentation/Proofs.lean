@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): the seven lemmas Tamarin verifies: `Trigger` and `Consequence` are actions of one instance, and `First` and `Second` log fresh values of different instances of `examples/regression/trace/export-property-instrumentation.spthy`, without hypotheses.
+  The seven lemmas Tamarin verifies: `Trigger` and `Consequence` are actions of one instance, and `First` and `Second` log fresh values of different instances of `examples/regression/trace/export-property-instrumentation.spthy`, without hypotheses.
 -/
 import Distribution.examples.regression.trace.export_property_instrumentation.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup

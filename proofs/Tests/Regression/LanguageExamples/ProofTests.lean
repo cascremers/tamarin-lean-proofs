@@ -1,5 +1,5 @@
 /-
-  Proof support (stage 6, D31): lemmas of the Tamarin book, proven end to end on the
+  Lemmas of the Tamarin book, proven end to end on the
   generated theory `CombinedRestrictions`: `ChoiceInvariant` with the origin of events
   (`TamarinDyLean/Traces/Bridges.lean`), and the lemma `CombinedRestrictions` with the invariants
   on stored facts (`TamarinDyLean/Traces/Origin.lean`).
@@ -15,7 +15,7 @@ open DY Tamarin
 
 namespace CombinedRestrictions.Proofs
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 open CombinedRestrictions
@@ -41,7 +41,7 @@ theorem choiceInvariant : ChoiceInvariant := by
 
 end CombinedRestrictions.Proofs
 
-/-! ## Lemmas that depend on where facts come from (design document §14, item 6) -/
+/-! ## Lemmas that depend on where facts come from -/
 
 namespace CombinedRestrictions.Proofs
 

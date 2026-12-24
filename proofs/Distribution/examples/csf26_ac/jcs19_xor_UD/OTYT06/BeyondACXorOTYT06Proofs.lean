@@ -1,5 +1,5 @@
 /-
-  Beyond Tamarin (improvement item 20, D267): `helping_keys_disjoint_XS`, `helping_keys_disjoint_XX`,
+  `helping_keys_disjoint_XS`, `helping_keys_disjoint_XX`,
   `helping_keys_disjoint_OutX` and `helping_tag_start` of `examples/csf26-ac/jcs19-xor-UD/OTYT06.spthy`
   (and, at the end, `helping_reader_start`, `helping_keys_disjoint_challenge` and
   `helping_keys_disjoint_DD`, as in `Distribution/examples/jcs19_xor/OTYT06/BeyondXorOTYT06Jcs19Proofs.lean`),
@@ -7,15 +7,14 @@
   `zeroo`, on which Tamarin times out within the corpus's limits (`results/replay.tsv` status
   `tamarin-timeout`; it verifies the first four of the builtin original). The proof of
   `Distribution/examples/jcs19_xor/OTYT06/XorOTYT06Jcs19Proofs.lean` ported: `xorr` is `mkXorU` (`app_xorU`), with
-  `xor2_ne_atomU` and `xor2_eq_xor2U` (design document §14 item 38, D206). Without hypotheses (D70);
-  listed in the historical `beyond.tsv` inventory. The original's description follows.
+  `xor2_ne_atomU` and `xor2_eq_xor2U`. Without hypotheses. The original's description follows.
 -/
 /-
-  Design document §16: the lemmas `helping_tag_start`, `helping_keys_disjoint_XX`,
+  The lemmas `helping_tag_start`, `helping_keys_disjoint_XX`,
   `helping_keys_disjoint_XS` and `helping_keys_disjoint_OutX` of `examples/jcs19-xor/OTYT06.spthy`
   (the journal's model of the RFID protocol OTYT06: the reader sends its next key as `kp ⊕ k1`),
   proven without hypotheses, from the origins of stored facts (`TamarinDyLean/Traces/Origin.lean`, the
-  origin kit, D82) and the parities of sums (`TamarinDyLean/ProtocolProofs/XorNormal.lean`).
+  origin kit) and the parities of sums (`TamarinDyLean/ProtocolProofs/XorNormal.lean`).
 
   Every key of a `Reader` fact is the fresh value of a step of `Setup` or `reader2`, every challenge
   of an `Initiated` fact the fresh value of a step of `reader1`, and fresh values of differently
@@ -37,10 +36,10 @@ open Tamarin.Notation
 
 namespace OTYT06
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
--- origins of stored facts and their uniqueness (D82)
+-- origins of stored facts and their uniqueness
 #tamarin_origin_kit
 
 theorem xor2 (a b : Bytes) : xorr(a, b) = mkXorU [a, b] := app_xorU sig_multiset sig_dh sig_xor sig_ac (by decide) [a, b]

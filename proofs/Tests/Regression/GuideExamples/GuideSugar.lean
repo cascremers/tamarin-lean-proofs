@@ -1,11 +1,10 @@
 /-
-  The second example of the reader's guide (`docs/checking-the-embedding.md`, §6): Tamarin's
-  syntactic sugar and what the `theory` command generates for it, stated as examples that
+  Tamarin's syntactic sugar and what the `theory` command generates for it, stated as examples that
   `lake build` checks. One theory with a user equation and a destructor, a private symbol, a
   macro, predicates, `let`, an embedded restriction, a constant, a tuple pattern in `In`, and
   quantifiers over public and fresh variables; then names that Tamarin reads in a way of its
   own (a `let` of a declared constant, `DED`), and the ill-formed theories that the command
-  rejects as Tamarin's parser and well-formedness check do (D322, D324, D332, D333).
+  rejects as Tamarin's parser and well-formedness check do.
 -/
 import TamarinDyLean.ProofFixture
 #tamarin_proof_fixture
@@ -150,7 +149,7 @@ example : PubFresh =
 
 end GuideSugar
 
-/-! ## Names that Tamarin reads in its own way (D332, D333) -/
+/-! ## Names that Tamarin reads in its own way -/
 
 theory GuideNames begin
 functions: c/0, f/1

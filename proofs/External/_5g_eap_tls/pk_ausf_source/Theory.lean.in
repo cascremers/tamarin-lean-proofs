@@ -1,4 +1,4 @@
-/- The spthy file from `pk_ausf_source.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `pk_ausf_source.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

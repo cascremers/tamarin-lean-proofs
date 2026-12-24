@@ -1,7 +1,7 @@
 import Distribution.examples.csf26_ac.Shared.Csf26NSLPK3xorAttackProofs
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.csf26_ac.Shared.Csf26NSLPK3xorAttackProofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.csf26_ac.Shared.Csf26NSLPK3xorAttackProofs` as statements of Tamarin's trace semantics. -/
 
 /-- `NSLPK3XOR.injective_agree` of `examples/csf26-ac/fast/NSLPK3xor.spthy`, `examples/csf26-ac/jcs19-xor-UD/NSLPK3xor.spthy` does not hold in Tamarin's trace semantics. -/
 theorem NSLPK3XOR.injective_agree.fails :

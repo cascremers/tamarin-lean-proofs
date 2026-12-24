@@ -1,4 +1,4 @@
-/- The spthy file from `badIBSmodelingAttackSecrecy_BPIBS-4-simplified.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `badIBSmodelingAttackSecrecy_BPIBS-4-simplified.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

@@ -18,7 +18,7 @@ theorem secrecy_ue_kseaf_noKeyRev_noChanRev_semantics :
   · exact .inr channel
   · exact .inl (.inr reveal)
 
--- The corpus audit also checks the original named proposition.
+-- This theorem checks the original named proposition.
 theorem secrecy_ue_kseaf_noKeyRev_noChanRev_proof : secrecy_ue_kseaf_noKeyRev_noChanRev :=
   secrecy_ue_kseaf_noKeyRev_noChanRev.semantics_iff.1 secrecy_ue_kseaf_noKeyRev_noChanRev_semantics
 

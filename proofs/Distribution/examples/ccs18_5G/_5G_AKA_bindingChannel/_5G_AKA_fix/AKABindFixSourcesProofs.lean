@@ -1,8 +1,8 @@
 /-
-  Design document §16: the bookkeeping lemmas `dummy`, `rand_autn_src`, `sqn_ue_invariance`,
+  The bookkeeping lemmas `dummy`, `rand_autn_src`, `sqn_ue_invariance`,
   `sqn_hss_invariance`, `sqn_ue_src`, `sqn_hss_src` and `sqn_ue_unique` of
   `examples/ccs18-5G/5G-AKA-bindingChannel/5G_AKA_fix.spthy` (5G AKA with binding channels and the fix, CCS'18), proven without
-  hypotheses, from the origins of stored facts (`TamarinDyLean/Traces/Origin.lean`, the origin kit, D82)
+  hypotheses, from the origins of stored facts (`TamarinDyLean/Traces/Origin.lean`, the origin kit)
   and the multiset normal form (`TamarinDyLean/ProtocolProofs/Multiset.lean`).
 
   The counters are multisets: `Sqn_UE(supi, HN, Sqn, sqn_root, count)` and `Sqn_HSS(…)` keep
@@ -24,10 +24,10 @@ open Tamarin.Notation
 
 namespace «5G_aka_fix»
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
--- origins of stored facts and their uniqueness (D82)
+-- origins of stored facts and their uniqueness
 #tamarin_origin_kit
 
 -- the roles of the theory's constructors (for `KnownEqs`)

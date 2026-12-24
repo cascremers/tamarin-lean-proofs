@@ -1,6 +1,6 @@
 /-
-  Scan 2, diff track: `Tests/Regression/VerdictComparisons/ObservationalEquivalence/DiffEqShape.spthy` (diff mode), a second mechanism
-  behind the equation fuzzer's candidates (`efuzz.py`). Tamarin (`--diff --prove`, default
+  `Tests/Regression/VerdictComparisons/ObservationalEquivalence/DiffEqShape.spthy` (diff mode), a second mechanism
+  behind the equation fuzzer's candidates. Tamarin (`--diff --prove`, default
   options) reports `Observational_equivalence : verified (44 steps)`; Lean refutes the generated
   statement.
 

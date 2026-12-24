@@ -1,15 +1,12 @@
 /-
-  Beyond Tamarin (improvement item 20, D270): `slow` of
+  `slow` of
   `examples/regression/trace/seqdfsneeded.spthy`, an exists-trace lemma on which Tamarin's default
   search fails within the corpus's limits (`results/replay.tsv` status `tamarin-failure`: out of
   memory). The theory is a regression test of `--stop-on-trace=SEQDFS`: iterative deepening explores
   `3^depth` decoy cases before the 24-step trace, sequential depth-first search finds it at once.
-  With that option Tamarin finds the trace in under a second; the replay (design document §9,
-  `Replay(meta, graph).lean`) turned that trace into the Lean proof below, unchanged except that the
+  With that option Tamarin finds the trace in under a second; the replay turned that trace into the Lean proof below, unchanged except that the
   replay's `#eval` checks are left out: the attacker sends a fresh `~x`, `gen` stores
   `Foo(<~x, ~x>)`, eighteen `AAA_hash` steps, `step_2`, three more and `finish` log `End()`.
-  Listed in the historical `beyond.tsv` inventory; coverage counts the lemmas that Tamarin decides within the
-  corpus's limits and default options (D80).
 -/
 import Distribution.examples.regression.trace.seqdfsneeded.Theory
 
@@ -102,8 +99,7 @@ theorem reachable : s26.Reachable transition := r26
 theorem linear : Linear Action s26 := linear_of_nodup s26 (by native_decide)
 
 -- @@PROOF@@
-/- The lemma, or its negation, proven on the replayed trace (design document
-   §11, item 10): the restrictions and the formula by `TamarinDyLean.ev`. -/
+/- The lemma, or its negation, proven on the replayed trace: the restrictions and the formula by `TamarinDyLean.ev`. -/
 theorem restrictions_hold : Restrictions s26 := Restrictions.of_eval s26 (by native_decide)
 theorem proof : seqdfsneeded.slow := ⟨s26, reachable, linear, restrictions_hold, (seqdfsneeded.slow.deep_iff s26).2 (TamarinDyLean.ev_true (actAt_iff s26) (by native_decide))⟩
 end seqdfsneeded.Replay

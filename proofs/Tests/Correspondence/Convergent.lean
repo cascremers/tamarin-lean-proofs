@@ -1,6 +1,6 @@
 /-
   Tests of `#tamarin_semantics_iff` for theories whose equations are not subterm-convergent
-  (`equations [convergent]:`, design document §15.8): the theorem `semantics_iff_dsl` covers them when
+  (`equations [convergent]:`): the theorem `semantics_iff_dsl` covers them when
   rewriting at the root gives normal forms, which the kernel checks (`rulesStable`,
   `Equations/ConvergentCheck.lean`), and the command proves its hypotheses for each theory, and
   `L.semantics_iff` for each lemma `L`, without hypotheses and with Lean's standard axioms only.

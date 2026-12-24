@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): the lemmas `PDUidunique`, `PDUorigin`, `PDUargsconstant`, `ValueOrigin`,
+  The lemmas `PDUidunique`, `PDUorigin`, `PDUargsconstant`, `ValueOrigin`,
   `ValueReset`, `secret_supi` and `secret_k_seaf` of
   `examples/wisec21-5G-handover/intra-5G/xn/5G_handover.spthy`, without hypotheses.
 
@@ -12,7 +12,7 @@
   `St_1_UE … St_5_UE`: its values were created (`init_UE`) or reset (`init_next_handover`), and its
   initial key was initialised.
 
-  `secret_supi` and `secret_k_seaf`, with Bob DyLean's methodology: a UE's SUPI is corrupt once
+  `secret_supi` and `secret_k_seaf`, with DyLean's methodology: a UE's SUPI is corrupt once
   revealed to the UE (`Rev(SUPI, <'SUPI', SUPI>)`), a `K_SEAF` once revealed to its UE; neither is
   ever sent, they only enter key derivations, whose label is public. Every other value in the
   messages and states is publishable.
@@ -29,7 +29,7 @@ namespace «5G_xn_handover»
 
 #tamarin_proof_traces roles [("KDF", Tamarin.Role.kdf)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 section

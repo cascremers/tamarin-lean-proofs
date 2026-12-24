@@ -1,10 +1,10 @@
 /-
-  Design document §16 (D70, D81): the lemmas `injectiveagreement_ue_gnb_k_gnb` and
+  The lemmas `injectiveagreement_ue_gnb_k_gnb` and
   `injectiveagreement_gnb_ue_k_gnb` of
-  `examples/wisec21-5G-handover/inter-5G/EPS_to_5GS_over_N26/5G_handover.spthy`, proven with Bob
+  `examples/wisec21-5G-handover/inter-5G/EPS_to_5GS_over_N26/5G_handover.spthy`, proven with
   DyLean's methodology, without hypotheses (the labels and invariants are those of
   `HandoverEpsTo5gsProofs`, whose encryption predicate of `K_eNB` names the eNB step that forwarded a
-  `ho_cmd`: `enbFwd`, D81 and §17 item 8). The mirror of `Handover5gsToEpsAgreeProofs`.
+  `ho_cmd`: `enbFwd`). The mirror of `Handover5gsToEpsAgreeProofs`.
 
   The origin lemmas say which step stored each fact of the chain from the UE's `ho_cmd` back to the
   gNB step that logs `Running`: the eNB's `St_2_eNB` (`st2enb_prod`, `st1enb_prod`: the UE's session,
@@ -787,8 +787,8 @@ theorem enb_key {trP : ProofTrace} (hinv : trP.Invariant) {j k : Nat} {K M S e :
     rw [hlab] at hc
     exact .inl hc
 
-/-- **`injectiveagreement_ue_gnb_k_gnb`**, with the stored premises (D81) and the key-aware encryption
-    predicate (§17 item 8): the UE's `ho_cmd` under `K_eNB` was forwarded by the eNB of its session (or
+/-- **`injectiveagreement_ue_gnb_k_gnb`**, with the stored premises and the key-aware encryption
+    predicate: the UE's `ho_cmd` under `K_eNB` was forwarded by the eNB of its session (or
     `K_eNB` is known); the eNB received it from the MME step of its session's `St_1_MME`, which received
     the `fr_res` from the AMF step of the `ho_req_ack`, which the gNB step that logs `Running` sent; its
     `NH` is the UE's `K_gNB` (the AMF's fresh `AMF_UE_NGAP_ID` names its step, whose `fr_req` the session's

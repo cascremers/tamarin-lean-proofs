@@ -1,7 +1,7 @@
 /-
-  Design document §14 item 37 (D200): the lemmas `types` and `eligibility` of
+  The lemmas `types` and `eligibility` of
   `examples/post17/foo_eligibility.spthy` (the FOO voting protocol, with blind signatures as
-  `[convergent]` equations), proven with Bob DyLean's methodology, without hypotheses.
+  `[convergent]` equations), proven with DyLean's methodology, without hypotheses.
 
   The blinding `blind` gets the role `ibe` with symbols the theory does not use
   (`TamarinDyLean/ProtocolProofs/BlindSig.lean`): `blind(m, b)` is public and reveals `m`, while its factor `b` may

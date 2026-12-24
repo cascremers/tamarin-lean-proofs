@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `CK_secure` of `examples/ake/dh/UM_one_pass_attack.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.ake.dh.UM_one_pass_attack.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `CK_secure` of `examples/ake/dh/UM_one_pass_attack.spthy`.
+-- The trace and its checks use `Distribution.examples.ake.dh.UM_one_pass_attack.ReplayModel`.
 import Distribution.examples.ake.dh.UM_one_pass_attack.ReplayModel
 
 set_option tamarin.corpusLemmas true

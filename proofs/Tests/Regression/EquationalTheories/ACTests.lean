@@ -1,5 +1,5 @@
 /-
-  Tests of user-defined AC symbols (`f/2 [AC]`, design document §14, item 38): a user-defined
+  Tests of user-defined AC symbols (`f/2 [AC]`): a user-defined
   exclusive or (`xorr` with unit `zeroo`, as in the theories of `examples/csf26-ac`), a free AC
   symbol with an element destructor (`add` and `unionUD`, Tamarin's encoding of the multiset
   union), and an AC symbol without equations (`examples/regression/trace/issue914.spthy`). The

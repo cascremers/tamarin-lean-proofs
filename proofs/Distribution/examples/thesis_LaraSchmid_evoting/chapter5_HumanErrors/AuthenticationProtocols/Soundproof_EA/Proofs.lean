@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D70): the lemma `device_authentication` of
+  The lemma `device_authentication` of
   `thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Soundproof_EA.spthy`,
-  proven with Bob DyLean's methodology, without hypotheses.
+  proven with DyLean's methodology, without hypotheses.
 
   The server `S` sends `'record'` and then the record on a secure channel to the device `D` of its
   human; the device answers `'ok'` on a secure channel (`D_7`, logging `D(D)`); the server commits
@@ -821,7 +821,7 @@ theorem not_bad {trP : ProofTrace} (hres : Restrictions trP.erase) : ¬bad trP.e
   · obtain ⟨j, hj, hlt⟩ := hres.1 H i hi
     exact hno j hlt hj
 
-/-- **`device_authentication`**, proven with Bob DyLean's methodology: the server received `'ok'`
+/-- **`device_authentication`**, proven with DyLean's methodology: the server received `'ok'`
     on the secure channel from its human's device, which sent it after the server started; a
     device or human acting in another role violates the restrictions. -/
 theorem device_authentication_proof : device_authentication := by

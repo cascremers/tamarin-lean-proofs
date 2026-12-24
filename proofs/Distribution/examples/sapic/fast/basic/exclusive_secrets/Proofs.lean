@@ -1,9 +1,9 @@
 /-
-  Design document §14 item 31 (D99): `exclusive_secrets` and `sanity` of
+  `exclusive_secrets` and `sanity` of
   `examples/sapic/fast/basic/exclusive-secrets.spthy`, on Tamarin's translation of the process
   `in(x); insert store, x; event SetStore(x); new a; new b; event Secret(a, b); !P` with
   `P = lookup store as v in if v = left() then out(a) else if v = right() then out(b) else 0`, with
-  Bob DyLean's methodology and the origin lemmas.
+  DyLean's methodology and the origin lemmas.
 
   **Labels.** `a` is corrupt once a state `State_1111111111(a, …)` (the then branch of
   `if v = left()`, before `out(a)`) is stored, `b` once a state `State_11111111121(…, b, …)` (the
@@ -232,7 +232,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemmas -/
 
--- helpers on actions, known values and labels (design document §16)
+-- helpers on actions, known values and labels
 #tamarin_proof_kit
 
 #tamarin_disjointness

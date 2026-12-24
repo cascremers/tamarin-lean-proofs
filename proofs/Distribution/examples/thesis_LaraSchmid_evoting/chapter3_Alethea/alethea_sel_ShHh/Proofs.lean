@@ -1,9 +1,9 @@
 /-
-  Design document §16, multisets (D53) and user equations: the lemmas `indivVerif_ps`,
+  The lemmas `indivVerif_ps`,
   `indivVerif_sel` and `univVerif_sel` of
   `examples/thesis-LaraSchmid-evoting/chapter3_Alethea/alethea_sel_ShHh.spthy` (Alethea's
-  selection phase with an honest server), proven with Bob DyLean's methodology, as for
-  `alethea_sel_SmHh` (`AletheaSelSmHhProofs.lean`). The honest server publishes the voters'
+  selection phase with an honest server), proven with DyLean's methodology, as for
+  `alethea_sel_SmHh` (`Distribution/examples/thesis_LaraSchmid_evoting/chapter3_Alethea/alethea_sel_SmHh/Proofs.lean`). The honest server publishes the voters'
   pseudonyms through a multiset, `Pi(pk(h(H1, x1)) + pk(h(H2, x2)))`, which `S_1b` takes
   apart as `Pi(spkDa + spkDb)`: the arguments of a publishable union are publishable
   (`union_args_publishable`). All values are public; the server is a fourth sender on the
@@ -108,7 +108,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -494,7 +494,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemmas -/
 
-/-- **`indivVerif_ps`**, proven with Bob DyLean's methodology: the voter `H` verifies its own
+/-- **`indivVerif_ps`**, proven with DyLean's methodology: the voter `H` verifies its own
     pseudonym among candidates that the bulletin board published. -/
 theorem indivVerif_ps_proof : indivVerif_ps := by
   intro tr h _ _
@@ -511,7 +511,7 @@ theorem indivVerif_ps_proof : indivVerif_ps := by
   · obtain ⟨⟨x, hx⟩, j, hj⟩ := key _ _ _ _ i hi
     exact .inr ⟨_, _, x, j, hj, hx⟩
 
-/-- **`indivVerif_sel`**, proven with Bob DyLean's methodology. -/
+/-- **`indivVerif_sel`**, proven with DyLean's methodology. -/
 theorem indivVerif_sel_proof : indivVerif_sel := by
   intro tr h _ _ H dd i ⟨ri, hri, hmem⟩
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariant' rules rules_ok tr h
@@ -519,7 +519,7 @@ theorem indivVerif_sel_proof : indivVerif_sel := by
   rw [Trace.erase_prefix] at hj
   exact ⟨x, _, j, (actionAt_prefix hj).2, hx⟩
 
-/-- **`univVerif_sel`**, proven with Bob DyLean's methodology: the auditor verifies
+/-- **`univVerif_sel`**, proven with DyLean's methodology: the auditor verifies
     candidates and a selection that the same bulletin board published. -/
 theorem univVerif_sel_proof : univVerif_sel := by
   intro tr h _ _

@@ -1,5 +1,5 @@
 /-
-  Design document §16: the invariant of the 5G AKA secrecy and agreement lemmas holds on every trace:
+  The invariant of the 5G AKA secrecy and agreement lemmas holds on every trace:
   each rule keeps it (`AKARulesG1` … `G4`; the setup is `AKAInvSetup`).
 -/
 import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA.AKARulesG1

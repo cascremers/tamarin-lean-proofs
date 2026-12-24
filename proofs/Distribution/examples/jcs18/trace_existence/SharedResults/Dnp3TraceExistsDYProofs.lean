@@ -2,7 +2,7 @@ import Distribution.examples.jcs18.trace_existence.Dnp3TraceExistsDYProofs
 import Distribution.examples.jcs18.trace_existence.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.jcs18.trace_existence.Dnp3TraceExistsDYProofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.jcs18.trace_existence.Dnp3TraceExistsDYProofs` as statements of Tamarin's trace semantics. -/
 
 /-- `DNP3AsymmTraceExists.session_key_secrecy` of `examples/jcs18/trace-existence.spthy` holds in Tamarin's trace semantics. -/
 theorem DNP3AsymmTraceExists.session_key_secrecy.holds :

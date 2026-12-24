@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): the four lemmas Tamarin verifies: each pair of actions belongs to one instance of `examples/regression/trace/export-refactoring-regressions.spthy`, without hypotheses.
+  The four lemmas Tamarin verifies: each pair of actions belongs to one instance of `examples/regression/trace/export-refactoring-regressions.spthy`, without hypotheses.
 -/
 import Distribution.examples.regression.trace.export_refactoring_regressions.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup

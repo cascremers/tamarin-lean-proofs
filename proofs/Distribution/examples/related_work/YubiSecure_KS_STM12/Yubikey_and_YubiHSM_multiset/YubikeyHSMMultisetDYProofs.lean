@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D70, D96): the lemmas `otp_decode_does_not_help_adv_use_induction` and
+  The lemmas `otp_decode_does_not_help_adv_use_induction` and
   `injective_correspondance` of
-  `examples/related_work/YubiSecure_KS_STM12/Yubikey_and_YubiHSM_multiset.spthy`, proven with Bob
+  `examples/related_work/YubiSecure_KS_STM12/Yubikey_and_YubiHSM_multiset.spthy`, proven with
   DyLean's methodology (and `no_replay`, `YubikeyHSMMultisetProofs`), without hypotheses, as the
   lemmas of `Yubikey_and_YubiHSM` (`YubikeyHSMDYProofs`, which explains the labels): the counters are
   multisets of the public `'1'` instead of values with `Succ` and `Smaller` facts.
@@ -494,7 +494,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemmas -/
 
-/-- **`otp_decode_does_not_help_adv_use_induction`**, proven with Bob DyLean's methodology: the HSM
+/-- **`otp_decode_does_not_help_adv_use_induction`**, proven with DyLean's methodology: the HSM
     decodes an OTP with the counter `sc` only after some Yubikey pressed its button with `sc`. -/
 theorem otp_decode_does_not_help_adv_use_induction_proof : otp_decode_does_not_help_adv_use_induction := by
   intro tr h hlin hres t3 k2 k m sc enc mac ht3
@@ -507,7 +507,7 @@ theorem otp_decode_does_not_help_adv_use_induction_proof : otp_decode_does_not_h
   obtain ⟨hlt, hj'⟩ := actionAt_prefix hj
   exact ⟨j, pid, hj', hlt⟩
 
-/-- **`injective_correspondance`**, proven with Bob DyLean's methodology and `no_replay`: the
+/-- **`injective_correspondance`**, proven with DyLean's methodology and `no_replay`: the
     server's login of the Yubikey `pid` with the counter `x` came after `pid` pressed its button with
     `x`, and no other login of `pid`, `sid` and `x` exists. -/
 theorem injective_correspondance_proof : injective_correspondance := by

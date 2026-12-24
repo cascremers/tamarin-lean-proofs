@@ -1,5 +1,5 @@
 /-
-  Design document §16: `sqn_ue_unique` of
+  `sqn_ue_unique` of
   examples/ccs18-5G/5G-AKA-nonBindingChannel/5G_AKA_fix.spthy (5G AKA with the fix, CCS'18), as
   `AKAFixSourcesProofs.lean` proves it, for the label proofs (`AKAFixLabelProofs.lean`), which cannot
   import that module (both declare the theory's proof setup). The UE's counter chain is linear, one
@@ -16,7 +16,7 @@ open Tamarin.Notation
 
 namespace «5G_aka_fix»
 
--- origins of stored facts and their uniqueness (D82)
+-- origins of stored facts and their uniqueness
 #tamarin_origin_kit
 
 namespace SqnU

@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D70): the lemmas `injectiveagreement_A` and `injectiveagreement_B` of
+  The lemmas `injectiveagreement_A` and `injectiveagreement_B` of
   `examples/features/auto-sources/spore/Lowe_AS_Concrete_RPC.spthy` (BAN concrete Andrew Secure
-  RPC with Lowe's fix), proven with Bob DyLean's methodology, without hypotheses. The labels are
+  RPC with Lowe's fix), proven with DyLean's methodology, without hypotheses. The labels are
   those of `Distribution/examples/features/auto_sources/spore/Lowe_AS_Concrete_RPC/LoweAsConcreteRPCProofs.lean` (the non-injective agreements), with a
   finer usage of `B`'s session key: `kabpUsage x B s na k` also names the nonce `na` of the first
   message and the key `k` itself. Injectivity comes from the entries of the trace (the origin
@@ -18,7 +18,7 @@
   The original description of the labels:
 
   The theory's equation `pred(succ(x)) = x` makes `succ` a transparent constructor (`Role.transp`).
-  The labels, usages and predicates (`secrecy` as for `AS_Concrete_RPC`, `AsConcreteRPCProofs`):
+  The labels, usages and predicates (`secrecy` as for `AS_Concrete_RPC`, `Distribution/examples/features/auto_sources/spore/AS_Concrete_RPC/Proofs.lean`):
   * the long-term key `sk` of `A` and `B` has the symmetric label `keyLabel A B`, corrupt once
     `Reveal(A, B)` or `Reveal(B, A)` is logged, and the usage `keyUsage A B sk`, which names the
     key itself (a usage that depends on the fresh value, `RuleInvU`);
@@ -44,7 +44,7 @@ namespace LoweBanConcreteAndrewSecureRPC
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and predicates -/
@@ -157,7 +157,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 /-! ## The rules keep the invariant -/
@@ -642,7 +642,7 @@ theorem reveal_of_corrupt' {trP : ProofTrace} (hinv : trP.Invariant) {A B : Byte
   · exact ⟨q, hq⟩
   · exact ⟨q, reveal_both hinv hq⟩
 
-/-- **`injectiveagreement_A`**, proven with Bob DyLean's methodology. -/
+/-- **`injectiveagreement_A`**, proven with DyLean's methodology. -/
 theorem injectiveagreement_A_proof : injectiveagreement_A := by
   intro tr h hlin _ A B t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantU rules rules_ok tr h
@@ -757,7 +757,7 @@ theorem commitB_unique {trP : ProofTrace} (hinv : trP.Invariant) {es : List (Ent
   rw [hk'] at hl1
   exact (hl _ _ 0 0 _ r1 r2 hr1 hr2 hl1 hl2).1
 
-/-- **`injectiveagreement_B`**, proven with Bob DyLean's methodology. -/
+/-- **`injectiveagreement_B`**, proven with DyLean's methodology. -/
 theorem injectiveagreement_B_proof : injectiveagreement_B := by
   intro tr h hlin _ A B t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantU rules rules_ok tr h

@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D70, D81): the lemmas `secret_k_amf`, `secret_k_asme`, `secret_k_gnb` and
+  The lemmas `secret_k_amf`, `secret_k_asme`, `secret_k_gnb` and
   `secret_k_enb_star` of
-  `examples/wisec21-5G-handover/inter-5G/5GS_to_EPS_over_N26/5G_handover.spthy`, proven with Bob
+  `examples/wisec21-5G-handover/inter-5G/5GS_to_EPS_over_N26/5G_handover.spthy`, proven with
   DyLean's methodology, without hypotheses.
 
   The labels:
@@ -17,7 +17,7 @@
   (by the parties that the usage of `K_AMF` names; the reveals of other derived keys reveal other
   terms), or a compromise of the AMF's channels (the AMF of `K_AMF`'s usage).
 
-  `secret_k_enb_star` (D81): an `NH` is also corrupt once a stored `fr_req` of `K_ASME` with
+  `secret_k_enb_star`: an `NH` is also corrupt once a stored `fr_req` of `K_ASME` with
   `NH = nh0(K_ASME)` was received by a party whose channels are compromised (the MME forwards `NH` to
   the eNB; its obligation knows where the received `fr_req` is stored, `RuleInvP`). At lemma level, a
   stored `fr_req` was sent by the AMF step of its `K_ASME`, which is unique (a fresh `K_AMF`,
@@ -36,7 +36,7 @@ namespace «5gs_to_eps_over_n26_handover»
 
 #tamarin_proof_traces roles [("KDF", Tamarin.Role.kdf)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and predicates -/
@@ -75,7 +75,7 @@ theorem amfUsage_inj {A S g A' S' g' : Bytes} (h : amfUsage A S g = amfUsage A' 
 def nhShape (args : List Bytes) : Prop := ∃ c d, args = [KDF c d, KDF (KDF c d) (KDF (KDF c d) MAX)]
 
 /-- A stored `fr_req` of `K_ASME = Ka` and `NH = n`, received by `B`, whose channels are compromised
-    (D81: the MME forwards `NH` to the eNB; no event names `K_ASME`). -/
+    (the MME forwards `NH` to the eNB; no event names `K_ASME`). -/
 def fwdRcv (tr : ExecTrace) (Ka n : Bytes) : Prop :=
   ∃ i cid A B id e ncc, (tr.at? i : Option (StE Fact)) =
     some ⟨LFact.user (Fact.RcvS cid A B ⟪pub "fr_req", Ka, id, e, n, ncc⟫)⟩ ∧ scRev tr B
@@ -100,7 +100,7 @@ def kdfLabelH (args : List Bytes) : Label where
       (fun ⟨j, X, Y, h, h', hX⟩ => ⟨j, X, Y, actionAt_later hle h, actionAt_later hle h', scRev_later hle hX⟩))
 
 /-- A `ho_cmd` under `Kg` was forwarded by a gNB step: its stored `St_2_gNB` holds `Kg`, and its stored
-    `RcvS` holds the `ho_cmd` (D81). -/
+    `RcvS` holds the `ho_cmd`. -/
 def gnbFwd (tr : ExecTrace) (Kg e n a : Bytes) : Prop :=
   ∃ i g A gid, (tr.at? i : Option (StE Fact)) = some ⟨LFact.user (Fact.St_2_gNB g Kg A gid e)⟩ ∧
     ∃ i' cid, (tr.at? i' : Option (StE Fact)) = some ⟨LFact.user (Fact.RcvS cid A g ⟪pub "ho_cmd", gid, n, a⟫)⟩
@@ -1159,7 +1159,7 @@ theorem known_kdf {trP : ProofTrace} (hinv : trP.Invariant) {k : Nat} {a b : Byt
   · exact .inr ⟨h a (by simp), h b (by simp)⟩
 
 
-/-! ## Where a received `fr_req` comes from (D81)
+/-! ## Where a received `fr_req` comes from
 
 A stored `RcvS(cid, A, B, m)` was sent with `SndS(cid, A, B, m)`, or injected: then the compromise
 logged `Rev(B, 'secureChannel')`, and the attacker knew `<cid, A, B, m>`. A stored `fr_req` of
@@ -1520,7 +1520,7 @@ theorem secret_k_gnb_proof : secret_k_gnb := by
     · exact .inr (.inl ⟨S, k', hk', ri, hri, hS⟩)
   · exact .inl hK
 
-/-- **`secret_k_enb_star`**, with the stored premises (D81): a known `K_eNB* = KDF(NH, eNB)` was revealed
+/-- **`secret_k_enb_star`**, with the stored premises: a known `K_eNB* = KDF(NH, eNB)` was revealed
     to its eNB; or `NH` was revealed (to the AMF of its `K_AMF`), or forwarded by an MME whose channels
     were compromised: that MME received the `fr_req` of `K_ASME`, which only the handover's AMF step sent,
     to the handover's MME (`frreq_unique`), or the attacker injected it, knowing `K_ASME`; or `K_ASME` is

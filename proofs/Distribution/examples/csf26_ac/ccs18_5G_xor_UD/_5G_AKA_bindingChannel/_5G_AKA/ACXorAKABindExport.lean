@@ -22,7 +22,7 @@ scoped instance bindingTrace : DY.ExecTrace.Def := ⟨TracePart.Exec⟩
   ("f4", Tamarin.Role.kdf), ("f5", Tamarin.Role.kdf), ("f1_star", Tamarin.Role.kdf),
   ("f5_star", Tamarin.Role.kdf), ("KDF", Tamarin.Role.kdf), ("SHA256", Tamarin.Role.kdf)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Terms -/
@@ -326,7 +326,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant_ac
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit_ac
 
 /-! ## The labels of fresh values (`RuleInvF`) -/
@@ -1832,7 +1832,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! # From `AKABindOrigin.lean` -/
 
--- origins of stored facts and their uniqueness (D82)
+-- origins of stored facts and their uniqueness
 #tamarin_origin_kit
 
 namespace Orig

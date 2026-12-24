@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D70, D81): the lemmas `secret_k_asme`, `secret_k_amf`, `secret_k_enb` and
+  The lemmas `secret_k_asme`, `secret_k_amf`, `secret_k_enb` and
   `secret_k_gnb_star` of
-  `examples/wisec21-5G-handover/inter-5G/EPS_to_5GS_over_N26/5G_handover.spthy`, proven with Bob
+  `examples/wisec21-5G-handover/inter-5G/EPS_to_5GS_over_N26/5G_handover.spthy`, proven with
   DyLean's methodology, without hypotheses.
 
   The labels:
@@ -10,7 +10,7 @@
     names the UE's SUPI and eNB;
   * a key derivation `KDF(args)` (role `kdf`) is corrupt once `Rev(_, <_, KDF(args)>)` is logged;
     the handover's `K_gNB = KDF(KDF(_, _), 'MAX_NAS_COUNT')`, which the AMF sends to a gNB, also once
-    the channels of the AMF of its stored `!Handover_Session` are compromised (`hoSession`, D81: the
+    the channels of the AMF of its stored `!Handover_Session` are compromised (`hoSession`: the
     AMF step's obligation knows where its premises are stored, `RuleInvP`).
   A message in a secure channel from `A` is publishable once `A`'s channels are compromised. The
   AMF's `K_ASME` and `NH` are the MME's (its `!Handover_Session` fact). At the end, a known key's
@@ -32,7 +32,7 @@ namespace eps_to_5gs_over_n26_handover
 
 #tamarin_proof_traces roles [("KDF", Tamarin.Role.kdf)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and predicates -/
@@ -64,7 +64,7 @@ theorem asmeUsage_inj {S e S' e' : Bytes} (h : asmeUsage S e = asmeUsage S' e') 
 /-- The handover's `K_gNB`. -/
 def kdfWeak (args : List Bytes) : Prop := ∃ c d, args = [KDF(c, d), MAX]
 
-/-- `K` is the `NH` of a stored handover session whose AMF is `A` (D81: a fact that no event
+/-- `K` is the `NH` of a stored handover session whose AMF is `A` (a fact that no event
     names; the AMF sends this `K_gNB` to the gNB over its N2 channel). -/
 def hoSession (tr : ExecTrace) (K A : Bytes) : Prop :=
   ∃ i M g e S, (tr.at? i : Option (StE Fact)) = some ⟨LFact.user (Fact.Handover_Session K ⟪A, M, g, e, S⟫)⟩
@@ -86,7 +86,7 @@ def kdfLabelH (args : List Bytes) : Label where
       (fun ⟨hw, A, hA, h⟩ => ⟨hw, A, hoSession_later hle hA, scRev_later hle h⟩)
 
 /-- A `ho_cmd` under `Ke` was forwarded by an eNB step: its stored `St_2_eNB` holds `Ke`, and its stored
-    `RcvS` holds the MME's `ho_cmd` (D81). -/
+    `RcvS` holds the MME's `ho_cmd`. -/
 def enbFwd (tr : ExecTrace) (Ke g : Bytes) : Prop :=
   ∃ i e M s, (tr.at? i : Option (StE Fact)) = some ⟨LFact.user (Fact.St_2_eNB e Ke M s g)⟩ ∧
     ∃ i' cid, (tr.at? i' : Option (StE Fact)) = some ⟨LFact.user (Fact.RcvS cid M e ⟪pub "ho_cmd", s⟫)⟩
@@ -1117,7 +1117,7 @@ theorem known_kdf {trP : ProofTrace} (hinv : trP.Invariant) {k : Nat} {a b : Byt
   · exact .inr ⟨h a (by simp), h b (by simp)⟩
 
 
-/-! ## The handover session of a `K_gNB` is unique (D81)
+/-! ## The handover session of a `K_gNB` is unique
 
 A stored `!Handover_Session(K_gNB, <A, M, g, e, S>)` is a conclusion of the MME's step, which consumes
 the MME's `St_1_MME(M, K_ASME, …)` with `K_gNB = KDF(KDF(K_ASME, NH), 'MAX')`; that fact is a
@@ -1332,7 +1332,7 @@ theorem max_not_fresh : ¬ isFresh MAX = true := by
   show ¬ isFresh (pub "MAX_NAS_COUNT") = true
   rw [pub_not_fresh]; decide
 
-/-- **`secret_k_gnb_star`**, with the stored handover sessions (D81): a known `K_gNB*` = `KDF(K_gNB,
+/-- **`secret_k_gnb_star`**, with the stored handover sessions: a known `K_gNB*` = `KDF(K_gNB,
     gNB)` was revealed to its gNB; or `K_gNB` was revealed (to the AMF of its session) or sent over a
     compromised N2 channel of that AMF; or `K_AMF` was revealed to the UE, or `K_ASME` to the MME, or
     the MME's channels were compromised. The session's AMF is the handover's: one session per

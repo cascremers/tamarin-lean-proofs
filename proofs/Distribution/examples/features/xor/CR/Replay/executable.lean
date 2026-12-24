@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `executable` of `examples/features/xor/CR.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.features.xor.CR.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `executable` of `examples/features/xor/CR.spthy`.
+-- The trace and its checks use `Distribution.examples.features.xor.CR.ReplayModel`.
 import Distribution.examples.features.xor.CR.ReplayModel
 
 set_option tamarin.corpusLemmas true

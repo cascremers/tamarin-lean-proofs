@@ -1,5 +1,5 @@
--- The theory of `examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/aletheaD_vot_HE_SmHh.spthy` for the checker's tests (scripts/gen_cert_models.py).
-/- The spthy file from `aletheaD_vot_HE_SmHh.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+-- The theory of `examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/aletheaD_vot_HE_SmHh.spthy` for the checker's tests.
+/- The spthy file from `aletheaD_vot_HE_SmHh.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

@@ -1,7 +1,7 @@
 /-
-  Design document §16, step 4 (D51 batch): the lemma `message_authentication` of
+  The lemma `message_authentication` of
   `manual/code/ChannelExample_auth.spthy` (an authentic channel: the message is also sent in
-  clear), proven with Bob DyLean's methodology. What travels on the channel from `A` is a
+  clear), proven with DyLean's methodology. What travels on the channel from `A` is a
   publishable value that `A` sent. (The two secrecy lemmas are false; the replay refutes them.)
 -/
 import Distribution.manual.code.ChannelExample_auth.Theory
@@ -109,7 +109,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
   · exact ⟨_, i1_ok⟩
   · exact ⟨_, r1_ok⟩
 
-/-- **`message_authentication`**, proven with Bob DyLean's methodology. -/
+/-- **`message_authentication`**, proven with DyLean's methodology. -/
 theorem message_authentication_proof : message_authentication := by
   intro tr h _ _ I n j hj
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariant' rules rules_ok tr h

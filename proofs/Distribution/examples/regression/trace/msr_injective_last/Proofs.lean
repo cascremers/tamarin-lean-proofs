@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): the five lemmas of `examples/regression/trace/msr-injective-last.spthy`
+  The five lemmas of `examples/regression/trace/msr-injective-last.spthy`
   that Tamarin verifies, without hypotheses.
 
   `Create` produces `S(id)` and `Once(id)` for its fresh `id`; `Use` consumes both and produces

@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D58): `KI_Perfect_Forward_Secrecy_I` and `KI_Perfect_Forward_Secrecy_R`
+  `KI_Perfect_Forward_Secrecy_I` and `KI_Perfect_Forward_Secrecy_R`
   of `examples/csf12/STS_MAC_fix2.spthy` (Station-to-Station, MAC variant, with names and tags
-  in the signatures), proven with Bob DyLean's methodology.
+  in the signatures), proven with DyLean's methodology.
 
   The labels, usages and predicates:
   * long-term keys are never revealed (the clone rule gives the attacker a copy of a public key
@@ -17,7 +17,7 @@
   same key revealed it: the same two exponents, so the test session itself or its partner, by
   their usages.
 
-  Proven for this theory, not assumed (`#tamarin_disjointness`, D70): `BytesDisjoint` (design document §17, item 2), for `g^x`: the name `'g'` is not an
+  Proven for this theory, not assumed (`#tamarin_disjointness`): `BytesDisjoint`, for `g^x`: the name `'g'` is not an
   application node.
 -/
 import Distribution.examples.csf12.STS_MAC_fix2.Theory
@@ -31,7 +31,7 @@ namespace STS_MAC_fix2
 
 #tamarin_proof_traces roles [("mac", Tamarin.Role.mac), ("KDF", Tamarin.Role.kdf)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the messages -/
@@ -138,7 +138,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages and Diffie-Hellman values -/
 
@@ -514,7 +514,7 @@ theorem km_not_corrupt (hbd : BytesDisjoint) {trP : ProofTrace} {i k : Nat} {x y
 theorem km_wf {tr : ProofTrace} {km : Bytes} (h : (node "KDF" [km]).Invariant tr) : km.WellFormed tr :=
   Bytes.wellFormed_of_invariant _ _ ((node_Invariant_kdf kdf_role kdf_nr _ tr).1 h km (by simp))
 
-/-- **`KI_Perfect_Forward_Secrecy_I`**, proven with Bob DyLean's methodology: the initiator's key is
+/-- **`KI_Perfect_Forward_Secrecy_I`**, proven with DyLean's methodology: the initiator's key is
     `KDF(g^(y*x))` for two secret exponents; a session that accepted the same key and revealed it
     has the same exponents, so it is the test session or its partner. -/
 theorem KI_Perfect_Forward_Secrecy_I_proof : KI_Perfect_Forward_Secrecy_I := by

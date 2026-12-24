@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31 (D99): `onlyOneSecret` of `examples/sapic/fast/basic/no-replication.spthy`,
+  `onlyOneSecret` of `examples/sapic/fast/basic/no-replication.spthy`,
   on Tamarin's translation of the process `new s; event Secret(s); out(s); 0`.
 
   `Secret(s)` is logged by `eventSecrets_0_1`, which consumes the `State_1(s)` that a step of

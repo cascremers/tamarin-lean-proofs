@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `RekeyChild_weak_agreement_I` of `corpus-large/ikev2-rfc8784-psk/IKEv2-PSK_main.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `External.ikev2_rfc8784_psk.IKEv2_PSK_main.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `RekeyChild_weak_agreement_I` of `corpus-large/ikev2-rfc8784-psk/IKEv2-PSK_main.spthy`.
+-- The trace and its checks use `External.ikev2_rfc8784_psk.IKEv2_PSK_main.ReplayModel`.
 import External.ikev2_rfc8784_psk.IKEv2_PSK_main.ReplayModel
 
 set_option tamarin.corpusLemmas true

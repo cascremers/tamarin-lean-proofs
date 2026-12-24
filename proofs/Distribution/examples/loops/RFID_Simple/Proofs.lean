@@ -1,10 +1,10 @@
 /-
-  Design document §16 (D70): `Device_ToBob` and `Device_Init_Use_Set` of
+  `Device_ToBob` and `Device_Init_Use_Set` of
   `examples/loops/RFID_Simple.spthy`, without hypotheses.
 
   `GenKey` stores a token `Device_Alice(sk)` for its fresh `sk`; `Alice` consumes it and stores it
   again (logging `Device_Use(sk)`); `DeviceToBob` consumes it (logging `ToBob(sk)`). As in
-  `LoopMinimalLoopProofs.lean`: `GenKey` comes before every token (induction on its position), and
+  `Distribution/examples/loops/Minimal_Loop_Example/Proofs.lean`: `GenKey` comes before every token (induction on its position), and
   the tokens form one chain (`chain_order`, with `Linear`), so `ToBob` consumes the last token, after
   every `Device_Use`.
 -/

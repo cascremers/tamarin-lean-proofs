@@ -1,7 +1,7 @@
 /-
   `features/equivalence/PubTest` (diff mode): Tamarin reports an attack on observational
   equivalence (found trace, 7 steps), but the two sides *are* observationally equivalent; Lean
-  proves it (decision D103).
+  proves it.
 
   The bi-rule `[] --> [Out(diff($A, $B))]` has the left projection `[] --> [Out($A)]` and the
   right projection `[] --> [Out($B)]`: both sides output any public name, the same system up to

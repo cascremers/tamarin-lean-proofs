@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `Accept_Secret_Counter` of `examples/cav13/DH_example.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.cav13.DH_example.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `Accept_Secret_Counter` of `examples/cav13/DH_example.spthy`.
+-- The trace and its checks use `Distribution.examples.cav13.DH_example.ReplayModel`.
 import Distribution.examples.cav13.DH_example.ReplayModel
 
 set_option tamarin.corpusLemmas true

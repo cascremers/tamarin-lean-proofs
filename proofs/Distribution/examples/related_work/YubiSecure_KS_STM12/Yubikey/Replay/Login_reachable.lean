@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `Login_reachable` of `examples/related_work/YubiSecure_KS_STM12/Yubikey.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `Login_reachable` of `examples/related_work/YubiSecure_KS_STM12/Yubikey.spthy`.
+-- The trace and its checks use `Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey.ReplayModel`.
 import Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey.ReplayModel
 
 set_option tamarin.corpusLemmas true

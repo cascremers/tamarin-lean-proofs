@@ -1,5 +1,5 @@
--- The theory of `examples/csf12/Artificial.spthy` for the checker's tests (scripts/gen_cert_models.py).
-/- The spthy file from `Artificial.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+-- The theory of `examples/csf12/Artificial.spthy` for the checker's tests.
+/- The spthy file from `Artificial.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `entity_authentication_withrestrictedtrace` of `examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Soundproof_EA.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Soundproof_EA.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `entity_authentication_withrestrictedtrace` of `examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Soundproof_EA.spthy`.
+-- The trace and its checks use `Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Soundproof_EA.ReplayModel`.
 import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Soundproof_EA.ReplayModel
 
 set_option tamarin.corpusLemmas true

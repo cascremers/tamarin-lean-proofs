@@ -1,5 +1,5 @@
 /-
-  Design document §16: the rule obligations of the HSS rules of the printed 5G AKA copy
+  The rule obligations of the HSS rules of the printed 5G AKA copy
   (`examples/ccs18-5G/5G-AKA-nonBindingChannel/proofs/…`), for the invariant of
   `AKAPrintedInvSetup.lean`: `hss_receive_air_send_aia` and `hss_receive_ac_send_aca` (the HSS's agreement with the UE on `snname` and
   `supi`: the received `XRES_star` is publishable, so a UE published it as its `RES_star`, with the same

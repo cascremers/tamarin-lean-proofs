@@ -1,11 +1,11 @@
 /-
-  Design document §14 item 31, §16 (D70): `deleted_unreachable` and `control_deleted_unreachable`
+  `deleted_unreachable` and `control_deleted_unreachable`
   of `examples/regression/trace/soundness-sapic-state-equivalent-key.spthy`, on Tamarin's
   translation of the processes `Candidate | Control` (each `new s; insert s,'0'; …;
   delete ident(s); lock s; lookup s as v in …`, with the equation `ident(x) = x`), without
   hypotheses.
 
-  As for `soundness-sapic-state-delete` (`SapicRStateDeleteProofs`): `delete ident(s)` logs
+  As for `soundness-sapic-state-delete` (`Distribution/examples/regression/trace/soundness_sapic_state_delete/Proofs.lean`): `delete ident(s)` logs
   `Delete(ident(s))`, which is `Delete(s)` (`app_ident`), so by `set_in` the value that the
   lookup reads was inserted after the delete; the process's own inserts into `s` are before the
   delete or after the lookup, and the other process's cell is another fresh value.

@@ -1,14 +1,13 @@
 /-
-  Design document §14 item 38 (D204): the proof of `Distribution/examples/features/multiset/counter/MultisetCounterProofs.lean` ported to
+  The proof of `Distribution/examples/features/multiset/counter/MultisetCounterProofs.lean` ported to
   `examples/csf26-ac/multiset-UD/multiset/counter.spthy` (and its identical copy in `fast/`), the copy whose multiset union is the user-defined AC symbol `add`
   (`add/2 [AC]`, element destructor `unionUD`). `x + y`, `mkUnion`, `unionArgs` and `UGood` become
   `add(x, y)`, `mkUnionN "add"`, `unionArgsN "add"` and `UGoodN "add"` (`TamarinDyLean/ProtocolProofs/ACMultiset.lean`:
   `add` is normalised as the builtin union), and Tamarin printed the copy's statements with their
-  conjunctions nested to the left and some AC arguments in another order. Made by
-  `scripts/port_ac_multiset.py` and adapted by hand. The original's description follows.
+  conjunctions nested to the left and some AC arguments in another order. The port combines automatic translation and manual adjustments. The original's description follows.
 -/
 /-
-  Design document §16 (D70, D71): `counter_start`, `counter_increases` and `counters_linear_order`
+  `counter_start`, `counter_increases` and `counters_linear_order`
   of `examples/features/multiset/counter.spthy`, without hypotheses.
 
   `Create` stores `Counter(~s, '1')` for its fresh `~s`; `Inc` consumes `Counter(~s, x)` and stores
@@ -16,7 +15,7 @@
   facts of one `~s` form a single chain: no stored `Counter(s, _)` sits between a fact of `s` and
   the `Inc` step that consumes it (`no_overlap`; facts are linear, and the chain starts at the
   single `Create` step of the fresh `s`). So later `Inc` steps of `s` hold larger values (`grows`),
-  and the difference is again a union of ones, normal as the lemmas' guards require (D71).
+  and the difference is again a union of ones, normal as the lemmas' guards require.
 -/
 import Distribution.examples.csf26_ac.Shared.ACCounter
 import TamarinDyLean.ProtocolProofs.Multiset

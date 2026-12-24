@@ -1,7 +1,7 @@
 /-
-  Design document §14 item 31 (D99): `no_acceptP` of `examples/sapic/fast/basic/match_new.spthy`, on
+  `no_acceptP` of `examples/sapic/fast/basic/match_new.spthy`, on
   Tamarin's translation of the processes `P = in(c); new a; let t = <a, 'test'> in
-  in(<=t, 'toto'>); event AcceptP()` and `Q` (the same with the received `c` for `a`), with Bob
+  in(<=t, 'toto'>); event AcceptP()` and `Q` (the same with the received `c` for `a`), with
   DyLean's methodology.
 
   `a` is secret (its fresh value has the label `secret`; `State_1111` records it) and nothing is

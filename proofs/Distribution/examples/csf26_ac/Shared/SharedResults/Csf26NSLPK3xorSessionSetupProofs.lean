@@ -1,7 +1,7 @@
 import Distribution.examples.csf26_ac.Shared.Csf26NSLPK3xorSessionSetupProofs
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.csf26_ac.Shared.Csf26NSLPK3xorSessionSetupProofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.csf26_ac.Shared.Csf26NSLPK3xorSessionSetupProofs` as statements of Tamarin's trace semantics. -/
 
 /-- `NSLPK3XOR.session_key_setup_possible` of `examples/csf26-ac/fast/NSLPK3xor.spthy`, `examples/csf26-ac/jcs19-xor-UD/NSLPK3xor.spthy` holds in Tamarin's trace semantics. -/
 theorem NSLPK3XOR.session_key_setup_possible.holds :

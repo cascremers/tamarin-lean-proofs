@@ -1,8 +1,8 @@
 /-
-  The review of 1 December 2026, finding 4 (`Tests/Regression/VerdictComparisons/ObservationalEquivalence/DiffBP.spthy`, diff mode, bilinear
+  Regression test (`Tests/Regression/VerdictComparisons/ObservationalEquivalence/DiffBP.spthy`, diff mode, bilinear
   pairing). Tamarin (`--diff --prove`) reports an attack on `Observational_equivalence` through
-  its deconstruction rule `Destrd_em`; Lean refutes the generated statement (D103), now that the
-  environment has Tamarin's bilinear-pairing deconstructions (D294, `Diff.destrApplies`).
+  its deconstruction rule `Destrd_em`; Lean refutes the generated statement, now that the
+  environment has Tamarin's bilinear-pairing deconstructions (`Diff.destrApplies`).
   The rule `Gen` outputs `diff(pmult(~s, 'P'), ~r)`. On the left, the deconstruction
   `em(out 0, out 0)` applies (its arguments are `pmult`s: `Destrd_em`); on the right, `out 0`
   is the fresh value `~r` and it does not apply. The left side runs `Gen` (silent), receives its

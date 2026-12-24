@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `reachability_left` of `examples/features/auto-sources/tamarin-repo/sapic/statVerifLeftRight/stateverif_left_right-without-SL.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.features.auto_sources.tamarin_repo.sapic.statVerifLeftRight.stateverif_left_right_without_SL.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `reachability_left` of `examples/features/auto-sources/tamarin-repo/sapic/statVerifLeftRight/stateverif_left_right-without-SL.spthy`.
+-- The trace and its checks use `Distribution.examples.features.auto_sources.tamarin_repo.sapic.statVerifLeftRight.stateverif_left_right_without_SL.ReplayModel`.
 import Distribution.examples.features.auto_sources.tamarin_repo.sapic.statVerifLeftRight.stateverif_left_right_without_SL.ReplayModel
 
 set_option tamarin.corpusLemmas true

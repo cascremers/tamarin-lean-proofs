@@ -2,7 +2,7 @@ import Distribution.examples.csf18_xor.LAK06_state_proof_secrecy.PrintedSecrecyS
 import Distribution.examples.csf18_xor.LAK06_state_proof_secrecy.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.csf18_xor.LAK06_state_proof_secrecy.PrintedSecrecyStateLAK06TagAgreementProofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.csf18_xor.LAK06_state_proof_secrecy.PrintedSecrecyStateLAK06TagAgreementProofs` as statements of Tamarin's trace semantics. -/
 
 /-- `LAK06_state_proof_secrecy.noninjectiveagreementTAG` of `examples/csf18-xor/LAK06_state_proof-secrecy.spthy`, `examples/jcs19-xor/LAK06_state_proof-secrecy.spthy` holds in Tamarin's trace semantics. -/
 theorem LAK06_state_proof_secrecy.noninjectiveagreementTAG.holds :

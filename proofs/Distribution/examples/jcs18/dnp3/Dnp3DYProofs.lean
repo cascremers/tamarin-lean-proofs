@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D70, D88): `update_key_secrecy`, `update_key_sourced`, `update_key_agreement`,
+  `update_key_secrecy`, `update_key_sourced`, `update_key_agreement`,
   `session_key_secrecy`, `sessionkeys_sourced` and `skiup_agreement` of `examples/jcs18/dnp3.spthy`,
-  proven with Bob DyLean's methodology, without hypotheses.
+  proven with DyLean's methodology, without hypotheses.
 
   An update key's label is that of its method (`ukLab K method keys`): an initial key is corrupt
   once revealed; a key the user sends under an authority key `AK` also once `AK` is revealed; a key
@@ -9,16 +9,15 @@
   private keys are corrupt once revealed; the user's `senc(<USR, UK, CD>, AK)` and
   `aenc(<USR, UK, CD>, pk(o))` are honest encryptions, as `UK`'s label is corrupt once the key's is.
 
-  Session keys (`session_key_secrecy`, `sessionkeys_sourced`, `skiup_agreement`; design document
-  §16, D88): a session key is corrupt once revealed or once the update key it was made under is
+  Session keys (`session_key_secrecy`, `sessionkeys_sourced`, `skiup_agreement`): a session key is corrupt once revealed or once the update key it was made under is
   (`cdLab`, `mdLab`), and an update key's encryption predicate names the `NewSKs` of the session
   keys it carries. The outstation's update key is corrupt, or a user's update key of a link of its
   pairing (`outKey`). In the asymmetric method the outstation accepts an update key under `pk(o)`
   signed by the user, and Tamarin's proof relies on `pk(o)` never being sent: with the user's
   private key revealed, an attacker who knew `pk(o)` could send its own update key. The proof
-  gives public keys the label of their private key (`pkLabel`, D88: `pk(o)` is publishable only
+  gives public keys the label of their private key (`pkLabel`: `pk(o)` is publishable only
   once `o` is), and the signature predicate of `pk(o)` (`aencOk`) names the update key's
-  `NewUpdateKey` of `o`'s link (the fresh value two positions before `o`, D62), so a received
+  `NewUpdateKey` of `o`'s link (the fresh value two positions before `o`), so a received
   `aenc(<USR, UK, CD>, pk(o))` is that link user's, unless `o` was revealed.
 
   (This proof uses its own copy of the theory. `Distribution/examples/jcs18/dnp3/Dnp3Proofs.lean` proves
@@ -35,7 +34,7 @@ namespace DNP3Asymm
 
 #tamarin_proof_traces roles [("hmac", Tamarin.Role.macR)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and predicates -/
@@ -82,7 +81,7 @@ def upUsage (up l : Bytes) : Usage := { type := "DNP3UserKey", tag := "", data :
 def ukUsage (K l meth keys : Bytes) : Usage :=
   { type := "DNP3UpdateKey", tag := "", data := some ⟪K, l, meth, keys⟫ }
 
-/-- The fresh value `n` positions after (before) the fresh value `v` (D62). -/
+/-- The fresh value `n` positions after (before) the fresh value `v`. -/
 def shiftFresh (v : Bytes) (n : Nat) : Bytes :=
   match v.view? Random.BytesPart.Functor with
   | some r => freshAt (r.timestamp + n)
@@ -98,7 +97,7 @@ theorem backFresh_freshAt (t n : Nat) : backFresh (freshAt t) n = freshAt (t - n
   simp [backFresh, freshAt, BytesView.view?_pack]
 
 /-- The link `l` of the pairing `(a, u, o)`: its initial step logged `Unique(<a, u, o>)` and
-    `Distinct(u, o)`, and `l` is the fresh value of the position before that step's last two (D62). -/
+    `Distinct(u, o)`, and `l` is the fresh value of the position before that step's last two. -/
 def pairing (l a u o : Bytes) (tr : ExecTrace) : Prop :=
   ∃ j, ActionAt tr j (LAction.user (Action.Unique ⟪a, u, o⟫)) ∧
     ActionAt tr j (LAction.user (Action.Distinct u o)) ∧ l = freshAt (j - 3)
@@ -125,8 +124,8 @@ abbrev upSign [Bytes.WellFormed.Def] [Bytes.usage.Def] [Bytes.label.Def] (u : Us
   ∀ up l, u = upUsage up l → ∀ x usr uk cdb o, m = ⟪x, aenc(⟪usr, uk, cdb⟫, pk(o))⟫ →
     actAt tr.erase (Action.NewUpdateKey l uk (pub "Asymmetric") ⟪o, up⟫)
 
-/-- What a party may encrypt under the public key `pk(o)` (D88): an asymmetric-method update key of the
-    link of `o` (the fresh value two positions before `o`, D62), with its label and usage. -/
+/-- What a party may encrypt under the public key `pk(o)`: an asymmetric-method update key of the
+    link of `o` (the fresh value two positions before `o`), with its label and usage. -/
 def aencOk [Bytes.WellFormed.Def] [Bytes.usage.Def] [Bytes.label.Def] (o m : Bytes) (tr : ProofTrace) : Prop :=
   ∀ usr uk cd, m = ⟪usr, uk, cd⟫ → ∃ up,
     actAt tr.erase (Action.NewUpdateKey (backFresh o 2) uk (pub "Asymmetric") ⟪o, up⟫) ∧ uk.WellFormed tr ∧
@@ -203,7 +202,7 @@ def keyLU (k : Bytes) (L : Label) (u : Usage) (tr : ProofTrace) : Prop :=
 theorem keyLU_later {k : Bytes} {L : Label} {u : Usage} {tr1 tr2 : ProofTrace} (hle : tr1 ≤ tr2)
     (h : keyLU k L u tr1) : keyLU k L u tr2 := lift3 hle h
 
-/-- The link of a user `uid` and of an outstation `oid` (D62). -/
+/-- The link of a user `uid` and of an outstation `oid`. -/
 abbrev linkU (uid : Bytes) : Bytes := shiftFresh uid 6
 abbrev linkO (oid : Bytes) : Bytes := shiftFresh oid 5
 
@@ -270,7 +269,7 @@ theorem kccOk_later {L k : Bytes} {tr1 tr2 : ProofTrace} (hle : tr1 ≤ tr2) (h 
       Bytes.HasUsage.mono K _ tr1 tr2 (Bytes.wellFormed_of_invariant _ _ hKI) hle hu, labEq_later hle hKI hl⟩
 
 /-- A party's fixed state: its authority key, its link's pairing, its user's private key (with the
-    link) and its outstation's private key (the fresh value two positions after the link, D62). -/
+    link) and its outstation's private key (the fresh value two positions after the link). -/
 def invOk (L ak u o l up po : Bytes) (tr : ProofTrace) : Prop :=
   keyLU ak (akLabel ak) (akUsage ak) tr ∧ pairing l ak u o tr.erase ∧ l = L ∧
     keyLU up (upLabel up) (upUsage up l) tr ∧ keyLU po (opLabel po) (opUsage po) tr ∧ backFresh po 2 = l
@@ -401,7 +400,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 theorem epk (xs : List Bytes) : app sig "pk" xs = node "pk" xs := app_free sig_known rfl (by decide)
@@ -578,7 +577,7 @@ theorem senc_uk {usr uk cd AK l o : Bytes} {tr : ProofTrace} (hu : isPub usr = t
     exact .inr ⟨tuple_pub (by simp) (by simp [hup, hukp, hcd]), ⟨ha.1, hau⟩⟩
 
 /-- The user's update key under the outstation's public key: honest (`encOk`), and the signature
-    predicate of the public key (D88) names the key's `NewUpdateKey` of the outstation key's link. -/
+    predicate of the public key names the key's `NewUpdateKey` of the outstation key's link. -/
 theorem aenc_uk {usr uk cd o l up : Bytes} {tr : ProofTrace} (hu : usr.Publishable tr)
     (hk : keyL uk (ukLab uk (pub "Asymmetric") o) tr)
     (hus : uk.HasUsage (ukUsage uk l (pub "Asymmetric") ⟪o, up⟫) tr)
@@ -1616,7 +1615,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`update_key_secrecy`**, proven with Bob DyLean's methodology: a new update key has the label of
+/-- **`update_key_secrecy`**, proven with DyLean's methodology: a new update key has the label of
     its method, so a known one was revealed, or (for the symmetric method) its authority key was, or
     (for the asymmetric method) the outstation's private key was. -/
 theorem update_key_secrecy_proof : update_key_secrecy := by
@@ -1704,7 +1703,7 @@ theorem sourced_asym {trP : ProofTrace} (hinv : trP.Invariant) (hres : Restricti
   · exact (hnor ⟨r, before_of_prefix (Nat.le_refl i) hr⟩).elim
   · exact ⟨j, before_of_prefix (Nat.le_refl i) hj⟩
 
-/-- **`update_key_sourced`**, proven with Bob DyLean's methodology: a symmetric-method update key
+/-- **`update_key_sourced`**, proven with DyLean's methodology: a symmetric-method update key
     that an outstation accepts came from a link of the same pairing (its MAC names the pairing's
     outstation or user), unless it is corrupt, and the restrictions make the two links one; an
     asymmetric-method update key carries the user's signature, whose predicate names the link's
@@ -1725,7 +1724,7 @@ theorem same_pos {trP : ProofTrace} {i j : Nat} {a b : LAction Action} {v : Byte
   have := freshAt_inj (h1.1.symm.trans h2.1)
   omega
 
-/-- **`update_key_agreement`**, proven with Bob DyLean's methodology: for the symmetric method, the
+/-- **`update_key_agreement`**, proven with DyLean's methodology: for the symmetric method, the
     source event of `update_key_sourced` and any other `NewUpdateKey` of the key agree, since a
     secret key's usage names its link, method and keys; for the asymmetric method, the key is the
     fresh value of its `NewUpdateKey` event (another method's keys are not a pair), so the two
@@ -1771,7 +1770,7 @@ theorem update_key_agreement_proof : update_key_agreement := by
     obtain ⟨rfl, rfl⟩ := pair_inj hk
     exact ⟨rfl, rfl, rfl, rfl⟩
 
-/-! ## The session keys (D88) -/
+/-! ## The session keys -/
 
 /-- An update key whose method's keys and itself are not revealed before `k ≤ i` is not corrupt at `k`. -/
 theorem uk_not_corrupt {trP : ProofTrace} {i k : Nat} {uk meth keys : Bytes} (hk : k ≤ i)
@@ -1825,11 +1824,11 @@ theorem sks_secret {trP : ProofTrace} (hinv : trP.Invariant) {id uk c m meth key
     · exact hnm1 h
     · exact hnc h
 
-/-- **`session_key_secrecy`**, proven with Bob DyLean's methodology: session keys are corrupt only
+/-- **`session_key_secrecy`**, proven with DyLean's methodology: session keys are corrupt only
     once revealed or once their update key is; the session keys an outstation accepts under an update
     key that is not corrupt are those its link's user made under that key (the update key's
     encryption predicate), and an asymmetric-method update key under `pk(o)` came from the user of
-    `o`'s link, as `pk(o)` is as secret as `o` (D88), so its signature predicate holds. -/
+    `o`'s link, as `pk(o)` is as secret as `o`, so its signature predicate holds. -/
 theorem session_key_secrecy_proof : session_key_secrecy := by
   intro tr h _ _
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantU rules rules_ok tr h
@@ -1849,7 +1848,7 @@ theorem session_key_secrecy_proof : session_key_secrecy := by
     · exact absurd hm (pub_ne (by decide))
     · exact hnoop hr
 
-/-- **`sessionkeys_sourced`**, proven with Bob DyLean's methodology: `sks_sourced`, as the update
+/-- **`sessionkeys_sourced`**, proven with DyLean's methodology: `sks_sourced`, as the update
     key is not corrupt before the outstation accepts the session keys. -/
 theorem sessionkeys_sourced_proof : sessionkeys_sourced := by
   intro tr h _ hres
@@ -1872,7 +1871,7 @@ theorem same_pos3 {trP : ProofTrace} {i j : Nat} {a b : LAction Action} {v : Byt
   have := freshAt_inj (h1.1.symm.trans h2.1)
   omega
 
-/-- **`skiup_agreement`**, proven with Bob DyLean's methodology: `sks_sourced` gives the `NewSKs` of
+/-- **`skiup_agreement`**, proven with DyLean's methodology: `sks_sourced` gives the `NewSKs` of
     the accepted session keys with the outstation's link, update key, method and keys; a `NewSKs`
     names the fresh value of the position three before it, so two of the same keys are one event,
     with one `NewSKs`. -/

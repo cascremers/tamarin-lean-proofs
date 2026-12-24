@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `can_reach_ke_req_init` of `corpus-large/usenix23-spdm-preshared-pk-fs/preshared_pk_fs+Auth+Sanity+fs+oracle.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `External.usenix23_spdm_preshared_pk_fs.preshared_pk_fs.Variants.Auth_Sanity_fs_oracle.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `can_reach_ke_req_init` of `corpus-large/usenix23-spdm-preshared-pk-fs/preshared_pk_fs+Auth+Sanity+fs+oracle.spthy`.
+-- The trace and its checks use `External.usenix23_spdm_preshared_pk_fs.preshared_pk_fs.Variants.Auth_Sanity_fs_oracle.ReplayModel`.
 import External.usenix23_spdm_preshared_pk_fs.preshared_pk_fs.Variants.Auth_Sanity_fs_oracle.ReplayModel
 
 set_option tamarin.corpusLemmas true

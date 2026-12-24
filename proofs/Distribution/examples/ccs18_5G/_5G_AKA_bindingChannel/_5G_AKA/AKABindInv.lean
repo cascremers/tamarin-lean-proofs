@@ -1,5 +1,5 @@
 /-
-  Design document §16: the invariant of `AKABindInvSetup.lean` holds on every trace of
+  The invariant of `AKABindInvSetup.lean` holds on every trace of
   `examples/ccs18-5G/5G-AKA-bindingChannel/5G_AKA.spthy` (each rule keeps it: `AKABindRulesG1`,
   `AKABindRulesG2`).
 -/

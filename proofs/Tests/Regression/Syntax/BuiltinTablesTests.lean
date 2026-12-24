@@ -8,7 +8,7 @@
 
   * `Signature.builtinNames`: every name has a signature, and no other name of Tamarin's builtins;
   * `Elab.builtinLean` (the constant that the generated `sig` merges): it is the signature;
-  * `Elab.builtinSymbols`, `Elab.allBuiltinSymbols` (the symbols that D72 renames): function
+  * `Elab.builtinSymbols`, `Elab.allBuiltinSymbols`: function
     symbols of the builtin, and all of them together;
   * `Elab.builtinEqsCanon`: the five equations, as text;
   * `TamarinDyLean.dhSymbols` (the fragment's check of Diffie-Hellman and bilinear pairing): the function
@@ -44,7 +44,7 @@ elab "#check_builtin_lean" : command => do
 
 #check_builtin_lean
 
-/-! ## The symbols that are renamed (D72) -/
+/-! ## Builtin names reserved by the translation -/
 
 def funNames (b : String) : List String := ((Signature.builtin? b).map (·.funs.map (·.name))).getD []
 

@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `noninjectiveagreementREADER` of `examples/features/xor/LAK06_state_proof-nonInjectiveAgreementTag.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.features.xor.LAK06_state_proof_nonInjectiveAgreementTag.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `noninjectiveagreementREADER` of `examples/features/xor/LAK06_state_proof-nonInjectiveAgreementTag.spthy`.
+-- The trace and its checks use `Distribution.examples.features.xor.LAK06_state_proof_nonInjectiveAgreementTag.ReplayModel`.
 import Distribution.examples.features.xor.LAK06_state_proof_nonInjectiveAgreementTag.ReplayModel
 
 set_option tamarin.corpusLemmas true

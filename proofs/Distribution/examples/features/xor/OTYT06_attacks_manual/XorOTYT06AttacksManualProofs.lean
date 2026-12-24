@@ -1,5 +1,5 @@
 /-
-  Design document §16: the lemmas `tag_start` and `reader_start` of
+  The lemmas `tag_start` and `reader_start` of
   `examples/features/xor/OTYT06-attacks-manual.spthy`, a copy of `OTYT06.spthy` printed by Tamarin,
   proven as for `OTYT06` (`Distribution/examples/features/xor/OTYT06/XorOTYT06Proofs.lean`), without hypotheses.
 
@@ -19,7 +19,7 @@ namespace OTYT06
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 instance preds : AppPreds where
@@ -71,7 +71,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 theorem hh (x : Bytes) : h(x) = node "h" [x] := app_free sig_known rfl (by decide)
@@ -205,7 +205,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemmas -/
 
-/-- **`tag_start`**, proven with Bob DyLean's methodology: the state that logs `Tag(k, x)` exists
+/-- **`tag_start`**, proven with DyLean's methodology: the state that logs `Tag(k, x)` exists
     only after `Setup(k)`. -/
 theorem tag_start_proof : tag_start := by
   intro tr h _ _ x y k hk

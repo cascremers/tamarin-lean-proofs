@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31, §16 (D70, D71): `no_replay` and `Login_invalidates_smaller_counters`
+  `no_replay` and `Login_invalidates_smaller_counters`
   of `examples/sapic/fast/Yubikey/Yubikey.spthy`, on Tamarin's translation of the processes,
   without hypotheses. (The theory is named `Yubikey`, as `Distribution/examples/related_work/YubiSecure_KS_STM12/Yubikey/Theory.lean`, so Lake builds it separately.)
 

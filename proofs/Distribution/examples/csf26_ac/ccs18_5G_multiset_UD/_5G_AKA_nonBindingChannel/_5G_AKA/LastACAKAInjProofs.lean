@@ -1,8 +1,8 @@
 /-
-  Design document §14 item 38 (D204, D205): `injectiveagreement_hss_seaf_kseaf_noChanRev` of
+  `injectiveagreement_hss_seaf_kseaf_noChanRev` of
   `examples/csf26-ac/ccs18-5G-multiset-UD/5G-AKA-nonBindingChannel/5G_AKA.spthy`, the copy of 5G AKA (CCS'18)
   whose multiset union is the user-defined AC symbol `add`. Its other agreements are proven with labels
-  (`ACAKALabelProofs.lean`); this one is proven from the origins of stored facts alone (the origin kit, D82, of
+  (`ACAKALabelProofs.lean`); this one is proven from the origins of stored facts alone (the origin kit, of
   `ACAKASourcesProofs.lean`), without labels and without hypotheses.
 
   The HSS's `Commit(idHN, idSN, <'HSS','SEAF','K_seaf', K>)` consumes a `RcvS` of the `ac` message

@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `functional` of `examples/thesis-LaraSchmid-evoting/chapter4_DisputeResolution/PR5_ShHh.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.thesis_LaraSchmid_evoting.chapter4_DisputeResolution.PR5_ShHh.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `functional` of `examples/thesis-LaraSchmid-evoting/chapter4_DisputeResolution/PR5_ShHh.spthy`.
+-- The trace and its checks use `Distribution.examples.thesis_LaraSchmid_evoting.chapter4_DisputeResolution.PR5_ShHh.ReplayModel`.
 import Distribution.examples.thesis_LaraSchmid_evoting.chapter4_DisputeResolution.PR5_ShHh.ReplayModel
 
 set_option tamarin.corpusLemmas true

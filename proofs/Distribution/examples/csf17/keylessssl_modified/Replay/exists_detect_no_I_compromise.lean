@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `exists_detect_no_I_compromise` of `examples/csf17/keylessssl-modified.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.csf17.keylessssl_modified.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `exists_detect_no_I_compromise` of `examples/csf17/keylessssl-modified.spthy`.
+-- The trace and its checks use `Distribution.examples.csf17.keylessssl_modified.ReplayModel`.
 import Distribution.examples.csf17.keylessssl_modified.ReplayModel
 
 set_option tamarin.corpusLemmas true

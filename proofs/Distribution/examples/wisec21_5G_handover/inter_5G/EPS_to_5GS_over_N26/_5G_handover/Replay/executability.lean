@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `executability` of `examples/wisec21-5G-handover/inter-5G/EPS_to_5GS_over_N26/5G_handover.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.wisec21_5G_handover.inter_5G.EPS_to_5GS_over_N26._5G_handover.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `executability` of `examples/wisec21-5G-handover/inter-5G/EPS_to_5GS_over_N26/5G_handover.spthy`.
+-- The trace and its checks use `Distribution.examples.wisec21_5G_handover.inter_5G.EPS_to_5GS_over_N26._5G_handover.ReplayModel`.
 import Distribution.examples.wisec21_5G_handover.inter_5G.EPS_to_5GS_over_N26._5G_handover.ReplayModel
 
 set_option tamarin.corpusLemmas true

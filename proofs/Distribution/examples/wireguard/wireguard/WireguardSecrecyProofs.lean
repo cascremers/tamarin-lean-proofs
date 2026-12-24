@@ -1,10 +1,10 @@
 /-
-  Design document §16 (D70, D73): `key_secrecy`, `identity_hiding`,
+  `key_secrecy`, `identity_hiding`,
   `I_disagreement_implies_Sr_or_SiEi_compromise_and_PSK_compromise` and
   `R_disagreement_implies_Si_or_SrEr_compromise_and_PSK_compromise` of
-  `examples/wireguard/wireguard.spthy`, proven with Bob DyLean's methodology, without hypotheses.
-  D72 renamed the theory's `verify` to `verify_u`; its `aead/3` has the label library's role
-  `aead3` (D73).
+  `examples/wireguard/wireguard.spthy`, proven with DyLean's methodology, without hypotheses.
+  The translation renamed the theory's `verify` to `verify_u`; its `aead/3` has the label library's role
+  `aead3`.
 
   The labels: a static key `ltk` is corrupt once `Reveal_AK('g'^ltk)` is logged, an ephemeral `e`
   once `Reveal_EphK('g'^e)` is, a pre-shared key once `Reveal_PSK` of it is. Hashes and tuples have
@@ -16,7 +16,7 @@
 
   The initiator's identity surrogate is corrupt once the responder's static key or the initiator's
   ephemeral is revealed; the ephemeral is the fresh value generated just before the surrogate
-  (`prevFresh`, D62). The AEAD predicate says that an honest ciphertext whose associated data is
+  (`prevFresh`). The AEAD predicate says that an honest ciphertext whose associated data is
   `h(<hii, aead(k, <pkI, s>, a)>)` (the initiator's `ats`) has `hii = h(<h('noise'), 'id', pkR, pekI>)`
   with that label for `s`. A responder that accepted `ats` thus has the initiator's surrogate, or a
   publishable key `kr2`, whose label is corrupt only if `sisr = g^(ltkI*ltkR)` is.
@@ -49,7 +49,7 @@ namespace WireGuard
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels and predicates -/
@@ -72,7 +72,7 @@ def pskL (k : Bytes) : Label where
   IsCorrupt tr := ∃ j, ActionAt tr j (LAction.user (Action.Reveal_PSK k))
   isCorrupt_mono _ _ hle := fun ⟨j, h⟩ => ⟨j, actionAt_later hle h⟩
 
-/-- The fresh value generated just before the fresh value `v` (D62). -/
+/-- The fresh value generated just before the fresh value `v`. -/
 def prevFresh (v : Bytes) : Bytes :=
   match v.view? Random.BytesPart.Functor with
   | some r => freshAt (r.timestamp - 1)
@@ -254,7 +254,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 /-! ## Terms -/

@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `auto_verify_multiple_pkes` of `examples/asiaccs20-eccDAA/QUOTE/TPM_DAA_JoinQuotePCR_with_fix_BSN.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `auto_verify_multiple_pkes` of `examples/asiaccs20-eccDAA/QUOTE/TPM_DAA_JoinQuotePCR_with_fix_BSN.spthy`.
+-- The trace and its checks use `Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN.ReplayModel`.
 import Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN.ReplayModel
 
 set_option tamarin.corpusLemmas true

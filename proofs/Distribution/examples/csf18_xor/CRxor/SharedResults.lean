@@ -2,7 +2,7 @@ import Distribution.examples.csf18_xor.CRxor.Proofs
 import Distribution.examples.csf18_xor.CRxor.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.csf18_xor.CRxor.Proofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.csf18_xor.CRxor.Proofs` as statements of Tamarin's trace semantics. -/
 
 /-- `CRXOR.alive` of `examples/csf18-xor/CRxor.spthy`, `examples/features/xor/CRxor.spthy`, `examples/jcs19-xor/CRxor.spthy` holds in Tamarin's trace semantics. -/
 theorem CRXOR.alive.holds :

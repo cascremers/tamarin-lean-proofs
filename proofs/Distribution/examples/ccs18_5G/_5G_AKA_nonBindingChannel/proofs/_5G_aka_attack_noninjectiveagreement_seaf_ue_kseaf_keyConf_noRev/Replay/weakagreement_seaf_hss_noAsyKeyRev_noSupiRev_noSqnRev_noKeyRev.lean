@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `weakagreement_seaf_hss_noAsyKeyRev_noSupiRev_noSqnRev_noKeyRev` of `examples/ccs18-5G/5G-AKA-nonBindingChannel/proofs/5G_aka_attack_noninjectiveagreement_seaf_ue_kseaf_keyConf_noRev.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs._5G_aka_attack_noninjectiveagreement_seaf_ue_kseaf_keyConf_noRev.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `weakagreement_seaf_hss_noAsyKeyRev_noSupiRev_noSqnRev_noKeyRev` of `examples/ccs18-5G/5G-AKA-nonBindingChannel/proofs/5G_aka_attack_noninjectiveagreement_seaf_ue_kseaf_keyConf_noRev.spthy`.
+-- The trace and its checks use `Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs._5G_aka_attack_noninjectiveagreement_seaf_ue_kseaf_keyConf_noRev.ReplayModel`.
 import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs._5G_aka_attack_noninjectiveagreement_seaf_ue_kseaf_keyConf_noRev.ReplayModel
 
 set_option tamarin.corpusLemmas true

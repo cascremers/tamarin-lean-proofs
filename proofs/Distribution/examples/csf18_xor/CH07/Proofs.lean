@@ -1,11 +1,11 @@
 /-
-  Design document §16: the lemmas `recentalive_reader`, `noninjectiveagreement_tag` and
+  The lemmas `recentalive_reader`, `noninjectiveagreement_tag` and
   `noninjectiveagreement_reader` of `examples/features/xor/CH07.spthy` (and its copies in
   `csf18-xor` and `jcs19-xor`), an RFID protocol whose tag sends `lh(rot(id, H) ⊕ H)` for
-  `H = h(r1 ⊕ r2 ⊕ k)` and whose reader answers `rh(rot(id, H) ⊕ H)`, proven with Bob DyLean's
+  `H = h(r1 ⊕ r2 ⊕ k)` and whose reader answers `rh(rot(id, H) ⊕ H)`, proven with DyLean's
   methodology, without hypotheses.
 
-  `lh` and `rh` are one-way functions (the role `hash`, D86), whose predicate sees the symbol:
+  `lh` and `rh` are one-way functions (the role `hash`), whose predicate sees the symbol:
   `lh(z)` is a tag's (a step with `Running(<'R','T', s>)` and `Challenge(r2, 'Tag')`, with
   `z = rot(id, h(s)) ⊕ h(s)`), `rh(z)` a reader's (a step with `Eq(h(c), hash)`,
   `Running(<'T','R', s>)` and `Response(k, 'Reader')`, `s = c`, `z = rot(id, hash) ⊕ hash`, and, if
@@ -24,10 +24,10 @@ open Tamarin.Notation
 
 namespace CH07
 
--- `lh` and `rh` are one-way functions (design document §16, D86)
+-- `lh` and `rh` are one-way functions
 #tamarin_proof_traces roles [("lh", .hash), ("rh", .hash)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-- `z` is a tag's: a tag step at `j` logged `Running(<'R','T', s>)` and `Challenge(y, 'Tag')`, and
@@ -111,7 +111,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 theorem hh (x : Bytes) : h(x) = node "h" [x] := app_free sig_known rfl (by decide)
@@ -430,7 +430,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 theorem eq_holds {tr : ExecTrace} (hres : Restrictions tr) {a b : Bytes} {j : Nat}
     (h : ActionAt tr j (LAction.user (Action.Eq a b))) : a = b := hres.1 a b j h
 
-/-- **`recentalive_reader`**, proven with Bob DyLean's methodology: the `rh(z)` that the tag accepts
+/-- **`recentalive_reader`**, proven with DyLean's methodology: the `rh(z)` that the tag accepts
     was a reader's (`rot(id, H)` is secret), whose check held (a restriction), so a tag's
     `Challenge` came before the reader's `Response`, with the tag's key. -/
 theorem recentalive_reader_proof : recentalive_reader := by
@@ -458,12 +458,12 @@ theorem running_of_commit {tr : ExecTrace} (h : tr.Reachable transition) (hres :
   rw [Trace.erase_prefix] at hj
   exact ⟨j, (actionAt_prefix hj).2⟩
 
-/-- **`noninjectiveagreement_tag`**, proven with Bob DyLean's methodology. -/
+/-- **`noninjectiveagreement_tag`**, proven with DyLean's methodology. -/
 theorem noninjectiveagreement_tag_proof : noninjectiveagreement_tag := by
   intro tr h _ hres t i hi
   exact running_of_commit h hres hi
 
-/-- **`noninjectiveagreement_reader`**, proven with Bob DyLean's methodology. -/
+/-- **`noninjectiveagreement_reader`**, proven with DyLean's methodology. -/
 theorem noninjectiveagreement_reader_proof : noninjectiveagreement_reader := by
   intro tr h _ hres t i hi
   exact running_of_commit h hres hi

@@ -1,4 +1,4 @@
-/- The spthy file from `BP_PRECISE_IBE_toyExample.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `BP_PRECISE_IBE_toyExample.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

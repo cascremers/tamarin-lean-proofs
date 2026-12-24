@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D63): `keaplus_initiator_key` of `examples/csf12/KEA_plus_hwPFS.spthy`
+  `keaplus_initiator_key` of `examples/csf12/KEA_plus_hwPFS.spthy`
   (KEA+ with a half of weak perfect forward secrecy: the peer's long-term key may be revealed
-  after the test session, if a partner session exists), proven with Bob DyLean's methodology.
+  after the test session, if a partner session exists), proven with DyLean's methodology.
   Tamarin falsifies `keaplus_responder_key` of this theory.
 
   Without a reveal of the peer's key, the proof of `KEA_plus` applies (`init_core`). With one,
@@ -9,7 +9,7 @@
   and a revealed session with the test's key has `tp` as its exponent, or would make an ephemeral
   exponent that is not corrupt equal to a long-term key that is (their labels differ).
 
-  Proven for this theory, not assumed (`#tamarin_disjointness`, D70): `BytesDisjoint` (design document §17, item 2).
+  Proven for this theory, not assumed (`#tamarin_disjointness`): `BytesDisjoint`.
 -/
 import Distribution.examples.csf12.KEA_plus_hwPFS.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup
@@ -22,7 +22,7 @@ namespace KEA_plus_hwPFS
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the messages -/
@@ -120,7 +120,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages and Diffie-Hellman values -/
 
@@ -169,7 +169,7 @@ theorem dh_right_inj (hbd : BytesDisjoint) {l x y : Bytes} (hl : l.view? AppF = 
   have := mkMult_cancel h'
   rwa [mkMult_atom (dhFactors_of_none hx), mkMult_atom (dhFactors_of_none hy)] at this
 
-/-- A received half-key `X` with `X^l = (g^l)^e` is `g^e` (D59). -/
+/-- A received half-key `X` with `X^l = (g^l)^e` is `g^e`. -/
 theorem half_key (hbd : BytesDisjoint) {X l e : Bytes} (hX : IsNormal sig X) (hl : l.view? AppF = none)
     (he : e.view? AppF = none) (h : X ^ₜ l = (pub "g" ^ₜ l) ^ₜ e) :
     X = pub "g" ^ₜ e := by
@@ -614,7 +614,7 @@ theorem ltk_ne_eph_rev {trP : ProofTrace} {j j' : Nat} {l A e : Bytes} (hl : ltk
   rw [← label_trP (Bytes.wellFormed_of_invariant _ _ hl.1), hl.2.1]
   exact hrev
 
-/-- **`keaplus_initiator_key`**, proven with Bob DyLean's methodology. Without a reveal of the
+/-- **`keaplus_initiator_key`**, proven with DyLean's methodology. Without a reveal of the
     peer's key, `init_core`. With one, there is a partner `tp` with `Y = g^tp`: the component
     `(g^tp)^lkI` is secret; a revealed initiator session with the test's key is the test session
     (otherwise `ekI` would be a long-term key of the revealed peer); a revealed responder session has

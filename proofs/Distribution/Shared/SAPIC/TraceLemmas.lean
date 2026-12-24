@@ -1,5 +1,5 @@
 /-
-  Helpers for the proofs of the SAPIC lemmas (design document §14 item 31, §16): the step of a
+  Helpers for the proofs of the SAPIC lemmas: the step of a
   logged action, and the actions of a step.
 
   A SAPIC theory is Tamarin's translation of its processes: one rule per process position, which

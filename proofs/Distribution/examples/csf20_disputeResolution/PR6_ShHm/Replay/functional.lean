@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `functional` of `examples/csf20-disputeResolution/PR6_ShHm.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.csf20_disputeResolution.PR6_ShHm.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `functional` of `examples/csf20-disputeResolution/PR6_ShHm.spthy`.
+-- The trace and its checks use `Distribution.examples.csf20_disputeResolution.PR6_ShHm.ReplayModel`.
 import Distribution.examples.csf20_disputeResolution.PR6_ShHm.ReplayModel
 
 set_option tamarin.corpusLemmas true

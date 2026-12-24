@@ -1,8 +1,8 @@
 /-
-  Design document §16 (D70): the three exists-trace lemmas of
+  The three exists-trace lemmas of
   `examples/regression/trace/soundness-subterm-witness.spthy` that Tamarin verifies and whose
   formulas use `<<` (`public_subterm`, `opaque_subterm`, `absent_subterm`), on the traces of the
-  replay (design document §14, item 25). The replay cannot prove them: a formula with `<<` has no
+  replay. The replay cannot prove them: a formula with `<<` has no
   `deep_iff`, so here the formula is proven directly: the actions by `actionAt_iff` on the
   concrete trace, `<<` by `StrictSubterm.arg`, and its negation for a public name (no strict
   subterms).

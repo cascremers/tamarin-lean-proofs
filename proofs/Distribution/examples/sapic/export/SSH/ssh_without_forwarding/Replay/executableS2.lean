@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `executableS2` of `examples/sapic/export/SSH/ssh-without-forwarding.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sapic.export.SSH.ssh_without_forwarding.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `executableS2` of `examples/sapic/export/SSH/ssh-without-forwarding.spthy`.
+-- The trace and its checks use `Distribution.examples.sapic.export.SSH.ssh_without_forwarding.ReplayModel`.
 import Distribution.examples.sapic.export.SSH.ssh_without_forwarding.ReplayModel
 
 set_option tamarin.corpusLemmas true

@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `JKL2008_2_responder_key` of `examples/csf12/JKL_TS2_2004_KI_wPFS.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.csf12.JKL_TS2_2004_KI_wPFS.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `JKL2008_2_responder_key` of `examples/csf12/JKL_TS2_2004_KI_wPFS.spthy`.
+-- The trace and its checks use `Distribution.examples.csf12.JKL_TS2_2004_KI_wPFS.ReplayModel`.
 import Distribution.examples.csf12.JKL_TS2_2004_KI_wPFS.ReplayModel
 
 set_option tamarin.corpusLemmas true

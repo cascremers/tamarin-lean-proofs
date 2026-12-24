@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `executability` of `examples/features/auto-sources/spore/WooLam_Pi_f.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.features.auto_sources.spore.WooLam_Pi_f.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `executability` of `examples/features/auto-sources/spore/WooLam_Pi_f.spthy`.
+-- The trace and its checks use `Distribution.examples.features.auto_sources.spore.WooLam_Pi_f.ReplayModel`.
 import Distribution.examples.features.auto_sources.spore.WooLam_Pi_f.ReplayModel
 
 set_option tamarin.corpusLemmas true

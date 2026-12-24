@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): the tautologies `negated_equivalence` and `expanded_equivalent` of `examples/regression/trace/negated-equivalence.spthy`, without hypotheses.
+  The tautologies `negated_equivalence` and `expanded_equivalent` of `examples/regression/trace/negated-equivalence.spthy`, without hypotheses.
 -/
 import Distribution.examples.regression.trace.negated_equivalence.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup

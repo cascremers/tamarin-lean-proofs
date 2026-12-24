@@ -1,6 +1,6 @@
 /-
-  Design document §16 (D70): the lemma `injective_agree` of `examples/classic/TLS_Handshake.spthy`,
-  proven with Bob DyLean's methodology, without hypotheses. The labels are those of
+  The lemma `injective_agree` of `examples/classic/TLS_Handshake.spthy`,
+  proven with DyLean's methodology, without hypotheses. The labels are those of
   `Distribution/examples/classic/TLS_Handshake/TLSHandshakeProofs.lean` (`session_key_secrecy`), with an encryption predicate: an
   encrypted `<'33', sid, MS, nc, pc, C, ns, ps, S>` comes with the client's
   `Running(S, C, <'server', MS, Skey, Ckey>)`, an encrypted `<'4', …>` with the server's
@@ -37,7 +37,7 @@ namespace TLS_Handshake
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and predicates -/
@@ -682,7 +682,7 @@ theorem commit_unique {tr : ExecTrace} (h : tr.Reachable (theoryTransition rules
 
 /-! ## The lemma -/
 
-/-- **`injective_agree`**, proven with Bob DyLean's methodology: a commit comes with its peer's
+/-- **`injective_agree`**, proven with DyLean's methodology: a commit comes with its peer's
     `Running` (the encryption predicate of the message it received), unless a long-term key of the
     two was revealed; and two commits on the same parameters are the same event. -/
 theorem injective_agree_proof : injective_agree := by

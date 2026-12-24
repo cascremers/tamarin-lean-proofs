@@ -2,7 +2,7 @@ import Distribution.examples.csf26_ac.Shared.ACYubikeyMultisetReplayProofs
 import Distribution.examples.csf26_ac.Shared.Correspondence.ACYubikeyMultiset
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.csf26_ac.Shared.ACYubikeyMultisetReplayProofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.csf26_ac.Shared.ACYubikeyMultisetReplayProofs` as statements of Tamarin's trace semantics. -/
 
 /-- `YubikeyMultisets.Login_reachable` of `examples/csf26-ac/fast/Yubikey_multiset.spthy`, `examples/csf26-ac/multiset-UD/YubiSecure_KS_STM12/Yubikey_multiset.spthy` holds in Tamarin's trace semantics. -/
 theorem YubikeyMultisets.Login_reachable.holds :

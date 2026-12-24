@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `executable` of `examples/csf26-ac/jcs19-xor-UD/CH07_pair.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.csf26_ac.jcs19_xor_UD.CH07_pair.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `executable` of `examples/csf26-ac/jcs19-xor-UD/CH07_pair.spthy`.
+-- The trace and its checks use `Distribution.examples.csf26_ac.jcs19_xor_UD.CH07_pair.ReplayModel`.
 import Distribution.examples.csf26_ac.jcs19_xor_UD.CH07_pair.ReplayModel
 
 set_option tamarin.corpusLemmas true

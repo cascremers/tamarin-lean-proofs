@@ -1,5 +1,5 @@
 /-
-  Proof support: the `Token` toy's lemma `UseOnce` (design document §4.1), proven end to
+  Proof support: the `Token` toy's lemma `UseOnce`, proven end to
   end on the generated theory with the invariants on stored facts
   (`TamarinDyLean/Traces/Origin.lean`), and its L2 form (`TamarinDyLean/Traces/L2.lean`).
 
@@ -12,12 +12,12 @@ open DY Tamarin
 
 namespace Token.Proofs
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 open Token
 
-/-- The `Token` toy's lemma `UseOnce` (design document §4.1), proven: each `Use(i)`
+/-- The `Token` toy's lemma `UseOnce`, proven: each `Use(i)`
     consumes a `Token(i)` fact, which only `Init` stores, right after the fresh value `i`
     that it generates. So both instances consume the same handle, and `Linear` makes them
     the same instance. -/

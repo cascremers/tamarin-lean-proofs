@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `attested_comput` of `examples/sapic/slow/feature-locations/AC_sid_with_attack.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sapic.slow.feature_locations.AC_sid_with_attack.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `attested_comput` of `examples/sapic/slow/feature-locations/AC_sid_with_attack.spthy`.
+-- The trace and its checks use `Distribution.examples.sapic.slow.feature_locations.AC_sid_with_attack.ReplayModel`.
 import Distribution.examples.sapic.slow.feature_locations.AC_sid_with_attack.ReplayModel
 
 set_option tamarin.corpusLemmas true

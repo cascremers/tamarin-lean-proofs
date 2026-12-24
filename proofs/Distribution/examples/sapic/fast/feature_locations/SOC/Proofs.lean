@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31, D148, D203: `attested_computation` of
+  `attested_computation` of
   `examples/sapic/fast/feature-locations/SOC.spthy` (secure outsourced computation: a party `R` at
   the location `<'loc', pkV>` reports `aenc(shared_k, pkV)` to a verifier `V`, which then sends it
   inputs and checks the outputs under `shared_k`), on Tamarin's translation of the processes,
@@ -65,9 +65,9 @@ theorem app_pk (xs : List Bytes) : Tamarin.app sig "pk" xs = node "pk" xs := loc
 theorem app_senc (xs : List Bytes) : Tamarin.app sig "senc" xs = node "senc" xs := loc_app_node locSig (by decide) xs
 theorem app_prog (xs : List Bytes) : Tamarin.app sig "prog" xs = node "prog" xs := loc_app_node locSig (by decide) xs
 
-/-! ## The attacker of the theory (as `SapicXAKELocProofs`) -/
+/-! ## The attacker of the theory (as `Distribution/examples/sapic/fast/feature_locations/AKE/Proofs.lean`) -/
 
--- `whole_cases` and `base_cases` (D148), proven for this theory
+-- `whole_cases` and `base_cases`, proven for this theory
 #tamarin_attacker_cases
 
 /-- A message on the network of a prefix of `es` is a message on the network of `es`. -/

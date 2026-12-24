@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): the negations of the exists-trace lemmas `reachA`, `reachB`, `reachC`,
+  The negations of the exists-trace lemmas `reachA`, `reachB`, `reachC`,
   `reachDorC` and `reachDandC` of `examples/testParser/define.spthy`, which Tamarin falsifies,
   without hypotheses. Without `#ifdef` flags the theory has only the rules `testnoA` and `testnoB`,
   so no trace logs `A`, `B`, `C`, `D` or `DC`.

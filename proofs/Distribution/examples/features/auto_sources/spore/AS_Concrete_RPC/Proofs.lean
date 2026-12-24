@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D70): the lemma `secrecy` of
+  The lemma `secrecy` of
   `examples/features/auto-sources/spore/AS_Concrete_RPC.spthy` (BAN concrete Andrew Secure RPC),
-  proven with Bob DyLean's methodology, without hypotheses.
+  proven with DyLean's methodology, without hypotheses.
 
   The theory's equation `pred(succ(x)) = x` makes `succ` a transparent constructor (`Role.transp`).
   The labels, usages and predicates:
@@ -322,7 +322,7 @@ theorem reveal_both {trP : ProofTrace} (hinv : trP.Invariant) {A B : Bytes} {q :
   have hev := Trace.eventInv_of_eventLoggedAt ri q trP hinv hri _ hmem
   exact ⟨ri, hri, hev⟩
 
-/-- **`secrecy`**, proven with Bob DyLean's methodology: `K(m)` makes `m` publishable, so the
+/-- **`secrecy`**, proven with DyLean's methodology: `K(m)` makes `m` publishable, so the
     long-term key of `A` and `B` is corrupt: `Reveal(A, B)` or `Reveal(B, A)`, which come
     together. -/
 theorem secrecy_proof : secrecy := by

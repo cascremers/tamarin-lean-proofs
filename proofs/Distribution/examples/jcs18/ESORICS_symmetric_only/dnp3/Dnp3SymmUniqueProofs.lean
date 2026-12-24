@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `authed_sessions_unique` and `asdu_injective_agreement` of
+  `authed_sessions_unique` and `asdu_injective_agreement` of
   `examples/jcs18/ESORICS-symmetric-only/dnp3.spthy`, from the origin lemmas and `Linear`, without
   hypotheses and without labels.
 

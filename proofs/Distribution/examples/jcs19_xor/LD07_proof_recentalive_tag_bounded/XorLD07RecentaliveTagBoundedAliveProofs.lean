@@ -1,8 +1,8 @@
 /-
-  Design document §16: the lemma `alive_tag` of `examples/jcs19-xor/LD07_proof-recentalive-tag-bounded.spthy` (Tamarin's printed copy of
+  The lemma `alive_tag` of `examples/jcs19-xor/LD07_proof-recentalive-tag-bounded.spthy` (Tamarin's printed copy of
   `LD07.spthy`, proven as `XorLD07AliveProofs.lean` with the sums' arguments in the printed order; the RFID protocol
   LD07: a tag holds `k0 ⊕ ki` and answers a challenge `r1` with `h(r1 ⊕ k0 ⊕ ki)`; the reader sends
-  the next key as `ki ⊕ k(i+1)` and `h(k0 ⊕ k(i+1))`), proven with Bob DyLean's methodology,
+  the next key as `ki ⊕ k(i+1)` and `h(k0 ⊕ k(i+1))`), proven with DyLean's methodology,
   without hypotheses.
 
   The key `k0` of `Setup` is secret; every other fresh value is public, so `ki ⊕ k(i+1)` is
@@ -29,7 +29,7 @@ open LD07_proof_recentalive_tag_bounded
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-- Each fresh XOR component of the input already exists when the tag hashes it. -/
@@ -104,7 +104,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 theorem hh (x : Bytes) : h(x) = node "h" [x] := app_free sig_known rfl (by decide)
@@ -414,7 +414,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`alive_tag`**, proven with Bob DyLean's methodology: the reader's check
+/-- **`alive_tag`**, proven with DyLean's methodology: the reader's check
     `Eq(xoredhash, h(k ⊕ kp ⊕ r1))` holds (a restriction), and an accepted hash was a tag's, with
     the key `k`. -/
 theorem alive_tag_proof : alive_tag := by

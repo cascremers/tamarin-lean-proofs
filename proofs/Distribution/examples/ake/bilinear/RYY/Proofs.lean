@@ -1,7 +1,7 @@
 /-
-  Design document §14 item 33 (bilinear pairing, D153, D210) and §16: `key_secrecy_WPFS` of
+  `key_secrecy_WPFS` of
   `examples/ake/bilinear/RYY.spthy` (the identity-based key exchange RYY, UM-like), proven with
-  Bob DyLean's methodology and the base-aware label rule of pairing powers.
+  DyLean's methodology and the base-aware label rule of pairing powers.
 
   The protocol: the key generation center creates master keys `msk` (`!MSK`) and gives each agent `ID`
   the key `pmult(msk, hp(ID))` (`!LTK`). The initiator `A` sends `X = 'g'^~ex`, receives `Y` and
@@ -12,9 +12,9 @@
   The labels, usages and predicates:
   * a master key is corrupt once `MskRev()` is logged (any master key: `MskRev()` names none);
     ephemeral exponents are secret (the theory has no ephemeral reveal);
-  * points (`AppPreds.ptPub`, D153): the public scalars of the base point `hp(X)` are the single atoms
+  * points (`AppPreds.ptPub`): the public scalars of the base point `hp(X)` are the single atoms
     once `LtkRev(X)` is logged (`condPub`), as `Reveal_ltk` sends `pmult(msk, hp(X))`;
-  * powers by their base (`AppPreds.dhPubB`, D210, `bpPowB`): a pairing base `em(P, Q)` has the
+  * powers by their base (`AppPreds.dhPubB`, `bpPowB`): a pairing base `em(P, Q)` has the
     products of public scalars of `P` and `Q`, every other base (here `'g'`) the default public
     powers. So `em(hp(A), hp(B))^msk` is corrupt only if `msk` is, or `LtkRev(A)` or `LtkRev(B)` is
     logged (`dhPartB_em_atom`), although the attacker may know `em(hp(C), hp(D))^msk` for others;
@@ -25,8 +25,8 @@
   session the first is `'g'^(ex*ey)` of two secret exponents, which is not; without one, the second
   gives `MskRev()`, `LtkRev(A)` or `LtkRev(B)`.
 
-  Proven for this theory, not assumed (`#tamarin_disjointness`, D70): `BytesDisjoint` and
-  `TraceDisjoint` (design document §17).
+  Proven for this theory, not assumed (`#tamarin_disjointness`): `BytesDisjoint` and
+  `TraceDisjoint`.
 -/
 import Distribution.examples.ake.bilinear.RYY.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup
@@ -39,7 +39,7 @@ namespace RYY
 
 #tamarin_proof_traces roles [("kdf", Tamarin.Role.kdf)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the messages -/
@@ -163,16 +163,16 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_trace_invariant
 
-/-- The public powers by the base are closed under dropping known atoms (D210). -/
+/-- The public powers by the base are closed under dropping known atoms. -/
 instance : Tamarin.DHDrop := ⟨fun _ _ => Tamarin.dhDropAt_bpPowB (fun _ _ => rfl) (condPub_down _)
   (fun _ _ _ hf hd => .inr (defaultPub_drop hf fun a ha => (hd a ha).1))⟩
 
-/-- The public scalars of points and their pairings are closed (D153, D210). -/
+/-- The public scalars of points and their pairings are closed. -/
 instance : Tamarin.BPDrop := ⟨fun tr _ => .inr (Tamarin.bpDropAt_bpPowB rfl (fun _ _ => rfl) (condPub_down _) tr)⟩
 
 #tamarin_proof_attacker_bp
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 /-! ## Messages -/
@@ -511,7 +511,7 @@ theorem eph_secret {T : ProofTrace} {j : Nat} {x : Bytes} {E : ExecTrace} (h1 : 
   exact Label.not_isCorrupt_secret _ h
 
 /-- **The static key `em(hp(I), hp(R))^s` is corrupt only if the master key is, or the long-term key
-    of `I` or `R` was revealed** (the base-aware rule, D210): the public powers of the base
+    of `I` or `R` was revealed** (the base-aware rule): the public powers of the base
     `em(hp(I), hp(R))` are the products of public scalars of `hp(I)` and `hp(R)`. -/
 theorem stat_corrupt (hbd : BytesDisjoint) {T : ProofTrace} {E : ExecTrace} {I R s : Bytes} {j : Nat}
     (hs : mskOk s (T.prefix j)) (h : ((statOf I R s).label T).IsCorrupt E) :
@@ -538,7 +538,7 @@ theorem stat_corrupt (hbd : BytesDisjoint) {T : ProofTrace} {E : ExecTrace} {I R
     · exact .inr (hpt _ (.inl rfl) f hc)
     · exact .inr (hpt _ (.inr rfl) f hc)
 
-/-- **`key_secrecy_WPFS`**, proven with Bob DyLean's methodology: a known session key
+/-- **`key_secrecy_WPFS`**, proven with DyLean's methodology: a known session key
     `kdf(<Y^test, em(hp(I), hp(R))^msk, I, R, XI, XR>)` was revealed by a session with the same `kdf`
     argument (the test itself, or a matching session), or all components are corrupt. With a matching
     session, `Y = 'g'^m` and `Y^test = 'g'^(m*test)` of two secret exponents is not; without one, the

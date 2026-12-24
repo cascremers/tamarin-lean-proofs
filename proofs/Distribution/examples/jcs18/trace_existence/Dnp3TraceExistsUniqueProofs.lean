@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `sessions_unique` and `asdu_injective_agreement` of
+  `sessions_unique` and `asdu_injective_agreement` of
   `examples/jcs18/trace-existence.spthy` (Tamarin's export of `dnp3.spthy`'s model, with a rule
   `authority_asymm_priv_key_reveal` that never fires), from the origin lemmas and `Linear`, without
   hypotheses and without labels, as for `dnp3.spthy` (`Dnp3UniqueProofs`).

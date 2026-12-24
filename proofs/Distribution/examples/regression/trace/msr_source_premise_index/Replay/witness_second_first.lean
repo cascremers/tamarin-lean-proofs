@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `witness_second_first` of `examples/regression/trace/msr-source-premise-index.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.regression.trace.msr_source_premise_index.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `witness_second_first` of `examples/regression/trace/msr-source-premise-index.spthy`.
+-- The trace and its checks use `Distribution.examples.regression.trace.msr_source_premise_index.ReplayModel`.
 import Distribution.examples.regression.trace.msr_source_premise_index.ReplayModel
 
 set_option tamarin.corpusLemmas true

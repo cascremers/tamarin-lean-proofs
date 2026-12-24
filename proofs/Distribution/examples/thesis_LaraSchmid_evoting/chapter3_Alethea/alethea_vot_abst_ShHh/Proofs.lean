@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `indivVerif_b`, `indivVerif_v` and `Tall_As_Rec` of
+  `indivVerif_b`, `indivVerif_v` and `Tall_As_Rec` of
   `examples/thesis-LaraSchmid-evoting/chapter3_Alethea/alethea_vot_abst_ShHh.spthy`, without hypotheses.
 
   The single voter `'H1'` abstains: its vote in `AgSt_H0` (from `Setup`) is `'empty'`, and its device `D_1`

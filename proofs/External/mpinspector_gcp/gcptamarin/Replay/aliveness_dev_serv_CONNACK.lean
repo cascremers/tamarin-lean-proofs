@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `aliveness_dev_serv_CONNACK` of `corpus-large/mpinspector-gcp/gcptamarin.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `External.mpinspector_gcp.gcptamarin.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `aliveness_dev_serv_CONNACK` of `corpus-large/mpinspector-gcp/gcptamarin.spthy`.
+-- The trace and its checks use `External.mpinspector_gcp.gcptamarin.ReplayModel`.
 import External.mpinspector_gcp.gcptamarin.ReplayModel
 
 set_option tamarin.corpusLemmas true

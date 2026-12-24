@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `use` of `examples/regression/trace/partial-evaluation-replay.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.regression.trace.partial_evaluation_replay.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `use` of `examples/regression/trace/partial-evaluation-replay.spthy`.
+-- The trace and its checks use `Distribution.examples.regression.trace.partial_evaluation_replay.ReplayModel`.
 import Distribution.examples.regression.trace.partial_evaluation_replay.ReplayModel
 
 set_option tamarin.corpusLemmas true

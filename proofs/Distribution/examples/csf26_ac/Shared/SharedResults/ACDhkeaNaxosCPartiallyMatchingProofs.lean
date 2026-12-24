@@ -2,7 +2,7 @@ import Distribution.examples.csf26_ac.Shared.ACDhkeaNaxosCPartiallyMatchingProof
 import Distribution.examples.csf26_ac.Shared.Correspondence.ACDhkeaNaxosCPartiallyMatching
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.csf26_ac.Shared.ACDhkeaNaxosCPartiallyMatchingProofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.csf26_ac.Shared.ACDhkeaNaxosCPartiallyMatchingProofs` as statements of Tamarin's trace semantics. -/
 
 /-- `DHKEA_NAXOS_C_eCK_PFS_partially_matching.eCK_key_secrecy` of `examples/csf26-ac/fast/DHKEA_NAXOS_C_eCK_PFS_partially_matching.spthy`, `examples/csf26-ac/multiset-UD/dh/DHKEA_NAXOS_C_eCK_PFS_partially_matching.spthy` holds in Tamarin's trace semantics. -/
 theorem DHKEA_NAXOS_C_eCK_PFS_partially_matching.eCK_key_secrecy.holds :

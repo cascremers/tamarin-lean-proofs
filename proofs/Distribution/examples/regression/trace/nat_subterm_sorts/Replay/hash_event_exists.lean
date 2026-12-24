@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `hash_event_exists` of `examples/regression/trace/nat-subterm-sorts.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.regression.trace.nat_subterm_sorts.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `hash_event_exists` of `examples/regression/trace/nat-subterm-sorts.spthy`.
+-- The trace and its checks use `Distribution.examples.regression.trace.nat_subterm_sorts.ReplayModel`.
 import Distribution.examples.regression.trace.nat_subterm_sorts.ReplayModel
 
 set_option tamarin.corpusLemmas true

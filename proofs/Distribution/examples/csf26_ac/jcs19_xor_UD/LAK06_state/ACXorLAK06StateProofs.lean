@@ -1,13 +1,13 @@
 /-
-  Design document §14 item 38 (D204, D205): `helpingStackHash` and `helpingUpdateKey` of
+  `helpingStackHash` and `helpingUpdateKey` of
   `examples/csf26-ac/jcs19-xor-UD/LAK06_state.spthy`, the copy whose exclusive or is the user-defined AC
-  symbol `xorr` with unit `zeroo`, with Bob DyLean's labels: the proof of
+  symbol `xorr` with unit `zeroo`, with DyLean's labels: the proof of
   `Distribution/examples/csf18_xor/LAK06_state/XorLAK06StateCsf18Proofs.lean` ported (a sum of `xorr` is a generic node,
   `mkAC_Invariant`; the `_ac` proof setup; the original's `let`s `acceptreaderNew.x` and `acceptreaderOld.x`
   defined, written out as the printed rules have them). Lake builds this copy of `LAK06_state` independently to avoid name collisions. The original's description follows.
 -/
 /-
-  Design document §16: the lemmas `helpingStackHash` and `helpingUpdateKey` of `examples/csf18-xor/LAK06_state.spthy`, a copy of
+  The lemmas `helpingStackHash` and `helpingUpdateKey` of `examples/csf18-xor/LAK06_state.spthy`, a copy of
   `examples/features/xor/LAK06_state.spthy` (the paper's copy, whose lemmas differ only in their attributes), proven as for `LAK06_state`
   (`Distribution/examples/jcs19_xor/LAK06_state/XorLAK06StateProofs.lean`), without hypotheses.
 
@@ -31,7 +31,7 @@ namespace LAK06_state
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 instance preds : AppPreds where
@@ -93,7 +93,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant_ac
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit_ac
 
 theorem hh (x : Bytes) : h(x) = node "h" [x] := TamarinDyLean.app_of_freeSym sig (by decide) _
@@ -310,7 +310,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`helpingStackHash`**, proven with Bob DyLean's methodology: the keys of `Key` and `Update`
+/-- **`helpingStackHash`**, proven with DyLean's methodology: the keys of `Key` and `Update`
     are hashes, by the action invariant. -/
 theorem helpingStackHash_proof : helpingStackHash := by
   intro tr h _ _
@@ -321,7 +321,7 @@ theorem helpingStackHash_proof : helpingStackHash := by
   · obtain ⟨ri, -, -, hk⟩ := act_inv hinv hi
     exact hk
 
-/-- **`helpingUpdateKey`**, proven with Bob DyLean's methodology: `Key(k, r)` names a stored key,
+/-- **`helpingUpdateKey`**, proven with DyLean's methodology: `Key(k, r)` names a stored key,
     whose `Update(k, r)` was logged before (the action invariant). -/
 theorem helpingUpdateKey_proof : helpingUpdateKey := by
   intro tr h _ _ k r i hi

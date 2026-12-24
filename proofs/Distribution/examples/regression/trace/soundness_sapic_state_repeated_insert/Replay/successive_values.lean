@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `successive_values` of `examples/regression/trace/soundness-sapic-state-repeated-insert.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.regression.trace.soundness_sapic_state_repeated_insert.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `successive_values` of `examples/regression/trace/soundness-sapic-state-repeated-insert.spthy`.
+-- The trace and its checks use `Distribution.examples.regression.trace.soundness_sapic_state_repeated_insert.ReplayModel`.
 import Distribution.examples.regression.trace.soundness_sapic_state_repeated_insert.ReplayModel
 
 set_option tamarin.corpusLemmas true

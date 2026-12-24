@@ -1,15 +1,15 @@
 /-
-  Design document §14 item 38 (D204): `Login_reachable` of
+  `Login_reachable` of
   `examples/csf26-ac/multiset-UD/YubiSecure_KS_STM12/Yubikey_multiset.spthy` (and its identical copy in
   `fast/`), the copy whose multiset union is the user-defined AC symbol `add`, on the replay's trace (the
-  replay's witness, `.corpus/…/Yubikey_multiset.replay.Login_reachable.lean`): as for the original
+  witness for `Login_reachable`): as for the original
   (`Distribution/examples/related_work/YubiSecure_KS_STM12/Yubikey_multiset/YubikeyMultisetReplayProofs.lean`), the restriction `smaller` needs the witness
   `z = '1'` of `Smaller('1', add('1', '1'))`. The original's description follows.
 -/
 /-
-  Design document §16 (D70): `Login_reachable` of
+  `Login_reachable` of
   `examples/related_work/YubiSecure_KS_STM12/Yubikey_multiset.spthy`, an exists-trace lemma that
-  Tamarin verifies, on the trace of the replay (design document §14, item 25). The replay cannot
+  Tamarin verifies, on the trace of the replay. The replay cannot
   prove it: the restriction `smaller` (`Smaller(a, b) ==> Ex z. a + z = b`) needs a witness `z`
   modulo AC, which `TamarinDyLean.ev` does not search. On the trace, the one `Smaller` action is
   `Smaller('1', '1' + '1')`, with `z = '1'`.

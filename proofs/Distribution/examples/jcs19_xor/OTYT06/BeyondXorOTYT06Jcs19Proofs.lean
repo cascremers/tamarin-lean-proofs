@@ -1,9 +1,8 @@
 /-
-  Beyond Tamarin (improvement item 20, D267): `helping_reader_start`, `helping_keys_disjoint_challenge`
+  `helping_reader_start`, `helping_keys_disjoint_challenge`
   and `helping_keys_disjoint_DD` of `examples/jcs19-xor/OTYT06.spthy`, on which Tamarin times out within
   the corpus's limits (`results/replay.tsv` status `tamarin-timeout`), with the origins of stored facts
-  of `XorOTYT06Jcs19Proofs` (the origin kit, D82), without hypotheses (D70); listed in
-  the historical `beyond.tsv` inventory.
+  of `XorOTYT06Jcs19Proofs` (the origin kit), without hypotheses.
 
   A `Reader` fact descends from the one `Setup` (`helping_reader_start`, as `helping_tag_start`).
   Keys are fresh values of `Setup` and `reader2`, challenges of `reader1`, and fresh values of

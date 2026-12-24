@@ -1,14 +1,14 @@
 /-
-  Design document §14 item 31, §16 (D70, D152, D208): `cannot_obtain_key` of
+  `cannot_obtain_key` of
   `examples/sapic/fast/feature-predicates/decwrap-destr-manual.spthy`, on Tamarin's translation of
-  the processes, proven with Bob DyLean's methodology, without hypotheses. (The theory is named
+  the processes, proven with DyLean's methodology, without hypotheses. (The theory is named
   `DecWrapDestr`, as the other `decwrap-destr` theories, so Lake builds it separately.)
 
   The theory is `decwrap-destr-restrict` with the check written by hand: the decryption process logs
   the event `IsTrue(encSucc(c, k))`, and the restriction `True_is_true` asks that its argument is
   `true`. The proof is that of `Distribution/examples/sapic/fast/feature_predicates/decwrap_destr_restrict/Proofs.lean` (see there), with
   `True_is_true` in `P` in place of the `if`'s restriction. The builtin's `sdec(senc_u(x, y), y) = x`
-  over the renamed user `senc_u` (D72) is handled by `TamarinDyLean/ProtocolProofs/RenamedDest.lean` (D208).
+  over the renamed user `senc_u` is handled by `TamarinDyLean/ProtocolProofs/RenamedDest.lean`.
 -/
 import Distribution.examples.sapic.fast.feature_predicates.decwrap_destr_manual.Theory
 import Distribution.Shared.SAPIC.TraceLemmas
@@ -22,7 +22,7 @@ namespace DecWrapDestr
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the encryption predicate -/
@@ -159,10 +159,10 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant_dest
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit_dest
 
--- origin and uniqueness lemmas, and the stored premises of rule steps (D82)
+-- origin and uniqueness lemmas, and the stored premises of rule steps
 #sapic_origin_kit
 
 /-! ## Messages -/
@@ -669,7 +669,7 @@ local macro "rule_cases " h:ident hm:ident : tactic => `(tactic| (
     pair_inj, pub_eq_pub] at $hm:ident; done)))
 
 /-- **Each handle gets the attribute `dec` once**: only the step that creates the handle inserts
-    it, and two such steps with the same (fresh) handle are one (`unique_h.1`, D82). -/
+    it, and two such steps with the same (fresh) handle are one (`unique_h.1`). -/
 theorem decOnce {tr : ExecTrace} (h : tr.Reachable transition) (hlin : Linear Action tr) : DecOnce tr := by
   obtain ⟨es, rfl, hes⟩ := build_of_reachable trace_disjoint h
   have hl := (linear_build trace_disjoint es).1 hlin

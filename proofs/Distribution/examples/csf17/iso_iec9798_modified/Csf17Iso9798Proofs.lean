@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `commit_unique` and `token_compromise_source` of `examples/csf17/iso-iec9798-modified.spthy`,
+  `commit_unique` and `token_compromise_source` of `examples/csf17/iso-iec9798-modified.spthy`,
   without hypotheses (from the origin lemmas, no invariant).
 
   `commit_unique`: a commitment `sign(<'commit', pkB, pkA, ni>, ~newtok)` contains the fresh value

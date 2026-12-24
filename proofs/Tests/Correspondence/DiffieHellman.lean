@@ -1,6 +1,6 @@
 /-
   Tests of `#tamarin_semantics_iff` for theories with the built-ins `diffie-hellman` and
-  `bilinear-pairing` (design document §15.8): the theorem `semantics_iff_dsl` covers them, alone and
+  `bilinear-pairing`: the theorem `semantics_iff_dsl` covers them, alone and
   together with `multiset` and `xor`, and the command proves its hypotheses for each theory, and
   `L.semantics_iff` for each lemma `L`, without hypotheses and with Lean's standard axioms only.
 

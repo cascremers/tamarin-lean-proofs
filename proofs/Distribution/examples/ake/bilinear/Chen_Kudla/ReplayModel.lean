@@ -1,6 +1,5 @@
--- The theory of `examples/ake/bilinear/Chen_Kudla.spthy` for the modules of its replayed lemmas in `Replay/`
--- (spthy2lean replay, D398). Regenerate instead of editing.
-/- The spthy file from `Chen_Kudla.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+-- The theory of `examples/ake/bilinear/Chen_Kudla.spthy` for the modules of its replayed lemmas in `Replay/`.
+/- The spthy file from `Chen_Kudla.spthy`, verbatim. -/
 import TamarinDyLean.Replay.Semantics
 
 open Tamarin.DSL

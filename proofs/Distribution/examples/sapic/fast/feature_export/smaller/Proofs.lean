@@ -1,7 +1,6 @@
 /-
-  Design document §16.w (D70, D99): `Ahappens` of `examples/sapic/fast/feature-export/smaller.spthy`,
-  an exists-trace lemma that Tamarin verifies, on the trace of the replay (design document §14,
-  item 25), for Tamarin's translation of the process (D99). The replay cannot prove it: the
+  `Ahappens` of `examples/sapic/fast/feature-export/smaller.spthy`,
+  an exists-trace lemma that Tamarin verifies, on the trace of the replay, for Tamarin's translation of the process. The replay cannot prove it: the
   restriction `Restr_ifSmallerxy_0_11_1` (`Restr_…(x, x.1) ==> Ex z. x = z ++ x.1`, from the
   process's `if Smaller(x, y)`) needs a witness `z` modulo AC, which `TamarinDyLean.ev` does not
   search. On the trace, its one action is `Restr_…('?x' ++ '?z', '?x')`, with `z = '?z'`.

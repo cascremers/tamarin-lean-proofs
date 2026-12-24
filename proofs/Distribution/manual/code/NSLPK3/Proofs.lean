@@ -1,5 +1,5 @@
 /-
-  Beyond Tamarin (improvement item 20, D268): the proof below, copied from
+  The proof below, copied from
   `Distribution/examples/classic/NSLPK3/Proofs.lean` except for this comment and the import, checked against
   `manual/code/NSLPK3.spthy` (the manual's copy), which is `examples/classic/NSLPK3.spthy` up to
   the layout of its rules, without the sources lemma `types` and the lemmas `injective_agree` and
@@ -10,14 +10,13 @@
   `tamarin-timeout`): without the sources lemma its backward search meets partial deconstructions
   that it cannot close. The translator omits sources lemmas anyway (they mention `KU`), and the
   proof never used one: invariants on labels and stored facts do the work of a sources lemma. The
-  sibling's `injective_agree_proof` is left out: this copy has no such lemma. Listed in
-  the historical `beyond.tsv` inventory; coverage counts in-scope lemmas only (D80).
+  sibling's `injective_agree_proof` is left out: this copy has no such lemma.
 
   The sibling's comment follows.
 -/
 /-
-  Design document §16, step 4 (D48): the lemmas `nonce_secrecy` and `injective_agree` of
-  `examples/classic/NSLPK3.spthy` (Needham-Schroeder-Lowe), proven with Bob DyLean's
+  The lemmas `nonce_secrecy` and `injective_agree` of
+  `examples/classic/NSLPK3.spthy` (Needham-Schroeder-Lowe), proven with DyLean's
   methodology. (`NSLPK3Proofs.lean` proves `nonce_secrecy` with the safety invariant.)
 
   The labels, usages and predicates:
@@ -42,7 +41,7 @@ namespace NSLPK3
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the messages -/
@@ -154,7 +153,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -571,7 +570,7 @@ theorem run_corrupt {A B : Bytes} {tr : ExecTrace} (h : (runLabel A B).IsCorrupt
   simp only [runLabel, Label.isCorrupt_join] at h
   exact h
 
-/-- **`nonce_secrecy`**, proven with Bob DyLean's methodology: `Secret(A, B, s)` gives `s` the
+/-- **`nonce_secrecy`**, proven with DyLean's methodology: `Secret(A, B, s)` gives `s` the
     label of the run between `A` and `B`, and `K(s)` would make it publishable. -/
 theorem nonce_secrecy_proof : nonce_secrecy := by
   intro tr h _ _ ⟨A, B, s, i, hi, ⟨j, hj⟩, hA, hB⟩

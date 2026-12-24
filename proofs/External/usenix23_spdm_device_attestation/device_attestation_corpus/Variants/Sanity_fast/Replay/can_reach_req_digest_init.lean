@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `can_reach_req_digest_init` of `corpus-large/usenix23-spdm-device-attestation/device_attestation_corpus+Sanity+fast.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `External.usenix23_spdm_device_attestation.device_attestation_corpus.Variants.Sanity_fast.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `can_reach_req_digest_init` of `corpus-large/usenix23-spdm-device-attestation/device_attestation_corpus+Sanity+fast.spthy`.
+-- The trace and its checks use `External.usenix23_spdm_device_attestation.device_attestation_corpus.Variants.Sanity_fast.ReplayModel`.
 import External.usenix23_spdm_device_attestation.device_attestation_corpus.Variants.Sanity_fast.ReplayModel
 
 set_option tamarin.corpusLemmas true

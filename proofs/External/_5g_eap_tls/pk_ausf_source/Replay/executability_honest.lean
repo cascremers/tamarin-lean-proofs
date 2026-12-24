@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `executability_honest` of `corpus-large/5g-eap-tls/pk_ausf_source.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `External._5g_eap_tls.pk_ausf_source.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `executability_honest` of `corpus-large/5g-eap-tls/pk_ausf_source.spthy`.
+-- The trace and its checks use `External._5g_eap_tls.pk_ausf_source.ReplayModel`.
 import External._5g_eap_tls.pk_ausf_source.ReplayModel
 
 set_option tamarin.corpusLemmas true

@@ -1,15 +1,14 @@
 /-
-  Design document §14 item 31 (D99, D219, D220): `auth` of
+  `auth` of
   `examples/sapic/export/KEMTLS/kemtls-noaead.spthy` (KEMTLS without authenticated encryption: a user
   `leak(senc(m, sk)) = m` reveals every plaintext), on Tamarin's translation of the processes (75 rules),
-  with Bob DyLean's methodology, without hypotheses.
+  with DyLean's methodology, without hypotheses.
 
-  Generated from the proof of `kemtls.spthy` (`Distribution/examples/sapic/export/KEMTLS/kemtls/Proofs.lean`) by
-  `scripts/gen_kemtls_proofs.py`: the same labels, predicates and lemmas, see there. The differences:
+  Generated from the proof of `kemtls.spthy` (`Distribution/examples/sapic/export/KEMTLS/kemtls/Proofs.lean`): the same labels, predicates and lemmas, see there. The differences:
   * the model has no compromise: the server keys `~skS` and the client's KEM secret `sss` are secret
     (`kL = Label.secret`), and `auth` says that `AcceptS()` was logged before `AcceptP()`;
-  * the user's `senc` (renamed `senc_u`, D72) has the role `recSig`: `senc_u(m, k)` has `m`'s label, so
-    `sdec(senc_u(x, k), k) = x` and `leak(senc_u(m, sk)) = m` are `DeepEqs.lean`'s equations (D212), and
+  * the user's `senc` (renamed `senc_u`) has the role `recSig`: `senc_u(m, k)` has `m`'s label, so
+    `sdec(senc_u(x, k), k) = x` and `leak(senc_u(m, sk)) = m` are `DeepEqs.lean`'s equations, and
     the plaintexts are publishable, as in the copy with AEAD (there by the encryption predicate). The proof
     needs no secrecy of a ciphertext: the client's check of `SF = hmac(fks, CHCKC)` relies on the KEM
     secret `sss` alone.
@@ -30,15 +29,15 @@ namespace KEMTLS
   DY.PersistentGlobalState.State (Tamarin.LFact Fact),
   DY.ProtocolEvent (Tamarin.RuleInstance Action)
 
-/-- The roles (D219, D220): `kemenc` and `hmac` are MACs, `kempk` a key derivation (with the public
-    label), `senc_u` a signature that reveals its message (D212), and the private `cert` has none (its label
+/-- The roles: `kemenc` and `hmac` are MACs, `kempk` a key derivation (with the public
+    label), `senc_u` a signature that reveals its message, and the private `cert` has none (its label
     is `privLabel`). -/
 instance : Tamarin.AppRoles :=
   { role := fun f => if f = "cert" then none else
       Tamarin.rolesWith sig [("kemenc", .mac), ("hmac", .mac), ("kempk", .kdf), ("senc_u", .recSig)] f,
     priv := Tamarin.privOf sig }
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels and predicates -/
@@ -62,13 +61,13 @@ theorem SrvKey.later {k : Bytes} {tr1 tr2 : ExecTrace} (hle : tr1 ≤ tr2) (h : 
 /-- The label of the server keys and of the client's KEM secrets: secret (no compromise). -/
 def kL : Label := Label.secret
 
-/-- The label of a certificate `cert(m)`: corrupt iff `m = kempk(k)` for a server's key `k` (D220). -/
+/-- The label of a certificate `cert(m)`: corrupt iff `m = kempk(k)` for a server's key `k`. -/
 def certL : List Bytes → Label
   | [m] => { IsCorrupt := fun tr => ∃ k, m = node "kempk" [k] ∧ SrvKey k tr,
              isCorrupt_mono := fun _ _ hle ⟨k, hm, hk⟩ => ⟨k, hm, hk.later hle⟩ }
   | _ => Label.secret
 
-/-- The MAC predicate of an encapsulation `kemenc(x, kempk(k))`: `x`'s label flows to `k`'s (D219). -/
+/-- The MAC predicate of an encapsulation `kemenc(x, kempk(k))`: `x`'s label flows to `k`'s. -/
 def KemOK [Bytes.WellFormed.Def] [Bytes.usage.Def] [Bytes.label.Def] (x m : Bytes) (tr : ProofTrace) : Prop :=
   ∀ k, m = node "kempk" [k] → k.WellFormed tr ∧ (x.label tr).CanFlow (k.label tr) tr.erase
 
@@ -109,7 +108,7 @@ instance predsLater [Bytes.Invariants.Def] : AppPredsLater where
 
 #tamarin_proof_bytes
 
-/-! ## The equations keep publishability (D219, D220) -/
+/-! ## The equations keep publishability -/
 
 theorem kemenc_role : AppRoles.role "kemenc" = some .mac := by decide
 theorem hmac_role : AppRoles.role "hmac" = some .mac := by decide
@@ -128,7 +127,7 @@ theorem kempk_pub {k : Bytes} {tr : ProofTrace} (h : k.Invariant tr) : (node "ke
 theorem kemKeys : sig.rules.all (fun r => r.kemKey?.all (· == "kempk")) = true := by decide
 theorem privTs : sig.rules.all (fun r => r.privT?.all (· == "cert")) = true := by decide
 
-/-- The MAC predicate of an encapsulation lets its plaintext's label flow to the key's (D219). -/
+/-- The MAC predicate of an encapsulation lets its plaintext's label flow to the key's. -/
 theorem kem_flow : ∀ r ∈ sig.rules, ∀ K, r.kemKey? = some K → KemFlow K := by
   intro r hr K hK
   have := List.all_eq_true.1 kemKeys r hr
@@ -138,7 +137,7 @@ theorem kem_flow : ∀ r ∈ sig.rules, ∀ K, r.kemKey? = some K → KemFlow K 
   intro tr x k hm
   exact (hm.1 k rfl).2
 
-/-- A corrupt certificate `cert(m)` has a public key `m = kempk(k)` (D220). -/
+/-- A corrupt certificate `cert(m)` has a public key `m = kempk(k)`. -/
 theorem privT_flow : ∀ r ∈ sig.rules, ∀ c, r.privT? = some c → PrivTFlow c := by
   intro r hr c hc
   have := List.all_eq_true.1 privTs r hr
@@ -355,7 +354,7 @@ theorem kemencPubX {x p : Bytes} {tr : ProofTrace} (hx : x.Publishable tr) (hp :
     (kemenc(x, p)).Publishable tr := by
   rw [fs_kemenc]; exact mac_publishable kemenc_role (by decide) hx.1 hp (.inr hx)
 
-/-- **The client's encapsulation** `kemenc(sss, pks)` of its secret under a server's key (D219). -/
+/-- **The client's encapsulation** `kemenc(sss, pks)` of its secret under a server's key. -/
 theorem kemencHonest {s p : Bytes} {tr : ProofTrace} (hs : KK s tr) (hp : SrvPk p tr) :
     (kemenc(s, p)).Publishable tr := by
   obtain ⟨k, rfl, hk⟩ := hp
@@ -396,7 +395,7 @@ theorem fstPub_senc {x k : Bytes} {tr : ProofTrace} (h : FstPub ⟪senc_u(x, k),
   obtain ⟨rfl, -⟩ := tuple2_inj he
   exact sencPlain ha
 
-/-- The server's certificate `cert(kempk(~skS))` (D220). -/
+/-- The server's certificate `cert(kempk(~skS))`. -/
 theorem certPub {k : Bytes} {tr : ProofTrace} (hk : KK k tr) (hs : SrvKey k tr.erase) :
     (cert(kempk(k))).Publishable tr := by
   rw [fs_cert, fs_kempk]
@@ -405,7 +404,7 @@ theorem certPub {k : Bytes} {tr : ProofTrace} (hk : KK k tr) (hs : SrvKey k tr.e
   intro trL hL _
   exact ⟨k, rfl, hs.later hL⟩
 
-/-- **A publishable certificate `cert(m)` is a server's**: `m = kempk(k)` for a server key `k` (D220). -/
+/-- **A publishable certificate `cert(m)` is a server's**: `m = kempk(k)` for a server key `k`. -/
 theorem srvPk_of_cert {m : Bytes} {trP : ProofTrace} (hinv : trP.Invariant) (h : (cert(m)).Publishable trP) :
     SrvPk m trP := by
   rw [fs_cert] at h

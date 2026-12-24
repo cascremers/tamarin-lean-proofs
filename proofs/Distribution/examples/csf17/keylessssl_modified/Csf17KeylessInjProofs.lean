@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `injectivity` of `examples/csf17/keylessssl-modified.spthy`, from the
+  `injectivity` of `examples/csf17/keylessssl-modified.spthy`, from the
   origin lemmas, `Linear` and the restriction `Eq_testing`, without hypotheses; the argument of
   `CounterProtocolInjProofs`.
 

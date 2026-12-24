@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D70): the lemma `secrecy` of
+  The lemma `secrecy` of
   `examples/features/auto-sources/tamarin-repo/sapic/NSL/nsl-no_as-untagged.spthy` (SAPIC's
-  Needham-Schroeder-Lowe without tags and without a key server), proven with Bob DyLean's
+  Needham-Schroeder-Lowe without tags and without a key server), proven with DyLean's
   methodology, without hypotheses.
 
   The agents have no names: an initiator `A` accepts any `pk(xB)` from the network as its peer's
@@ -13,7 +13,7 @@
   (`keyLab`). Entries below a trace's length stay as they are, so the label is monotone; `A`'s
   states record that the position `p + 2` of its peer key is already in the trace once `A` uses
   it (`Dec`). With an honest peer, `stored_inv` reads `xB`'s label off `State_211(xB)`'s invariant,
-  and the origin lemma of `State_211` (D82) places the honest responder's key at `p + 2`.
+  and the origin lemma of `State_211` places the honest responder's key at `p + 2`.
 
   Honest keys (of `A` and `B`) have one usage; their encryption predicate says that an honest
   encryption that is not publishable is message 3, `<nb, k>` with a fresh `k`. Messages 1 and 2
@@ -30,7 +30,7 @@ namespace NeedhamSchroeder
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the encryption predicate -/
@@ -152,10 +152,10 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
--- origin and uniqueness lemmas, and the stored premises of rule steps (D82)
+-- origin and uniqueness lemmas, and the stored premises of rule steps
 #tamarin_origin_kit
 
 /-! ## Messages -/
@@ -440,7 +440,7 @@ theorem newSkB_ok : RuleInv new_skB_21 (fun _ _ => (fun b => keyLab b, keyUsage)
   rule_concs new_skB_21
   exact lift3 hle (hfr 0 (by decide))⟩
 
-/-- `HonestB(pk(skB))`: `State_211(skB)` is stored (`RuleInvP`, D81). -/
+/-- `HonestB(pk(skB))`: `State_211(skB)` is stored (`RuleInvP`). -/
 theorem honestB_ok : RuleInvP event_HonestBpkskB_211 (fun _ _ => (fun _ => Label.pub, fun _ => Usage.nothing)) := ⟨by
   intro σ hs fr tr _ _ _ _ hlen hprems hst
   have h1 : skBOk σ.skB tr := hprems (Prem.linear (LFact.user (Fact.State_211 σ.skB))) (by simp [event_HonestBpkskB_211])

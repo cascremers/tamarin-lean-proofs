@@ -1,6 +1,6 @@
 /-
-  Design document §16 (D70): `detect_sound` of `examples/csf17/counter-protocol.spthy`, combining
-  Bob DyLean's labels with the origin lemmas and `Linear`, without hypotheses.
+  `detect_sound` of `examples/csf17/counter-protocol.spthy`, combining
+  DyLean's labels with the origin lemmas and `Linear`, without hypotheses.
 
   Labels: an agent key `k` is corrupt once `Compromise(pk(k))` is logged. The signature predicate
   says that a signed `<'2', pkI, pkR, ni, nr, src>` is the initiator's (`Session('I', …)` was
@@ -29,7 +29,7 @@ namespace counter_example
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-- The initiator sent `<'2', pkI, pkR, ni, nr, src>`. -/
@@ -118,7 +118,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 theorem hpk (x : Bytes) : pk(x) = node "pk" [x] := app_free sig_known rfl (by decide)
@@ -1110,7 +1110,7 @@ theorem detect_sound_proof : detect_sound := by
   subst hab
   exact hres.2.1 _ _ t1 (cv' hineq) rfl
 
-/-- **`unmatching_implies_detect_with_R_uncompromised`**, proven with Bob DyLean's methodology: the
+/-- **`unmatching_implies_detect_with_R_uncompromised`**, proven with DyLean's methodology: the
     responder's session at `t1` checked the initiator's signature on `m2`, so (its action invariant)
     the initiator logged the same session, or the initiator's key is compromised. -/
 theorem unmatching_implies_detect_with_R_uncompromised_proof : unmatching_implies_detect_with_R_uncompromised := by

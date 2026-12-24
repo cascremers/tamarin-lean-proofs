@@ -2,7 +2,7 @@ import Distribution.examples.loops.RFID_Simple.Proofs
 import Distribution.examples.loops.RFID_Simple.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.loops.RFID_Simple.Proofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.loops.RFID_Simple.Proofs` as statements of Tamarin's trace semantics. -/
 
 /-- `RFID_Simple.Device_Init_Use_Set` of `examples/features/auto-sources/tamarin-repo/loops/RFID_Simple.spthy`, `examples/loops/RFID_Simple.spthy` holds in Tamarin's trace semantics. -/
 theorem RFID_Simple.Device_Init_Use_Set.holds :

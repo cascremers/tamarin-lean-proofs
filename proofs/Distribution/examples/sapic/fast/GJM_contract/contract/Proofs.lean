@@ -1,8 +1,8 @@
 /-
-  Design document §14 item 31, §16 (D70, D152, D208, D217): the lemma `aborted_and_resolved_exclusive`
+  The lemma `aborted_and_resolved_exclusive`
   of `examples/sapic/fast/GJM-contract/contract.spthy` (the contract-signing protocol of Garay,
   Jakobsson and MacKenzie, as a SAPIC process with a trusted party), on Tamarin's translation of the
-  processes, proven with Bob DyLean's methodology, without hypotheses.
+  processes, proven with DyLean's methodology, without hypotheses.
 
   `AbortCert(ct)` and `ResolveCert(ct)` are logged by the witnesses for a signature of the TTP that
   they received. By the labels (`SapicGjmContractSetup`, `SapicGjmContractRules`), the TTP's key is
@@ -18,7 +18,7 @@
     check_getmsg(xsig2, pk2)` has `xsig1 = sign(pk(x), x)`, `xsig2 = sign(pk(x), y)` and the contract
     `pk(x)`; it is the answer of a `Resolve2` or `Resolve1` section for `pk(x)`, by that section's check
     `checkpcs(ct', …, pcs(sign(ct', …), …)) = true` (`resolve_answer`).
-  * **The store and the locks** (`TamarinDyLean/ProtocolProofs/SapicLocks.lean`, D217). Each answer's section locked
+  * **The store and the locks** (`TamarinDyLean/ProtocolProofs/SapicLocks.lean`). Each answer's section locked
     `ct`, found no entry for it (`IsNotSet(ct)`), inserted, and unlocked (`secA`, `secR2`, `secR1`, back
     from the stored state before the output). Two such sections with different lock names do not
     overlap (`locking_k`: the earlier one's unique unlock comes before the later lock), so the later
@@ -37,7 +37,7 @@ open Tamarin.Notation
 
 namespace Contract
 
--- origin lemmas of the sections' state facts (D82, D216)
+-- origin lemmas of the sections' state facts
 #tamarin_origin_kit origin_State_1111111112111 origin_State_111111111211 origin_State_11111111121
   origin_State_1111111112 origin_State_111111111
   origin_State_11112111111112111 origin_State_1111211111111211 origin_State_111121111111121

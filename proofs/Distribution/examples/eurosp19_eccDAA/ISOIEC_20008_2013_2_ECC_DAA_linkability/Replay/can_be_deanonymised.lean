@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `can_be_deanonymised` of `examples/eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.linkability.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA_linkability.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `can_be_deanonymised` of `examples/eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.linkability.spthy`.
+-- The trace and its checks use `Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA_linkability.ReplayModel`.
 import Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA_linkability.ReplayModel
 
 set_option tamarin.corpusLemmas true

@@ -2,7 +2,7 @@ import Distribution.examples.sapic.export.SSH.ssh_with_one_forwarding.SapicBigSs
 import Distribution.examples.sapic.export.SSH.ssh_with_one_forwarding.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.sapic.export.SSH.ssh_with_one_forwarding.SapicBigSshOneFwdProofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.sapic.export.SSH.ssh_with_one_forwarding.SapicBigSshOneFwdProofs` as statements of Tamarin's trace semantics. -/
 
 /-- `SSH.injPS` of `examples/sapic/export/SSH/ssh-with-one-forwarding.spthy` holds in Tamarin's trace semantics. -/
 theorem SSH.injPS.holds :

@@ -1,4 +1,4 @@
-/- The spthy file from `device_attestation_corpus.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `device_attestation_corpus.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

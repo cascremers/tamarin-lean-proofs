@@ -1,6 +1,6 @@
 /-
   Tamarin's SAPIC translation reads a user event `Init()` as the action of its own `Init` rule
-  (`SapicClashInit.spthy`, scan 2, SAPIC track).
+  (`SapicClashInit.spthy`).
 
   The process `!(in(x); event Init(); event Got(x))` reaches `Got` after one input. The translation logs
   `Init()` in its `Init` rule, which starts the process, and restricts traces to one `Init()`
@@ -8,7 +8,7 @@
   `Init()`, and Tamarin (default options, no well-formedness warning) falsifies `one_got` and `two_got`.
   Lean agrees on the translation (below); with the event renamed `Start()` both lemmas hold
   (`SapicClashInitRenamedProofs`, Lean-checked on the translation). A translation that differs from the
-  process semantics (D99 trusts it), not a conflict between Tamarin and Lean.
+  process semantics, not a conflict between Tamarin and Lean.
 
   `Got(x)` is logged by `eventGotx_0_111`, which consumed `State_111(x)`, stored by the user event's step
   `eventInit_0_11` (action `Init()`); going back along the state facts (`in`, the replication, `p_0_`) to

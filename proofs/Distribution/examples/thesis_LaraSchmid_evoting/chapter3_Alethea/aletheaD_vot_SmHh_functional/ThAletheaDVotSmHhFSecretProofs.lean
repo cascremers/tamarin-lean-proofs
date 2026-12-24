@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): the lemma `secretSskD` of `examples/thesis-LaraSchmid-evoting/chapter3_Alethea/aletheaD_vot_SmHh_functional.spthy`, proven with Bob DyLean's
+  The lemma `secretSskD` of `examples/thesis-LaraSchmid-evoting/chapter3_Alethea/aletheaD_vot_SmHh_functional.spthy`, proven with DyLean's
   methodology, without hypotheses. The long-term key of `X` (rule `publickeyinfrastructure`)
   has the label that is corrupt iff `X = 'S'`: the malicious server's key is published by `Setup`. The devices' keys are fresh values of
   `Setup` with the label `secret`; they sign the ballots, and the signature predicate allows any
@@ -17,7 +17,7 @@ namespace aletheaD_vot_SmHh_functional
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 instance preds : AppPreds where
@@ -72,7 +72,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 theorem hpk (x : Bytes) : pk(x) = node "pk" [x] := app_free sig_known rfl (by decide)
@@ -330,7 +330,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`secretSskD`**, proven with Bob DyLean's methodology: a known device key would have a
+/-- **`secretSskD`**, proven with DyLean's methodology: a known device key would have a
     corrupt label, but its label is `secret`. -/
 theorem secretSskD_proof : secretSskD := by
   intro tr h _ _ sskD i hi ⟨j, hj⟩
@@ -341,7 +341,7 @@ theorem secretSskD_proof : secretSskD := by
     ← label_trP (Bytes.wellFormed_of_invariant _ _ hki), hkl] at hc
   exact Label.not_isCorrupt_secret _ hc
 
-/-- **`secretRandomness`**, proven with Bob DyLean's methodology: the randomness of the
+/-- **`secretRandomness`**, proven with DyLean's methodology: the randomness of the
     device's encryption has the label `secret` (an encryption is publishable without it). -/
 theorem secretRandomness_proof : secretRandomness := by
   intro tr h _ _ r i hi ⟨j, hj⟩

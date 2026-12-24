@@ -1,9 +1,9 @@
 /-
-  Design document §16: the lemma `recentalive_reader` of `examples/features/xor/obsolete/CHx.spthy`
+  The lemma `recentalive_reader` of `examples/features/xor/obsolete/CHx.spthy`
   (a variant of CH07 whose tag sends `lh(rot(id, H))` and whose reader answers `rh(rot(id, H))`),
-  proven with Bob DyLean's methodology, without hypotheses.
+  proven with DyLean's methodology, without hypotheses.
 
-  `lh` and `rh` are one-way functions (the role `hash`, D86). The identity `id` is secret, so the
+  `lh` and `rh` are one-way functions (the role `hash`). The identity `id` is secret, so the
   attacker cannot build `rot(id, H)`: an `lh(rot(id, H))` is a tag's (a step with
   `Challenge(r2, 'Tag')`), an `rh(rot(id, H))` a reader's (a step with `Response(k, 'Reader')` for
   the key `k` of `id`, after a tag's `Challenge`, as the reader received a tag's `lh`).
@@ -18,10 +18,10 @@ open Tamarin.Notation
 
 namespace CHx
 
--- `lh` and `rh` are one-way functions (design document §16, D86)
+-- `lh` and `rh` are one-way functions
 #tamarin_proof_traces roles [("lh", .hash), ("rh", .hash)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-- `z = rot(id, hash)` is a tag's: a tag step at `j` logged `Challenge(y, 'Tag')`. -/
@@ -91,7 +91,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 theorem hh (x : Bytes) : h(x) = node "h" [x] := app_free sig_known rfl (by decide)
@@ -245,7 +245,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`recentalive_reader`**, proven with Bob DyLean's methodology: the `rh(rot(id, H))` that the
+/-- **`recentalive_reader`**, proven with DyLean's methodology: the `rh(rot(id, H))` that the
     tag accepts was a reader's, for the tag's key, after a tag's `Challenge`. -/
 theorem recentalive_reader_proof : recentalive_reader := by
   intro tr h _ _ x i hi

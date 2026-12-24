@@ -1,6 +1,6 @@
 /-
   `features/equivalence/AxiomDiffTest3` (diff mode): Tamarin finds an attack on observational equivalence (found trace, 4 steps);
-  Lean refutes the equivalence (decision D103).
+  Lean refutes the equivalence.
 
   As `AxiomDiffTest1`, with an argument: `Test` logs `Never(~f)`, which `blockLeft [left]`
   forbids for every `f`.

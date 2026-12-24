@@ -1,6 +1,5 @@
--- The theory of `examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/aletheaD_vot_HE_SmHh+untrained.spthy` for the modules of its replayed lemmas in `Replay/`
--- (spthy2lean replay, D398). Regenerate instead of editing.
-/- The spthy file from `aletheaD_vot_HE_SmHh.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+-- The theory of `examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/aletheaD_vot_HE_SmHh+untrained.spthy` for the modules of its replayed lemmas in `Replay/`.
+/- The spthy file from `aletheaD_vot_HE_SmHh.spthy`, verbatim. -/
 import TamarinDyLean.Replay.Semantics
 
 open Tamarin.DSL

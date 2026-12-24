@@ -1,6 +1,6 @@
 /-
   Tests of `#tamarin_semantics_iff` for theories with the built-ins `multiset` and `xor` and with
-  user-defined AC symbols (design document §15.8): the theorem `semantics_iff_dsl` covers them, and
+  user-defined AC symbols: the theorem `semantics_iff_dsl` covers them, and
   the command proves its hypotheses for each theory, and `L.semantics_iff` for each lemma `L`,
   without hypotheses and with Lean's standard axioms only.
 
@@ -34,8 +34,7 @@ example : counter.deep.fragmentFailsK = [] := by decide
 example : CRXOR.deep.fragmentFailsK = [] := by decide
 
 /-- So is `CH07`. Its rule `reader2` has a variable that the premises contain only below
-    `XOR`; the fragment does not ask that the premises bind the variables of a rule (decision
-    D345). -/
+    `XOR`; the fragment does not ask that the premises bind the variables of a rule. -/
 example : CH07.deep.fragmentFailsK = [] := by decide
 
 /-- The conditions of the fragment on the two built-ins, on signatures that do not meet them:

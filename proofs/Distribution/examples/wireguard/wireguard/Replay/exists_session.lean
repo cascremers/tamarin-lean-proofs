@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `exists_session` of `examples/wireguard/wireguard.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.wireguard.wireguard.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `exists_session` of `examples/wireguard/wireguard.spthy`.
+-- The trace and its checks use `Distribution.examples.wireguard.wireguard.ReplayModel`.
 import Distribution.examples.wireguard.wireguard.ReplayModel
 
 set_option tamarin.corpusLemmas true

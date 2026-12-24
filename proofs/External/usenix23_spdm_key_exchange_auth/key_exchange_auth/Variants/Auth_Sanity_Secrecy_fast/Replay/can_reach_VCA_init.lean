@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `can_reach_VCA_init` of `corpus-large/usenix23-spdm-key-exchange-auth/key_exchange_auth+Auth+Sanity+Secrecy+fast.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `External.usenix23_spdm_key_exchange_auth.key_exchange_auth.Variants.Auth_Sanity_Secrecy_fast.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `can_reach_VCA_init` of `corpus-large/usenix23-spdm-key-exchange-auth/key_exchange_auth+Auth+Sanity+Secrecy+fast.spthy`.
+-- The trace and its checks use `External.usenix23_spdm_key_exchange_auth.key_exchange_auth.Variants.Auth_Sanity_Secrecy_fast.ReplayModel`.
 import External.usenix23_spdm_key_exchange_auth.key_exchange_auth.Variants.Auth_Sanity_Secrecy_fast.ReplayModel
 
 set_option tamarin.corpusLemmas true

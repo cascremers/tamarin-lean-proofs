@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `key_agreement_reachable` of `examples/csf26-ac/fast/UM_three_pass.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.csf26_ac.fast.UM_three_pass.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `key_agreement_reachable` of `examples/csf26-ac/fast/UM_three_pass.spthy`.
+-- The trace and its checks use `Distribution.examples.csf26_ac.fast.UM_three_pass.ReplayModel`.
 import Distribution.examples.csf26_ac.fast.UM_three_pass.ReplayModel
 
 set_option tamarin.corpusLemmas true

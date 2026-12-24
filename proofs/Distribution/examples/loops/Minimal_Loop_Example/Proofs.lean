@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): the four lemmas of `examples/loops/Minimal_Loop_Example.spthy` that
+  The four lemmas of `examples/loops/Minimal_Loop_Example.spthy` that
   Tamarin verifies, without hypotheses.
 
   `Start` stores a token `A(x)` for its fresh `x`; `Loop` consumes it and stores it again; `Stop`

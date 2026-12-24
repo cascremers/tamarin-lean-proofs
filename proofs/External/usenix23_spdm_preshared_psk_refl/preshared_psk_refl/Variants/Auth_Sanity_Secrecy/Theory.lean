@@ -1,4 +1,4 @@
-/- The spthy file from `preshared_psk_refl.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `preshared_psk_refl.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

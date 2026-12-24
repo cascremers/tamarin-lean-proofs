@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `seen` of `examples/regression/sapic/sapic-destructor-auxiliary.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.regression.sapic.sapic_destructor_auxiliary.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `seen` of `examples/regression/sapic/sapic-destructor-auxiliary.spthy`.
+-- The trace and its checks use `Distribution.examples.regression.sapic.sapic_destructor_auxiliary.ReplayModel`.
 import Distribution.examples.regression.sapic.sapic_destructor_auxiliary.ReplayModel
 
 set_option tamarin.corpusLemmas true

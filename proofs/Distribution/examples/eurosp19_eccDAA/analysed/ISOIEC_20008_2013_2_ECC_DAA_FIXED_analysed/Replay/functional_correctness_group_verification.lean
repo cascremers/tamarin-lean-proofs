@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `functional_correctness_group_verification` of `examples/eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_FIXED.analysed.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_FIXED_analysed.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `functional_correctness_group_verification` of `examples/eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_FIXED.analysed.spthy`.
+-- The trace and its checks use `Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_FIXED_analysed.ReplayModel`.
 import Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_FIXED_analysed.ReplayModel
 
 set_option tamarin.corpusLemmas true

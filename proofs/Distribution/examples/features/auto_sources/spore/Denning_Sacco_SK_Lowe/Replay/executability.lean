@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `executability` of `examples/features/auto-sources/spore/Denning-Sacco-SK-Lowe.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.features.auto_sources.spore.Denning_Sacco_SK_Lowe.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `executability` of `examples/features/auto-sources/spore/Denning-Sacco-SK-Lowe.spthy`.
+-- The trace and its checks use `Distribution.examples.features.auto_sources.spore.Denning_Sacco_SK_Lowe.ReplayModel`.
 import Distribution.examples.features.auto_sources.spore.Denning_Sacco_SK_Lowe.ReplayModel
 
 set_option tamarin.corpusLemmas true

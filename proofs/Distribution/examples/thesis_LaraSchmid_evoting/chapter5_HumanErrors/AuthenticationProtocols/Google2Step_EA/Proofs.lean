@@ -1,8 +1,8 @@
 /-
-  Design document §16 (D70): the lemmas `entity_authentication` and `device_authentication` of
+  The lemmas `entity_authentication` and `device_authentication` of
   `thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Google2Step_EA.spthy`,
-  proven with Bob DyLean's methodology, without hypotheses, as `Google2Step_EA`'s
-  (`OTPoverSMSEAProofs`).
+  proven with DyLean's methodology, without hypotheses, as `Google2Step_EA`'s
+  (`Distribution/examples/thesis_LaraSchmid_evoting/chapter5_HumanErrors/AuthenticationProtocols/OTPoverSMS_EA/Proofs.lean`).
 
   The server sends `code(~c)` on a confidential channel to the device of its human; the device
   forwards it on a secure channel; a human sends it to the server with the password `pw(~pw)`,
@@ -689,7 +689,7 @@ theorem commit_order {trP : ProofTrace} {S H m : Bytes} {k : Nat}
   refine ⟨D, t0 + 1, j, j', H', ⟨r0, hr0', by rw [hacts]; simp⟩, hD', humanAct_later hpre hh, by omega, hjj, hj',
     ⟨l, (actionAt_prefix hl).2⟩, ⟨l', (actionAt_prefix hl').2⟩⟩
 
-/-- **`entity_authentication`**, proven with Bob DyLean's methodology: the code the server
+/-- **`entity_authentication`**, proven with DyLean's methodology: the code the server
     received was corrupt, so after `Sstart(S)` a human of the device acted, who is the
     server's human (`Device`). -/
 theorem entity_authentication_proof : entity_authentication := by
@@ -705,7 +705,7 @@ theorem entity_authentication_proof : entity_authentication := by
   · exact .inl ⟨i, j', hi, h, by omega, hjk⟩
   · exact .inr ⟨x, i, j', hi, h, by omega, hjk⟩
 
-/-- **`device_authentication`**, proven with Bob DyLean's methodology: after `Sstart(S)` the
+/-- **`device_authentication`**, proven with DyLean's methodology: after `Sstart(S)` the
     device of the server's human acted. -/
 theorem device_authentication_proof : device_authentication := by
   intro tr h _ _ S k hk

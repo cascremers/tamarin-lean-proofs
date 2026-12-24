@@ -1,5 +1,5 @@
 /-
-  The rule obligations for `SapicGjmContractProofs` (design document §14 item 31, §16, D152): every
+  The rule obligations for `Distribution/examples/sapic/fast/GJM_contract/contract/Proofs.lean`: every
   rule of Tamarin's translation of `examples/sapic/fast/GJM-contract/contract.spthy` keeps the
   invariant of `SapicGjmContractSetup`, in the transition system restricted by `predicate_eq`.
   Most rules pass their state on (`sapic_pass`) or have trivial invariants (`rule_triv`); the others
@@ -17,7 +17,7 @@ open Tamarin.Notation
 
 namespace Contract
 
--- where the premise of an output step is stored (D82)
+-- where the premise of an output step is stored
 #tamarin_origin_kit outsignctpkpkysigskT_0_1111111112111.storedPrem_0
   outsignconvertpcsskTypcsysigskT_0_11112111111112111.storedPrem_0
   outsignysigconvertpcsskTypcsskT_0_1111212111111112111.storedPrem_0

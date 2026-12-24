@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D70, D81): the lemma `weak_data_agreement_D_claims_wrt_known_S` of
+  The lemma `weak_data_agreement_D_claims_wrt_known_S` of
   `thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/MPAuth_EA.spthy`, proven
-  with Bob DyLean's methodology, without hypotheses.
+  with DyLean's methodology, without hypotheses.
 
   The device `D` encrypts a fresh `rD` under the public key of its server `S` (`D_6`, logging
   `RunningD`), and both sides use the session key `k = f(<r(rS), r(rD)>)`. The server answers with
@@ -11,7 +11,7 @@
   * `rD` is secret, with a usage that names the server and the human of its run (`rdUsage S H`);
   * the encryption predicate under `X`'s public key: the message is `r(y)` for an `rD` of a run
     with the server `X`;
-  * the encryption predicate of a session key `f(<r(x), r(y)>)` (D81: it sees the key, `encPredK`):
+  * the encryption predicate of a session key `f(<r(x), r(y)>)` (it sees the key, `encPredK`):
     the device's `<f(r(x)), idH, pw>` says that the human of `y`'s run has the user ID `idH`; the
     server's `f(r(y))` says that `RunningS(S, D', <H, k>)` was logged by a server whose human `H` has
     a user ID `idH`, and what that server learnt from the two parts it received: `y` is an `rD` of a
@@ -963,7 +963,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`weak_data_agreement_D_claims_wrt_known_S`**, proven with Bob DyLean's methodology: the
+/-- **`weak_data_agreement_D_claims_wrt_known_S`**, proven with DyLean's methodology: the
     server's answer under the session key names the device's server and a human with the same user
     ID as the device's, so the same human (`uniqueUserID`). -/
 theorem weak_data_agreement_D_claims_wrt_known_S_proof : weak_data_agreement_D_claims_wrt_known_S := by

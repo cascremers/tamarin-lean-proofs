@@ -1,8 +1,8 @@
 /-
-  Design document §16, dispute resolution (D55): the lemma `AuthP` of
+  The lemma `AuthP` of
   `examples/csf20-disputeResolution/PR3_ShHm.spthy` (protocol PR3 with an honest server and a
-  malicious voter, modelled by the attacker), proven with Bob DyLean's methodology, as for
-  `PR3_ShHh` (`PR3ShHhProofs.lean`), without the voter's rules. `AuthP` needs that `S_1`
+  malicious voter, modelled by the attacker), proven with DyLean's methodology, as for
+  `PR3_ShHh` (`../PR3_ShHh/Proofs.lean`), without the voter's rules. `AuthP` needs that `S_1`
   runs once (`TraceDisjoint`).
 -/
 import Distribution.examples.csf20_disputeResolution.PR3_ShHm.Theory
@@ -16,7 +16,7 @@ namespace PR3_ShHm
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 instance preds : AppPreds where
@@ -99,7 +99,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -387,7 +387,7 @@ theorem receivePS_unique (hd : TraceDisjoint Fact Action) {tr : ExecTrace} (h : 
 theorem secret_not_pub' {tr : ExecTrace} (h : Label.CanFlow Label.secret Label.pub tr) : False :=
   Label.not_isCorrupt_secret tr (corrupt_of_canFlow h)
 
-/-- **`AuthP`**, proven with Bob DyLean's methodology: evidence `sg(b, skP)` for the board's
+/-- **`AuthP`**, proven with DyLean's methodology: evidence `sg(b, skP)` for the board's
     key of `P` was logged by `P` (the attacker cannot know it: `skP` is secret, and `P` signs
     nothing that is sent), so `S_1` received `b` (`Chan_R_PS`); so did it the recorded ballot,
     and `S_1` runs once. -/

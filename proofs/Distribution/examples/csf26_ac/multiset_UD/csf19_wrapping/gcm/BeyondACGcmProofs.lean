@@ -1,15 +1,14 @@
 /-
-  Beyond Tamarin (improvement item 20, D267): `Key_UsageImpliesInitialization`, `IV_Uniqueness` and
+  `Key_UsageImpliesInitialization`, `IV_Uniqueness` and
   `Counter_Monotonicity` of `examples/csf26-ac/multiset-UD/csf19-wrapping/gcm.spthy`, the copy of
   `csf19-wrapping/gcm` whose multiset is the user-defined AC symbol `add`, on which Tamarin times out
   within the corpus's limits (`results/replay.tsv` status `tamarin-timeout`; it verifies them for the
   builtin original). The proof of `Distribution/examples/csf19_wrapping/gcm/Csf19GcmProofs.lean` ported
-  (`scripts/port_ac_multiset.py`, design document §14 item 38, D204), adapted to the printed rules
-  (`add('1', ctr)`) and the left-nested premise. Without hypotheses (D70); listed in
-  the historical `beyond.tsv` inventory. The original's description follows.
+  adapted to the printed rules
+  (`add('1', ctr)`) and the left-nested premise. Without hypotheses. The original's description follows.
 -/
 /-
-  Design document §16 (D70, D71): `Key_UsageImpliesInitialization`, `IV_Uniqueness` and
+  `Key_UsageImpliesInitialization`, `IV_Uniqueness` and
   `Counter_Monotonicity` of `examples/csf19-wrapping/gcm.spthy`, without hypotheses.
 
   Every rule that uses a key reads a stored `!Store(device, h, key, lvl)`, whose step logged
@@ -18,7 +17,7 @@
   between a fact and the step that consumes it (`no_overlap`), and every value is a union of ones,
   `U (n + 1)`, one more at each step. So later steps of a device hold larger counters (`grows`,
   `le_val`): the initialisation vectors `<…, device, ctr>` of two steps differ, and a later
-  `DCtrIs` value is an earlier one plus a union of ones, normal as the guards require (D71).
+  `DCtrIs` value is an earlier one plus a union of ones, normal as the guards require.
 -/
 import Distribution.examples.csf26_ac.multiset_UD.csf19_wrapping.gcm.Theory
 import TamarinDyLean.ProtocolProofs.Multiset

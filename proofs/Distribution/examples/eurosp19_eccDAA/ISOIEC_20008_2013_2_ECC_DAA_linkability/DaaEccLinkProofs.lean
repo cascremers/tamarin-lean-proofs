@@ -1,7 +1,7 @@
 /-
-  Design document §14 item 37: the lemma `user_controlled_linkability` of
+  The lemma `user_controlled_linkability` of
   `examples/eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.linkability.spthy`, proven without hypotheses
-  from the origins of stored facts (`TamarinDyLean/Traces/Origin.lean`, the origin kit, D82).
+  from the origins of stored facts (`TamarinDyLean/Traces/Origin.lean`, the origin kit).
 
   In this model `J = H1(bsn)` is fixed by the group's basename. `LINK` compares two signatures
   `Sigma(<'sigma', …, J, K, …>)`. Each was put together by `AS_SIGN_TWO` from the response
@@ -21,10 +21,10 @@ open Tamarin.Notation Tamarin.DaaKit
 
 namespace ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
--- origins of stored facts and their uniqueness (D82)
+-- origins of stored facts and their uniqueness
 #tamarin_origin_kit
 
 /-! The symbols of the messages below build plain nodes: no equation has them at its root. -/

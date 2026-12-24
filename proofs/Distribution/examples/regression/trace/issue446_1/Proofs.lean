@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): the tautologies `lemma_verified` and `lemma_falsified` (both verified) of `examples/regression/trace/issue446-1.spthy`, without hypotheses.
+  The tautologies `lemma_verified` and `lemma_falsified` (both verified) of `examples/regression/trace/issue446-1.spthy`, without hypotheses.
 -/
 import Distribution.examples.regression.trace.issue446_1.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup

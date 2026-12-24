@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D70): `matching_detects_later_misuse` of
+  `matching_detects_later_misuse` of
   `examples/csf17/iso-iec9798-modified.spthy`, as for `commitment-protocol`
-  (`Csf17CommitmentLaterProofs`), combining Bob DyLean's labels with the origin lemmas and `Linear`,
+  (`Csf17CommitmentLaterProofs`), combining DyLean's labels with the origin lemmas and `Linear`,
   without hypotheses. The responder's fresh nonce `~nr` (its second fresh value) joins the signed
   `ncc = <ni, ic, ~nr, newcommit>` and the session data `<ni, ic, nr, pk(token), newcommit>`; the
   new token is the step's first fresh value, `freshAt (t - 2)` for a step logged at `t`.
@@ -18,7 +18,7 @@ namespace ISO_IEC9798_3_3_Modified
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and predicates -/
@@ -117,7 +117,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 theorem hpk (x : Bytes) : pk(x) = node "pk" [x] := app_free sig_known rfl (by decide)

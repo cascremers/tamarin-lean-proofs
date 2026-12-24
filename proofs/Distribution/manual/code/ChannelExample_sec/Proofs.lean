@@ -1,6 +1,6 @@
 /-
-  Design document §16, step 4 (D51 batch): the lemmas of `manual/code/ChannelExample_sec.spthy`
-  (a secure channel, modelled by persistent facts), proven with Bob DyLean's methodology:
+  The lemmas of `manual/code/ChannelExample_sec.spthy`
+  (a secure channel, modelled by persistent facts), proven with DyLean's methodology:
   `nonce_secret_initiator`, `nonce_secret_receiver` and `message_authentication`. Nothing
   is revealed and nothing is sent in clear: the initiator's nonce is secret, and what travels
   on the channel from `A` is a secret that `A` sent.
@@ -113,7 +113,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
   · exact ⟨_, i1_ok⟩
   · exact ⟨_, r1_ok⟩
 
-/-- **`nonce_secret_initiator`**, proven with Bob DyLean's methodology. -/
+/-- **`nonce_secret_initiator`**, proven with DyLean's methodology. -/
 theorem nonce_secret_initiator_proof : nonce_secret_initiator := by
   intro tr h _ _ n i j ⟨hi, hj⟩
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariant' rules rules_ok tr h
@@ -121,7 +121,7 @@ theorem nonce_secret_initiator_proof : nonce_secret_initiator := by
   obtain ⟨hni, hnl⟩ : _ ∧ _ := Trace.eventInv_of_eventLoggedAt ri i trP hinv hri _ hmem
   exact not_K_of_secret hinv hni hnl hj
 
-/-- **`nonce_secret_receiver`**, proven with Bob DyLean's methodology. -/
+/-- **`nonce_secret_receiver`**, proven with DyLean's methodology. -/
 theorem nonce_secret_receiver_proof : nonce_secret_receiver := by
   intro tr h _ _ n i j ⟨hi, hj⟩
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariant' rules rules_ok tr h
@@ -129,7 +129,7 @@ theorem nonce_secret_receiver_proof : nonce_secret_receiver := by
   obtain ⟨hni, hnl⟩ : _ ∧ _ := Trace.eventInv_of_eventLoggedAt ri i trP hinv hri _ hmem
   exact not_K_of_secret hinv hni hnl hj
 
-/-- **`message_authentication`**, proven with Bob DyLean's methodology. -/
+/-- **`message_authentication`**, proven with DyLean's methodology. -/
 theorem message_authentication_proof : message_authentication := by
   intro tr h _ _ I n j hj
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariant' rules rules_ok tr h

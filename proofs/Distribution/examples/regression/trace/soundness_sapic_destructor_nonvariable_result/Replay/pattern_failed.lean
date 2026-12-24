@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `pattern_failed` of `examples/regression/trace/soundness-sapic-destructor-nonvariable-result.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.regression.trace.soundness_sapic_destructor_nonvariable_result.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `pattern_failed` of `examples/regression/trace/soundness-sapic-destructor-nonvariable-result.spthy`.
+-- The trace and its checks use `Distribution.examples.regression.trace.soundness_sapic_destructor_nonvariable_result.ReplayModel`.
 import Distribution.examples.regression.trace.soundness_sapic_destructor_nonvariable_result.ReplayModel
 
 set_option tamarin.corpusLemmas true

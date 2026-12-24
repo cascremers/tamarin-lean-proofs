@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `countervalue_uniqueness` of `examples/jcs18/dnp3-amoah-attack.spthy` (and its copy in
+  `countervalue_uniqueness` of `examples/jcs18/dnp3-amoah-attack.spthy` (and its copy in
   `ESORICS-symmetric-only`), without hypotheses, as for `dnp3.spthy` (`Dnp3SymmProofs`).
 
   `Initial_key_pre_distribution` stores `L_Counter(~uid, '0')` and `L_Counter(~oid, '0')` for fresh

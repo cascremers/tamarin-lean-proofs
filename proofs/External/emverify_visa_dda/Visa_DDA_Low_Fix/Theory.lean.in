@@ -1,4 +1,4 @@
-/- The spthy file from `Visa_DDA_Low_Fix.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `Visa_DDA_Low_Fix.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

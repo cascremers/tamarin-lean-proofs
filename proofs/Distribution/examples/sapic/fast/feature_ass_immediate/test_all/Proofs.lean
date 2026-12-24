@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31 (D99): `intuitiveTest` of
+  `intuitiveTest` of
   `examples/sapic/fast/feature-ass-immediate/test-all.spthy`, on Tamarin's translation of the process
   `new x; out(x); event A(); in(x, =x); event B()`.
 

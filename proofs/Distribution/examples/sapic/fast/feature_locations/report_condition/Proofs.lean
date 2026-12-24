@@ -1,5 +1,5 @@
 /-
-  Design document §14 items 31 and 34, D148: `attested_comput` of
+  `attested_comput` of
   `examples/sapic/fast/feature-locations/report_condition.spthy` (`locations-report`), on Tamarin's
   translation of the processes, without hypotheses.
 
@@ -142,7 +142,7 @@ theorem repOk_app {es : List (Entry Fact Action)} {f : String} {args : List Byte
     · obtain ⟨m, y, rfl, hb⟩ := rewrite_transp2 hrw
       rw [hb]; exact (h (node "rep" [m, y]) (by simp)).arg (by simp)
 
--- `whole_cases` and `base_cases` (D148), proven for this theory
+-- `whole_cases` and `base_cases`, proven for this theory
 #tamarin_attacker_cases
 
 /-- A message on the network of a prefix of `es` is a message on the network of `es`. -/

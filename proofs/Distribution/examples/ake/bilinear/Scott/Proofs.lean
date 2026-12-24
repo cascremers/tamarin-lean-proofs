@@ -1,7 +1,7 @@
 /-
-  Design document §14 item 33 (bilinear pairing, D153, D210, D218) and §16: `key_secrecy` of
+  `key_secrecy` of
   `examples/ake/bilinear/Scott.spthy` (Scott's identity-based key exchange, MTI-C0 like), proven with
-  Bob DyLean's methodology.
+  DyLean's methodology.
 
   The protocol: the key generation center creates master keys `msk` (`!MSK`) and gives each agent `ID`
   the key `pmult(msk, hp(ID))` (`!LTK`). The initiator `A` sends `X = em(hp(A), hp(B))^(s*~ex)` (with `s`
@@ -13,15 +13,15 @@
   * a master key is corrupt once `MskRev()` is logged; the ephemeral exponents are secret (the theory
     has no ephemeral reveal), and their usage records the session: the initiator `I`, the responder `R`,
     the master key `s` of the actor's long-term key, and the role;
-  * points (`AppPreds.ptPub`, D153): the public scalars of the base point `hp(X)` are the master keys
+  * points (`AppPreds.ptPub`): the public scalars of the base point `hp(X)` are the master keys
     (stored `!MSK`) once `LtkRev(X)` is logged (`mskPub`), as `Reveal_ltk` sends `pmult(msk, hp(X))`;
-  * powers by their base (`AppPreds.dhPubB`, D210): a pairing base `em(P, Q)` has the products of
+  * powers by their base (`AppPreds.dhPubB`): a pairing base `em(P, Q)` has the products of
     public scalars of `P` and `Q` (`bpPowB`), joined with the exponents of the powers that sessions
     sent (`sentLabel`): an initiator's `X`, named by its stored state fact `Init(~ex, A, B, X)`, and a
     responder's `Y`, named by its `Sid`; and these exponents without the master key once `MskRev()`
     is logged (`ownExp`). The initiator's `Init_1` logs no action, so its `X` is public only once its
     state fact is stored: `Init_1`'s obligation checks its output after its conclusions are stored
-    (`RuleInvS`, D218, `TamarinDyLean/ProtocolProofs/TraceInvS.lean`). Other bases have no public powers;
+    (`RuleInvS`, `TamarinDyLean/ProtocolProofs/TraceInvS.lean`). Other bases have no public powers;
   * `kdf` is a key derivation (role `kdf`): its label is corrupt once a session that accepted the key
     revealed it (`revLabel`), or when all components of its argument are.
 
@@ -37,8 +37,8 @@
   and the uniqueness of fresh values, as for NAXOS and Chen–Kudla). The proof does not need the case of
   a single `KGCSetup`.
 
-  Proven for this theory, not assumed (`#tamarin_disjointness`, D70): `BytesDisjoint` and
-  `TraceDisjoint` (design document §17).
+  Proven for this theory, not assumed (`#tamarin_disjointness`): `BytesDisjoint` and
+  `TraceDisjoint`.
 -/
 import Distribution.examples.ake.bilinear.Scott.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup
@@ -53,7 +53,7 @@ namespace Scott
 
 #tamarin_proof_traces roles [("kdf", Tamarin.Role.kdf)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## One instance per session -/
@@ -187,7 +187,7 @@ theorem sentPow_later {tr1 tr2 : ExecTrace} (hle : tr1 ≤ tr2) {x b f0 : Bytes}
     sentPow tr2 x b f0 :=
   h.imp (fun ⟨A, B, h⟩ => ⟨A, B, h.later hle⟩) fun ⟨i, B, A, X, h⟩ => ⟨i, B, A, X, actionAt_later hle h⟩
 
-/-- **The public powers that sessions sent** (D69, D210): the exponents `f` of the powers `b^f0` that a
+/-- **The public powers that sessions sent**: the exponents `f` of the powers `b^f0` that a
     session sent (`sentPow`), as `ownExp` allows. -/
 def sentLabel (b f : Bytes) : Label where
   IsCorrupt tr := ∃ x f0, sentPow tr x b f0 ∧ ownExp tr x f0 f
@@ -289,7 +289,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_trace_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 /-! ## Values -/
@@ -502,7 +502,7 @@ theorem sentPow_inv {T : ProofTrace} (hinv : T.Invariant) {x b f0 : Bytes} (h : 
     · simp only [sidOf, ↓reduceIte] at he
       exact absurd (tuple5_inj he).1 (pub_ne (by decide))
 
-/-- **The public powers are closed under dropping known atoms** (D69, D210): products of public scalars
+/-- **The public powers are closed under dropping known atoms**: products of public scalars
     as `bpPowB`; from a sent `b^(s*x)`, dropping the master key `s` (corrupt once `MskRev()` is logged)
     leaves `b^x`, and `x` is secret. -/
 theorem dh_drop (tr : ProofTrace) (hinv : tr.Invariant) : DHDropAt tr := by
@@ -557,7 +557,7 @@ theorem dh_drop (tr : ProofTrace) (hinv : tr.Invariant) : DHDropAt tr := by
 
 instance : Tamarin.DHDrop := ⟨dh_drop⟩
 
-/-- The public scalars of points and their pairings are closed (D153, D210). -/
+/-- The public scalars of points and their pairings are closed. -/
 instance : Tamarin.BPDrop := ⟨fun _ _ => .inr (by
   intro P hP
   have hpt : AppPreds.ptPub = some mskPub := rfl
@@ -667,7 +667,7 @@ theorem reveal_sessk_ok : RuleInv Reveal_session_key (fun _ _ => (fun _ => Label
   exact ⟨σ.ey, i, actionAt_later hleL hi, derived_later hleL (derived_later he hd)⟩⟩
 
 /-- **`Init_1`**: its ephemeral exponent is secret, with the usage of its session; its `X` is public once
-    its state fact `Init` is stored (`RuleInvS`, D218), which names `B`. -/
+    its state fact `Init` is stored (`RuleInvS`), which names `B`. -/
 theorem init1_ok (hbd : BytesDisjoint) :
     RuleInvS Init_1 (fun σ _ => (fun _ => Label.secret, fun _ => ephUsage true σ.A σ.B σ.s)) := ⟨by
   intro σ hs fr tr hwf _ hfr hfresh _ hprems _
@@ -1101,7 +1101,7 @@ theorem pow_same {T : ProofTrace} {init init' : Bool} {I R s t I' R' s' t' : Byt
   · exact htt
   · simp [htt] at this
 
-/-- **`key_secrecy`**, proven with Bob DyLean's methodology: a known session key
+/-- **`key_secrecy`**, proven with DyLean's methodology: a known session key
     `kdf(<V^test, I, R, X, Y>)` was revealed by a session with the same `kdf` argument (the test itself,
     or a session whose `Sid` is the test's `Match`), or its first component `V^test` is corrupt: with a
     matching session `V` is the peer's power and `V^test` is secret (`match_secret`); without one,

@@ -1,6 +1,6 @@
 /-
-  Design document §16 (D56): `Perfect_Forward_Secrecy` of `examples/csf12/SignedDH_PFS.spthy`
-  (signed Diffie-Hellman), proven with Bob DyLean's methodology and the label theory of
+  `Perfect_Forward_Secrecy` of `examples/csf12/SignedDH_PFS.spthy`
+  (signed Diffie-Hellman), proven with DyLean's methodology and the label theory of
   Diffie-Hellman (`exp(b, e)` has `b`'s label and that of all atoms of `e` but one).
 
   The labels, usages and predicates:
@@ -15,7 +15,7 @@
   checked, i.e. revealed before the session key. Perfect forward secrecy is in the label: a
   later reveal does not make the key publishable.
 
-  Proven for this theory, not assumed (`#tamarin_disjointness`, D70): `BytesDisjoint` (design document §17, item 2), for `g^x`: the public name `'g'`
+  Proven for this theory, not assumed (`#tamarin_disjointness`): `BytesDisjoint`, for `g^x`: the public name `'g'`
   is not an application node.
 -/
 import Distribution.examples.csf12.SignedDH_PFS.Theory
@@ -29,7 +29,7 @@ namespace SignedDH_PFS
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the messages -/
@@ -106,7 +106,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -372,7 +372,7 @@ theorem rules_ok (hbd : BytesDisjoint) :
 
 /-! ## The lemma -/
 
-/-- **`Perfect_Forward_Secrecy`**, proven with Bob DyLean's methodology: the invariant of
+/-- **`Perfect_Forward_Secrecy`**, proven with DyLean's methodology: the invariant of
     `SessionKey(I, R, k)` gives a secret `k`, which `K(k)` would make publishable, or a
     long-term key of `I` or `R` revealed before the session key. -/
 theorem Perfect_Forward_Secrecy_proof : Perfect_Forward_Secrecy := by

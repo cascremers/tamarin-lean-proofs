@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `executable_Aux_revoke_credential` of `corpus-large/ssi-reference/ss_theory.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `External.ssi_reference.ss_theory.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `executable_Aux_revoke_credential` of `corpus-large/ssi-reference/ss_theory.spthy`.
+-- The trace and its checks use `External.ssi_reference.ss_theory.ReplayModel`.
 import External.ssi_reference.ss_theory.ReplayModel
 
 set_option tamarin.corpusLemmas true

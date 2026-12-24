@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `secOOBo_secOOBi_functional` of `examples/esorics23-bluetooth/models/bredr+SecOOBoSecOOBi.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBoSecOOBi.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `secOOBo_secOOBi_functional` of `examples/esorics23-bluetooth/models/bredr+SecOOBoSecOOBi.spthy`.
+-- The trace and its checks use `Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBoSecOOBi.ReplayModel`.
 import Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBoSecOOBi.ReplayModel
 
 set_option tamarin.corpusLemmas true

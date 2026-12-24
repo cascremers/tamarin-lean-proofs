@@ -1,5 +1,5 @@
 /-
-  Beyond Tamarin (improvement item 20, D268): the proof below, copied unchanged from
+  The proof below, copied unchanged from
   `Distribution/examples/loops/Minimal_Typing_Example/Proofs.lean` except for this comment and the import, checked against
   `examples/features/auto-sources/tamarin-repo/loops/Minimal_Typing_Example-without-SL.spthy`, which is `examples/features/auto-sources/tamarin-repo/loops/Minimal_Typing_Example.spthy` without its sources lemma.
   Tamarin does not decide `Responder_secrecy` of this theory within the corpus's limits (60 s, 4 GB;
@@ -7,15 +7,14 @@
   meets partial deconstructions that it cannot close (the theory is an input of Tamarin's
   `--auto-sources` tests). The translator omits sources lemmas (they mention `KU`), so the Lean
   theories differ only in that lemma's text, and the proof never used it: invariants on labels
-  and stored facts do the work of a sources lemma. Listed in the historical `beyond.tsv` inventory; coverage
-  counts in-scope lemmas only (D80).
+  and stored facts do the work of a sources lemma.
 
   The sibling's comment follows.
 -/
 /-
-  Design document §16 (D70): the lemma `Responder_secrecy` of
+  The lemma `Responder_secrecy` of
   `examples/features/auto-sources/tamarin-repo/loops/Minimal_Typing_Example.spthy`, proven with
-  Bob DyLean's methodology, without hypotheses.
+  DyLean's methodology, without hypotheses.
 
   The shared keys are fresh values `k` (`!Key(k)`), revealed by `Rev(k)`. The labels, usages and
   predicates:
@@ -218,7 +217,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`Responder_secrecy`**, proven with Bob DyLean's methodology: `K(sec)` makes `sec`
+/-- **`Responder_secrecy`**, proven with DyLean's methodology: `K(sec)` makes `sec`
     publishable, so its label, the key's, is corrupt: `Rev(key)` is logged. -/
 theorem Responder_secrecy_proof : Responder_secrecy := by
   intro tr h _ _ sec key i j ⟨hi, hj⟩

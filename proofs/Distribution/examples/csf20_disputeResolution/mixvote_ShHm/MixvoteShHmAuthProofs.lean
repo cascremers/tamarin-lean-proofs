@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D70): the lemma `AuthP` of
+  The lemma `AuthP` of
   `examples/csf20-disputeResolution/mixvote_ShHm.spthy`, proven with
-  Bob DyLean's methodology, without hypotheses; the model is that of `aletheaDR_ShHm` (whose `DRauth` is this lemma).
+  DyLean's methodology, without hypotheses; the model is that of `aletheaDR_ShHm` (whose `DRauth` is this lemma).
 
   The server's long-term key is secret (the label of `X`'s keys is corrupt iff `X ≠ 'S'`); its
   zero-knowledge proof `zkp(…, ~skS)` is declared a key derivation (`#tamarin_proof_traces roles`):
@@ -134,7 +134,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 theorem hpk (x : Bytes) : pk(x) = node "pk" [x] := app_free sig_known rfl (by decide)
@@ -603,7 +603,7 @@ theorem ballotAt_prefix {b : Bytes} {trP : ProofTrace} {k : Nat} (h : ballotAt b
   obtain ⟨i, hi⟩ := h
   exact ⟨i, (actionAt_prefix hi).2⟩
 
-/-- **`AuthP`**, proven with Bob DyLean's methodology: evidence `sg(b, skS)` under the board's
+/-- **`AuthP`**, proven with DyLean's methodology: evidence `sg(b, skS)` under the board's
     server key was signed by the server (its key is secret), so `b` is the server's one ballot,
     which the board records; the board's ballot and its message are those of the one ballot, signed
     with the one device key of `Setup`. -/

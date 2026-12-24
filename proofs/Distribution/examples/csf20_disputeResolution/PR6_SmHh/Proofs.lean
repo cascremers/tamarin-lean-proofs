@@ -1,8 +1,8 @@
 /-
-  Design document §16, dispute resolution (D55): the lemma `TimelyP` of
+  The lemma `TimelyP` of
   `examples/csf20-disputeResolution/PR6_SmHh.spthy` (protocol PR6 with a malicious server,
-  modelled by the attacker, and an honest voter), proven with Bob DyLean's methodology, as for
-  `PR6_ShHh` (`PR6ShHhProofs.lean`): the voter publishes its ballot. No hypotheses.
+  modelled by the attacker, and an honest voter), proven with DyLean's methodology, as for
+  `PR6_ShHh` (`../PR6_ShHh/Proofs.lean`): the voter publishes its ballot. No hypotheses.
 -/
 import Distribution.examples.csf20_disputeResolution.PR6_SmHh.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup
@@ -53,7 +53,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -185,7 +185,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemmas -/
 
-/-- **`TimelyP`**, proven with Bob DyLean's methodology: the voter publishes its ballot;
+/-- **`TimelyP`**, proven with DyLean's methodology: the voter publishes its ballot;
     the board's `End()` comes with a recorded ballot. -/
 theorem TimelyP_proof : TimelyP := by
   intro tr h _ _ H b i j ⟨hi, hj, _⟩

@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 38 (D204): the lemma `dummy` (`not(F)`) of
+  The lemma `dummy` (`not(F)`) of
   `examples/csf26-ac/ccs18-5G-xor-UD/5G-AKA-bindingChannel/5G_AKA.spthy`, the copy of 5G AKA whose exclusive or is a
   user-defined AC symbol, without hypotheses. (Its other lemmas need the label theory for user AC
   symbols, which `KnownEqs` excludes.)

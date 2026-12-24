@@ -1,11 +1,10 @@
 /-
-  Beyond Tamarin (improvement item 20, D268): `nonce_secrecy` of
-  `examples/features/auto-sources/running-example/running.spthy` (the running example of
-  Tamarin's automatic sources), which Tamarin does not decide within the corpus's limits
-  (`results/replay.tsv` status `tamarin-timeout`): without a sources lemma the responder's
-  received `x` is a partial deconstruction that the backward search cannot close. Proven with
-  Bob DyLean's methodology, without hypotheses (D70), as `JCS12TypingExampleNoSLProofs`;
-  listed in the historical `beyond.tsv` inventory (coverage counts the lemmas that Tamarin decides, D80).
+  Lean proof of `nonce_secrecy` for Tamarin's automatic sources example
+  `examples/features/auto-sources/running-example/running.spthy`.
+  The recorded run without `--auto-sources` timed out (`results/replay.tsv`). Without a
+  sources lemma, backward search cannot close the partial deconstruction of the
+  responder's input `x`. The proof uses DyLean labels and encryption predicates
+  without additional hypotheses.
 
   The initiator `I` sends `aenc{'req', I, ~n}pk(R)`, the responder returns `aenc{'rep', x}pk(I)`
   for the `I` it received. The labels, usages and predicates:
@@ -287,7 +286,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`nonce_secrecy`**, proven with Bob DyLean's methodology: `K(s)` makes `s` publishable, so
+/-- **`nonce_secrecy`**, proven with DyLean's methodology: `K(s)` makes `s` publishable, so
     its label `keyLabel A B` is corrupt: `RevLtk(A)` or `RevLtk(B)` is logged. -/
 theorem nonce_secrecy_proof : nonce_secrecy := by
   intro tr h _ _ ⟨A, B, s, i, hi, ⟨j, hj⟩, hnA, hnB⟩

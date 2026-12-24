@@ -1,11 +1,11 @@
 /-
-  Design document §16 (D70): the lemmas `Secrecy`, `agreement_A` and `agreement_B` of
+  The lemmas `Secrecy`, `agreement_A` and `agreement_B` of
   `examples/features/auto-sources/spore/CCITT_X509_3_BAN.spthy` (CCITT X.509, three messages, as
-  corrected by BAN), proven with Bob DyLean's methodology, without hypotheses.
+  corrected by BAN), proven with DyLean's methodology, without hypotheses.
 
   `A` sends `B` a fresh `Ya` encrypted under `B`'s public key, with a hash of the message's fields
   signed with `A`'s long-term key; `B` answers likewise with a fresh `Yb` for `A`; `A` signs
-  `<B, nb>`. The labels, usages and predicates (as for `CCITT_X509_1`, `CcittX509_1Proofs`):
+  `<B, nb>`. The labels, usages and predicates (as for `CCITT_X509_1`, `Distribution/examples/features/auto_sources/spore/CCITT_X509_1/Proofs.lean`):
   * a long-term key of `X` is known to `X`: its label is corrupt once `Reveal(X)` is logged;
   * `Ya` and `Yb` are known to `A` and `B` (`yaLabel A B`);
   * the signature predicate of `X`'s key has three cases: the first message
@@ -468,7 +468,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemmas -/
 
-/-- **`agreement_B`**, proven with Bob DyLean's methodology. -/
+/-- **`agreement_B`**, proven with DyLean's methodology. -/
 theorem agreement_B_proof : agreement_B := by
   intro tr h _ _ A B t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariant' rules rules_ok tr h
@@ -481,7 +481,7 @@ theorem agreement_B_proof : agreement_B := by
     exact .inl ⟨j, hj', hlt⟩
   · exact .inr (.inl ⟨r, (actionAt_prefix hr).2⟩)
 
-/-- **`agreement_A`**, proven with Bob DyLean's methodology. -/
+/-- **`agreement_A`**, proven with DyLean's methodology. -/
 theorem agreement_A_proof : agreement_A := by
   intro tr h _ _ A B t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariant' rules rules_ok tr h
@@ -494,7 +494,7 @@ theorem agreement_A_proof : agreement_A := by
     exact .inl ⟨j, hj', hlt⟩
   · exact .inr (.inr ⟨r, (actionAt_prefix hr).2⟩)
 
-/-- **`Secrecy`**, proven with Bob DyLean's methodology: `K(m)` makes `m` publishable, so its
+/-- **`Secrecy`**, proven with DyLean's methodology: `K(m)` makes `m` publishable, so its
     label, `A`'s or `B`'s, is corrupt. -/
 theorem secrecy_proof : Secrecy := by
   intro tr h _ _ ⟨A, B, m, i, hi, ⟨r, hr⟩, hnoB, hnoA⟩

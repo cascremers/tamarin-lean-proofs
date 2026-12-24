@@ -1,11 +1,11 @@
 /-
-  Design document §16 (D70): the lemmas `secrecy`, `noninjectiveagreement_A` and
+  The lemmas `secrecy`, `noninjectiveagreement_A` and
   `noninjectiveagreement_B` of `examples/features/auto-sources/spore/Lowe_AS_Concrete_RPC.spthy`
   (BAN concrete Andrew Secure RPC with Lowe's fix: `B`'s name in the second message), proven
-  with Bob DyLean's methodology, without hypotheses.
+  with DyLean's methodology, without hypotheses.
 
   The theory's equation `pred(succ(x)) = x` makes `succ` a transparent constructor (`Role.transp`).
-  The labels, usages and predicates (`secrecy` as for `AS_Concrete_RPC`, `AsConcreteRPCProofs`):
+  The labels, usages and predicates (`secrecy` as for `AS_Concrete_RPC`, `Distribution/examples/features/auto_sources/spore/AS_Concrete_RPC/Proofs.lean`):
   * the long-term key `sk` of `A` and `B` has the symmetric label `keyLabel A B`, corrupt once
     `Reveal(A, B)` or `Reveal(B, A)` is logged, and the usage `keyUsage A B sk`, which names the
     key itself (a usage that depends on the fresh value, `RuleInvU`);
@@ -451,7 +451,7 @@ theorem reveal_of_corrupt {trP : ProofTrace} (hinv : trP.Invariant) {A B : Bytes
   · exact ⟨q, (actionAt_prefix hq).2⟩
   · exact ⟨q, reveal_both hinv (actionAt_prefix hq).2⟩
 
-/-- **`secrecy`**, proven with Bob DyLean's methodology: `K(m)` makes `m` publishable, so the
+/-- **`secrecy`**, proven with DyLean's methodology: `K(m)` makes `m` publishable, so the
     long-term key of `A` and `B` is corrupt: `Reveal(A, B)` or `Reveal(B, A)`, which come
     together. -/
 theorem secrecy_proof : secrecy := by
@@ -478,7 +478,7 @@ theorem secrecy_proof : secrecy := by
   · obtain ⟨r, hr⟩ := reveal_of_corrupt hinv hc
     exact hno ⟨r, hr⟩
 
-/-- **`noninjectiveagreement_A`**, proven with Bob DyLean's methodology. -/
+/-- **`noninjectiveagreement_A`**, proven with DyLean's methodology. -/
 theorem noninjectiveagreement_A_proof : noninjectiveagreement_A := by
   intro tr h _ _ A B t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantU rules rules_ok tr h
@@ -491,7 +491,7 @@ theorem noninjectiveagreement_A_proof : noninjectiveagreement_A := by
     exact .inl ⟨j, hj', hlt⟩
   · exact .inr (reveal_of_corrupt hinv hc)
 
-/-- **`noninjectiveagreement_B`**, proven with Bob DyLean's methodology. -/
+/-- **`noninjectiveagreement_B`**, proven with DyLean's methodology. -/
 theorem noninjectiveagreement_B_proof : noninjectiveagreement_B := by
   intro tr h _ _ A B t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantU rules rules_ok tr h

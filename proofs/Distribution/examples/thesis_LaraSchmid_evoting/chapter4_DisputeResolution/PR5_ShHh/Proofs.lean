@@ -1,9 +1,9 @@
 /-
   (The thesis's copy of the CSF'20 theory, with the lemmas `TimelyP` and `AuthP` renamed `DRvoterT` and
   `DRauth`; the proofs are those of `Distribution/examples/csf20_disputeResolution/PR5_ShHh/Proofs.lean`.)
-  Design document §16, dispute resolution (D55): the lemmas `DRvoterT` and `DRauth` of
+  The lemmas `DRvoterT` and `DRauth` of
   `examples/thesis-LaraSchmid-evoting/chapter4_DisputeResolution/PR5_ShHh.spthy` (protocol PR5, honest server and voter),
-  proven with Bob DyLean's methodology, as for PR1–PR3. In PR5 the voter's ballot reaches
+  proven with DyLean's methodology, as for PR1–PR3. In PR5 the voter's ballot reaches
   `S` through `P` on reliable channels (`Chan_R_HP`, `Chan_R_PS`), and `S` publishes its
   signature `sg(b, skS)` (`Pub(S, P, sg(b, skS))`):
   * `Pub` is logged only by `S_1`, with `Receive_R_PS(P, S, b)`; as `sg` is a constructor,
@@ -23,7 +23,7 @@ namespace PR5_ShHh
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 instance preds : AppPreds where
@@ -104,7 +104,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -385,7 +385,7 @@ theorem bbPk_prefix {sk : Bytes} {trP : ProofTrace} {i : Nat} (h : bbPk sk (trP.
   rw [Trace.erase_prefix] at hm
   exact ⟨m, (actionAt_prefix hm).2⟩
 
-/-- **`DRvoterT`**, proven with Bob DyLean's methodology: the voter's ballot reaches `P` and
+/-- **`DRvoterT`**, proven with DyLean's methodology: the voter's ballot reaches `P` and
     then `S` on the reliable channels, and `S` publishes its signature under the key that
     `Setup` gave the board; the board's `End()` comes with a recorded ballot. -/
 theorem DRvoterT_proof : DRvoterT := by
@@ -451,7 +451,7 @@ theorem receivePS_unique (hd : TraceDisjoint Fact Action) {tr : ExecTrace} (h : 
   obtain rfl := hres.2.2.1 ea eb ⟨hsa, hsb⟩
   exact (hl a b 0 0 (ea + 4) ra rb hra hrb hla hlb).1
 
-/-- **`DRauth`**, proven with Bob DyLean's methodology: `S`'s published signature of `b` was
+/-- **`DRauth`**, proven with DyLean's methodology: `S`'s published signature of `b` was
     logged by `S_1` when it received `b`; so was the recorded ballot, and `S_1` runs once. -/
 theorem DRauth_proof : DRauth := by
   have hd : TraceDisjoint Fact Action := trace_disjoint

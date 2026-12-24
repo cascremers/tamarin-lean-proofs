@@ -1,6 +1,5 @@
 /-
-  Helpers for the proofs of the ECC DAA theories (`examples/eurosp19-eccDAA`, design document §14
-  item 37): their user equations (`verifyMAC`, `calcU`, `verifyCre`, `verifyBlindCre`, `calcR1`,
+  Helpers for the proofs of the ECC DAA theories (`examples/eurosp19-eccDAA`): their user equations (`verifyMAC`, `calcU`, `verifyCre`, `verifyBlindCre`, `calcR1`,
   `calcR2`, `checkAnon`) are subterm-convergent, but none has one of the shapes of the label library
   (`KnownEqs`, `RRule.userRoles`): their right-hand sides are constants or subterms deep inside the
   left-hand side. The proofs here do not need labels, only that a symbol which no equation has at its

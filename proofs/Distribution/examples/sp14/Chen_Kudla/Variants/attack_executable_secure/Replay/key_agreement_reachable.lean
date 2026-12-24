@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `key_agreement_reachable` of `examples/sp14/Chen_Kudla+attack+executable+secure.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sp14.Chen_Kudla.Variants.attack_executable_secure.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `key_agreement_reachable` of `examples/sp14/Chen_Kudla+attack+executable+secure.spthy`.
+-- The trace and its checks use `Distribution.examples.sp14.Chen_Kudla.Variants.attack_executable_secure.ReplayModel`.
 import Distribution.examples.sp14.Chen_Kudla.Variants.attack_executable_secure.ReplayModel
 
 set_option tamarin.corpusLemmas true

@@ -1,7 +1,7 @@
 /-
-  Design document §14 item 31 (D99): `honnestauthIR` and `honnestauthRI` of
+  `honnestauthIR` and `honnestauthRI` of
   `examples/sapic/export/LAKE/lake-edhoc.spthy` (EDHOC with signature authentication), on Tamarin's
-  translation of the processes (46 rules), with Bob DyLean's methodology, without hypotheses.
+  translation of the processes (46 rules), with DyLean's methodology, without hypotheses.
 
   Both lemmas are signature arguments; the Diffie-Hellman exponents are public (no secrecy of the
   session keys is needed):
@@ -13,7 +13,7 @@
     after `AcceptI(pk(k), pkR, prk, prk)`, where `c2 = senc(<pkR, s, ad2>, K)` is the message 2 that
     told the initiator `pkR` (its states record this from the decryption of `cypher_2`);
   * the checks `if verify(sig, m, pk) = true` are restrictions (`predicate_eq`): the proof runs in the
-    transition system restricted to it (D152). After the check, `sig = sign(m, k)` with `pk = pk(k)`;
+    transition system restricted to it. After the check, `sig = sign(m, k)` with `pk = pk(k)`;
     `sig` was received, so `k` is publishable or the signature predicate of `k`'s usage holds
     (`SigR`, `SigI`), which `AcceptI` and `AcceptR` record.
 
@@ -23,7 +23,7 @@
   signature covers `hash(<TH_2, cypher_2, 'C_R'>)` and the key of `MAC_3`, so the initiator's
   `cypher_2` is the responder's message 2 (whose plaintext names `pk(skR)`), and its `AcceptI(pkI,
   pk(skR), k4, k4)` came before `AcceptR(pkI, pk(skR), k4)`. Tamarin proves them with the helper
-  lemmas `secretR` and `secretI`, which the translation omits (they use `KU`, D15).
+  lemmas `secretR` and `secretI`, which the translation omits (they use `KU`).
 -/
 import Distribution.examples.sapic.export.LAKE.lake_edhoc.Theory
 import Distribution.examples.sapic.export.Shared.SapicBigKit
@@ -37,7 +37,7 @@ namespace edhoc
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the signature predicate -/

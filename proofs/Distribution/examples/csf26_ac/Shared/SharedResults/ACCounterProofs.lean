@@ -2,7 +2,7 @@ import Distribution.examples.csf26_ac.Shared.ACCounterProofs
 import Distribution.examples.csf26_ac.Shared.Correspondence.ACCounter
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.csf26_ac.Shared.ACCounterProofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.csf26_ac.Shared.ACCounterProofs` as statements of Tamarin's trace semantics. -/
 
 /-- `counter.counter_increases` of `examples/csf26-ac/fast/counter.spthy`, `examples/csf26-ac/multiset-UD/multiset/counter.spthy` holds in Tamarin's trace semantics. -/
 theorem counter.counter_increases.holds :

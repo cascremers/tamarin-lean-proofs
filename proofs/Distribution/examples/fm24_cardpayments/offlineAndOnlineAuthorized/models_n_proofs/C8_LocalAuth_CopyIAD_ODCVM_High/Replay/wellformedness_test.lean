@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `wellformedness_test` of `examples/fm24-cardpayments/offlineAndOnlineAuthorized/models-n-proofs/C8_LocalAuth_CopyIAD_ODCVM_High.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_LocalAuth_CopyIAD_ODCVM_High.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `wellformedness_test` of `examples/fm24-cardpayments/offlineAndOnlineAuthorized/models-n-proofs/C8_LocalAuth_CopyIAD_ODCVM_High.spthy`.
+-- The trace and its checks use `Distribution.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_LocalAuth_CopyIAD_ODCVM_High.ReplayModel`.
 import Distribution.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_LocalAuth_CopyIAD_ODCVM_High.ReplayModel
 
 set_option tamarin.corpusLemmas true

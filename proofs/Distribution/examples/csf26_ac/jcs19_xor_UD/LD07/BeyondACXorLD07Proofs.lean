@@ -1,18 +1,18 @@
 /-
-  Beyond Tamarin (improvement item 20, D267): `helping_keys_disjoint_XS` and `helping_tag_start` of
+  `helping_keys_disjoint_XS` and `helping_tag_start` of
   `examples/csf26-ac/jcs19-xor-UD/LD07.spthy` (and, at the end, `helping_reader_start` and
   `helping_keys_disjoint_challenge`, `_DD`, `_XX`, `_OutX`, as in `Distribution/examples/jcs19_xor/LD07/BeyondXorLD07Proofs.lean`), the copy of `jcs19-xor/LD07` whose exclusive or is the
   user-defined AC symbol `xorr` with unit `zeroo`, on which Tamarin times out within the corpus's limits
   (`results/replay.tsv` status `tamarin-timeout`; it verifies the first two of the builtin original). The
   proof of `Distribution/examples/jcs19_xor/LD07/XorLD07Proofs.lean` ported: `xorr` is `mkXorU` (`app_xorU`), and a sum of two
-  fresh values is no fresh value (`xor2_ne_atomU`, design document §14 item 38, D206). Without
-  hypotheses (D70); listed in the historical `beyond.tsv` inventory. The original's description follows.
+  fresh values is no fresh value (`xor2_ne_atomU`). Without
+  hypotheses. The original's description follows.
 -/
 /-
-  Design document §16: the lemmas `helping_keys_disjoint_XS` and `helping_tag_start` of
+  The lemmas `helping_keys_disjoint_XS` and `helping_tag_start` of
   `examples/jcs19-xor/LD07.spthy` (the RFID protocol LD07 of the journal: the reader sends its next
   key as `kp ⊕ k1`), proven without hypotheses, from the origins of stored facts
-  (`TamarinDyLean/Traces/Origin.lean`, the origin kit, D82) and the parities of sums
+  (`TamarinDyLean/Traces/Origin.lean`, the origin kit) and the parities of sums
   (`TamarinDyLean/ProtocolProofs/XorNormal.lean`).
 
   Every key of a `Reader` fact and every challenge of an `Initiated` fact is a fresh value, so
@@ -29,10 +29,10 @@ open Tamarin.Notation
 
 namespace LD07
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
--- origins of stored facts and their uniqueness (D82)
+-- origins of stored facts and their uniqueness
 #tamarin_origin_kit
 
 theorem xor2 (a b : Bytes) : xorr(a, b) = mkXorU [a, b] := app_xorU sig_multiset sig_dh sig_xor sig_ac (by decide) [a, b]

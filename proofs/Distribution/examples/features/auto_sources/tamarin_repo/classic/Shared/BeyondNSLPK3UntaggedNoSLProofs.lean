@@ -1,5 +1,5 @@
 /-
-  Beyond Tamarin (improvement item 20, D268): the proof below, copied unchanged from
+  The proof below, copied unchanged from
   `Distribution/examples/classic/NSLPK3_untagged/Proofs.lean` except for this comment and the import, checked against
   `examples/features/auto-sources/tamarin-repo/classic/NSLPK3_untagged-without-SL.spthy`, which is `examples/features/auto-sources/tamarin-repo/classic/NSLPK3_untagged.spthy` without its sources lemma.
   Tamarin does not decide `nonce_secrecy` of this theory within the corpus's limits (60 s, 4 GB;
@@ -7,16 +7,15 @@
   meets partial deconstructions that it cannot close (the theory is an input of Tamarin's
   `--auto-sources` tests). The translator omits sources lemmas (they mention `KU`), so the Lean
   theories differ only in that lemma's text, and the proof never used it: invariants on labels
-  and stored facts do the work of a sources lemma. Listed in the historical `beyond.tsv` inventory; coverage
-  counts in-scope lemmas only (D80).
+  and stored facts do the work of a sources lemma.
 
   The sibling's comment follows.
 -/
 /-
-  Design document §16 (D70): the lemma `nonce_secrecy` of `examples/classic/NSLPK3_untagged.spthy`
-  (Needham-Schroeder-Lowe without tags), proven with Bob DyLean's methodology, without hypotheses.
+  The lemma `nonce_secrecy` of `examples/classic/NSLPK3_untagged.spthy`
+  (Needham-Schroeder-Lowe without tags), proven with DyLean's methodology, without hypotheses.
 
-  As for the tagged version (`NSLPK3DyLeanProofs`), without tags: the encryption predicate of
+  As for the tagged version (`Distribution/examples/classic/NSLPK3/Proofs.lean`), without tags: the encryption predicate of
   `X`'s key has a form per message, told apart by their shapes instead of tags. Message 1 is a
   pair `<ni, I>` whose second component is a public name; message 2 a triple `<ni, nr, R>` whose
   `nr` is a fresh atom; message 3 a fresh atom `nr`. A public name is no pair, and a fresh atom
@@ -33,7 +32,7 @@ namespace NSLPK3_untagged
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the messages -/
@@ -139,7 +138,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -528,7 +527,7 @@ theorem run_corrupt {A B : Bytes} {tr : ExecTrace} (h : (runLabel A B).IsCorrupt
   simp only [runLabel, Label.isCorrupt_join] at h
   exact h
 
-/-- **`nonce_secrecy`**, proven with Bob DyLean's methodology: `Secret(A, B, s)` gives `s` the
+/-- **`nonce_secrecy`**, proven with DyLean's methodology: `Secret(A, B, s)` gives `s` the
     label of the run between `A` and `B`, and `K(s)` would make it publishable. -/
 theorem nonce_secrecy_proof : nonce_secrecy := by
   intro tr h _ _ ⟨A, B, s, i, hi, ⟨j, hj⟩, hA, hB⟩

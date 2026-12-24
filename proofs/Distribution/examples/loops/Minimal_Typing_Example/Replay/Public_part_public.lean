@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `Public_part_public` of `examples/loops/Minimal_Typing_Example.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.loops.Minimal_Typing_Example.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `Public_part_public` of `examples/loops/Minimal_Typing_Example.spthy`.
+-- The trace and its checks use `Distribution.examples.loops.Minimal_Typing_Example.ReplayModel`.
 import Distribution.examples.loops.Minimal_Typing_Example.ReplayModel
 
 set_option tamarin.corpusLemmas true

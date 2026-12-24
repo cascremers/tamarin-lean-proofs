@@ -1,9 +1,9 @@
 /-
   (The thesis's copy of the CSF'20 theory, with the lemmas `TimelyP` and `AuthP` renamed `DRvoterT` and
   `DRauth`; the proofs are those of `Distribution/examples/csf20_disputeResolution/PR2_ShHh/Proofs.lean`.)
-  Design document §16, dispute resolution (D55): the lemmas `DRvoterT` and `DRauth` of
+  The lemmas `DRvoterT` and `DRauth` of
   `examples/thesis-LaraSchmid-evoting/chapter4_DisputeResolution/PR2_ShHh.spthy` (protocol PR2, honest server and voter),
-  proven with Bob DyLean's methodology, as for PR1 (`PR1ShHhProofs.lean`). In PR2 the voter
+  proven with DyLean's methodology, as for PR1 (`../PR1_ShHh/Proofs.lean`). In PR2 the voter
   sends its ballot to `P` on the undeniable channel and publishes it (`Pub(H, P, b)`), and
   `P` forwards it to `S` on the reliable channel:
   * `Pub(H, P, b)` is logged with `Send_U(H, P, b)` (then `Chan_U` makes `P` receive it) or
@@ -23,7 +23,7 @@ namespace PR2_ShHh
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 instance preds : AppPreds where
@@ -99,7 +99,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -333,7 +333,7 @@ theorem bbP_prefix {trP : ProofTrace} {i : Nat} (h : bbP (trP.prefix i).erase) :
   rw [Trace.erase_prefix] at hm
   exact ⟨m, (actionAt_prefix hm).2⟩
 
-/-- **`DRvoterT`**, proven with Bob DyLean's methodology: the voter publishes its ballot for
+/-- **`DRvoterT`**, proven with DyLean's methodology: the voter publishes its ballot for
     `'P'`, which `Setup` declared as the board's `P`; the board's `End()` comes with a
     recorded ballot. -/
 theorem DRvoterT_proof : DRvoterT := by
@@ -410,7 +410,7 @@ theorem pub_received {trP : ProofTrace} (hinv : trP.Invariant) {hres : Restricti
   obtain ⟨j', hj'⟩ := hres.1 Q S b j ⟨rj, hrj, hs⟩
   exact ⟨j', Q, S, hj'⟩
 
-/-- **`DRauth`**, proven with Bob DyLean's methodology: a recorded ballot and a published
+/-- **`DRauth`**, proven with DyLean's methodology: a recorded ballot and a published
     ballot were both received by `S_1`, which runs once. -/
 theorem DRauth_proof : DRauth := by
   have hd : TraceDisjoint Fact Action := trace_disjoint

@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `SANITY_RatchetCompromisedBSender` of `corpus-large/pcs-impossibility/Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `External.pcs_impossibility.Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `SANITY_RatchetCompromisedBSender` of `corpus-large/pcs-impossibility/Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.spthy`.
+-- The trace and its checks use `External.pcs_impossibility.Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.ReplayModel`.
 import External.pcs_impossibility.Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.ReplayModel
 
 set_option tamarin.corpusLemmas true

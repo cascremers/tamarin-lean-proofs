@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31, §16 (D70): `latest_value` and `stale_unreachable` of
+  `latest_value` and `stale_unreachable` of
   `examples/regression/trace/soundness-sapic-state-overwrite.spthy`, on Tamarin's translation of
   the process `new s; insert s,'0'; insert s,'1'; lock s; lookup s as v in event B(v); insert s,v;
   unlock s`, without hypotheses.

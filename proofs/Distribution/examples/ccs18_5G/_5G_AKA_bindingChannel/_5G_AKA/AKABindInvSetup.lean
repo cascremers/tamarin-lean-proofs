@@ -1,7 +1,7 @@
 /-
-  Design document §16: the invariant for `injectiveagreement_seaf_ue_kseaf_noKeyRev_noChanRev` and
+  The invariant for `injectiveagreement_seaf_ue_kseaf_noKeyRev_noChanRev` and
   `injectiveagreement_ue_seaf_kseaf_keyConf_noKeyRev_noChanRev` of
-  `examples/ccs18-5G/5G-AKA-bindingChannel/5G_AKA.spthy` (5G AKA with binding channels, CCS'18), with Bob
+  `examples/ccs18-5G/5G-AKA-bindingChannel/5G_AKA.spthy` (5G AKA with binding channels, CCS'18), with
   DyLean's methodology: labels, predicates and the invariants of facts and actions. The rule obligations are
   in `AKABindRulesG1.lean` and `AKABindRulesG2.lean`, `rules_ok` in `AKABindInv.lean`, the uniqueness facts
   (the channel identifier `cid` binds the SEAF's `aia` and `aca` to one HSS session) in `AKABindOrigin.lean`.
@@ -34,7 +34,7 @@ namespace «5G_aka».BB
   ("f4", Tamarin.Role.kdf), ("f5", Tamarin.Role.kdf), ("f1_star", Tamarin.Role.kdf),
   ("f5_star", Tamarin.Role.kdf), ("KDF", Tamarin.Role.kdf), ("SHA256", Tamarin.Role.kdf)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Terms -/
@@ -338,7 +338,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 /-! ## The labels of fresh values (`RuleInvF`) -/

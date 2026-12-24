@@ -1,10 +1,9 @@
 /-
-  A conflicting verdict (`Tests/Regression/VerdictComparisons/TraceProperties/MiscDestForward.spthy`; scan 2, track misc).
+  A conflicting verdict (`Tests/Regression/VerdictComparisons/TraceProperties/MiscDestForward.spthy`).
 
   Tamarin (`--prove`, default options): `forward (exists-trace): falsified - no trace found`,
   `never_forward (all-traces): verified`. Both are wrong: rule `Emit` sends the stuck term
-  `sdec('a', 'b')` (`dest-symmetric-encryption`: `sdec` is a destructor, design document §14
-  item 34), and the attacker sends the message it received to `Recv`.
+  `sdec('a', 'b')` (`dest-symmetric-encryption`: `sdec` is a destructor), and the attacker sends the message it received to `Recv`.
 
   Tamarin's normal form forbids a received term without fresh names and private symbols
   (`hasForbiddenKD` in `Theory/Constraint/Solver/Contradictions.hs`: a `KD(t)` fact with

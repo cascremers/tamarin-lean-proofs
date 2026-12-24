@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `M` of `examples/features/macros/MacroInLemmasAndRestrictions.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.features.macros.MacroInLemmasAndRestrictions.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `M` of `examples/features/macros/MacroInLemmasAndRestrictions.spthy`.
+-- The trace and its checks use `Distribution.examples.features.macros.MacroInLemmasAndRestrictions.ReplayModel`.
 import Distribution.examples.features.macros.MacroInLemmasAndRestrictions.ReplayModel
 
 set_option tamarin.corpusLemmas true

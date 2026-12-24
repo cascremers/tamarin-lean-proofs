@@ -2,7 +2,7 @@ import Distribution.examples.csf18_xor.CH07.Proofs
 import Distribution.examples.csf18_xor.CH07.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.csf18_xor.CH07.Proofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.csf18_xor.CH07.Proofs` as statements of Tamarin's trace semantics. -/
 
 /-- `CH07.noninjectiveagreement_reader` of `examples/csf18-xor/CH07.spthy`, `examples/features/xor/CH07.spthy`, `examples/jcs19-xor/CH07.spthy` holds in Tamarin's trace semantics. -/
 theorem CH07.noninjectiveagreement_reader.holds :

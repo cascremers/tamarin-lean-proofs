@@ -1,5 +1,5 @@
 /-
-  Design document §14 items 31 and 34, §16 (D70): `no_wrong` of
+  `no_wrong` of
   `examples/regression/trace/sapic-destructor-nullary.spthy`, on Tamarin's translation of the
   processes `let y = d in …`, `let y = c(d) in …` and `let 'a' = d in …` with the nullary
   destructor `d` (equation `d = ok`), without hypotheses.

@@ -1,9 +1,9 @@
 /-
-  Design document §16: the lemmas `helping_tag_start`, `helping_keys_disjoint_XX`,
+  The lemmas `helping_tag_start`, `helping_keys_disjoint_XX`,
   `helping_keys_disjoint_XS` and `helping_keys_disjoint_OutX` of `examples/jcs19-xor/OTYT06.spthy`
   (the journal's model of the RFID protocol OTYT06: the reader sends its next key as `kp ⊕ k1`),
   proven without hypotheses, from the origins of stored facts (`TamarinDyLean/Traces/Origin.lean`, the
-  origin kit, D82) and the parities of sums (`TamarinDyLean/ProtocolProofs/XorNormal.lean`).
+  origin kit) and the parities of sums (`TamarinDyLean/ProtocolProofs/XorNormal.lean`).
 
   Every key of a `Reader` fact is the fresh value of a step of `Setup` or `reader2`, every challenge
   of an `Initiated` fact the fresh value of a step of `reader1`, and fresh values of differently
@@ -25,10 +25,10 @@ open Tamarin.Notation
 
 namespace OTYT06
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
--- origins of stored facts and their uniqueness (D82)
+-- origins of stored facts and their uniqueness
 #tamarin_origin_kit
 
 theorem xor2 (a b : Bytes) : xor(a, b) = mkXor [a, b] := app_xor sig_xor [a, b]

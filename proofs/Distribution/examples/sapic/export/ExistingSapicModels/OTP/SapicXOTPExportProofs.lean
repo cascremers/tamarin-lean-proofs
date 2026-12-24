@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31, §16 (D70): `unic` and `unic_2` of `examples/sapic/export/ExistingSapicModels/OTP.spthy`, on Tamarin's translation of the
+  `unic` and `unic_2` of `examples/sapic/export/ExistingSapicModels/OTP.spthy`, on Tamarin's translation of the
   processes, without hypotheses.
 
   `AskU(pw, fr)` is logged by the user's step after `new fr`, which consumes the linear state fact

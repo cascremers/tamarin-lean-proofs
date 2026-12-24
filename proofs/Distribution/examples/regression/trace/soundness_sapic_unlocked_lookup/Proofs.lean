@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31, §16 (D70): `stored_value` and `present` of
+  `stored_value` and `present` of
   `examples/regression/trace/soundness-sapic-unlocked-lookup.spthy`, on Tamarin's translation of
   the process `new s; insert s,'0'; lookup s as w in event B(w) else event NB()`, without
   hypotheses.

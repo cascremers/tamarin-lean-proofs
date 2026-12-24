@@ -1,8 +1,8 @@
 /-
-  Setup for `SapicLkStatVerifProofs` (labels, invariants, the origin kit). Design document §14 item 31, §16 (D70, D152): the lemma `secrecy` of
+  Setup for `Distribution/examples/sapic/fast/statVerifLeftRight/stateverif_left_right/Proofs.lean` (labels, invariants, the origin kit). The lemma `secrecy` of
   `examples/sapic/fast/statVerifLeftRight/stateverif_left_right.spthy` (StatVerif's security
   device, with the device's status in the store), on Tamarin's translation of the processes, proven
-  with Bob DyLean's methodology, without hypotheses.
+  with DyLean's methodology, without hypotheses.
 
   A device has a key `sk` and a cell `<'F_status', s>`, set to `'init'` when it is created. Its first
   section (`lock s`, `Lock_0`) sets the cell to the requested `'left'` or `'right'` if it reads
@@ -10,11 +10,11 @@
   cell reads `'left'`, `y` if it reads `'right'`. A user sends `aenc(<lm, rm>, pk(sk))` and logs
   `Exclusive(lm, rm)`; the lemma says that the attacker never knows both.
 
-  * **Labels** (§16). The device key is secret, with the usage `devUsage sk`; its encryption predicate
+  * **Labels**. The device key is secret, with the usage `devUsage sk`; its encryption predicate
     says that an honest encryption is a user's pair `<lm, rm>` (the user's state `State_111121111(lm,
     rm, s, sk)` was stored). `lm` is corrupt once some cell of `sk` (`Cell s sk`: `State_111(s, sk)` was
     stored) was set to `'left'` (`lmLab sk`), `rm` once one was set to `'right'` (`rmLab sk`).
-  * **The restricted transition system** (`TamarinDyLean/ProtocolProofs/Restricted.lean`, D152), with `P` = `set_in` and
+  * **The restricted transition system** (`TamarinDyLean/ProtocolProofs/Restricted.lean`), with `P` = `set_in` and
     `predicate_eq`: the second section's `if status = 'left'` knows that its lookup read the last
     `Insert(<'F_status', s>, 'left')`, so `lm`'s label is corrupt when the section sends `x = lm`.
   * **The locks** (`TamarinDyLean/ProtocolProofs/SapicLocks.lean`). `K(lm)` and `K(rm)` make both labels corrupt: the
@@ -42,7 +42,7 @@ namespace StatVerifSecurityDevice
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the encryption predicate -/
@@ -182,10 +182,10 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
--- origin and uniqueness lemmas, and the stored premises of rule steps (D82)
+-- origin and uniqueness lemmas, and the stored premises of rule steps
 #sapic_origin_kit
 
 /-! ## Messages -/

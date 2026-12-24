@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `slightly_weaker_invariant`, `no_replay` and
+  `slightly_weaker_invariant`, `no_replay` and
   `Login_invalidates_smaller_counters` of `examples/related_work/YubiSecure_KS_STM12/Yubikey.spthy`,
   without hypotheses.
 

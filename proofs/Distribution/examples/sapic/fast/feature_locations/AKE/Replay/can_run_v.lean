@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `can_run_v` of `examples/sapic/fast/feature-locations/AKE.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sapic.fast.feature_locations.AKE.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `can_run_v` of `examples/sapic/fast/feature-locations/AKE.spthy`.
+-- The trace and its checks use `Distribution.examples.sapic.fast.feature_locations.AKE.ReplayModel`.
 import Distribution.examples.sapic.fast.feature_locations.AKE.ReplayModel
 
 set_option tamarin.corpusLemmas true

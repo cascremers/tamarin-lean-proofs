@@ -2,7 +2,7 @@ import Distribution.examples.related_work.TPM_DKRS_CSF11.Envelope.Proofs
 import Distribution.examples.related_work.TPM_DKRS_CSF11.Envelope.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.related_work.TPM_DKRS_CSF11.Envelope.Proofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.related_work.TPM_DKRS_CSF11.Envelope.Proofs` as statements of Tamarin's trace semantics. -/
 
 /-- `TPM_Envelope.PCR_Write_charn` of `examples/features/auto-sources/tamarin-repo/related_work/TPM_DKRS_CSF11/Envelope.spthy`, `examples/related_work/TPM_DKRS_CSF11/Envelope.spthy` holds in Tamarin's trace semantics. -/
 theorem TPM_Envelope.PCR_Write_charn.holds :

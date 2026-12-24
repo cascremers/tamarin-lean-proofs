@@ -1,6 +1,5 @@
 /- Proofs about `OTPoverSMS_EA.spthy` read with `-D=infallible`
-(`examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/OTPoverSMS_EA+infallible.spthy`,
-design decision D414).
+(`examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/OTPoverSMS_EA+infallible.spthy`).
 
 The flag `infallible` adds only restrictions: the configuration has the rules and the signature of
 the file, and it admits only traces that the file admits. So an all-traces lemma that holds of the

@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `executableIhonnest` of `examples/sapic/export/LAKE/lake-edhoc.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sapic.export.LAKE.lake_edhoc.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `executableIhonnest` of `examples/sapic/export/LAKE/lake-edhoc.spthy`.
+-- The trace and its checks use `Distribution.examples.sapic.export.LAKE.lake_edhoc.ReplayModel`.
 import Distribution.examples.sapic.export.LAKE.lake_edhoc.ReplayModel
 
 set_option tamarin.corpusLemmas true

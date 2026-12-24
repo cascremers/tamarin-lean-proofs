@@ -1,12 +1,12 @@
 /-
-  Design document §14 item 38 (D204, D205): `Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/proofs/Shared/AKAPrintedInv.lean` ported to
+  `Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/proofs/Shared/PrintedModels/AKAPrintedInv.lean` ported to
   `examples/csf26-ac/ccs18-5G-multiset-UD/5G-AKA-nonBindingChannel/5G_AKA.spthy`, the copy of 5G AKA whose
-  multiset union is the user-defined AC symbol `add` (`scripts/port_ac_multiset.py`; the label theory for
+  multiset union is the user-defined AC symbol `add` (the label theory for
   user multisets, `TamarinDyLean/ProtocolProofs/ACLabels.lean`, and the `_ac` proof setup, `TamarinDyLean/ProtocolProofs/ACProofSetup.lean`,
   in place of `KnownEqs`). The original's description follows.
 -/
 /-
-  Design document §16: the invariant of the 5G AKA secrecy and agreement lemmas holds on every trace:
+  The invariant of the 5G AKA secrecy and agreement lemmas holds on every trace:
   each rule keeps it (`AKAPrintedRulesG1` … `G4`; the setup is `AKAPrintedInvSetup`).
 -/
 import TamarinDyLean.ProtocolProofs.ACProofSetup

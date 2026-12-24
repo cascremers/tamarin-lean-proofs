@@ -1,10 +1,10 @@
 /-
-  Design document §14 item 31 (D99): `secret`, `auth` and `auth2` of
+  `secret`, `auth` and `auth2` of
   `examples/sapic/fast/feature-secret-channel/secret-channel.spthy`, on Tamarin's translation of the
   process `new skP1; new skP2; new c1; new c2; (event Secret(skP1); out(c1, skP1); out(c2, skP2) |
   in(sign('test', =skP1)); event Accept(skP1) | in(sign('test', =skP2)); event Accept2(skP2) |
   in(c1, x); event Received(x); out(sign('test', x)) | in(c2, x); event Received2(x);
-  out(sign('test', x)))`, with Bob DyLean's methodology; built separately, as its theory is also
+  out(sign('test', x)))`, with DyLean's methodology; built separately, as its theory is also
   named `ChannelsTestOne` (as `channels1` and `channels4`).
 
   The channels `c1`, `c2` are never sent, so the translation has only the private communication

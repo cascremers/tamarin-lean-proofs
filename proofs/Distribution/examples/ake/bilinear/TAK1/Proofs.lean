@@ -1,17 +1,16 @@
 /-
-  Beyond Tamarin (improvement item 20, D267): `Session_Key_Secrecy` of
+  `Session_Key_Secrecy` of
   `examples/ake/bilinear/TAK1.spthy`, on which Tamarin times out within the corpus's limits
   (`results/replay.tsv` status `tamarin-timeout`; it verifies the lemma of `examples/sp14/TAK1.spthy`).
   The theory differs from `sp14/TAK1` only in `Reveal_sessk`, which reveals any stored session key
   (`!SessKey(~sid, sessKey)`) rather than one of the form `kdf(sessKey)`, and in an exists-trace
   lemma. The proof of `Distribution/examples/sp14/TAK1/Proofs.lean`, with `reveal_sessk_ok` reading the
-  `kdf` form from the invariant of the stored key. Without hypotheses (D70); listed in
-  the historical `beyond.tsv` inventory. The original's description follows.
+  `kdf` form from the invariant of the stored key. Without hypotheses. The original's description follows.
 -/
 /-
-  Design document §14 item 33 (step 4, D153) and §16: `Session_Key_Secrecy` of
+  `Session_Key_Secrecy` of
   `examples/sp14/TAK1.spthy` (the tripartite authenticated key agreement TAK-1 with bilinear
-  pairing), proven with Bob DyLean's methodology and the label rule of points.
+  pairing), proven with DyLean's methodology and the label rule of points.
 
   The protocol: `A` sends `XA = pmult(~ex, 'P')` (logging `Origin(~ex, XA)`), receives `XB` and `XC`,
   and accepts `kdf(<em(XB, XC)^~ex, em(pkB, pkC)^~ea, A + B + C, tag(XA) + tag(XB) + tag(XC)>)`,
@@ -20,7 +19,7 @@
   The labels, usages and predicates:
   * a long-term key of `A` is corrupt once `LtkRev(A)` is logged (usage `ltkUsage A`), an ephemeral
     scalar `x` once `EphkRev(x)` is (usage `ephUsage`);
-  * points (`AppPreds.ptPub`, D153): `pmult(x, 'P')` of one atom is public, as every party sends
+  * points (`AppPreds.ptPub`): `pmult(x, 'P')` of one atom is public, as every party sends
     its point and its public key; a pairing power `em(P, Q)^f` is public for a product `f` of two
     such scalars (`dhPub := DefaultPub2`);
   * `kdf` is a key derivation (role `kdf`): its label is corrupt once a session that accepted the
@@ -31,8 +30,8 @@
   corrupt only if an ephemeral scalar is. A revealed key gives a session with the same `kdf`
   argument, hence the same session string (`Sid`).
 
-  Proven for this theory, not assumed (`#tamarin_disjointness`, D70): `BytesDisjoint` and
-  `TraceDisjoint` (design document §17).
+  Proven for this theory, not assumed (`#tamarin_disjointness`): `BytesDisjoint` and
+  `TraceDisjoint`.
 -/
 import Distribution.examples.ake.bilinear.TAK1.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup
@@ -45,7 +44,7 @@ namespace TAK1
 
 #tamarin_proof_traces roles [("kdf", Tamarin.Role.kdf)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the messages -/
@@ -169,12 +168,12 @@ instance actInv : ActInv Action where
 /-- The products of two default public scalars are closed under dropping known atoms. -/
 instance : Tamarin.DHDrop := ⟨fun tr _ => Tamarin.dhDropAt_default2 (fun _ => rfl) tr⟩
 
-/-- The default public scalars and their products are closed (D153). -/
+/-- The default public scalars and their products are closed. -/
 instance : Tamarin.BPDrop := ⟨fun tr _ => .inr (Tamarin.bpDropAt_default rfl (fun _ => rfl) tr)⟩
 
 #tamarin_proof_attacker_bp
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 /-! ## Messages -/
@@ -202,7 +201,7 @@ theorem pmult_eq (hbd : BytesDisjoint) {x : Bytes} (hx : isFresh x = true) : pmu
 theorem pt_inj {x y : Bytes} (h : pt x = pt y) : x = y := by
   have := (node_inj h).2; simp only [List.cons.injEq, and_true] at this; exact this
 
-/-- A point of a fresh value is publishable (D153). -/
+/-- A point of a fresh value is publishable. -/
 theorem pt_publishable (hbd : BytesDisjoint) {x : Bytes} {tr : ProofTrace} (hxi : x.Invariant tr)
     (hx : isFresh x = true) : (pt x).Publishable tr :=
   pmult_atom_publishable rfl (pub_publishable "P" tr) hxi (atom_of_fresh hbd hx)
@@ -470,7 +469,7 @@ theorem eph_rev {T : ProofTrace} {j : Nat} {x : Bytes} {E : ExecTrace} (h1 : eph
     (h : (x.label T).IsCorrupt E) : ∃ i, ActionAt E i (LAction.user (Action.EphkRev x)) := by
   rw [← label_trP (Bytes.wellFormed_of_invariant _ _ h1.1.1), h1.1.2.1] at h; exact h
 
-/-- **`Session_Key_Secrecy`**, proven with Bob DyLean's methodology: a known session key
+/-- **`Session_Key_Secrecy`**, proven with DyLean's methodology: a known session key
     `kdf(<em(XB, XC)^ex, em(pkB, pkC)^ea, …>)` was revealed by a session with the same `kdf` argument,
     hence the same session string, or both pairing powers are corrupt: the second gives a revealed
     long-term key of `A`, `B` or `C`; with origins for `XB` and `XC`, the first a revealed ephemeral

@@ -1,4 +1,4 @@
-/- The spthy file from `secrecy_4_passiveINpsk1.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `secrecy_4_passiveINpsk1.spthy`, verbatim. -/
 import TamarinDyLean.DyLeanProof
 
 open Tamarin.DSL

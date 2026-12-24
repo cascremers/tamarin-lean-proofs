@@ -1,7 +1,7 @@
 /-
-  Design document §14 item 37 (D200): the lemma `unforgeability` of
+  The lemma `unforgeability` of
   `examples/post17/chaum_unforgeability.spthy` (Chaum's on-line e-cash protocol, with blind
-  signatures as `[convergent]` equations), proven with Bob DyLean's methodology, without hypotheses.
+  signatures as `[convergent]` equations), proven with DyLean's methodology, without hypotheses.
 
   The equation `unblind(sign_u(blind(m, r), k), r) = sign_u(m, k)` is not known to the label theory
   of `Labels.lean`; `TamarinDyLean/ProtocolProofs/BlindSig.lean` adds it: `sign_u` reveals its message (role

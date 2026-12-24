@@ -1,6 +1,6 @@
 /-
-  Design document §16 (D70): `Responder_secrecy` of
-  `examples/experiments/Pattern_matching_and_destructors.spthy`, proven with Bob DyLean's
+  `Responder_secrecy` of
+  `examples/experiments/Pattern_matching_and_destructors.spthy`, proven with DyLean's
   methodology, without hypotheses. The theory's equations `isPair(pair(x, y)) = true`,
   `encSucc(senc(x, y), y) = true` and `and(true, true) = true` are user tests, which the label
   library accepts (`RRule.isTest`): their results are the public constant `true` or stuck nodes.
@@ -24,7 +24,7 @@ namespace Pattern_matching_and_Destructors
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and predicates -/
@@ -89,7 +89,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 /-! ## The equations -/
@@ -379,7 +379,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`Responder_secrecy`**, proven with Bob DyLean's methodology: the responder's `sec` has the
+/-- **`Responder_secrecy`**, proven with DyLean's methodology: the responder's `sec` has the
     key's label (its checks hold by the restriction), so `K(sec)` makes the key's label corrupt:
     `Rev(key)` was logged, or a check failed, which the restriction excludes. -/
 theorem Responder_secrecy_proof : Responder_secrecy := by

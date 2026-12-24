@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `key_deducible` of `examples/thesis-benedikt/running-examples/DH_Message_Deduction.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.thesis_benedikt.running_examples.DH_Message_Deduction.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `key_deducible` of `examples/thesis-benedikt/running-examples/DH_Message_Deduction.spthy`.
+-- The trace and its checks use `Distribution.examples.thesis_benedikt.running_examples.DH_Message_Deduction.ReplayModel`.
 import Distribution.examples.thesis_benedikt.running_examples.DH_Message_Deduction.ReplayModel
 
 set_option tamarin.corpusLemmas true

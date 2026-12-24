@@ -1,7 +1,7 @@
 /-
-  Design document §14 item 31, §16 (D70, D152, D209): `cannot_obtain_key` of
+  `cannot_obtain_key` of
   `examples/sapic/slow/PKCS11/pkcs11-templates.spthy` (the PKCS#11 model with attribute templates), on
-  Tamarin's translation of the processes (123 rules), proven with Bob DyLean's methodology, without
+  Tamarin's translation of the processes (123 rules), proven with DyLean's methodology, without
   hypotheses.
 
   The device stores three templates (`<'F_template', name>`), and objects `<'obj', h>` with a key and
@@ -21,8 +21,8 @@
     only publishable values, and `unwrap` (trusted keys) imports only usage keys, with the template
     `usT`.
   The lookups use `set_in` and the checks their restrictions, in the transition system restricted to
-  them (`TamarinDyLean/ProtocolProofs/Restricted.lean`, D152). The user projections `attdec(<…>) = dec`,
-  `key(<k, t>) = k`, … are handled beside `KnownEqs` (`TamarinDyLean/ProtocolProofs/RenamedDest.lean`, D209).
+  them (`TamarinDyLean/ProtocolProofs/Restricted.lean`). The user projections `attdec(<…>) = dec`,
+  `key(<k, t>) = k`, … are handled beside `KnownEqs` (`TamarinDyLean/ProtocolProofs/RenamedDest.lean`).
 -/
 import Distribution.examples.sapic.slow.PKCS11.pkcs11_templates.Theory
 import TamarinDyLean.ProtocolProofs.RenamedDest
@@ -35,7 +35,7 @@ namespace PKCS11TemplatePolicy
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Templates, labels, usages and the encryption predicate -/
@@ -294,10 +294,10 @@ instance actInv : ActInv Action where
     | .EncUsing _ m => m.Publishable tr
     | _ => True
 
--- the trace invariant, and the attacker-knowledge theorem with the user projections (D209)
+-- the trace invariant, and the attacker-knowledge theorem with the user projections
 #tamarin_proof_invariant_dest
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit_dest
 
 /-! ## Messages -/

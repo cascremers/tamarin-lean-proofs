@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `AlwaysStarts` and `AlwaysStartsWhenEnds` of
+  `AlwaysStarts` and `AlwaysStartsWhenEnds` of
   `manual/code/InductionExample.spthy`, without hypotheses.
 
   `start` stores `A(x)` for its fresh `x`; `repeat` consumes `A(x)` and stores it again. Every stored

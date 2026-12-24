@@ -1,10 +1,10 @@
 /-
-  Design document §16 (D70, D81): the lemmas `injectiveagreement_ue_enb_k_enb` and
+  The lemmas `injectiveagreement_ue_enb_k_enb` and
   `injectiveagreement_enb_ue_k_enb` of
-  `examples/wisec21-5G-handover/inter-5G/5GS_to_EPS_over_N26/5G_handover.spthy`, proven with Bob
+  `examples/wisec21-5G-handover/inter-5G/5GS_to_EPS_over_N26/5G_handover.spthy`, proven with
   DyLean's methodology, without hypotheses (the labels and invariants are those of
   `Handover5gsToEpsProofs`, whose encryption predicate of `K_gNB` names the gNB step that forwarded a
-  `ho_cmd`: `gnbFwd`, D81 and §17 item 8).
+  `ho_cmd`: `gnbFwd`).
 
   The origin lemmas say which step stored each fact of the chain from the UE's `ho_cmd` back to the
   eNB step that logs `Running`: the gNB's `St_2_gNB` (`st2gnb_prod`, `st1gnb_prod`: the UE's session,
@@ -761,8 +761,8 @@ theorem gnb_key {trP : ProofTrace} (hinv : trP.Invariant) {j k : Nat} {K A S : B
     rw [hlab] at hc
     exact .inl hc
 
-/-- **`injectiveagreement_ue_enb_k_enb`**, with the stored premises (D81) and the key-aware encryption
-    predicate (§17 item 8): the UE's `ho_cmd` under `K_gNB` was forwarded by the gNB of its session (or
+/-- **`injectiveagreement_ue_enb_k_enb`**, with the stored premises and the key-aware encryption
+    predicate: the UE's `ho_cmd` under `K_gNB` was forwarded by the gNB of its session (or
     `K_gNB` is known: revealed to the UE, or `K_AMF` to its AMF); the gNB received it from the AMF step
     of its session's `St_1_AMF`, which received the `ffr_res` from the MME step of the `s1_ho_req_ack`,
     which the eNB step that logs `Running` sent; its `NH` and `eNB` are the UE's (the AMF step of a
@@ -1360,8 +1360,8 @@ theorem kenb_core {trP : ProofTrace} (hinv : trP.Invariant) {NH e : Bytes} (hef 
       rw [(kdf_inj hx).2] at hef; exact absurd hef (by rw [pub_not_fresh]; decide)
   · exact .inr hall.1
 
-/-- **`injectiveagreement_enb_ue_k_enb`**, with the stored premises (D81) and the key-aware encryption
-    predicate (§17 item 8): the UE's `handover_complete` under `K_eNB*` was sent by the UE step that
+/-- **`injectiveagreement_enb_ue_k_enb`**, with the stored premises and the key-aware encryption
+    predicate: the UE's `handover_complete` under `K_eNB*` was sent by the UE step that
     logged `Running` (its session is the eNB's, `hs_same`), or `K_eNB*` is known: revealed to the eNB, or
     `NH` is corrupt (`nh_core`). Injectivity: two eNB commits of one `K_eNB*` consume two `St_1_eNB`
     stored by two eNB steps; their `s1_ho_req`s came from two MME steps (one `SndS` is received once,

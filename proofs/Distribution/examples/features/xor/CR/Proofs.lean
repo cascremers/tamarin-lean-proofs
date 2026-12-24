@@ -1,6 +1,6 @@
 /-
-  Design document §16 (D70): the lemmas `alive` and `recentalive` of
-  `examples/features/xor/CR.spthy`, proven with Bob DyLean's methodology, without hypotheses.
+  The lemmas `alive` and `recentalive` of
+  `examples/features/xor/CR.spthy`, proven with DyLean's methodology, without hypotheses.
 
   The keys of `Setup` are secret. Every hash is a commitment whose hash predicate says that
   `h(<na, k, nb>)` comes with a `Response(na)`: the responder's hash does, and the attacker cannot
@@ -19,7 +19,7 @@ namespace CR
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-- `h(x)` for `x = <na, k, nb>` comes with a `Response(na)`. -/
@@ -71,7 +71,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 theorem hh (x : Bytes) : h(x) = node "h" [x] := app_free sig_known rfl (by decide)
@@ -194,7 +194,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemmas -/
 
-/-- **`alive`**, proven with Bob DyLean's methodology: the checked hash is publishable and
+/-- **`alive`**, proven with DyLean's methodology: the checked hash is publishable and
     hashes the secret key, so the responder made it, with `Response(na)`. -/
 theorem alive_proof : alive := by
   intro tr h _ hres x i hi
@@ -204,7 +204,7 @@ theorem alive_proof : alive := by
   rw [Trace.erase_prefix] at hj
   exact ⟨j, (actionAt_prefix hj).2⟩
 
-/-- **`recentalive`**, proven with Bob DyLean's methodology: as `alive`, and the responder's
+/-- **`recentalive`**, proven with DyLean's methodology: as `alive`, and the responder's
     `Response(na)` comes before `Alive(na)`, and after the challenge, whose fresh `na` it received. -/
 theorem recentalive_proof : recentalive := by
   intro tr h _ hres x i k ⟨hc, ha⟩

@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D70): the lemmas `correct_dolevyao`, `force_nonce_ordering` and
+  The lemmas `correct_dolevyao`, `force_nonce_ordering` and
   `matching_detects_prior_misuse` of
-  `examples/csf17/iso-iec9798-modified.spthy`, proven with Bob DyLean's methodology, without
+  `examples/csf17/iso-iec9798-modified.spthy`, proven with DyLean's methodology, without
   hypotheses (as for `commitment-protocol`, `Csf17CommitmentDYProofs`).
 
   An agent key `k` has the label that is corrupt once `Compromise(pk(k))` is logged; tokens,
@@ -32,7 +32,7 @@ namespace ISO_IEC9798_3_3_Modified
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-- A violated check `Eq(x, y)` was logged (excluded by the restriction `Eq_testing`). -/
@@ -143,7 +143,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 theorem hpk (x : Bytes) : pk(x) = node "pk" [x] := app_free sig_known rfl (by decide)
@@ -587,7 +587,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemmas -/
 
-/-- **`detect_sound`**, proven with Bob DyLean's methodology: unless `B`'s key was compromised, the
+/-- **`detect_sound`**, proven with DyLean's methodology: unless `B`'s key was compromised, the
     responder's `m2` proves that the initiator's commitment is signed with the token behind `proof`,
     and the initiator's commitment signs its stored message (`commitOk`), so the check
     `verify(commit, commitmsg, proof)` succeeds, contradicting the `InEq` of `I_2_detect`. -/
@@ -603,7 +603,7 @@ theorem detect_sound_proof : detect_sound := by
   · rw [Trace.erase_prefix] at hj
     exact absurd (hres.1 x y j (actionAt_prefix hj).2) hne
 
-/-- **`correct_dolevyao`**, proven with Bob DyLean's methodology: without compromised keys, the
+/-- **`correct_dolevyao`**, proven with DyLean's methodology: without compromised keys, the
     responder's signature on `m2` is honest, so the responder logged the same session before. -/
 theorem correct_dolevyao_proof : correct_dolevyao := by
   intro tr h _ hres pks data t1 ⟨hs, hnc⟩
@@ -638,7 +638,7 @@ theorem gen_before {trP : ProofTrace} (hinv : trP.Invariant) {x : Bytes} {i j : 
   have : min trP.length k = k := by omega
   omega
 
-/-- **`force_nonce_ordering`**, proven with Bob DyLean's methodology: the first nonce of a session,
+/-- **`force_nonce_ordering`**, proven with DyLean's methodology: the first nonce of a session,
     and the responder's nonce of an initiator's session, are publishable when the session is logged,
     so their `Gen` came before (`gen_before`). -/
 theorem force_nonce_ordering_proof : force_nonce_ordering := by
@@ -650,7 +650,7 @@ theorem force_nonce_ordering_proof : force_nonce_ordering := by
   · obtain ⟨_, _, _, -, hd, -, -⟩ := act_inv hinv hs
     exact gen_before hinv (hd rfl ni c nr data rfl) hg
 
-/-- **`matching_detects_prior_misuse`**, proven with Bob DyLean's methodology: its premise is
+/-- **`matching_detects_prior_misuse`**, proven with DyLean's methodology: its premise is
     impossible. The responder's session at `t3` holds the fresh `~nr` of its step
     (`freshAt (t3 - 1)`); the initiator's session with the same data at `t2 < t3` holds it
     publishable at `t2`, so `t3 - 1 < t2`. -/

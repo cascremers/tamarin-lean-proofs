@@ -1,6 +1,5 @@
 /- Proofs about `Chen_Kudla.spthy` read with `-D=attack` `-D=executable` `-D=secure`
-(`examples/sp14/Chen_Kudla+attack+executable+secure.spthy`,
-design decisions D414, D415).
+(`examples/sp14/Chen_Kudla+attack+executable+secure.spthy`).
 
 `examples/ake/bilinear/Chen_Kudla.spthy` states the same protocol, except that its
 `Reveal_session_key` reveals any stored `sessKey` where this one reveals a stored `kdf(sek)`. Each

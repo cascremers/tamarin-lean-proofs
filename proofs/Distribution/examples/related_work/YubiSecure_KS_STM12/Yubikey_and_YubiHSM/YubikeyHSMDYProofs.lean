@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D70, D96): the lemmas `otp_decode_does_not_help_adv_use_induction` and
+  The lemmas `otp_decode_does_not_help_adv_use_induction` and
   `one_count_foreach_login` of `examples/related_work/YubiSecure_KS_STM12/Yubikey_and_YubiHSM.spthy`,
-  proven with Bob DyLean's methodology, without hypotheses.
+  proven with DyLean's methodology, without hypotheses.
 
   The theory's equations give `keystream` the role `proj` (`keystream_kh(keystream(kh, n)) = kh`), and
   `xorc` and `mac` the role `xenc` (`dexor1(xorc(a, b), a) = b`, `demac(mac(m, k), k) = m`): an AEAD
@@ -569,7 +569,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemmas -/
 
-/-- **`otp_decode_does_not_help_adv_use_induction`**, proven with Bob DyLean's methodology: the HSM
+/-- **`otp_decode_does_not_help_adv_use_induction`**, proven with DyLean's methodology: the HSM
     decodes an OTP with the counter `sc` only after some Yubikey pressed its button with `sc`. -/
 theorem otp_decode_does_not_help_adv_use_induction_proof : otp_decode_does_not_help_adv_use_induction := by
   intro tr h hlin hres t3 k2 k m sc enc mac ht3
@@ -582,7 +582,7 @@ theorem otp_decode_does_not_help_adv_use_induction_proof : otp_decode_does_not_h
   obtain ⟨hlt, hj'⟩ := actionAt_prefix hj
   exact ⟨j, pid, hj', hlt⟩
 
-/-- **`one_count_foreach_login`**, proven with Bob DyLean's methodology: the server's login of the
+/-- **`one_count_foreach_login`**, proven with DyLean's methodology: the server's login of the
     Yubikey `pid` with the counter `x` came after `pid` pressed its button with `x`. -/
 theorem one_count_foreach_login_proof : one_count_foreach_login := by
   intro tr h hlin hres pid sid x otp t2 ht2

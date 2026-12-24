@@ -1,4 +1,4 @@
-/- The spthy file from `alethea_votingphase_malS_Proof_functional.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `alethea_votingphase_malS_Proof_functional.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

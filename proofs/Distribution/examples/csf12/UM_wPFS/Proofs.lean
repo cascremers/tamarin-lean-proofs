@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D58): `wPFS_initiator_key` and `wPFS_responder_key` of
+  `wPFS_initiator_key` and `wPFS_responder_key` of
   `examples/csf12/UM_wPFS.spthy` (the Unified Model with weak perfect forward secrecy), proven with
-  Bob DyLean's methodology.
+  DyLean's methodology.
 
   The labels: long-term keys are corrupt once `LtkRev` is logged, ephemeral exponents once
   `EphkRev` is (with usage `ephUsage`); the hash of a session key also once a session that derived
@@ -10,7 +10,7 @@
   partner, whose half-key is `Y = g^ekR`, so the ephemeral key is `g^(ekR*ekI)`, corrupt only if an
   ephemeral exponent is revealed, which the lemmas exclude.
 
-  Proven for this theory, not assumed (`#tamarin_disjointness`, D70): `BytesDisjoint` (design document §17, item 2).
+  Proven for this theory, not assumed (`#tamarin_disjointness`): `BytesDisjoint`.
 -/
 import Distribution.examples.csf12.UM_wPFS.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup
@@ -23,7 +23,7 @@ namespace UM_wPFS
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the messages -/
@@ -121,7 +121,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages and Diffie-Hellman values -/
 
@@ -433,7 +433,7 @@ theorem eph_revealed {trP : ProofTrace} {j : Nat} {e : Bytes} (he : ephOk e (trP
     (h : (e.label trP).IsCorrupt trP.erase) : ∃ r, ActionAt trP.erase r (LAction.user (Action.EphkRev e)) := by
   rw [← label_trP (Bytes.wellFormed_of_invariant _ _ he.1), he.2.1] at h; exact h
 
-/-- **`wPFS_initiator_key`**, proven with Bob DyLean's methodology: both components of the key would
+/-- **`wPFS_initiator_key`**, proven with DyLean's methodology: both components of the key would
     be corrupt; the static key needs a long-term reveal, hence a partner, whose half-key makes the
     ephemeral key `g^(ekR*ekI)`, which needs an ephemeral reveal. -/
 theorem wPFS_initiator_key_proof : wPFS_initiator_key := by

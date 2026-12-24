@@ -1,4 +1,4 @@
-/- The spthy file from `TPM_DAA_JoinSign_withFix_BSN.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `TPM_DAA_JoinSign_withFix_BSN.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

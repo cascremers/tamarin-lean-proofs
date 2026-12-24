@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `executable` of `examples/thesis-SvenHammann-POIDC/POIDC_enc_U.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.thesis_SvenHammann_POIDC.POIDC_enc_U.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `executable` of `examples/thesis-SvenHammann-POIDC/POIDC_enc_U.spthy`.
+-- The trace and its checks use `Distribution.examples.thesis_SvenHammann_POIDC.POIDC_enc_U.ReplayModel`.
 import Distribution.examples.thesis_SvenHammann_POIDC.POIDC_enc_U.ReplayModel
 
 set_option tamarin.corpusLemmas true

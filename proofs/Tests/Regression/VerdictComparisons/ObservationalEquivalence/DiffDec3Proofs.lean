@@ -1,5 +1,5 @@
 /-
-  Scan 2, diff track: `Tests/Regression/VerdictComparisons/ObservationalEquivalence/DiffDec3.spthy` (diff mode; the theory `diffS` of
+  `Tests/Regression/VerdictComparisons/ObservationalEquivalence/DiffDec3.spthy` (diff mode; the theory `diffS` of
   Tamarin issue #849, "Constant function symbol in equivalence mode", open). Tamarin
   (`--diff --prove`, default options) reports `Observational_equivalence : verified (44 steps)`;
   Lean refutes the generated statement.

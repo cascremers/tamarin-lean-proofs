@@ -1,6 +1,6 @@
 /-
   `features/equivalence/N5N6DiffTest` (diff mode): Tamarin finds an attack on observational
-  equivalence (found trace, 8 steps); Lean refutes the equivalence (decision D103).
+  equivalence (found trace, 8 steps); Lean refutes the equivalence.
 
   The rule `Test` outputs `h($A)` on the left, for a public name `$A` of the rule's choice, and a
   fresh value on the right. The environment receives an output and tests `out 0 = h('A')`: the

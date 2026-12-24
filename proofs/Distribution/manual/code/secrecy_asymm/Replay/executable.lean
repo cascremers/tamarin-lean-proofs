@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `executable` of `manual/code/secrecy-asymm.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.manual.code.secrecy_asymm.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `executable` of `manual/code/secrecy-asymm.spthy`.
+-- The trace and its checks use `Distribution.manual.code.secrecy_asymm.ReplayModel`.
 import Distribution.manual.code.secrecy_asymm.ReplayModel
 
 set_option tamarin.corpusLemmas true

@@ -1,28 +1,28 @@
 /-
-  Design document §14 item 38 (D204, D205): `eCK_key_secrecy` of
+  `eCK_key_secrecy` of
   `examples/csf26-ac/multiset-UD/dh/DHKEA_NAXOS_C_eCK_PFS_partially_matching.spthy` (and its identical copy in `fast/`), the copy whose
-  multiset union is the user-defined AC symbol `add`, with Bob DyLean's labels: the proof of `Distribution/examples/ake/dh/DHKEA_NAXOS_C_eCK_PFS_partially_matching/Proofs.lean` ported
-  (`scripts/port_ac_multiset.py`; `KnownEqsAC` and the `_ac` proof setup). The printed rules have no `let`s:
+  multiset union is the user-defined AC symbol `add`, with DyLean's labels: the proof of `Distribution/examples/ake/dh/DHKEA_NAXOS_C_eCK_PFS_partially_matching/Proofs.lean` ported
+  (`KnownEqsAC` and the `_ac` proof setup). The printed rules have no `let`s:
   the original's `Init_NAXOS_2.kstring`, `….key`, `….conf`, … are defined here from the original's `let`s
   (`@[simp]`), and each rewriting equation `eX` about one also has an unfolded copy `eX'` for the printed
   terms; the statement's connectives nest to the left, which the final step converts from the original's
   (`Concl`). The original's description follows.
 -/
 /-
-  Design document §16 (D95): the lemma `eCK_key_secrecy` of
+  The lemma `eCK_key_secrecy` of
   `examples/ake/dh/DHKEA_NAXOS_C_eCK_PFS_partially_matching.spthy` (NAXOS-C and DHKEA, with key
-  confirmation, in the eCK-PFS model with partially matching sessions), proven with Bob DyLean's
+  confirmation, in the eCK-PFS model with partially matching sessions), proven with DyLean's
   methodology, without hypotheses.
 
-  The equation `concat(first(x), second(x)) = x` gives `concat` the role `eta first second` (D95): the
+  The equation `concat(first(x), second(x)) = x` gives `concat` the role `eta first second`: the
   session key is `second(kstring)`, the confirmations are `h2(<first(kstring), …>)`. `h2` is a one-way
-  function (the role `hash`, D86) whose arguments are commitments (`ucommit`, D95): a confirmation is
+  function (the role `hash`) whose arguments are commitments (`ucommit`): a confirmation is
   public, and an honest one was made by a session whose identifier names its half-keys (`honestConf`).
 
   The labels: a long-term key of `A` is corrupt once `RevealLtk(A)` is logged, an ephemeral key once
   `RevealEphk` of it is; an exponent `h1(<e, l>)` once both are (the meet of its arguments); the hash
   `kstring = h(x)` once `x`'s components are, or once a session that accepted `second(kstring)` revealed
-  it. Each agent has one key (`RegKeyUnique`; D62).
+  it. Each agent has one key (`RegKeyUnique`).
 
   A known key of the test session: a session that accepted the same key revealed it, which is the test
   session or one of the other role with the same agents and half-keys, hence a matching session (its
@@ -45,7 +45,7 @@ namespace DHKEA_NAXOS_C_eCK_PFS_partially_matching
 
 #tamarin_proof_traces roles [("h2", Tamarin.Role.hash)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and predicates -/
@@ -148,7 +148,7 @@ def cRD (ks d A B X Y : Bytes) : Bytes := ⟪first(ks), d, pub "R", B, A, Y, X, 
 
 /-! ## Invariants of facts and actions -/
 
-/-- `l` is the fresh value of the position before a `RegKey(A)` action (D62). -/
+/-- `l` is the fresh value of the position before a `RegKey(A)` action. -/
 def keyReg (A l : Bytes) (tr : ExecTrace) : Prop :=
   ∃ j, ActionAt tr j (LAction.user (Action.RegKey A)) ∧ l = freshAt (j - 1)
 
@@ -355,10 +355,10 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant_ac
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit_ac
 
-/-! ## Messages and Diffie-Hellman values (as in `NAXOSeCKProofs`) -/
+/-! ## Messages and Diffie-Hellman values (as in `Distribution/examples/csf12/NAXOS_eCK/Proofs.lean`) -/
 
 theorem eh1 (xs : List Bytes) : app sig "h1" xs = node "h1" xs := TamarinDyLean.app_of_freeSym sig (by decide) _
 theorem eh2 (xs : List Bytes) : app sig "h2" xs = node "h2" xs := TamarinDyLean.app_of_freeSym sig (by decide) _
@@ -450,7 +450,7 @@ theorem exp_Inv {a b : Bytes} {tr : ProofTrace} (ha : a.Invariant tr) (hb : b.In
     (a ^ₜ b).Invariant tr := by
   rw [ex]; exact mkExp_Invariant ha hb
 
-/-- `first` and `second` have the generic shape: `f(y)` has `y`'s label (D95). -/
+/-- `first` and `second` have the generic shape: `f(y)` has `y`'s label. -/
 theorem gen_corrupt {f : String} (hf : f = "first" ∨ f = "second") (y : Bytes) (tr : ProofTrace) (trL : ExecTrace) :
     ((node f [y]).label tr).IsCorrupt trL ↔ (y.label tr).IsCorrupt trL := by
   have hr : f ∉ reserved := by rcases hf with rfl | rfl <;> decide
@@ -2195,7 +2195,7 @@ theorem concl_RD (hbd : BytesDisjoint) (hd : TraceDisjoint Fact Action) {trP : P
     · obtain ⟨k3, hacc, he3, hq'⟩ := honest_init_D hinv (lift_at hq)
       exact (hno s0 (match_acc hd hr hlin hinv hacc hq' hne hcomN he3)).elim
 
-/-- **`eCK_key_secrecy`**, proven with Bob DyLean's methodology: a known session key was revealed by the
+/-- **`eCK_key_secrecy`**, proven with DyLean's methodology: a known session key was revealed by the
     test session or a matching one; or the components of its `kstring` are corrupt, so a matching session's
     ephemeral key and the peer's key were revealed, or the test's own keys, or (without a matching session)
     the confirmation the test session received was not an honest one, so the peer's key was revealed

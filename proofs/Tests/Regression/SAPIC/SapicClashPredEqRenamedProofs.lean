@@ -1,6 +1,5 @@
 /-
-  The twin of `SapicClashPredEq` (`SapicClashPredEqRenamed.spthy`, scan 2, SAPIC
-  track): the event `Pred_Eq(x, y)` renamed `PE(x, y)`. Tamarin falsifies `got_eq` and verifies `got_neq`;
+  The twin of `SapicClashPredEq` (`SapicClashPredEqRenamed.spthy`): the event `Pred_Eq(x, y)` renamed `PE(x, y)`. Tamarin falsifies `got_eq` and verifies `got_neq`;
   Lean proves both on the translation with the replay of Tamarin's trace for `got_neq` (inputs `x ≠ y`).
   For `SapicClashPredEq` Tamarin and Lean give the opposite verdicts (`SapicClashPredEqProofs`).
 -/
@@ -34,8 +33,7 @@ theorem reachable : s6.Reachable transition := r6
 
 theorem linear : Linear Action s6 := linear_of_nodup s6 (by native_decide)
 
-/- The lemma, or its negation, proven on the replayed trace (design document
-   §11, item 10): the restrictions and the formula by `TamarinDyLean.ev`. -/
+/- The lemma, or its negation, proven on the replayed trace: the restrictions and the formula by `TamarinDyLean.ev`. -/
 theorem restrictions_hold : Restrictions s6 := Restrictions.of_eval s6 (by native_decide)
 /-- Tamarin: `got_neq (exists-trace): verified`. -/
 theorem got_neq : SapicClashPredEqRenamed.got_neq := ⟨s6, reachable, linear, restrictions_hold, (SapicClashPredEqRenamed.got_neq.deep_iff s6).2 (TamarinDyLean.ev_true (actAt_iff s6) (by native_decide))⟩

@@ -1,8 +1,8 @@
 /-
-  Design document §14 item 31 (D99): `recentalive_tag` of `examples/sapic/fast/feature-xor/KCL07.spthy`,
+  `recentalive_tag` of `examples/sapic/fast/feature-xor/KCL07.spthy`,
   on Tamarin's translation of the process `new ~k; new ~id; (!Reader || !Tag)` (an RFID protocol whose
-  tag answers `<id ⊕ r2, h(<r1, k>) ⊕ r2>`), with Bob DyLean's methodology and the origin lemmas; built separately, as its theory is also named `KCL07` (as `examples/features/xor/KCL07.spthy`,
-  whose proof `XorKCL07Proofs` this one follows).
+  tag answers `<id ⊕ r2, h(<r1, k>) ⊕ r2>`), with DyLean's methodology and the origin lemmas; built separately, as its theory is also named `KCL07` (as `examples/features/xor/KCL07.spthy`,
+  whose proof `Distribution/examples/csf18_xor/KCL07/Proofs.lean` this one follows).
 
   The key `k` is secret; `id` and the tag's nonce `r2` are public. The reader's nonce `r1` is corrupt
   once its `Challenge(r1, 'Reader')` is logged (`chLab`, before `out(r1)`). The hash predicate says
@@ -26,7 +26,7 @@ namespace KCL07
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-- `x = <r1, k>` for a stored tag state `State_111211111(id, k, r2, r1)` (after its response). -/
@@ -149,7 +149,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 theorem hh (x : Bytes) : h(x) = node "h" [x] := app_free sig_known rfl (by decide)

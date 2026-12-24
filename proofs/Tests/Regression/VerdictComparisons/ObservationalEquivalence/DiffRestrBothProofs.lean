@@ -1,5 +1,5 @@
 /-
-  Scan 2, diff track: `Tests/Regression/VerdictComparisons/ObservationalEquivalence/DiffRestrBoth.spthy` (diff mode). Tamarin
+  `Tests/Regression/VerdictComparisons/ObservationalEquivalence/DiffRestrBoth.spthy` (diff mode). Tamarin
   (`--diff --prove`, default options) reports `Observational_equivalence : verified (40 steps)`;
   Lean refutes the generated statement. The variant of `DiffRestrOnce` with a restriction for
   both sides (no side attribute).

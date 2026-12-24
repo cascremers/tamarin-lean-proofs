@@ -1,6 +1,5 @@
 /-
-  Tactics for the label proofs of the large SAPIC models (`Distribution/examples/sapic/export/`;
-  design document §14 item 31).
+  Tactics for the label proofs of the large SAPIC models (`Distribution/examples/sapic/export/`).
 
   A SAPIC translation has one state fact per process position, and its rules mostly pass their
   state on. The proofs state each fact's invariant as a conjunction of atoms (a value is

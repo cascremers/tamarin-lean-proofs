@@ -1,6 +1,6 @@
 /-
-  Design document §16 (D70): the lemma `CK_secure` of `examples/ake/dh/UM_one_pass_fix.spthy` (the
-  one-pass Unified Model with session expiry), proven with Bob DyLean's methodology, without
+  The lemma `CK_secure` of `examples/ake/dh/UM_one_pass_fix.spthy` (the
+  one-pass Unified Model with session expiry), proven with DyLean's methodology, without
   hypotheses.
 
   The labels: a long-term key of `A` is corrupt once `Corrupt(A)` is logged; ephemeral exponents are
@@ -9,7 +9,7 @@
   fresh. The hash of a session key is also corrupt once a session that derived it logged
   `BeforeExpire` (both reveals of a session key log it, the corrupting one with `Corrupt` of the
   session's actor). A registered long-term key is the fresh value of the position before its
-  `KeyReg` (D62), so `keyreg_unique` makes an agent's long-term keys one.
+  `KeyReg`, so `keyreg_unique` makes an agent's long-term keys one.
 
   A known key of a session: its component `(g^eb)^ex` (initiator) or `(g^ea)^eb` (responder) is
   corrupt, so a long-term key is (an ephemeral exponent is not); or a session with the same key
@@ -28,7 +28,7 @@ namespace UM_one_pass_fix
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels and usages -/
@@ -135,10 +135,10 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
-/-! ## Messages and Diffie-Hellman values (as in `KEAplusProofs`) -/
+/-! ## Messages and Diffie-Hellman values (as in `Distribution/examples/csf12/KEA_plus/Proofs.lean`) -/
 
 theorem eh (xs : List Bytes) : app sig "h" xs = node "h" xs := app_reserved sig_known rfl (by decide) (by decide)
 theorem eexp (x e : Bytes) : x ^ₜ e = mkExp x e := app_exp rfl x e
@@ -176,7 +176,7 @@ theorem dh_right_inj (hbd : BytesDisjoint) {l x y : Bytes} (hl : l.view? AppF = 
   have := mkMult_cancel h'
   rwa [mkMult_atom (dhFactors_of_none hx), mkMult_atom (dhFactors_of_none hy)] at this
 
-/-- A received half-key `X` with `X^l = (g^l)^e` is `g^e` (D59). -/
+/-- A received half-key `X` with `X^l = (g^l)^e` is `g^e`. -/
 theorem half_key (hbd : BytesDisjoint) {X l e : Bytes} (hX : IsNormal sig X) (hl : l.view? AppF = none)
     (he : e.view? AppF = none) (h : X ^ₜ l = (pub "g" ^ₜ l) ^ₜ e) : X = pub "g" ^ₜ e := by
   rw [dhOf_eq hbd hl he, eexp] at h
@@ -540,7 +540,7 @@ theorem reveal_cases {trP : ProofTrace} (hinv : trP.Invariant) {tid : Bytes} {i 
   · exact .inl ⟨ri, hri, h⟩
   · exact .inr ⟨A, B, X, rfl, ri, hri, h⟩
 
-/-- **`CK_secure`**, proven with Bob DyLean's methodology: a known session key has a corrupt
+/-- **`CK_secure`**, proven with DyLean's methodology: a known session key has a corrupt
     Diffie-Hellman component, which needs a corrupt long-term key, or was revealed by a session that
     derived it, which is the test session or its partner. -/
 theorem CK_secure_proof : CK_secure := by

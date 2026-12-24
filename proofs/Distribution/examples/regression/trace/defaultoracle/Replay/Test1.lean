@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `Test1` of `examples/regression/trace/defaultoracle.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.regression.trace.defaultoracle.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `Test1` of `examples/regression/trace/defaultoracle.spthy`.
+-- The trace and its checks use `Distribution.examples.regression.trace.defaultoracle.ReplayModel`.
 import Distribution.examples.regression.trace.defaultoracle.ReplayModel
 
 set_option tamarin.corpusLemmas true

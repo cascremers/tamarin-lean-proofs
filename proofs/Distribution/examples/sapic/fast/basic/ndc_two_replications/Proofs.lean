@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31 (D99): `A_exclusive` and `B_exclusive` of
+  `A_exclusive` and `B_exclusive` of
   `examples/sapic/fast/basic/ndc-two-replications.spthy`, on Tamarin's translation of the process
   `(!event A()) + (!event B())` with progress.
 

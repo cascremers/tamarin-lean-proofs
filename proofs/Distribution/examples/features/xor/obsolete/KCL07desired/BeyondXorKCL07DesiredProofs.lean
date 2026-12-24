@@ -1,16 +1,16 @@
 /-
-  Beyond Tamarin (improvement item 20, D267): `recentalive_tag` of
+  `recentalive_tag` of
   `examples/features/xor/obsolete/KCL07desired.spthy`, the version of `KCL07` whose reader receives the
   tag's answer as a pair `<idr2, hashr2>` and checks `idr2 ⊕ hashr2 = id ⊕ h(<r1, k>)` ("this is how
   it should be"; the theory notes that only the single `xoredhash` made Tamarin's proof work). Tamarin
   times out on it within the corpus's limits (`results/replay.tsv` status `tamarin-timeout`). The
-  proof of `KCL07` (`XorKCL07Proofs`), with the received sum `idr2 ⊕ hashr2` publishable because its
-  elements are. Without hypotheses (D70); listed in the historical `beyond.tsv` inventory. The original's description
+  proof of `KCL07` (`Distribution/examples/csf18_xor/KCL07/Proofs.lean`), with the received sum `idr2 ⊕ hashr2` publishable because its
+  elements are. Without hypotheses. The original's description
   follows.
 -/
 /-
-  Design document §16: the lemma `recentalive_tag` of `examples/features/xor/KCL07.spthy`, an RFID
-  protocol whose tag answers `<id ⊕ r2, h(<r1, k>) ⊕ r2>`, proven with Bob DyLean's methodology,
+  The lemma `recentalive_tag` of `examples/features/xor/KCL07.spthy`, an RFID
+  protocol whose tag answers `<id ⊕ r2, h(<r1, k>) ⊕ r2>`, proven with DyLean's methodology,
   without hypotheses.
 
   A sum is a generic node (the meet of its elements' labels), so the tag's answer is publishable
@@ -33,7 +33,7 @@ namespace KCL07desired
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-- `x = <r1, k>` for a tag step at `j` with `Response(k, 'Tag')` that received `r1`: a fresh `r1`
@@ -96,7 +96,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 theorem hh (x : Bytes) : h(x) = node "h" [x] := app_free sig_known rfl (by decide)
@@ -281,7 +281,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`recentalive_tag`**, proven with Bob DyLean's methodology: the reader's check holds (a
+/-- **`recentalive_tag`**, proven with DyLean's methodology: the reader's check holds (a
     restriction), so a tag answered its challenge with the reader's key, after the challenge and
     before `Alive`. -/
 theorem recentalive_tag_proof : recentalive_tag := by

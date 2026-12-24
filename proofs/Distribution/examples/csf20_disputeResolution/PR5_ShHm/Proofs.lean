@@ -1,8 +1,8 @@
 /-
-  Design document §16, dispute resolution (D55): the lemma `AuthP` of
+  The lemma `AuthP` of
   `examples/csf20-disputeResolution/PR5_ShHm.spthy` (protocol PR5 with an honest server and a
-  malicious voter, modelled by the attacker), proven with Bob DyLean's methodology, as for
-  `PR5_ShHh` (`PR5ShHhProofs.lean`), without the voter's rules. `AuthP` needs that `S_1`
+  malicious voter, modelled by the attacker), proven with DyLean's methodology, as for
+  `PR5_ShHh` (`../PR5_ShHh/Proofs.lean`), without the voter's rules. `AuthP` needs that `S_1`
   runs once (`TraceDisjoint`).
 -/
 import Distribution.examples.csf20_disputeResolution.PR5_ShHm.Theory
@@ -16,7 +16,7 @@ namespace PR5_ShHm
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 instance preds : AppPreds where
@@ -95,7 +95,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -403,7 +403,7 @@ theorem receivePS_unique (hd : TraceDisjoint Fact Action) {tr : ExecTrace} (h : 
   obtain rfl := hres.2.1 ea eb ⟨hsa, hsb⟩
   exact (hl a b 0 0 (ea + 3) ra rb hra hrb hla hlb).1
 
-/-- **`AuthP`**, proven with Bob DyLean's methodology: `S`'s published signature of `b` was
+/-- **`AuthP`**, proven with DyLean's methodology: `S`'s published signature of `b` was
     logged by `S_1` when it received `b`; so was the recorded ballot, and `S_1` runs once. -/
 theorem AuthP_proof : AuthP := by
   have hd : TraceDisjoint Fact Action := trace_disjoint

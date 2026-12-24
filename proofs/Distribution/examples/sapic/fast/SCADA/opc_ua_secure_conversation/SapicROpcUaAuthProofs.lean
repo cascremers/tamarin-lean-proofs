@@ -1,7 +1,7 @@
 /-
-  Design document §14 item 31, §16 (D70): `all_received_were_sent` and
+  `all_received_were_sent` and
   `all_received_were_sent_injective` of `examples/sapic/fast/SCADA/opc_ua_secure_conversation.spthy`,
-  on Tamarin's translation of the processes, proven with Bob DyLean's methodology, without
+  on Tamarin's translation of the processes, proven with DyLean's methodology, without
   hypotheses.
 
   A session's encryption key `kEnc` is a fresh value of the step `p_1_` that starts the session, and
@@ -364,7 +364,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`all_received_were_sent`**, proven with Bob DyLean's methodology. -/
+/-- **`all_received_were_sent`**, proven with DyLean's methodology. -/
 theorem all_received_were_sent_proof : all_received_were_sent := by
   intro tr h _ _ A B m i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h

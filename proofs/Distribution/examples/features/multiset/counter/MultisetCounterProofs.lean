@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70, D71): `counter_start`, `counter_increases` and `counters_linear_order`
+  `counter_start`, `counter_increases` and `counters_linear_order`
   of `examples/features/multiset/counter.spthy`, without hypotheses.
 
   `Create` stores `Counter(~s, '1')` for its fresh `~s`; `Inc` consumes `Counter(~s, x)` and stores
@@ -7,7 +7,7 @@
   facts of one `~s` form a single chain: no stored `Counter(s, _)` sits between a fact of `s` and
   the `Inc` step that consumes it (`no_overlap`; facts are linear, and the chain starts at the
   single `Create` step of the fresh `s`). So later `Inc` steps of `s` hold larger values (`grows`),
-  and the difference is again a union of ones, normal as the lemmas' guards require (D71).
+  and the difference is again a union of ones, normal as the lemmas' guards require.
 -/
 import Distribution.examples.features.multiset.counter.Theory
 import TamarinDyLean.ProtocolProofs.Multiset

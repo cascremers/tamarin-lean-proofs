@@ -1,15 +1,15 @@
 /-
-  Design document §14 item 38 (D204, D205): `CK_secure_UM3` and `CK_secure` of
+  `CK_secure_UM3` and `CK_secure` of
   `examples/csf26-ac/multiset-UD/dh/UM_three_pass_combined_fixed.spthy` (and its identical copy in `fast/`),
-  the copy whose multiset union is the user-defined AC symbol `add`, with Bob DyLean's labels: the proof of
+  the copy whose multiset union is the user-defined AC symbol `add`, with DyLean's labels: the proof of
   `Distribution/examples/ake/dh/UM_three_pass_combined_fixed/Proofs.lean` ported as `Distribution/examples/csf26_ac/Shared/ACUmThreePassProofs.lean`
   (`KnownEqsAC`, the `_ac` proof setup, the original rules' `let`s written out, the printed statements'
   left-nested disjunctions). The original's description follows.
 -/
 /-
-  Design document §16 (D95): the lemmas `CK_secure` and `CK_secure_UM3` of
+  The lemmas `CK_secure` and `CK_secure_UM3` of
   `examples/ake/dh/UM_three_pass_combined_fixed.spthy` (the one-pass and the three-pass Unified Model
-  in one theory, with the protocol's name in the hashed values), proven with Bob DyLean's methodology,
+  in one theory, with the protocol's name in the hashed values), proven with DyLean's methodology,
   without hypotheses. The proof of `CK_secure_UM3` is that of `UM_three_pass`
   (`Distribution/examples/ake/dh/UM_three_pass/Proofs.lean`), with the one-pass sessions' keys in the labels; that of
   `CK_secure` is that of `UM_one_pass_fix` (`Distribution/examples/ake/dh/UM_one_pass_fix/Proofs.lean`).
@@ -39,7 +39,7 @@ namespace UM_three_pass_combined_fixed
 
 #tamarin_proof_traces roles [("MAC", Tamarin.Role.mac)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and predicates -/
@@ -261,10 +261,10 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant_ac
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit_ac
 
-/-! ## Messages and Diffie-Hellman values (as in `UMOnePassFixProofs`) -/
+/-! ## Messages and Diffie-Hellman values (as in `Distribution/examples/ake/dh/UM_one_pass_fix/Proofs.lean`) -/
 
 theorem eh (xs : List Bytes) : app sig "h" xs = node "h" xs := app_reservedAC sig_knownAC rfl (by decide) (by decide)
 theorem efirst (xs : List Bytes) : app sig "first" xs = node "first" xs := TamarinDyLean.app_of_freeSym sig (by decide) _
@@ -278,7 +278,7 @@ theorem key_node (x : Bytes) : second(h(x)) = node "second" [node "h" [x]] := by
 theorem ltk_ne : ∀ {A : Bytes}, ltkUsage A ≠ Usage.nothing := by intro A; simp [ltkUsage, Usage.nothing]
 theorem eph_ne : ∀ {A : Bytes}, ephUsage A ≠ Usage.nothing := by intro A; simp [ephUsage, Usage.nothing]
 
-/-- `first` and `second` have the generic shape: `f(y)` has `y`'s label (D95). -/
+/-- `first` and `second` have the generic shape: `f(y)` has `y`'s label. -/
 theorem gen_corrupt {f : String} (hf : f = "first" ∨ f = "second") (y : Bytes) (tr : ProofTrace) (trL : ExecTrace) :
     ((node f [y]).label tr).IsCorrupt trL ↔ (y.label tr).IsCorrupt trL := by
   have hr : f ∉ reserved := by rcases hf with rfl | rfl <;> decide
@@ -1465,7 +1465,7 @@ theorem early_of {trP : ProofTrace} (hinv : trP.Invariant) {s : Bytes} {P : Prop
     · exact .inl hP
     · exact .inr ⟨c, hq, fun ⟨l, hl, _⟩ => hE ⟨l, hl⟩⟩
 
-/-- **`CK_secure_UM3`**, proven with Bob DyLean's methodology: a known session key was revealed by the
+/-- **`CK_secure_UM3`**, proven with DyLean's methodology: a known session key was revealed by the
     session or a matching one, or the components of its `kstring` are corrupt; then the peer's half-key
     is not an honest one, there is no matching session, and a long-term key of the actor or the peer
     was corrupted before the session completed. -/
@@ -1550,7 +1550,7 @@ theorem CK_secure_UM3_proof : CK_secure_UM3 := by
     · exact (no_um1_rev hinv (Trace.le_refl _) hr1).elim
     · exact reveal_case hinv hres (.inr ⟨rfl, rfl⟩) hn hr3
 
-/-! ## `CK_secure`: the one-pass sessions (as in `UMOnePassFixProofs`) -/
+/-! ## `CK_secure`: the one-pass sessions (as in `Distribution/examples/ake/dh/UM_one_pass_fix/Proofs.lean`) -/
 
 theorem tuple3_inj {a b c a' b' c' : Bytes} (h : ⟪a, b, c⟫ = ⟪a', b', c'⟫) : a = a' ∧ b = b' ∧ c = c' := by
   have := tuple_inj_of_free pair_free (by simp) h
@@ -1596,7 +1596,7 @@ theorem no_um3_rev {trP : ProofTrace} (hinv : trP.Invariant) {d1 d2 d3 d4 d5 d6 
     have := (node_inj hk).1
     simp at this
 
-/-- **`CK_secure`**, proven with Bob DyLean's methodology: a known one-pass session key has a corrupt
+/-- **`CK_secure`**, proven with DyLean's methodology: a known one-pass session key has a corrupt
     Diffie-Hellman component, which needs a corrupt long-term key, or was revealed by a session that
     derived it, which is the test session or its partner. -/
 theorem CK_secure_proof : CK_secure := by

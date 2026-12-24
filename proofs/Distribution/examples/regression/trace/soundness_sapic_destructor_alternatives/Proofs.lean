@@ -1,5 +1,5 @@
 /-
-  Design document §14 items 31 and 34, §16 (D70): `no_failure1`, `no_failure2` and
+  `no_failure1`, `no_failure2` and
   `no_invalid_success` of `examples/regression/trace/soundness-sapic-destructor-alternatives.spthy`,
   on Tamarin's translation of the processes `new s; let x = d(c1(s)) in …`,
   `new s; let y = d(c2(s)) in …` and `let z = d('invalid') in …`, where the destructor `d` has

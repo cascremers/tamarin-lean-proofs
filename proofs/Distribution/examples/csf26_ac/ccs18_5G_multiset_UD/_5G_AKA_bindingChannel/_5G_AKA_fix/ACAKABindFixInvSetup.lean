@@ -1,8 +1,8 @@
 import TamarinDyLean.ProtocolProofs.ACProofSetup
 /-
-  Design document §16: the invariant for `anonymous_injectiveagreement_ue_seaf_kseaf_noKeyRev_noChanRev`
+  The invariant for `anonymous_injectiveagreement_ue_seaf_kseaf_noKeyRev_noChanRev`
   of `examples/ccs18-5G/5G-AKA-bindingChannel/5G_AKA_fix.spthy` (5G AKA with binding channels and the
-  fix that puts `SNID` into the MAC, CCS'18), with Bob DyLean's methodology. The rule obligations are in
+  fix that puts `SNID` into the MAC, CCS'18), with DyLean's methodology. The rule obligations are in
   `AKABindFixRules1.lean` and `AKABindFixRules2.lean`, the lemma in `AKABindFixInv.lean`.
 
   The lemma needs one secret: the subscriber key `k` (corrupt once revealed, `Rev(_, <'k', k>)`). Every
@@ -34,7 +34,7 @@ namespace «5G_aka_fix».BF
   ("f4", Tamarin.Role.kdf), ("f5", Tamarin.Role.kdf), ("f1_star", Tamarin.Role.kdf),
   ("f5_star", Tamarin.Role.kdf), ("KDF", Tamarin.Role.kdf), ("SHA256", Tamarin.Role.kdf)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Terms -/
@@ -244,7 +244,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant_ac
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit_ac
 
 /-! ## The labels of fresh values (`RuleInvF`) -/

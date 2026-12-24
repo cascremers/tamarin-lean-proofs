@@ -17,7 +17,7 @@ theorem noninjectiveagreement_ue_hss_snname_keyConf_noKeyRev_semantics :
   · exact .inl ⟨j, act_full hj⟩
   · exact .inr ⟨X, key, r, act_full hr, ri, hri, hX⟩
 
--- The corpus audit also checks the original named proposition.
+-- This theorem checks the original named proposition.
 theorem noninjectiveagreement_ue_hss_snname_keyConf_noKeyRev_proof : noninjectiveagreement_ue_hss_snname_keyConf_noKeyRev :=
   noninjectiveagreement_ue_hss_snname_keyConf_noKeyRev.semantics_iff.1 noninjectiveagreement_ue_hss_snname_keyConf_noKeyRev_semantics
 

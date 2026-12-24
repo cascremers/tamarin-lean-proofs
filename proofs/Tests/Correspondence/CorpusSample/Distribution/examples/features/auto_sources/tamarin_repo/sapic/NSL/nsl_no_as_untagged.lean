@@ -1,4 +1,4 @@
-/- The spthy file from `nsl-no_as-untagged.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `nsl-no_as-untagged.spthy`, verbatim. -/
 import TamarinDyLean.DyLeanProof
 
 open Tamarin.DSL

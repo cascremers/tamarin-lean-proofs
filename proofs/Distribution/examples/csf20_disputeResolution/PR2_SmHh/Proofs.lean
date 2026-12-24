@@ -1,8 +1,8 @@
 /-
-  Design document §16, dispute resolution (D55): the lemma `TimelyP` of
+  The lemma `TimelyP` of
   `examples/csf20-disputeResolution/PR2_SmHh.spthy` (protocol PR2 with a malicious server,
-  modelled by the attacker, and an honest voter), proven with Bob DyLean's methodology, as for
-  `PR2_ShHh` (`PR2ShHhProofs.lean`): the voter publishes its ballot for `'P'`, which `Setup`
+  modelled by the attacker, and an honest voter), proven with DyLean's methodology, as for
+  `PR2_ShHh` (`../PR2_ShHh/Proofs.lean`): the voter publishes its ballot for `'P'`, which `Setup`
   declared as the board's `P`. No hypotheses.
 -/
 import Distribution.examples.csf20_disputeResolution.PR2_SmHh.Theory
@@ -64,7 +64,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -263,7 +263,7 @@ theorem bbP_prefix {trP : ProofTrace} {i : Nat} (h : bbP (trP.prefix i).erase) :
   rw [Trace.erase_prefix] at hm
   exact ⟨m, (actionAt_prefix hm).2⟩
 
-/-- **`TimelyP`**, proven with Bob DyLean's methodology: the voter publishes its ballot for
+/-- **`TimelyP`**, proven with DyLean's methodology: the voter publishes its ballot for
     `'P'`, which `Setup` declared as the board's `P`; the board's `End()` comes with a
     recorded ballot. -/
 theorem TimelyP_proof : TimelyP := by

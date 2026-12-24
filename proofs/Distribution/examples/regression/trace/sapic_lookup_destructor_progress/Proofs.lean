@@ -1,5 +1,5 @@
 /-
-  Design document §14 items 31 and 34, §16 (D70): `value_preserved` of
+  `value_preserved` of
   `examples/regression/trace/sapic-lookup-destructor-progress.spthy`, on Tamarin's translation of
   the process `insert 'cell','value'; lookup 'cell' as v in let <a, b> = unbox(box(<v, v>)) in
   event Seen(a, b)`, without hypotheses.

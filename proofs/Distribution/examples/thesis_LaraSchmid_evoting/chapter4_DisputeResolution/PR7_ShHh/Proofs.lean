@@ -1,10 +1,10 @@
 /-
   (The thesis's copy of the CSF'20 theory, with the lemmas `TimelyP` and `AuthP` renamed `DRvoterT` and
   `DRauth`; the proofs are those of `Distribution/examples/csf20_disputeResolution/PR7_ShHh/Proofs.lean`.)
-  Design document §16, dispute resolution (D55): the lemmas `onlyonce1`–`onlyonce5`,
+  The lemmas `onlyonce1`–`onlyonce5`,
   `DRvoterT` and `DRauth` of `examples/thesis-LaraSchmid-evoting/chapter4_DisputeResolution/PR7_ShHh.spthy` (protocol PR7,
-  honest server and voter), proven with Bob DyLean's methodology, as for `PR7_ShHm`
-  (`PR7ShHmProofs.lean`), with the voter's rules:
+  honest server and voter), proven with DyLean's methodology, as for `PR7_ShHm`
+  (`../PR7_ShHm/Proofs.lean`), with the voter's rules:
   * the voter sends its ballot to `S` and receives `S`'s signature on reliable channels
     (`Chan_R_HS`, `Chan_R_SH`), and logs `Evidence` for its ballot with what it received;
   * `S_1`'s `Receive_R_HS` is logged with `S1()` and with `Send_R_SH` of its signature under
@@ -25,7 +25,7 @@ namespace PR7_ShHh
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and predicates -/
@@ -129,7 +129,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -514,7 +514,7 @@ theorem s1With_prefix {b : Bytes} {trP : ProofTrace} {i : Nat} (h : s1With b (tr
   rw [Trace.erase_prefix] at h1 h2
   exact ⟨j, H, S, (actionAt_prefix h1).2, (actionAt_prefix h2).2⟩
 
-/-- **`DRauth`**, proven with Bob DyLean's methodology: evidence `sg(b, skS)` for the key of
+/-- **`DRauth`**, proven with DyLean's methodology: evidence `sg(b, skS)` for the key of
     `BBpkS` was signed by `S_1` for the ballot `b`, a recorded ballot was received by `S_1`,
     and `S_1` runs once. -/
 theorem DRauth_proof : DRauth := by
@@ -713,7 +713,7 @@ theorem sentBy_prefix {H b : Bytes} {trP : ProofTrace} {i : Nat} (h : sentBy H b
   rw [Trace.erase_prefix] at hj
   exact ⟨S, j, (actionAt_prefix hj).2⟩
 
-/-- **`DRvoterT`**, proven with Bob DyLean's methodology: the voter's ballot reaches `S_1`
+/-- **`DRvoterT`**, proven with DyLean's methodology: the voter's ballot reaches `S_1`
     (`Chan_R_HS`), whose signature reaches the voter (`Chan_R_SH`), which logs evidence for its
     own ballot; that ballot reached `S_1` too, and `S_1` runs once, so it is the same. -/
 theorem DRvoterT_proof : DRvoterT := by

@@ -1,6 +1,6 @@
 /-
   Tests of the data of theories with natural numbers and with the subterm relation `<<`
-  (design document §15.4; `Tamarin/Semantics/Terms.lean`, `FormulaSyntax.lean`,
+  (`Tamarin/Semantics/Terms.lean`, `FormulaSyntax.lean`,
   `TamarinDyLean/Semantics/ModelOfData.lean`).
 
   The theory `NatData` has the built-in `natural-numbers`: a counter per session, with a

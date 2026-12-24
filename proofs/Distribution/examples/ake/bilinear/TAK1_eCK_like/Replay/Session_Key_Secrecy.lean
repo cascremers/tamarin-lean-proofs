@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `Session_Key_Secrecy` of `examples/ake/bilinear/TAK1_eCK_like.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.ake.bilinear.TAK1_eCK_like.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `Session_Key_Secrecy` of `examples/ake/bilinear/TAK1_eCK_like.spthy`.
+-- The trace and its checks use `Distribution.examples.ake.bilinear.TAK1_eCK_like.ReplayModel`.
 import Distribution.examples.ake.bilinear.TAK1_eCK_like.ReplayModel
 
 set_option tamarin.corpusLemmas true

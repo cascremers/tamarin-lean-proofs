@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31 (D99): `first` and `first2` of `examples/sapic/fast/basic/let_pattern.spthy`,
+  `first` and `first2` of `examples/sapic/fast/basic/let_pattern.spthy`,
   on Tamarin's translation of the process
   `let <x, y> = <'1', '2'> in in(pat_x); event E(x) else in(pat_x); event Fail(pat_x)`.
 

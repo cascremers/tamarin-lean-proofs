@@ -1,9 +1,9 @@
 /-
-  Design document §14 item 34 (D213): the lemmas `Client_Auth_Both_Responds_Or_Either_Revealed` and
+  The lemmas `Client_Auth_Both_Responds_Or_Either_Revealed` and
   `Client_Auth_Both_Responds_Or_Both_Revealed_Or_Communication_Compromised` of
   `examples/regression/trace/issue216.spthy` (threshold decryption: `comb(pdec(c, x), pdec(c, y)) =
-  dec(c, plus(x, y))`, with the derived rule `comb(pdec(enc(m, pk(plus(x, y))), x), pdec(…, y)) = m`, D143),
-  proven with Bob DyLean's methodology, without hypotheses.
+  dec(c, plus(x, y))`, with the derived rule `comb(pdec(enc(m, pk(plus(x, y))), x), pdec(…, y)) = m`),
+  proven with DyLean's methodology, without hypotheses.
 
   Labels: `enc` has the role `penc` (from `dec(enc(m, pk(sk)), sk) = m`); a share `pdec(c, k)` has the role
   `macR` (public; its invariant asks the MAC predicate of `k`, or a publishable `k`); a stuck `dec(c, k)` has
@@ -35,7 +35,7 @@ namespace CTA
 
 #tamarin_proof_traces roles [("dec", .kdf), ("pdec", .macR)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels and predicates -/
@@ -296,7 +296,7 @@ instance : BPDrop := ⟨fun _ _ => Or.inl rfl⟩
 
 theorem blindSyms_eq : ((sig.keep keepS).keep keepDeep).blindSyms = [] := by decide
 
-/-- The four combinations of shares (two derived rules, D143). -/
+/-- The four combinations of shares (two derived rules). -/
 def rComb : Semantics.RRule := ⟨.app "comb" [.app "pdec" [.app "enc" [.var 0, .app "pk" [.app "plus" [.var 1, .var 2]]], .var 1],
   .app "pdec" [.app "enc" [.var 0, .app "pk" [.app "plus" [.var 1, .var 2]]], .var 2]], .var 0⟩
 def rCombD : Semantics.RRule := ⟨.app "comb" [.app "pdec" [.var 0, .var 1], .app "pdec" [.var 0, .var 2]],

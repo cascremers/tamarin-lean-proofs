@@ -1,15 +1,15 @@
 /-
-  Design document §16 (D58): `JKL2008_2_initiator_key` and `JKL2008_2_responder_key` of
+  `JKL2008_2_initiator_key` and `JKL2008_2_responder_key` of
   `examples/csf12/JKL_TS2_2008_KI_wPFS.spthy` (Jeong, Katz and Lee's TS2, key independence and weak
-  perfect forward secrecy), proven with Bob DyLean's methodology.
+  perfect forward secrecy), proven with DyLean's methodology.
 
-  The rules are those of `experiments/JKL_TS2_2008-KI` (`JKLTS22008KIProofs.lean`), whose argument
+  The rules are those of `experiments/JKL_TS2_2008-KI` (`Distribution/examples/experiments/JKL_TS2_2008_KI/Proofs.lean`), whose argument
   covers a revealed session with the same key: the test session or its partner. Long-term keys may
   now be revealed if a partner exists; then the components of the key are not all corrupt, as in
-  `UMwPFSProofs.lean`: the partner's half-key makes the ephemeral key `g^(ekR*ekI)`, which needs an
+  `Distribution/examples/csf12/UM_wPFS/Proofs.lean`: the partner's half-key makes the ephemeral key `g^(ekR*ekI)`, which needs an
   ephemeral reveal, which the lemmas exclude.
 
-  Proven for this theory, not assumed (`#tamarin_disjointness`, D70): `BytesDisjoint` (design document §17, item 2).
+  Proven for this theory, not assumed (`#tamarin_disjointness`): `BytesDisjoint`.
 -/
 import Distribution.examples.csf12.JKL_TS2_2008_KI_wPFS.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup
@@ -22,7 +22,7 @@ namespace JKL_TS2_2008_KI_wPFS
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the messages -/
@@ -120,7 +120,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages and Diffie-Hellman values -/
 
@@ -439,7 +439,7 @@ theorem eph_revealed {trP : ProofTrace} {j : Nat} {e : Bytes} (he : ephOk e (trP
     (h : (e.label trP).IsCorrupt trP.erase) : ∃ r, ActionAt trP.erase r (LAction.user (Action.EphkRev e)) := by
   rw [← label_trP (Bytes.wellFormed_of_invariant _ _ he.1), he.2.1] at h; exact h
 
-/-- **`JKL2008_2_initiator_key`**, proven with Bob DyLean's methodology: the initiator's key is a
+/-- **`JKL2008_2_initiator_key`**, proven with DyLean's methodology: the initiator's key is a
     hash whose static key needs a long-term key, and whose protocol label needs a reveal by a
     session with equal components, the test session or its partner. -/
 theorem JKL2008_2_initiator_key_proof : JKL2008_2_initiator_key := by

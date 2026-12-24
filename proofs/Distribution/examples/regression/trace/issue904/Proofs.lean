@@ -1,11 +1,11 @@
 /-
-  Design document §16 (D70): `secret` of `examples/regression/trace/issue904.spthy` (Tamarin issue
-  904: a marker under `fst` and a multiset union), proven with Bob DyLean's methodology, without
+  `secret` of `examples/regression/trace/issue904.spthy` (Tamarin issue
+  904: a marker under `fst` and a multiset union), proven with DyLean's methodology, without
   hypotheses.
 
   `Gen` outputs `fst(<tamXCAfoo(~s), 'c'>) ++ 'c'`, that is `tamXCAfoo(~s) + 'c'`. `tamXCAfoo` has no
   equations, so the attacker learns nothing from an application of it: it is declared a key
-  derivation whose protocol label is public (design document §16, D58), so `tamXCAfoo(~s)` is
+  derivation whose protocol label is public, so `tamXCAfoo(~s)` is
   publishable while `~s` stays secret.
 -/
 import Distribution.examples.regression.trace.issue904.Theory
@@ -88,7 +88,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
   rcases mem_rules hr with rfl
   exact ⟨_, gen_ok⟩
 
-/-- **`secret`**, proven with Bob DyLean's methodology, without hypotheses. -/
+/-- **`secret`**, proven with DyLean's methodology, without hypotheses. -/
 theorem secret_proof : secret := by
   intro tr h _ _ s i hi ⟨j, hj⟩
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariant' rules rules_ok tr h

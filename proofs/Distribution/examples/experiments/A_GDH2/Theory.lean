@@ -1,4 +1,4 @@
-/- The spthy file from `A-GDH2.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `A-GDH2.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

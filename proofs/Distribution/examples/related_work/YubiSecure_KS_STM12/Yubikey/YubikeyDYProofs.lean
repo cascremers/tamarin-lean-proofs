@@ -1,6 +1,6 @@
 /-
-  Design document §16 (D70): the lemma `injective_correspondance` of
-  `examples/related_work/YubiSecure_KS_STM12/Yubikey.spthy`, proven with Bob DyLean's
+  The lemma `injective_correspondance` of
+  `examples/related_work/YubiSecure_KS_STM12/Yubikey.spthy`, proven with DyLean's
   methodology (and `no_replay`, `YubikeyProofs`), without hypotheses, as `Yubikey_multiset`'s
   (`YubikeyMultisetDYProofs`); the counters are values with `Succ` and `Smaller` facts.
 
@@ -275,7 +275,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`injective_correspondance`**, proven with Bob DyLean's methodology and `no_replay`: the
+/-- **`injective_correspondance`**, proven with DyLean's methodology and `no_replay`: the
     server's login with counter `x` came after the Yubikey `pid` pressed its button with `x`, and
     no other login of `pid`, `sid` and `x` exists. -/
 theorem injective_correspondance_proof : injective_correspondance := by

@@ -1,6 +1,5 @@
--- The theory of `examples/features/auto-sources/spore/Wide_Mouthed_Frog_Lowe.spthy` for the modules of its replayed lemmas in `Replay/`
--- (spthy2lean replay, D398). Regenerate instead of editing.
-/- The spthy file from `Wide_Mouthed_Frog_Lowe.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+-- The theory of `examples/features/auto-sources/spore/Wide_Mouthed_Frog_Lowe.spthy` for the modules of its replayed lemmas in `Replay/`.
+/- The spthy file from `Wide_Mouthed_Frog_Lowe.spthy`, verbatim. -/
 import TamarinDyLean.Replay.Semantics
 
 open Tamarin.DSL

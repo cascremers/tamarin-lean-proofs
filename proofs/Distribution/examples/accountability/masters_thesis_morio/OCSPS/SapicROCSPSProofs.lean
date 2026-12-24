@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31 (D120), §16 (D70): `acc_blamed_inj` and `acc_blamed_min` of
+  `acc_blamed_inj` and `acc_blamed_min` of
   `examples/accountability/masters-thesis-morio/OCSPS.spthy`, without hypotheses.
 
   These are trace lemmas into which Tamarin translates an `accounts for` lemma: `acc_blamed_inj`

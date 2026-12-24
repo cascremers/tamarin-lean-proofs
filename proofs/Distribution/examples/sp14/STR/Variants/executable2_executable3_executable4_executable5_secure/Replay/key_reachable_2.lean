@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `key_reachable_2` of `examples/sp14/STR+executable2+executable3+executable4+executable5+secure.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sp14.STR.Variants.executable2_executable3_executable4_executable5_secure.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `key_reachable_2` of `examples/sp14/STR+executable2+executable3+executable4+executable5+secure.spthy`.
+-- The trace and its checks use `Distribution.examples.sp14.STR.Variants.executable2_executable3_executable4_executable5_secure.ReplayModel`.
 import Distribution.examples.sp14.STR.Variants.executable2_executable3_executable4_executable5_secure.ReplayModel
 
 set_option tamarin.corpusLemmas true

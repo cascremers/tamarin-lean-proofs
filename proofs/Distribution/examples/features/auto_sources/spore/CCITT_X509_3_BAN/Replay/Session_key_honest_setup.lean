@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `Session_key_honest_setup` of `examples/features/auto-sources/spore/CCITT_X509_3_BAN.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.features.auto_sources.spore.CCITT_X509_3_BAN.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `Session_key_honest_setup` of `examples/features/auto-sources/spore/CCITT_X509_3_BAN.spthy`.
+-- The trace and its checks use `Distribution.examples.features.auto_sources.spore.CCITT_X509_3_BAN.ReplayModel`.
 import Distribution.examples.features.auto_sources.spore.CCITT_X509_3_BAN.ReplayModel
 
 set_option tamarin.corpusLemmas true

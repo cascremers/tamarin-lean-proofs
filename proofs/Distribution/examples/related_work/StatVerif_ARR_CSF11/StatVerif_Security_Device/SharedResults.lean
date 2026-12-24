@@ -2,7 +2,7 @@ import Distribution.examples.related_work.StatVerif_ARR_CSF11.StatVerif_Security
 import Distribution.examples.related_work.StatVerif_ARR_CSF11.StatVerif_Security_Device.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.related_work.StatVerif_ARR_CSF11.StatVerif_Security_Device.Proofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.related_work.StatVerif_ARR_CSF11.StatVerif_Security_Device.Proofs` as statements of Tamarin's trace semantics. -/
 
 /-- `StatVerif_Security_Device.secrecy` of `examples/features/auto-sources/tamarin-repo/related_work/StatVerif_ARR_CSF11/StatVerif_Security_Device.spthy`, `examples/related_work/StatVerif_ARR_CSF11/StatVerif_Security_Device.spthy` holds in Tamarin's trace semantics. -/
 theorem StatVerif_Security_Device.secrecy.holds :

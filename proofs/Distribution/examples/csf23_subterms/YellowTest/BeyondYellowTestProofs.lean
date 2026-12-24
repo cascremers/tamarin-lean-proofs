@@ -1,12 +1,11 @@
 /-
-  Beyond Tamarin (improvement item 20, D269): `YellowRed` and `YellowGreen` of
+  `YellowRed` and `YellowGreen` of
   `examples/csf23-subterms/YellowTest.spthy`, which Tamarin cannot decide: its search stops with
   "analysis cannot be finished" (`results/replay.tsv` status `incomplete`), because the subterm
   restriction `Start2Complication` meets `fst(~s)`, a term whose top symbol is reducible (Tamarin
-  leaves such a subterm constraint unfinished, design document §14 item 26). Without hypotheses (D70); listed in the historical `beyond.tsv` inventory.
+  leaves such a subterm constraint unfinished). Without hypotheses.
 
-  In the library, `x << y` is the strict subterm relation on normal forms (design document §14
-  item 9): `fst(~s)` of a fresh `~s` is a normal form, a node `fst` over `~s`, so
+  In the library, `x << y` is the strict subterm relation on normal forms: `fst(~s)` of a fresh `~s` is a normal form, a node `fst` over `~s`, so
   `~s << fst(~s)`, and `Start2`, which logs `Start(~s, fst(~s))` and stores `State(~s, ~s)`, meets
   the restriction. The trace `Start2`, `End` logs `End(~s, ~s)` with `<~s, ~s> ≠ ~s`: a witness of
   `YellowRed` and a counterexample to `YellowGreen`. (Whether Tamarin's intended semantics of `<<`

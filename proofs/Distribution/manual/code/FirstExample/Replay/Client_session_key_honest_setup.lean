@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `Client_session_key_honest_setup` of `manual/code/FirstExample.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.manual.code.FirstExample.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `Client_session_key_honest_setup` of `manual/code/FirstExample.spthy`.
+-- The trace and its checks use `Distribution.manual.code.FirstExample.ReplayModel`.
 import Distribution.manual.code.FirstExample.ReplayModel
 
 set_option tamarin.corpusLemmas true

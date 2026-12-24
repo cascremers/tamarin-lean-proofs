@@ -1,4 +1,4 @@
-/- The spthy file from `Google2Step_EA.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `Google2Step_EA.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

@@ -1,5 +1,5 @@
 /-
-  Shared Bob DyLean invariant (`RuleInvR pduUnique`) and helper lemmas for the remaining nine
+  Shared DyLean invariant (`RuleInvR pduUnique`) and helper lemmas for the remaining nine
   security lemmas of `examples/wisec21-5G-handover/intra-5G/n2/5G_handover.spthy`:
   `secret_supi`, `secret_k_seaf`, `secret_k_amf`, `secret_k_gnb`, `secret_k_gnb_star`,
   `injectiveagreement_ue_cn_k_amf`, `injectiveagreement_cn_ue_k_amf`,

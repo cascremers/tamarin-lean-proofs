@@ -1,15 +1,15 @@
 /-
-  Design document §14 item 38 (D204, D205): `helpingSecrecy` of
+  `helpingSecrecy` of
   `examples/csf26-ac/jcs19-xor-UD/LAK06.spthy`, the copy whose exclusive or is the user-defined AC symbol
-  `xorr` with unit `zeroo` (`xorr/2 [AC]` with the equations of an exclusive or), with Bob DyLean's labels:
+  `xorr` with unit `zeroo` (`xorr/2 [AC]` with the equations of an exclusive or), with DyLean's labels:
   the proof of `Distribution/examples/csf18_xor/LAK06/XorLAK06Proofs.lean` ported, with the label theory for user AC symbols
   (`TamarinDyLean/ProtocolProofs/ACLabels.lean`: a sum of `xorr` is a generic node, the meet of its elements' labels, as
   the builtin `xor` without pads; `mkAC_Invariant`; the `_ac` proof setup). The printed rules' flat sums
   (`xorr(~k, ~r1, r0)`) are nested binary sums in the generated theory. The original's description follows.
 -/
 /-
-  Design document §16: the lemma `helpingSecrecy` of `examples/features/xor/LAK06.spthy`, an RFID
-  protocol with exclusive or, proven with Bob DyLean's methodology, without hypotheses.
+  The lemma `helpingSecrecy` of `examples/features/xor/LAK06.spthy`, an RFID
+  protocol with exclusive or, proven with DyLean's methodology, without hypotheses.
 
   The key of `setup` is secret. The protocol sends it only inside hashes of sums
   (`h(r0 ⊕ r1 ⊕ k)` and `h(h(…) ⊕ k ⊕ r0)`), and every hash is publishable (the hash predicate
@@ -29,7 +29,7 @@ namespace LAK06
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 instance preds : AppPreds where
@@ -74,7 +74,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant_ac
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit_ac
 
 theorem hh (x : Bytes) : h(x) = node "h" [x] := TamarinDyLean.app_of_freeSym sig (by decide) [x]
@@ -198,7 +198,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`helpingSecrecy`**, proven with Bob DyLean's methodology: the key of `Create(k)` has the
+/-- **`helpingSecrecy`**, proven with DyLean's methodology: the key of `Create(k)` has the
     secret label, and a value the attacker knows has a corrupt one. -/
 theorem helpingSecrecy_proof : helpingSecrecy := by
   intro tr h _ _ k i hi ⟨j, hj⟩

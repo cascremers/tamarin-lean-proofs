@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `Public_part_public` of `examples/experiments/Pattern_matching_and_destructors.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.experiments.Pattern_matching_and_destructors.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `Public_part_public` of `examples/experiments/Pattern_matching_and_destructors.spthy`.
+-- The trace and its checks use `Distribution.examples.experiments.Pattern_matching_and_destructors.ReplayModel`.
 import Distribution.examples.experiments.Pattern_matching_and_destructors.ReplayModel
 
 set_option tamarin.corpusLemmas true

@@ -1,4 +1,4 @@
-/- The spthy file from `PROOF_OIDC_CodeFlow_no_ClientSecret.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `PROOF_OIDC_CodeFlow_no_ClientSecret.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

@@ -1,12 +1,12 @@
 /-
-  Beyond Tamarin (improvement item 20, D267): `CSQ_Uniqueness` of
+  `CSQ_Uniqueness` of
   `examples/jcs18/ESORICS-symmetric-only/dnp3-amoah-attack.spthy` (and of the identical
   `examples/jcs18/dnp3-amoah-attack.spthy`), on which Tamarin times out within the corpus's limits
   (`results/replay.tsv` status `tamarin-timeout`). The counter-value part of
   `Distribution/examples/jcs18/ESORICS_symmetric_only/dnp3/Dnp3SymmUniqueProofs.lean` (up to `csq_unique`), unchanged except for the import and
   the namespace: a step that logs `CSQ(id, v)` consumes the linear counter value
   `L_CounterValue(id, v)`, which one `CountUp` step stores, so two such steps are one. Without
-  hypotheses (D70); listed in the historical `beyond.tsv` inventory.
+  hypotheses.
 -/
 import Distribution.examples.jcs18.Shared.Dnp3Amoah
 import Distribution.examples.jcs18.Shared.Dnp3AmoahProofs

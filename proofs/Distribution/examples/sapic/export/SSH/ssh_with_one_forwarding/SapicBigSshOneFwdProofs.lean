@@ -1,10 +1,10 @@
 /-
-  Design document §14 item 31 (D99): `injPS` of `examples/sapic/export/SSH/ssh-with-one-forwarding.spthy`
+  `injPS` of `examples/sapic/export/SSH/ssh-with-one-forwarding.spthy`
   (SSH with one agent forwarding: the user `P`, the server `S`, and a remote user `remoteP` that receives
   its session secrets from `S` on the private channel `~remote`), on Tamarin's translation of the
-  processes (101 rules), with Bob DyLean's methodology, without hypotheses.
+  processes (101 rules), with DyLean's methodology, without hypotheses.
 
-  As in `SapicBigSshNoFwdProofs` (`ssh-without-forwarding`): the server keys `~skS` are secret, with the
+  As in `Distribution/examples/sapic/export/SSH/ssh_without_forwarding/Proofs.lean` (`ssh-without-forwarding`): the server keys `~skS` are secret, with the
   usage `uS`, and every other value is publishable (the user keys too: `P` signs any
   `<'nested', ms>` it is asked to). A server key signs `<'server_sign', hash(<pk(skS), A, B>)>` only after
   `AcceptS(A, B, pk(skS), pkP)`. Both `P` and `remoteP` log `AcceptP(A, B, pk(skS), pkP, t)` after their
@@ -16,8 +16,7 @@ import Distribution.examples.sapic.export.Shared.SapicBigKit
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.ProtocolProofs.Restricted
 
-/- Proof search treats `app`, the normalising constructor, as opaque (D281, design document
-   §11.1 F1, §16.y): comparing two message terms never runs the normaliser. The kernel, which
+/- Proof search treats `app`, the normalising constructor, as opaque: comparing two message terms never runs the normaliser. The kernel, which
    checks the proofs, is unaffected. -/
 attribute [local irreducible] Tamarin.app
 
@@ -28,7 +27,7 @@ namespace SSH
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the signature predicate -/

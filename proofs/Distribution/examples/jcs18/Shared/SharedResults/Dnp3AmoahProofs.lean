@@ -2,7 +2,7 @@ import Distribution.examples.jcs18.Shared.Dnp3AmoahProofs
 import Distribution.examples.jcs18.Shared.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.jcs18.Shared.Dnp3AmoahProofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.jcs18.Shared.Dnp3AmoahProofs` as statements of Tamarin's trace semantics. -/
 
 /-- `DNP3_incorrect.countervalue_uniqueness` of `examples/jcs18/ESORICS-symmetric-only/dnp3-amoah-attack.spthy`, `examples/jcs18/dnp3-amoah-attack.spthy` holds in Tamarin's trace semantics. -/
 theorem DNP3_incorrect.countervalue_uniqueness.holds :

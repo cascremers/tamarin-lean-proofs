@@ -2,7 +2,7 @@ import Distribution.examples.classic.NSLPK3.Proofs
 import Distribution.examples.classic.NSLPK3.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.classic.NSLPK3.Proofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.classic.NSLPK3.Proofs` as statements of Tamarin's trace semantics. -/
 
 /-- `NSLPK3.injective_agree` of `examples/classic/NSLPK3.spthy`, `examples/features/auto-sources/tamarin-repo/classic/NSLPK3.spthy` holds in Tamarin's trace semantics. -/
 theorem NSLPK3.injective_agree.holds :

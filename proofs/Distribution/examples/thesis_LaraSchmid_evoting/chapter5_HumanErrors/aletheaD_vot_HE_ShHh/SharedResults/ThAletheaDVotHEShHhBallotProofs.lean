@@ -2,7 +2,7 @@ import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.alet
 import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_ShHh.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_ShHh.ThAletheaDVotHEShHhBallotProofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_ShHh.ThAletheaDVotHEShHhBallotProofs` as statements of Tamarin's trace semantics. -/
 
 /-- `aletheaD_vot_HE_ShHh.EligVerif` of `examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/aletheaD_vot_HE_ShHh.spthy` holds in Tamarin's trace semantics. -/
 theorem aletheaD_vot_HE_ShHh.EligVerif.holds :

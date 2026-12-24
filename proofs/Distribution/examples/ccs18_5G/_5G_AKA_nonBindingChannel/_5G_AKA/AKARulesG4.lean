@@ -1,5 +1,5 @@
 /-
-  Design document §16: the rule obligations of the HSS rules of the original 5G AKA model
+  The rule obligations of the HSS rules of the original 5G AKA model
   (`examples/ccs18-5G/5G-AKA-nonBindingChannel/5G_AKA.spthy`), for the invariant of `AKAInvSetup.lean`
   (as `AKAPrintedRulesG4.lean` for the printed copies, with nested tuples, `let` definitions and the
   original argument orders): `hss_receive_air_send_aia` and `hss_receive_ac_send_aca` (the HSS's agreement with the UE on `snname` and

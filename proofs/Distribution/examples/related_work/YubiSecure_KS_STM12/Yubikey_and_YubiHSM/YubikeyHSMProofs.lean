@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `adv_can_guess_counter` of
+  `adv_can_guess_counter` of
   `examples/related_work/YubiSecure_KS_STM12/Yubikey_and_YubiHSM.spthy`, from the origin lemmas,
   without hypotheses (the theory's user equations play no role).
 
@@ -16,7 +16,7 @@ open DY Tamarin
 
 namespace YubikeyHSM
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 section

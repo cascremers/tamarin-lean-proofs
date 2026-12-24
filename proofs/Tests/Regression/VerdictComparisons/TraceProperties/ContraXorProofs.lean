@@ -5,7 +5,7 @@
   Tamarin reports both exists-trace lemmas as verified (it finds a "trace"), but no trace
   satisfies either: Lean proves their negations. Tamarin falsifies the all-traces lemma
   `queried_first` with the same "trace", and Lean proves it. All three proofs are without
-  hypotheses, with Bob DyLean's methodology (design document §16). The replay of Tamarin's
+  hypotheses, with DyLean's methodology. The replay of Tamarin's
   trace fails in Lean: the attacker's derivation of the key does not evaluate
   (`spthy2lean replay`: `lean-error`).
 
@@ -26,7 +26,7 @@ namespace ContraXor
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 instance preds : AppPreds where
@@ -66,7 +66,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 /-! ## The rules keep the invariant -/

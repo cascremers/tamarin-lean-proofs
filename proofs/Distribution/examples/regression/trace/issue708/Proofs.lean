@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31, §16 (D70): `AlwaysOldOrNew` and `OldThenNew` of
+  `AlwaysOldOrNew` and `OldThenNew` of
   `examples/regression/trace/issue708.spthy` (theory `test_state`), on Tamarin's translation of the
   process `new state; in(~x); insert state,'oldstate'; !(lock state; lookup state as x in
   event Read(state, x); insert state,'newstate'; unlock state)`, without hypotheses.

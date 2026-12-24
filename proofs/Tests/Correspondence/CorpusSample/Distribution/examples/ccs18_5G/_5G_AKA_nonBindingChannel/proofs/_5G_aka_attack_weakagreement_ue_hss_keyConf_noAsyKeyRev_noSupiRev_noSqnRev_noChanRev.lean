@@ -1,4 +1,4 @@
-/- The spthy file from `5G_aka_attack_weakagreement_ue_hss_keyConf_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `5G_aka_attack_weakagreement_ue_hss_keyConf_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev.spthy`, verbatim. -/
 import TamarinDyLean.DyLeanProof
 
 open Tamarin.DSL

@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D58): `JKL2008_1_initiator_key` and `JKL2008_1_responder_key` of
+  `JKL2008_1_initiator_key` and `JKL2008_1_responder_key` of
   `examples/csf12/JKL_TS1_2008_KI.spthy` (Jeong, Katz and Lee's TS1, key independence), proven
-  with Bob DyLean's methodology.
+  with DyLean's methodology.
 
   The labels, usages and predicates:
   * a long-term key of `A` is known to `A` (corrupt once `LtkRev(A)` is logged), with usage
@@ -13,7 +13,7 @@
   which the lemmas exclude, or a session that derived the same key revealed it: equal keys have
   equal components, so that session is the test session or its partner.
 
-  Proven for this theory, not assumed (`#tamarin_disjointness`, D70): `BytesDisjoint` (design document §17, item 2), for `g^x`: the name `'g'` is not an
+  Proven for this theory, not assumed (`#tamarin_disjointness`): `BytesDisjoint`, for `g^x`: the name `'g'` is not an
   application node, and a fresh value is not one.
 -/
 import Distribution.examples.csf12.JKL_TS1_2008_KI.Theory
@@ -27,7 +27,7 @@ namespace JKL_TS1_2008_KI
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the messages -/
@@ -113,7 +113,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages and Diffie-Hellman values -/
 
@@ -376,7 +376,7 @@ theorem static_corrupt {trP : ProofTrace} {i k : Nat} {xs : List Bytes} {d : Byt
   rw [e2, ← e1] at hdh
   exact hdh
 
-/-- **`JKL2008_1_initiator_key`**, proven with Bob DyLean's methodology: the initiator's key is a
+/-- **`JKL2008_1_initiator_key`**, proven with DyLean's methodology: the initiator's key is a
     hash whose static key needs a long-term key, and whose protocol label needs a reveal by a
     session with equal components, the test session or its partner. -/
 theorem JKL2008_1_initiator_key_proof : JKL2008_1_initiator_key := by

@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `existential_constraint_scope` and its reversed form: `A2` and `E2` are actions of one instance of `examples/regression/trace/export-constraint-scope.spthy`, without hypotheses.
+  `existential_constraint_scope` and its reversed form: `A2` and `E2` are actions of one instance of `examples/regression/trace/export-constraint-scope.spthy`, without hypotheses.
 -/
 import Distribution.examples.regression.trace.export_constraint_scope.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup

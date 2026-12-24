@@ -5,10 +5,10 @@
 
   Tamarin reports `learn_key` as verified (a trace in which the attacker sends the key) and falsifies
   `key_secret`, with and without `--no-ndc`. Its trace is no trace: `Echo` receives `madd(t, y)`, whose
-  `KU` goal Tamarin leaves unsolved (an AC term over message variables, PR #883), and `Echo`'s output
-  `KD(t)` feeds the premise `KD(~k)` without `t` being instantiated — the xor bug of the first scan,
+  `KU` goal Tamarin leaves unsolved (an AC term over message variables, Tamarin PR #883), and `Echo`'s output
+  `KD(t)` feeds the premise `KD(~k)` without `t` being instantiated — the same issue as in `ContraXor.spthy`,
   without exclusive or. The replay rejects the trace (`lean-error`). Lean proves the opposite verdicts,
-  without hypotheses, with Bob DyLean's labels: the key is secret, and `Echo` only returns a summand of
+  without hypotheses, with DyLean's labels: the key is secret, and `Echo` only returns a summand of
   a sum that the attacker sent, which is publishable (a sum's label is the meet of its elements').
 -/
 import TamarinDyLean.ProtocolProofs.ACProofSetup
@@ -23,7 +23,7 @@ namespace ContraPureAC
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 instance preds : AppPreds where
@@ -58,7 +58,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant_ac
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit_ac
 
 /-! ## Sums of `madd` -/

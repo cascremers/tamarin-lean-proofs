@@ -1,7 +1,6 @@
 /-
-  Design document §14 item 33 (bilinear pairing, D153, D210) and §16:
   `key_secrecy_ephemeral_no_WPFS` of `examples/ake/bilinear/Chen_Kudla.spthy` (the identity-based key
-  exchange of Chen and Kudla, with the two pairings concatenated), proven with Bob DyLean's methodology
+  exchange of Chen and Kudla, with the two pairings concatenated), proven with DyLean's methodology
   and the base-aware label rule of pairing powers.
 
   The protocol: the key generation center creates the master key `~msk`, publishes
@@ -12,9 +11,9 @@
 
   The labels, usages and predicates:
   * a master key is corrupt once `MskRev()` is logged, an ephemeral scalar `x` once `EphkRev(x)` is;
-  * points (`AppPreds.ptPub`, D153): the public scalars of `'P'` are the single atoms (every party sends
+  * points (`AppPreds.ptPub`): the public scalars of `'P'` are the single atoms (every party sends
     `pmult(~x, 'P')`), those of `hp(X)` the single atoms once `LtkRev(X)` is logged (`condPub`);
-  * powers by their base (`AppPreds.dhPubB`, D210, `bpPowB`): a pairing base `em(P, Q)` has the
+  * powers by their base (`AppPreds.dhPubB`, `bpPowB`): a pairing base `em(P, Q)` has the
     products of public scalars of `P` and `Q`. So the own component `em(hp(B), 'P')^(msk*ex)` of a
     session of `A` with `B` is corrupt only if `msk` or `ex` is, or `LtkRev(B)` is logged
     (`dhPartB_em_two`): the attacker knows `em(hp(B), 'P')^ex` and `em(hp(B), 'P')^msk`, not their
@@ -29,8 +28,8 @@
   session's `Match` actions are those of one rule instance (`match_same_event`, from `Linear` and the
   uniqueness of fresh values, as for NAXOS).
 
-  Proven for this theory, not assumed (`#tamarin_disjointness`, D70): `BytesDisjoint` and
-  `TraceDisjoint` (design document §17).
+  Proven for this theory, not assumed (`#tamarin_disjointness`): `BytesDisjoint` and
+  `TraceDisjoint`.
 -/
 import Distribution.examples.ake.bilinear.Chen_Kudla.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup
@@ -44,7 +43,7 @@ namespace Chen_Kudla
 
 #tamarin_proof_traces roles [("kdf", Tamarin.Role.kdf)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## One instance per session -/
@@ -258,16 +257,16 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_trace_invariant
 
-/-- The public powers by the base are closed under dropping known atoms (D210). -/
+/-- The public powers by the base are closed under dropping known atoms. -/
 instance : Tamarin.DHDrop := ⟨fun _ _ => Tamarin.dhDropAt_bpPowB (fun _ _ => rfl) (condPub_down _)
   (fun _ _ _ hf hd => .inr (defaultPub_drop hf fun a ha => (hd a ha).1))⟩
 
-/-- The public scalars of points and their pairings are closed (D153, D210). -/
+/-- The public scalars of points and their pairings are closed. -/
 instance : Tamarin.BPDrop := ⟨fun tr _ => .inr (Tamarin.bpDropAt_bpPowB rfl (fun _ _ => rfl) (condPub_down _) tr)⟩
 
 #tamarin_proof_attacker_bp
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 /-! ## Messages -/
@@ -703,7 +702,7 @@ theorem eph_rev {T : ProofTrace} {j : Nat} {x : Bytes} {E : ExecTrace} (h1 : eph
   rw [← label_trP (Bytes.wellFormed_of_invariant _ _ h1.1.1), h1.1.2.1] at h; exact h
 
 /-- **The pairing power `em(hp(P), 'P')^(s*e)` is corrupt only if `s` or `e` is, or the long-term key of
-    `P` was revealed** (the base-aware rule, D210): the public powers of the base `em(hp(P), 'P')`
+    `P` was revealed** (the base-aware rule): the public powers of the base `em(hp(P), 'P')`
     are the products of a public scalar of `hp(P)` (none unless `LtkRev(P)`) and one of `'P'` (one
     atom), and `s*e` has two. -/
 theorem se_corrupt (hbd : BytesDisjoint) {T : ProofTrace} {E : ExecTrace} {P s e : Bytes} {j j' : Nat}
@@ -743,7 +742,7 @@ theorem ee_corrupt (hbd : BytesDisjoint) {T : ProofTrace} {E : ExecTrace} {e m :
   · exact .inl (eph_rev he h')
   · exact .inr (eph_rev hm h')
 
-/-- **`key_secrecy_ephemeral_no_WPFS`**, proven with Bob DyLean's methodology: a known session key was
+/-- **`key_secrecy_ephemeral_no_WPFS`**, proven with DyLean's methodology: a known session key was
     revealed by a session with the same `kdf` argument (the test, or a session whose `Sid` is the test's
     `Match`), or all components are corrupt: the own `em(hp(B), 'P')^(msk*test)` gives `LtkRev(B)`,
     `EphkRev(test)` or `MskRev()`; with a matching session of scalar `m`, `pmult(test*m, 'P')` gives

@@ -1,5 +1,5 @@
 /-
-  Design document §16: the rule obligations of the steps with the MAC of
+  The rule obligations of the steps with the MAC of
   `examples/ccs18-5G/5G-AKA-bindingChannel/5G_AKA_fix.spthy`, for the invariant of `AKABindFixInvSetup.lean`:
   the HSS sends it in `aia` (`hss_receive_air_send_aia`), the SEAF releases it with `Running_anonymous`
   (`seaf_receive_aia_send_authReq`), the UE checks it and commits

@@ -1,7 +1,7 @@
 /-
-  Design document §14 item 31 (D99): `injPS` and `injSP` of
+  `injPS` and `injSP` of
   `examples/sapic/export/SSH/ssh-without-forwarding.spthy` (SSH's key exchange and public-key user
-  authentication), on Tamarin's translation of the processes (56 rules), with Bob DyLean's
+  authentication), on Tamarin's translation of the processes (56 rules), with DyLean's
   methodology, without hypotheses.
 
   Both lemmas are signature arguments; no Diffie-Hellman secrecy is needed:
@@ -12,7 +12,7 @@
     `<'server_sign', hash(<pk(skS), gA, gB>)>` only after `AcceptS(gA, gB, pk(skS), pkP)`, and a user
     key signs `hash(<pkS, gA, B>)` only after `AcceptP2(gA, B, pkS, pk(skP))`;
   * the check `if verify(sig, m, pk(k)) = true` is a restriction (`predicate_eq`), so the proof runs
-    in the transition system restricted to it (`TamarinDyLean/ProtocolProofs/Restricted.lean`, D152): after the
+    in the transition system restricted to it (`TamarinDyLean/ProtocolProofs/Restricted.lean`): after the
     check, `sig = sign(m, k)`, and `sig` was received, so it is publishable and the signature
     predicate holds (the key is secret). The state after the check records the logged action.
 
@@ -20,15 +20,14 @@
   `AcceptS(gA, B, pkS, pkP2)` was logged before. `injSP`: `AcceptS2(gA, gB, pkS, pkP)` follows S's
   check of the user's signature on `hash(<pkS, gA, gB>)`, so `AcceptP2(gA, gB, pkS, pkP)` was logged
   before. Tamarin proves them with the helper lemmas `secretP` and `secretS`, which the translation
-  omits (they use `KU`, D15); the labels make them unnecessary here.
+  omits (they use `KU`); the labels make them unnecessary here.
 -/
 import Distribution.examples.sapic.export.SSH.ssh_without_forwarding.Theory
 import Distribution.examples.sapic.export.Shared.SapicBigKit
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.ProtocolProofs.Restricted
 
-/- Proof search treats `app`, the normalising constructor, as opaque (D281, design document
-   §11.1 F1, §16.y): comparing two message terms never runs the normaliser. The kernel, which
+/- Proof search treats `app`, the normalising constructor, as opaque: comparing two message terms never runs the normaliser. The kernel, which
    checks the proofs, is unaffected. -/
 attribute [local irreducible] Tamarin.app
 
@@ -39,7 +38,7 @@ namespace temp
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the signature predicate -/

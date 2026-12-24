@@ -1,5 +1,5 @@
 /-
-  Tests of `#tamarin_semantics_iff` for bi-systems (diff mode; design document §15.9): each side of a
+  Tests of `#tamarin_semantics_iff` for bi-systems (diff mode): each side of a
   bi-system is an ordinary theory, and the command proves `L.semantics_iff` for each lemma `L` of each
   side that is in the fragment, without hypotheses and with Lean's standard axioms only. The
   equivalence statement of a bi-system has no meaning in the semantics, and nothing is proven

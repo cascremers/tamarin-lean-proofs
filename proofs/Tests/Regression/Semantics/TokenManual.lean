@@ -1,5 +1,5 @@
 /-
-  Hand-written expansion of the `Token` toy theory (design document §4.1):
+  Hand-written expansion of the `Token` toy theory (see `Tests/Regression/LanguageExamples/Token.spthy`):
 
     rule Init: [ Fr(~i) ] --[ Init(~i) ]-> [ Token(~i) ]
     rule Use:  [ Token(i) ] --[ Use(i) ]-> [ ]

@@ -1,6 +1,6 @@
 /-
-  Design document §16 (D70): the lemma `session_key_secrecy` of `examples/classic/TLS_Handshake.spthy`,
-  proven with Bob DyLean's methodology, without hypotheses.
+  The lemma `session_key_secrecy` of `examples/classic/TLS_Handshake.spthy`,
+  proven with DyLean's methodology, without hypotheses.
 
   The client sends a fresh pre-master secret `pms` under the server's public key and signs
   `<'32', h('32', ns, S, pms)>`; both sides derive their keys `h(<'serverKey', nc, ns, MS>)` and
@@ -471,7 +471,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`session_key_secrecy`**, proven with Bob DyLean's methodology: a known session key is
+/-- **`session_key_secrecy`**, proven with DyLean's methodology: a known session key is
     corrupt, so its pre-master secret is, so `C`'s or `S`'s long-term key was revealed. -/
 theorem session_key_secrecy_proof : session_key_secrecy := by
   intro tr h _ hres ⟨S, C, kS, kC, k, hk, hK, hnoS, hnoC⟩

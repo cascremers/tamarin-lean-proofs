@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31 (D99): `visit_once` of `examples/sapic/fast/basic/design-choices.spthy`,
+  `visit_once` of `examples/sapic/fast/basic/design-choices.spthy`,
   on Tamarin's translation of the process
   `!(lock 's'; lookup 'visited' as v in unlock 's' else event Visit(); insert 'visited', 's'; unlock 's')`.
 

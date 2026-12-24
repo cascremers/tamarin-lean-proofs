@@ -1,7 +1,7 @@
 /-
   `noninjectiveagreement_ue_hss_snname_noKeyRev` for
   `examples/csf26-ac/ccs18-5G-xor-UD/5G-AKA-nonBindingChannel/5G_AKA_fix.spthy`,
-  proven with Bob DyLean's methodology (`ACXorAKAFixInv`).
+  proven with DyLean's methodology (`ACXorAKAFixInv`).
 -/
 import Distribution.examples.csf26_ac.ccs18_5G_xor_UD._5G_AKA_nonBindingChannel._5G_AKA_fix.Theory
 import Distribution.examples.csf26_ac.ccs18_5G_xor_UD._5G_AKA_nonBindingChannel._5G_AKA_fix.ACXorAKAFixInv

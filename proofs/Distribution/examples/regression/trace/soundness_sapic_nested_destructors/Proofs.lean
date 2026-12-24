@@ -1,5 +1,5 @@
 /-
-  Design document §14 items 31 and 34, §16 (D70): the all-traces lemmas of
+  The all-traces lemmas of
   `examples/regression/trace/soundness-sapic-nested-destructors.spthy` that Tamarin verifies, on
   Tamarin's translation of its processes, without hypotheses.
 
@@ -37,8 +37,8 @@ private partial def atRef (ref : Syntax) : Syntax → Syntax
   | .missing => .missing
 
 open Lean Elab Command in
-/-- `#sapicd_origin_only origin_F …`: the origin lemmas `origin_F` of the theory's origin kit (D82)
-    named here, and the kit's lemmas that they use (now `#tamarin_origin_kit origin_F …`, D216).
+/-- `#sapicd_origin_only origin_F …`: the origin lemmas `origin_F` of the theory's origin kit
+    named here, and the kit's lemmas that they use (now `#tamarin_origin_kit origin_F …`).
     The theory has 178 rules: the whole kit (with the premise and conclusion lemmas of every rule) is
     not needed here. -/
 elab "#sapicd_origin_only" ns:(ppSpace ident)* : command => do

@@ -1,12 +1,12 @@
 /-
-  Design document §16 (D70, D71): the 16 lemmas `Universal_VerProofV_v1…v8` and
+  The 16 lemmas `Universal_VerProofV_v1…v8` and
   `Universal_VerProofY_v1…v8` of `examples/csf18-alethea/alethea_votingphase_malS_Proof_functional.spthy`, without
   hypotheses.
 
   The auditor reads the bulletin board over the authentic channel: an `In_A(BB, m)` comes from an
   `Out_A(BB, m)`, stored by `Setup` (the list `ySG`) or by the single `BB` step (`OneSetup`: one
   `Setup`, whose `AgSt_BB0` the `BB` step consumes, `Linear`). So both auditor steps of a lemma
-  (`@a` and `@i`) read the same lists. The lemma's variables below `+` range over normal forms (D71),
+  (`@a` and `@i`) read the same lists. The lemma's variables below `+` range over normal forms,
   and a union of two normal forms equals a union of two non-unions only if their elements agree up to
   order (`union2_eq`): the votes are public names, the voter codes `ySG` hashes. The eight variants
   of each lemma permute the components of the proof's arguments; `codes` is then the auditor's union
@@ -17,8 +17,7 @@ import TamarinDyLean.ProtocolProofs.Multiset
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.Traces.Origin
 
-/- Proof search treats `app`, the normalising constructor, as opaque (D281, design document
-   §11.1 F1, §16.y): comparing two message terms never runs the normaliser. The kernel, which
+/- Proof search treats `app`, the normalising constructor, as opaque: comparing two message terms never runs the normaliser. The kernel, which
    checks the proofs, is unaffected. -/
 attribute [local irreducible] Tamarin.app
 
@@ -771,7 +770,7 @@ theorem Universal_VerProofY_v8_proof : Universal_VerProofY_v8 := by
   obtain ⟨b', k1, m1, k2, m2, k3, m3, k4, m4, n1', n2', hc, hv, hw, he⟩ := hfin
   exact ⟨b', k1, m1, k2, m2, k3, m3, k4, m4, n1', n2', ⟨⟨hc, hv⟩, hw⟩, he⟩
 
-/-! ## `indivVerif` (D71) -/
+/-! ## `indivVerif` -/
 
 theorem tuple_cons' (x y : Bytes) (rest : List Bytes) :
     tuple sig (x :: y :: rest) = node "pair" [x, tuple sig (y :: rest)] := by

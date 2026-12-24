@@ -1,6 +1,5 @@
 /-
-  Tests of `#tamarin_semantics_iff` for theories with the built-in `natural-numbers` (design
-  document §15.8): the theorem `semantics_iff_dsl` covers them, and the command proves its
+  Tests of `#tamarin_semantics_iff` for theories with the built-in `natural-numbers`: the theorem `semantics_iff_dsl` covers them, and the command proves its
   hypotheses for each theory, and `L.semantics_iff` for each lemma `L` of the fragment, without
   hypotheses and with Lean's standard axioms only.
 

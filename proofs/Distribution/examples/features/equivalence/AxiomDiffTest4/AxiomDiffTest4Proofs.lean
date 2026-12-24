@@ -1,6 +1,6 @@
 /-
   `features/equivalence/AxiomDiffTest4` (diff mode): Tamarin finds an attack on observational
-  equivalence (found trace, 4 steps); Lean refutes the equivalence (decision D103).
+  equivalence (found trace, 4 steps); Lean refutes the equivalence.
 
   The rule `not_match` answers any input `x` with `'a'` and logs `RNeq(x, 'B')`. On the right,
   the restriction `BlockSometimes [right]` forbids `RNeq(t, t)`, so the right does not answer

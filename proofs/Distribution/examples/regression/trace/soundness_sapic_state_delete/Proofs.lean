@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31, §16 (D70): `deleted_unreachable` and `control_deleted_unreachable`
+  `deleted_unreachable` and `control_deleted_unreachable`
   of `examples/regression/trace/soundness-sapic-state-delete.spthy`, on Tamarin's translation of
   the processes `Candidate | Control` (each `new s; insert s,'0'; …; delete s; lock s; lookup s as
   v in …`), without hypotheses.

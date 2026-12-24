@@ -1,14 +1,13 @@
 /-
-  Beyond Tamarin (improvement item 20, D267): `acc_blamed_verif_nonempty` of
+  `acc_blamed_verif_nonempty` of
   `examples/accountability/masters-thesis-morio/WhoDunit.spthy` (and of its copy
   `examples/accountability/csf21-acc-unbounded/previous/whodunit.spthy`), a trace lemma into which
   Tamarin translates `lemma acc: blamed accounts for "…"`, on which Tamarin times out within the
-  corpus's limits (`results/replay.tsv` status `tamarin-timeout`). Without hypotheses (D70); listed
-  in the historical `beyond.tsv` inventory (coverage counts the lemmas that Tamarin decides, D80).
+  corpus's limits (`results/replay.tsv` status `tamarin-timeout`). Without hypotheses.
 
   The judge's process logs `event Unequal(sid); event Blame(sid, $x)`: in Tamarin's translation the
   step that logs `Blame` (`eventBlamesidx_0_11111112111211111121`) consumes the state that only the
-  step logging `Unequal` stores (`origin_State_11111112111211111121` of the origin kit, D82), so a
+  step logging `Unequal` stores (`origin_State_11111112111211111121` of the origin kit), so a
   `Blame` comes after an `Unequal`.
 -/
 import Distribution.examples.accountability.Shared.SapicRWhoDunit

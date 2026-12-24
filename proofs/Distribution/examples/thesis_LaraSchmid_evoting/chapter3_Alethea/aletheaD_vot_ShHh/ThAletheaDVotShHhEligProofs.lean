@@ -1,6 +1,6 @@
 /-
-  Design document §16 (D70, D71): the lemmas `secretSskD`, `ballotsFromVoters` and
-  `EligVerif_1…8` of `examples/thesis-LaraSchmid-evoting/chapter3_Alethea/aletheaD_vot_ShHh.spthy`, proven with Bob DyLean's methodology, without hypotheses.
+  The lemmas `secretSskD`, `ballotsFromVoters` and
+  `EligVerif_1…8` of `examples/thesis-LaraSchmid-evoting/chapter3_Alethea/aletheaD_vot_ShHh.spthy`, proven with DyLean's methodology, without hypotheses.
 
   The device keys are fresh values of `Setup` with the label `secret` and a usage that names their
   voter (`'H1'`, `'H2'`); `Setup` logs `Pseudonym(H, pk(k))`. The signature predicate for a key of
@@ -28,7 +28,7 @@ namespace aletheaD_vot_ShHh
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-- The usage of the device key of the voter `H`. -/
@@ -185,7 +185,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 /-! ## Terms -/
@@ -680,7 +680,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemmas -/
 
-/-- **`secretSskD`**, proven with Bob DyLean's methodology: the device keys have the label `secret`. -/
+/-- **`secretSskD`**, proven with DyLean's methodology: the device keys have the label `secret`. -/
 theorem secretSskD_proof : secretSskD := by
   intro tr h _ _ sskD i hi ⟨j, hj⟩
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h
@@ -742,7 +742,7 @@ theorem pseud_unique {tr : ExecTrace} (h : tr.Reachable transition) (hos : OneSe
     | exact absurd h (pub_ne (by decide))
     | exact pk_inj (e.trans e'.symm)
 
-/-- **`ballotsFromVoters`**, proven with Bob DyLean's methodology: the server's ballot is
+/-- **`ballotsFromVoters`**, proven with DyLean's methodology: the server's ballot is
     publishable and under a device key, so the voter made it public, under the key of the same
     pseudonym, which is the same key (`OneSetup`). -/
 theorem ballotsFromVoters_proof : ballotsFromVoters := by
@@ -753,7 +753,7 @@ theorem ballotsFromVoters_proof : ballotsFromVoters := by
   obtain rfl := pseud_unique h hres.1 (actionAt_prefix hs).2 (actionAt_prefix hs').2
   exact ⟨Hc, S', j, (actionAt_prefix hc).2⟩
 
-/-- **`EligVerif_1`**, proven with Bob DyLean's methodology: the auditor's step read the two
+/-- **`EligVerif_1`**, proven with DyLean's methodology: the auditor's step read the two
     ballots under the board's device keys of two different voters; they encrypt the votes that the
     voters sent, which are the tallied votes. -/
 theorem EligVerif_1_proof : EligVerif_1 := by
@@ -780,7 +780,7 @@ theorem EligVerif_1_proof : EligVerif_1 := by
   rw [← hu1, ← hu2]
   all_goals first | rfl | exact union_comm _ _
 
-/-- **`EligVerif_2`**, proven with Bob DyLean's methodology: the auditor's step read the two
+/-- **`EligVerif_2`**, proven with DyLean's methodology: the auditor's step read the two
     ballots under the board's device keys of two different voters; they encrypt the votes that the
     voters sent, which are the tallied votes. -/
 theorem EligVerif_2_proof : EligVerif_2 := by
@@ -807,7 +807,7 @@ theorem EligVerif_2_proof : EligVerif_2 := by
   rw [← hu1, ← hu2]
   all_goals first | rfl | exact union_comm _ _
 
-/-- **`EligVerif_3`**, proven with Bob DyLean's methodology: the auditor's step read the two
+/-- **`EligVerif_3`**, proven with DyLean's methodology: the auditor's step read the two
     ballots under the board's device keys of two different voters; they encrypt the votes that the
     voters sent, which are the tallied votes. -/
 theorem EligVerif_3_proof : EligVerif_3 := by
@@ -834,7 +834,7 @@ theorem EligVerif_3_proof : EligVerif_3 := by
   rw [← hu1, ← hu2]
   all_goals first | rfl | exact union_comm _ _
 
-/-- **`EligVerif_4`**, proven with Bob DyLean's methodology: the auditor's step read the two
+/-- **`EligVerif_4`**, proven with DyLean's methodology: the auditor's step read the two
     ballots under the board's device keys of two different voters; they encrypt the votes that the
     voters sent, which are the tallied votes. -/
 theorem EligVerif_4_proof : EligVerif_4 := by
@@ -861,7 +861,7 @@ theorem EligVerif_4_proof : EligVerif_4 := by
   rw [← hu1, ← hu2]
   all_goals first | rfl | exact union_comm _ _
 
-/-- **`EligVerif_5`**, proven with Bob DyLean's methodology: the auditor's step read the two
+/-- **`EligVerif_5`**, proven with DyLean's methodology: the auditor's step read the two
     ballots under the board's device keys of two different voters; they encrypt the votes that the
     voters sent, which are the tallied votes. -/
 theorem EligVerif_5_proof : EligVerif_5 := by
@@ -888,7 +888,7 @@ theorem EligVerif_5_proof : EligVerif_5 := by
   rw [← hu1, ← hu2]
   all_goals first | rfl | exact union_comm _ _
 
-/-- **`EligVerif_6`**, proven with Bob DyLean's methodology: the auditor's step read the two
+/-- **`EligVerif_6`**, proven with DyLean's methodology: the auditor's step read the two
     ballots under the board's device keys of two different voters; they encrypt the votes that the
     voters sent, which are the tallied votes. -/
 theorem EligVerif_6_proof : EligVerif_6 := by
@@ -915,7 +915,7 @@ theorem EligVerif_6_proof : EligVerif_6 := by
   rw [← hu1, ← hu2]
   all_goals first | rfl | exact union_comm _ _
 
-/-- **`EligVerif_7`**, proven with Bob DyLean's methodology: the auditor's step read the two
+/-- **`EligVerif_7`**, proven with DyLean's methodology: the auditor's step read the two
     ballots under the board's device keys of two different voters; they encrypt the votes that the
     voters sent, which are the tallied votes. -/
 theorem EligVerif_7_proof : EligVerif_7 := by
@@ -942,7 +942,7 @@ theorem EligVerif_7_proof : EligVerif_7 := by
   rw [← hu1, ← hu2]
   all_goals first | rfl | exact union_comm _ _
 
-/-- **`EligVerif_8`**, proven with Bob DyLean's methodology: the auditor's step read the two
+/-- **`EligVerif_8`**, proven with DyLean's methodology: the auditor's step read the two
     ballots under the board's device keys of two different voters; they encrypt the votes that the
     voters sent, which are the tallied votes. -/
 theorem EligVerif_8_proof : EligVerif_8 := by

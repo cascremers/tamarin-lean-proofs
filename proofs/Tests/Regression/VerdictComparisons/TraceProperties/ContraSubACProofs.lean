@@ -7,10 +7,9 @@
   at its root like the multiset union: a sub-multiset is a strict subterm, so
   `madd($x, $y) << madd($x, $y, $z)`. Tamarin verifies `sub_exists` and falsifies `no_sub`.
 
-  Since D290 the DSL states `<<` in a theory with such symbols as `Tamarin.StrictSubtermAC`
+  The DSL states `<<` in a theory with such symbols as `Tamarin.StrictSubtermAC`
   (`TamarinDyLean/Semantics/Term.lean`), which has their sub-sums; before, it was `Tamarin.StrictSubterm`
-  (sub-multisets of the builtin `union` only), and Lean proved the opposite verdicts (second
-  review, finding 1). Now Lean agrees with Tamarin: both proofs below use the trace that the
+  (sub-multisets of the builtin `union` only), and Lean proved the opposite verdicts. Now Lean agrees with Tamarin: both proofs below use the trace that the
   replay reproduces from Tamarin's (the attacker sends the public names `$x`, `$y`, `$z`, then
   rule `R` logs `A(madd($x, $y), madd($x, $y, $z))`); the replay checks this trace as well
   (`replayed`), but cannot prove lemmas with `<<` itself (they have no data for `Tamarin.Semantics`).

@@ -1,17 +1,17 @@
 /-
-  A conflicting verdict of scan 2 (`Tests/Regression/VerdictComparisons/TraceProperties/MiscVariantAC.spthy`; track misc), fixed
-  in the translation (D293); Lean now agrees with Tamarin.
+  A conflicting verdict (`Tests/Regression/VerdictComparisons/TraceProperties/MiscVariantAC.spthy`), fixed
+  in the translation; Lean now agrees with Tamarin.
 
-  Tamarin (`--prove --no-ndc`, the pipeline's option for user AC symbols, D159):
+  Tamarin (`--prove --no-ndc`, the replay option for user AC symbols):
   `generic_a (exists-trace): verified`, `generic_never_a (all-traces): falsified - found trace`,
   with the trace: the attacker sends `'a'`, `R___VARIANT_2` fires with `x = 'a'`.
 
-  Before D293 the guard of an explicit variant (`Tamarin.Semantics.Signature.normalApps`,
+  Previously the guard of an explicit variant (`Tamarin.Semantics.Signature.normalApps`,
   `TamarinDyLean/Semantics/Variants.lean`) compared `app sig f args` with the term as written modulo AC
   (`acNode`), and `acNode` flattened and sorted the arguments only of the builtin AC symbols
   (`union`, `xor`, `mult`), not of a user AC symbol such as `xorr`, whereas `app` sorts them
   (`mkAC`). So the guard of `R___VARIANT_2` for `xorr('c', 'a')` failed, and Lean proved
-  `¬ generic_a` and `generic_never_a` (review of 2026-12-01, finding 3a). Now `acNode` flattens
+  `¬ generic_a` and `generic_never_a`. Now `acNode` flattens
   and sorts every AC symbol of the signature (`sig.ac`), and the guard holds.
 
   The proofs are the replay's (`spthy2lean replay`): Tamarin's trace, with the guard evaluated

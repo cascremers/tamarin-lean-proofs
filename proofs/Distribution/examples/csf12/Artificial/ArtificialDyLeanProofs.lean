@@ -1,12 +1,12 @@
 /-
-  Design document §16 (D70): the lemma `Keys_must_be_revealed` of `examples/csf12/Artificial.spthy`
-  (the artificial protocol of the CSF'12 paper), proven with Bob DyLean's methodology, without
+  The lemma `Keys_must_be_revealed` of `examples/csf12/Artificial.spthy`
+  (the artificial protocol of the CSF'12 paper), proven with DyLean's methodology, without
   hypotheses. (`ArtificialProofs.lean` proves it with the safety invariant, assuming `AttackerExact`.)
 
   `Step1` sends `senc(x, k)` for fresh `x` and `k`; `Step2` accepts if it receives `x`. A key `k` is
   corrupt once `Rev(k)` is logged, and so is `x`. The label of a fresh value can depend only on the
   value itself, so `x = freshAt t` is corrupt once the key generated right after it, `freshAt (t+1)`,
-  is revealed (the positions of fresh values, D62): that is `k`. A received `x` is publishable before
+  is revealed (the positions of fresh values): that is `k`. A received `x` is publishable before
   `Step2`'s event, so `Rev(k)` was logged before it.
 -/
 import Distribution.examples.csf12.Artificial.Theory
@@ -147,7 +147,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
   · exact ⟨_, step2_ok.toF⟩
   · exact ⟨_, reveal_ok.toF⟩
 
-/-- **`Keys_must_be_revealed`**, proven with Bob DyLean's methodology, without hypotheses. -/
+/-- **`Keys_must_be_revealed`**, proven with DyLean's methodology, without hypotheses. -/
 theorem Keys_must_be_revealed_proof : Keys_must_be_revealed := by
   intro tr h _ _ k S i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h

@@ -2,7 +2,7 @@ import Distribution.examples.ake.bilinear.Chen_Kudla.Proofs
 import Distribution.examples.ake.bilinear.Chen_Kudla.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.ake.bilinear.Chen_Kudla.Proofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.ake.bilinear.Chen_Kudla.Proofs` as statements of Tamarin's trace semantics. -/
 
 /-- `Chen_Kudla.key_secrecy_ephemeral_no_WPFS` of `examples/ake/bilinear/Chen_Kudla.spthy` holds in Tamarin's trace semantics. -/
 theorem Chen_Kudla.key_secrecy_ephemeral_no_WPFS.holds :
