@@ -84,7 +84,7 @@ The [HPagree study](Distribution/examples/thesis_LaraSchmid_evoting/chapter5_Hum
 
 Correspondence and shared results live beside their implementations. When several modules of either kind share a directory, [`Correspondence/`](Distribution/examples/csf26_ac/Shared/Correspondence/) or [`SharedResults/`](Distribution/examples/csf26_ac/Shared/SharedResults/) groups them by the name of the source module.
 
-The [5G AKA studies](Distribution/examples/ccs18_5G/) use `Shared/` directories for proofs reused by several printed copies of the same theory.
+The [5G AKA studies](Distribution/examples/ccs18_5G/) use `Shared/` directories for proofs reused by several printed copies of the same theory. Within a case directory the implementation filename describes the proof. The directory already identifies the channel model, property and assumptions. The published theorem paths retain their original names.
 
 Each replay imports its study’s `ReplayModel.lean`. For example, the [tutorial replay](Distribution/examples/Tutorial/Replay/Client_session_key_honest_setup.lean) checks a trace against the [corresponding model](Distribution/examples/Tutorial/ReplayModel.lean). Some direct proofs also use these models.
 

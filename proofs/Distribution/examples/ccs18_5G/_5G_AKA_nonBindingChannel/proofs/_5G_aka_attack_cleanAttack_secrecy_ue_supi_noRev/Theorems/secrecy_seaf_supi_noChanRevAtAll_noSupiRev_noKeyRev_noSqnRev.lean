@@ -1,4 +1,4 @@
-import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs._5G_aka_attack_cleanAttack_secrecy_ue_supi_noRev.NC_cleanAttack_secrecy_ue_supi_noRev_AsymSeafProofs
+import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs._5G_aka_attack_cleanAttack_secrecy_ue_supi_noRev.AsymSeafProofs
 import TamarinDyLean.SemanticsHolds
 
 set_option autoImplicit false

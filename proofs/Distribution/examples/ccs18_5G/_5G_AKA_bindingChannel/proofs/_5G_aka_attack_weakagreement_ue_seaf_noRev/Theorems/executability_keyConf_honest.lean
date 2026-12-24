@@ -1,4 +1,4 @@
-import Distribution.examples.ccs18_5G._5G_AKA_bindingChannel.proofs._5G_aka_attack_weakagreement_ue_seaf_noRev.BC_weakagreement_ue_seaf_noRev_HonestKeyConfProofs
+import Distribution.examples.ccs18_5G._5G_AKA_bindingChannel.proofs._5G_aka_attack_weakagreement_ue_seaf_noRev.HonestKeyConfProofs
 import TamarinDyLean.SemanticsHolds
 
 set_option autoImplicit false
