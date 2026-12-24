@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.features.auto_sources.spore.CCITT_X509_3.agreement_A
+import Generated.SemanticResults.Distribution.examples.features.auto_sources.spore.CCITT_X509_3.Replay.agreement_A
 
 theorem TamarinProofs.Distribution.examples.features.auto_sources.spore.CCITT_X509_3.agreement_A.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.CcittX509_3.deep _root_.CcittX509_3.agreement_A.deep :=

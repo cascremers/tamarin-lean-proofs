@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinReplay.corpus_large.emv_relay_mobile_visa.Mobile_Visa.terminalModes_CDCVM_aligned_at_bankEnd
+import Generated.SemanticResults.External.emv_relay_mobile_visa.Mobile_Visa.Replay.terminalModes_CDCVM_aligned_at_bankEnd
 
 theorem TamarinProofs.Large.emv_relay_mobile_visa.Mobile_Visa.terminalModes_CDCVM_aligned_at_bankEnd.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Mobile_Visa_EMV_with_MagicBytes.deep _root_.Mobile_Visa_EMV_with_MagicBytes.terminalModes_CDCVM_aligned_at_bankEnd.deep :=

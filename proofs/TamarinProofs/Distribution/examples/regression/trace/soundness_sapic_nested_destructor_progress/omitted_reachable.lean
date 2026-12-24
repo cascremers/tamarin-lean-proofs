@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.regression.trace.soundness_sapic_nested_destructor_progress.omitted_reachable
+import Generated.SemanticResults.Distribution.examples.regression.trace.soundness_sapic_nested_destructor_progress.Replay.omitted_reachable
 
 theorem TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_nested_destructor_progress.omitted_reachable.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessSapicNestedDestructorProgress.deep _root_.SoundnessSapicNestedDestructorProgress.omitted_reachable.deep :=

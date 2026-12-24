@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.regression.trace.soundness_sapic_destructor_generated_binders.no_state_success
+import Generated.SemanticResults.Distribution.examples.regression.trace.soundness_sapic_destructor_generated_binders.Replay.no_state_success
 
 theorem TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_destructor_generated_binders.no_state_success.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessSapicDestructorGeneratedBinders.deep _root_.SoundnessSapicDestructorGeneratedBinders.no_state_success.deep :=

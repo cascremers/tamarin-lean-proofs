@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.regression.trace.soundness_partial_evaluation_variants.imported_variant_not_unreachable
+import Generated.SemanticResults.Distribution.examples.regression.trace.soundness_partial_evaluation_variants.Replay.imported_variant_not_unreachable
 
 theorem TamarinProofs.Distribution.examples.regression.trace.soundness_partial_evaluation_variants.imported_variant_not_unreachable.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessPartialEvaluationVariants.deep _root_.SoundnessPartialEvaluationVariants.imported_variant_not_unreachable.deep :=

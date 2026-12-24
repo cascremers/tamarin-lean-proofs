@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinReplay.manual.code.example.Accept_Secret_Counter
+import Generated.SemanticResults.Distribution.manual.code.example.Replay.Accept_Secret_Counter
 
 theorem TamarinProofs.Distribution.manual.code.example.Accept_Secret_Counter.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ex1.deep _root_.ex1.Accept_Secret_Counter.deep :=

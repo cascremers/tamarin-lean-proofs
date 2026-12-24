@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.regression.trace.soundness_sapic_destructor_failure_chain.final_failure_reachable
+import Generated.SemanticResults.Distribution.examples.regression.trace.soundness_sapic_destructor_failure_chain.Replay.final_failure_reachable
 
 theorem TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_destructor_failure_chain.final_failure_reachable.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessSapicDestructorFailureChain.deep _root_.SoundnessSapicDestructorFailureChain.final_failure_reachable.deep :=

@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.idbased.BP_ABSTRACT_IBS_toyExample.nonInjectiveAgreementChallenge_Initiator_ABcompro
+import Generated.SemanticResults.Distribution.examples.idbased.BP_ABSTRACT_IBS_toyExample.Replay.nonInjectiveAgreementChallenge_Initiator_ABcompro
 
 theorem TamarinProofs.Distribution.examples.idbased.BP_ABSTRACT_IBS_toyExample.nonInjectiveAgreementChallenge_Initiator_ABcompro.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BP_ABSTRACT_IBS_toyExample.deep _root_.BP_ABSTRACT_IBS_toyExample.nonInjectiveAgreementChallenge_Initiator_ABcompro.deep :=

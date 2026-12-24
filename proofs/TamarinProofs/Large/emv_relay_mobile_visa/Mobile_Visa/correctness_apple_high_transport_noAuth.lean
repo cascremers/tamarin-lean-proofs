@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinReplay.corpus_large.emv_relay_mobile_visa.Mobile_Visa.correctness_apple_high_transport_noAuth
+import Generated.SemanticResults.External.emv_relay_mobile_visa.Mobile_Visa.Replay.correctness_apple_high_transport_noAuth
 
 theorem TamarinProofs.Large.emv_relay_mobile_visa.Mobile_Visa.correctness_apple_high_transport_noAuth.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Mobile_Visa_EMV_with_MagicBytes.deep _root_.Mobile_Visa_EMV_with_MagicBytes.correctness_apple_high_transport_noAuth.deep :=

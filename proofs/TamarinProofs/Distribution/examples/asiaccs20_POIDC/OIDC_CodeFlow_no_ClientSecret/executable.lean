@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.asiaccs20_POIDC.OIDC_CodeFlow_no_ClientSecret.executable
+import Generated.SemanticResults.Distribution.examples.asiaccs20_POIDC.OIDC_CodeFlow_no_ClientSecret.Replay.executable
 
 theorem TamarinProofs.Distribution.examples.asiaccs20_POIDC.OIDC_CodeFlow_no_ClientSecret.executable.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.OIDC_CodeFlow_no_ClientSecret.deep _root_.OIDC_CodeFlow_no_ClientSecret.executable.deep :=

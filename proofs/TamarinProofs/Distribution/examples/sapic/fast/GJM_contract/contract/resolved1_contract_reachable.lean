@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.sapic.fast.GJM_contract.contract.resolved1_contract_reachable
+import Generated.SemanticResults.Distribution.examples.sapic.fast.GJM_contract.contract.Replay.resolved1_contract_reachable
 
 theorem TamarinProofs.Distribution.examples.sapic.fast.GJM_contract.contract.resolved1_contract_reachable.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Contract.deep _root_.Contract.resolved1_contract_reachable.deep :=

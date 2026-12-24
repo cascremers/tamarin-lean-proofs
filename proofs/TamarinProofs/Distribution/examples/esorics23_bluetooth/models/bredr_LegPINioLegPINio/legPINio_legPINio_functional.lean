@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.esorics23_bluetooth.models.bredr_LegPINioLegPINio.legPINio_legPINio_functional
+import Generated.SemanticResults.Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINioLegPINio.Replay.legPINio_legPINio_functional
 
 theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_LegPINioLegPINio.legPINio_legPINio_functional.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothClassicPairing_LegPINioLegPINio.deep _root_.BluetoothClassicPairing_LegPINioLegPINio.legPINio_legPINio_functional.deep :=

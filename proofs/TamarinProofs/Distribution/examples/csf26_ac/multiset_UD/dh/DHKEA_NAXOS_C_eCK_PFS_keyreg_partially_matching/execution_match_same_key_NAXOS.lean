@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.csf26_ac.multiset_UD.dh.DHKEA_NAXOS_C_eCK_PFS_keyreg_partially_matching.execution_match_same_key_NAXOS
+import Generated.SemanticResults.Distribution.examples.csf26_ac.multiset_UD.dh.DHKEA_NAXOS_C_eCK_PFS_keyreg_partially_matching.Replay.execution_match_same_key_NAXOS
 
 theorem TamarinProofs.Distribution.examples.csf26_ac.multiset_UD.dh.DHKEA_NAXOS_C_eCK_PFS_keyreg_partially_matching.execution_match_same_key_NAXOS.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.DHKEA_NAXOS_C_eCK_PFS_keyreg_partially_matching.deep _root_.DHKEA_NAXOS_C_eCK_PFS_keyreg_partially_matching.execution_match_same_key_NAXOS.deep :=

@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.csf18_xor.NSLPK3xor.injective_agree
+import Generated.SemanticResults.Distribution.examples.csf18_xor.NSLPK3xor.Replay.injective_agree
 
 theorem TamarinProofs.Distribution.examples.csf18_xor.NSLPK3xor.injective_agree.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.NSLPK3XOR.deep _root_.NSLPK3XOR.injective_agree.deep :=

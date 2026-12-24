@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.sapic.export.ex1.received
+import Generated.SemanticResults.Distribution.examples.sapic.export.ex1.Replay.received
 
 theorem TamarinProofs.Distribution.examples.sapic.export.ex1.received.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ChannelsTestOne.deep _root_.ChannelsTestOne.received.deep :=

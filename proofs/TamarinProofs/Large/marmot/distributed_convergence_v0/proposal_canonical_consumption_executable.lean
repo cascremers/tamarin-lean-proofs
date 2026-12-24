@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinReplay.corpus_large.marmot.distributed_convergence_v0.proposal_canonical_consumption_executable
+import Generated.SemanticResults.External.marmot.distributed_convergence_v0.Replay.proposal_canonical_consumption_executable
 
 theorem TamarinProofs.Large.marmot.distributed_convergence_v0.proposal_canonical_consumption_executable.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.proposal_canonical_consumption_executable.deep :=
