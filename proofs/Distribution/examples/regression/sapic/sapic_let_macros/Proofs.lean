@@ -1,5 +1,5 @@
 /-
-  Design document §14 items 31 and 34, §16 (D70): `no_wrong` and `values` of
+  `no_wrong` and `values` of
   `examples/regression/sapic/sapic-let-macros.spthy`, on Tamarin's translation of the processes,
   without hypotheses.
 
@@ -25,7 +25,7 @@ open DY Tamarin Tamarin.SapicR
 
 namespace SapicLetMacros
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 #sapic_origin_kit

@@ -1,11 +1,10 @@
 /-
-  Beyond Tamarin (improvement item 20, D267): `Client_session_key_secrecy` of
+  `Client_session_key_secrecy` of
   `examples/experiments/CR_direct_intruder.spthy` ("Status: WIP (induction invariant is rather
   tough)"), which Tamarin does not decide within the corpus's limits (`results/replay.tsv` status
   `tamarin-timeout`). The theory models the intruder by protocol rules: its knowledge is the
   persistent facts `!N(t)` (and actions `!N(t)`), closed under the rule `apply_adec`. Proven with
-  Bob DyLean's methodology, without hypotheses (D70); listed in the historical `beyond.tsv` inventory (coverage
-  counts the lemmas that Tamarin decides, D80).
+  DyLean's methodology, without hypotheses.
 
   The invariant: every `!N(t)` (fact or action) has a publishable `t`. A long-term key of `A` is
   corrupt once `LtkReveal(A)` is logged; the client's `~k` for `S` has the label of `S`'s key,

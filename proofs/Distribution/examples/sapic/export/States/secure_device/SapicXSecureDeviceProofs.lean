@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31, §16 (D70): `initdev2` and `initdev3` of
+  `initdev2` and `initdev3` of
   `examples/sapic/export/States/secure-device.spthy` (StatVerif's security device), on Tamarin's
   translation of the processes, without hypotheses.
 

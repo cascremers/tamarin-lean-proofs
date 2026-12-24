@@ -1,12 +1,12 @@
 /-
-  Design document §16, step 4 (D51 batch): the lemma `message_authentication` of
-  `manual/code/auth-signing-simple.spthy`, proven with Bob DyLean's methodology.
+  The lemma `message_authentication` of
+  `manual/code/auth-signing-simple.spthy`, proven with DyLean's methodology.
 
   `A` "signs" `<A, ~na>` by encrypting it under its private key, `aenc(<A, ~na>, ltkA)`; `B`
   accepts a message that matches this encryption under the key whose public key `A`
   registered. The theory has no reveal rule, so long-term keys are secret. The signature
   predicate of `A`'s key: `Send(A, m)` was logged. An encryption carries the signature
-  predicate of its key's usage (design document §16), which authenticates `A`.
+  predicate of its key's usage, which authenticates `A`.
 -/
 import Distribution.manual.code.auth_signing_simple.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup
@@ -149,7 +149,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`message_authentication`**, proven with Bob DyLean's methodology. -/
+/-- **`message_authentication`**, proven with DyLean's methodology. -/
 theorem message_authentication_proof : message_authentication := by
   intro tr h _ _ b m i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariant' rules rules_ok tr h

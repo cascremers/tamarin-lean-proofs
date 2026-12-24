@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31 (D99): `ANotReachable` of
+  `ANotReachable` of
   `examples/sapic/fast/feature-locking-restriction/locking-restriction.spthy`, on Tamarin's
   translation of the process `lock 'P'; lock 'P'; event A(); unlock 'P'`.
 

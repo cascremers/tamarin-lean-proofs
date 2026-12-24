@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `restriction_applies`: `A(x, y)` has `x = y` (`Start` logs `A(~x, ~x)`), so the restriction's disjunction collapses of `examples/regression/trace/guarded-connectives.spthy`, without hypotheses.
+  `restriction_applies`: `A(x, y)` has `x = y` (`Start` logs `A(~x, ~x)`), so the restriction's disjunction collapses of `examples/regression/trace/guarded-connectives.spthy`, without hypotheses.
 
   Also the negations of the exists-trace lemmas that Tamarin falsifies:
   `collapsed_disjunction_wrong_action` (`C` only carries `'public'`, `A`'s arguments are the fresh

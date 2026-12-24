@@ -1,6 +1,6 @@
 /-
-  Design document §16 (D70): the lemmas `correct_dolevyao` and `force_nonce_ordering` of
-  `examples/csf17/keylessssl-modified.spthy`, proven with Bob DyLean's methodology, without
+  The lemmas `correct_dolevyao` and `force_nonce_ordering` of
+  `examples/csf17/keylessssl-modified.spthy`, proven with DyLean's methodology, without
   hypotheses (as for `commitment-protocol`, `Csf17CommitmentDYProofs`).
 
   An agent key `k` has the label that is corrupt once `Compromise(pk(k))` is logged; nonces,
@@ -23,7 +23,7 @@ namespace Keyless_SSL_Modified
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-- The server sent `<'4', pkB, pkA, h(<m1, m2, m3>)>`, with its session. -/
@@ -105,7 +105,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 theorem hpk (x : Bytes) : pk(x) = node "pk" [x] := app_free sig_known rfl (by decide)
@@ -545,7 +545,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`correct_dolevyao`**, proven with Bob DyLean's methodology: without compromised keys, the
+/-- **`correct_dolevyao`**, proven with DyLean's methodology: without compromised keys, the
     server's signature on `m4` is honest, so the server logged the session of the hashed
     transcript before. -/
 theorem correct_dolevyao_proof : correct_dolevyao := by
@@ -581,7 +581,7 @@ theorem gen_before {trP : ProofTrace} (hinv : trP.Invariant) {x : Bytes} {i j : 
   have : min trP.length k = k := by omega
   omega
 
-/-- **`force_nonce_ordering`**, proven with Bob DyLean's methodology: the nonces of a session and
+/-- **`force_nonce_ordering`**, proven with DyLean's methodology: the nonces of a session and
     the first nonce of `Nonces` are publishable when logged, so their `Gen` came before
     (`gen_before`). -/
 theorem force_nonce_ordering_proof : force_nonce_ordering := by

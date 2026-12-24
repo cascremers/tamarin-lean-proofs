@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `vacuous` and the negation of the exists-trace lemma `impossible`
+  `vacuous` and the negation of the exists-trace lemma `impossible`
   (which Tamarin falsifies): the restriction `Impossible` is `⊥`, so no trace satisfies it; of
   `examples/regression/trace/soundness-safety-false.spthy`, without hypotheses.
 -/

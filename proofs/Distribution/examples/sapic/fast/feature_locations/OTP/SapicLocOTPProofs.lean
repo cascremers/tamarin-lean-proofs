@@ -1,11 +1,11 @@
 /-
-  Design document §14 item 31, D148, D203: `key_ex` of `examples/sapic/fast/feature-locations/OTP.spthy`
+  `key_ex` of `examples/sapic/fast/feature-locations/OTP.spthy`
   (a one-time-password protocol: an enclave at the location `'loc'` reports a session key to a
   server), on Tamarin's translation of the processes, without hypotheses.
 
   `SessionV(pk(skV), adec(cypher, skV))` follows the server's check
   `aenc(adec(cypher, skV), pk(skV)) = check_rep(signed, 'loc')` on `<cypher, signed> = dshared(share)`
-  for a received `share`. As in `SapicXAKELocProofs`, every subterm of what the attacker knows at a
+  for a received `share`. As in `Distribution/examples/sapic/fast/feature_locations/AKE/Proofs.lean`, every subterm of what the attacker knows at a
   prefix of the trace satisfies `RepOk`: a report `rep(m, 'loc')` is `rep(aenc(k, p), 'loc')` with
   `SessionP(p, k)` logged before the end of the prefix (`rep` is private: the enclave outputs
   `shared(<aenc(k, pk(skV)), rep(aenc(k, pk(skV)), 'loc')>)` after `SessionP(pk(skV), k)`, and
@@ -199,7 +199,7 @@ theorem repOk_app' {es : List (Entry Fact Action)} {n : Nat} {f : String} {args 
     AllSub (RepOk es n) (Tamarin.app sig f args) :=
   repOk_app_gen hf.1 hf.2.1 (fun hc => absurd hc hf.2.2) h
 
--- `whole_cases` and `base_cases` (D148), proven for this theory
+-- `whole_cases` and `base_cases`, proven for this theory
 #tamarin_attacker_cases
 
 /-- A message on the network of a prefix of `es` is a message on the network of `es`. -/

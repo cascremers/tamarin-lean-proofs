@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `injectivity_check` of `examples/features/injectivity/injectivity.spthy`,
+  `injectivity_check` of `examples/features/injectivity/injectivity.spthy`,
   without hypotheses.
 
   `Init` stores `Inj(~i)` for a fresh `~i`; `Copy` consumes `Inj(i)` and stores it again; `Remove`

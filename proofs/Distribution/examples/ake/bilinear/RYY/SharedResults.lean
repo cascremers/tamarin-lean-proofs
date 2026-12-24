@@ -2,7 +2,7 @@ import Distribution.examples.ake.bilinear.RYY.Proofs
 import Distribution.examples.ake.bilinear.RYY.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.ake.bilinear.RYY.Proofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.ake.bilinear.RYY.Proofs` as statements of Tamarin's trace semantics. -/
 
 /-- `RYY.key_secrecy_WPFS` of `examples/ake/bilinear/RYY.spthy` holds in Tamarin's trace semantics. -/
 theorem RYY.key_secrecy_WPFS.holds :

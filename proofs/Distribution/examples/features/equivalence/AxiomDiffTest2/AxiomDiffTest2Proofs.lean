@@ -1,7 +1,7 @@
 /-
   `features/equivalence/AxiomDiffTest2` (diff mode): Tamarin reports an attack on
   observational equivalence (found trace, 5 steps), but the two sides are observationally
-  equivalent; Lean proves it (decision D103).
+  equivalent; Lean proves it.
 
   `Test` creates `Fact(~f)`, `Test2` turns it into `Fact2(~f)`, and neither outputs anything.
   On the left, the restrictions `blockLeft [left]` and `blockLeft2 [left]` forbid `Test2` after

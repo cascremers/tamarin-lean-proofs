@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `count_unique` of `examples/csf17/counter-protocol.spthy`, without
+  `count_unique` of `examples/csf17/counter-protocol.spthy`, without
   hypotheses.
 
   The initiator's states `St_I(id, …, phase, ic)` form a chain from the `BindState_Init` step of

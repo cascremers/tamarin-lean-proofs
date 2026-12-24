@@ -1,5 +1,5 @@
 /-
-  Design document §14 items 31 and 34, §16 (D70): `no_wrong`, `result_preserved`,
+  `no_wrong`, `result_preserved`,
   `failure_progress` and `success_progress` of
   `examples/regression/trace/soundness-sapic-nested-destructor-progress.spthy`, on Tamarin's
   translation of the processes, without hypotheses.
@@ -31,7 +31,7 @@ open DY Tamarin Tamarin.SapicR
 
 namespace SoundnessSapicNestedDestructorProgress
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 #sapic_origin_kit

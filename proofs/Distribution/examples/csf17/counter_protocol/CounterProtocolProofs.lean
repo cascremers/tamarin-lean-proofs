@@ -19,7 +19,7 @@ open Tamarin.Notation
 
 namespace counter_example.Proofs
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 open counter_example
@@ -181,7 +181,7 @@ theorem invariantSources : invariant_sources := by
       obtain ⟨rfl, rfl, rfl⟩ := hact
       exact src _ _ (Nat.zero_le _) (first_prem hstep (p := .linear (.user (Fact.St_R σ.id σ.ltkR σ.pkI _ _))) rfl)
 
-/-! ### `nonces_unique` (design document §16, D70)
+/-! ### `nonces_unique`
 
 `Nonces(id, ni, nr)` is logged by `R_m1` (with `nr` its fresh value), `I_m2` and `I_detect`. Two `R_m1`
 steps with the same fresh value are one step; an `R_m1` and an initiator step have different `id`s

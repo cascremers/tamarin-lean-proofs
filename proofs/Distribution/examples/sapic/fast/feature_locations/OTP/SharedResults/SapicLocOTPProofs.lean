@@ -2,7 +2,7 @@ import Distribution.examples.sapic.fast.feature_locations.OTP.SapicLocOTPProofs
 import Distribution.examples.sapic.fast.feature_locations.OTP.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.sapic.fast.feature_locations.OTP.SapicLocOTPProofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.sapic.fast.feature_locations.OTP.SapicLocOTPProofs` as statements of Tamarin's trace semantics. -/
 
 /-- `OTP.key_ex` of `examples/sapic/fast/feature-locations/OTP.spthy` holds in Tamarin's trace semantics. -/
 theorem OTP.key_ex.holds :

@@ -37,7 +37,7 @@ theorem injectiveagreement_hss_ue_kseaf_noKeyRev_semantics :
       exact hne (Orig.hss_kseaf_unique hd hes hl (hes_eq ▸ hi) (hes_eq ▸ hi2)).symm
   · exact .inr ⟨X, key, r, act_full hr, ri, hri, hX⟩
 
--- The corpus audit also checks the original named proposition.
+-- This theorem checks the original named proposition.
 theorem injectiveagreement_hss_ue_kseaf_noKeyRev_proof : injectiveagreement_hss_ue_kseaf_noKeyRev :=
   injectiveagreement_hss_ue_kseaf_noKeyRev.semantics_iff.1 injectiveagreement_hss_ue_kseaf_noKeyRev_semantics
 

@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31, §16 (D70): `latest` of
+  `latest` of
   `examples/regression/trace/soundness-sapic-state-parallel-independent.spthy`, on Tamarin's
   translation of the process `new s; ((insert s,oldvalue; lock s; lookup s as before in insert
   s,newvalue; unlock s; lock s; lookup s as after in event Read(after); insert s,after; unlock s) |

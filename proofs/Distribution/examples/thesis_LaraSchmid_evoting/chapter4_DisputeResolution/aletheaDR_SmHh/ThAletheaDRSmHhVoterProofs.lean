@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `DRvoterT` and `DRvoterC` of `examples/thesis-LaraSchmid-evoting/chapter4_DisputeResolution/aletheaDR_SmHh.spthy`
+  `DRvoterT` and `DRvoterC` of `examples/thesis-LaraSchmid-evoting/chapter4_DisputeResolution/aletheaDR_SmHh.spthy`
   (malicious server), without hypotheses.
 
   The voter's ballot `b` travels over the reliable channels (restrictions `Chan_R_HP`, `Chan_R_PS`,

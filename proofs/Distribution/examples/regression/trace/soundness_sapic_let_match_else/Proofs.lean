@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31, §16 (D70): `matching_pair_never_fails` of
+  `matching_pair_never_fails` of
   `examples/regression/trace/soundness-sapic-let-match-else.spthy`, on Tamarin's translation of
   the process `in(y); in(m); let <x, =y> = m in event Then(x, y) else event Else(m, y)`, without
   hypotheses.

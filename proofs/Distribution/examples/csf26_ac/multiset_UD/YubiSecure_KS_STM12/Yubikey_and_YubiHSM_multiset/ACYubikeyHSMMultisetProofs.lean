@@ -1,14 +1,13 @@
 /-
-  Design document §14 item 38 (D204): the proof of `Distribution/examples/related_work/YubiSecure_KS_STM12/Yubikey_and_YubiHSM_multiset/YubikeyHSMMultisetProofs.lean` ported to
+  The proof of `Distribution/examples/related_work/YubiSecure_KS_STM12/Yubikey_and_YubiHSM_multiset/YubikeyHSMMultisetProofs.lean` ported to
   `examples/csf26-ac/multiset-UD/YubiSecure_KS_STM12/Yubikey_and_YubiHSM_multiset.spthy`, the copy whose multiset union is the user-defined AC symbol `add`
   (`add/2 [AC]`, element destructor `unionUD`). `x + y`, `mkUnion`, `unionArgs` and `UGood` become
   `add(x, y)`, `mkUnionN "add"`, `unionArgsN "add"` and `UGoodN "add"` (`TamarinDyLean/ProtocolProofs/ACMultiset.lean`:
   `add` is normalised as the builtin union), and Tamarin printed the copy's statements with their
-  conjunctions nested to the left and some AC arguments in another order. Made by
-  `scripts/port_ac_multiset.py` and adapted by hand. The original's description follows.
+  conjunctions nested to the left and some AC arguments in another order. The port combines automatic translation and manual adjustments. The original's description follows.
 -/
 /-
-  Design document §16 (D70, D71): `transitivity`, `slightly_weaker_invariant`, `no_replay` and
+  `transitivity`, `slightly_weaker_invariant`, `no_replay` and
   `Login_invalidates_smaller_counters` of
   `examples/related_work/YubiSecure_KS_STM12/Yubikey_and_YubiHSM_multiset.spthy`, without hypotheses.
 

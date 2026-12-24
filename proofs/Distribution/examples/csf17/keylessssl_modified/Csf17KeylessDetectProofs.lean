@@ -1,6 +1,6 @@
 /-
-  Design document §16 (D70): `detect_sound` of `examples/csf17/keylessssl-modified.spthy`, as
-  for `counter-protocol` (`CounterProtocolDetectProofs`), combining Bob DyLean's labels with the
+  `detect_sound` of `examples/csf17/keylessssl-modified.spthy`, as
+  for `counter-protocol` (`CounterProtocolDetectProofs`), combining DyLean's labels with the
   origin lemmas and `Linear`, without hypotheses. Here the server `W` detects and the client `C`
   signs its counter: the signature predicate also covers the client's `m3` (a signed
   `<'3', pkA, pkB, h(<m1, m2>), scc>` has `Nonces(id, nc, nw)` and `Begin('C', <pkA, pkB>, scc)` at
@@ -21,7 +21,7 @@ namespace Keyless_SSL_Modified
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-- The server sent `<'4', pkB, pkA, h(<m1, m2, m3>)>`, with its session. -/
@@ -116,7 +116,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 theorem hpk (x : Bytes) : pk(x) = node "pk" [x] := app_free sig_known rfl (by decide)

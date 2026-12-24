@@ -2,7 +2,7 @@ import Distribution.examples.jcs18.trace_existence.Dnp3TraceAsduAgreementImplies
 import Distribution.examples.jcs18.trace_existence.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.jcs18.trace_existence.Dnp3TraceAsduAgreementImpliesModeAgreementProofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.jcs18.trace_existence.Dnp3TraceAsduAgreementImpliesModeAgreementProofs` as statements of Tamarin's trace semantics. -/
 
 /-- `DNP3AsymmTraceExists.asdu_agreement_implies_mode_agreement` of `examples/jcs18/trace-existence.spthy` holds in Tamarin's trace semantics. -/
 theorem DNP3AsymmTraceExists.asdu_agreement_implies_mode_agreement.holds :

@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31, §16 (D70): `uniqInit` and `initnott` of
+  `uniqInit` and `initnott` of
   `examples/sapic/export/States/secure-device.spthy` (StatVerif's security device), on Tamarin's
   translation of the processes, without hypotheses. They build on `initdev2`/`initdev3`
   (`SapicXSecureDeviceProofs`) and on SAPIC's lock restriction, stated once

@@ -1,9 +1,8 @@
 /-
-  Helpers for the proofs of SAPIC lemmas that depend on what the attacker cannot build (design
-  document §14 items 31 and 34, D148): the reports `rep(m, loc)` of `locations-report` (`rep` is
+  Helpers for the proofs of SAPIC lemmas that depend on what the attacker cannot build: the reports `rep(m, loc)` of `locations-report` (`rep` is
   private) and stuck destructors (`check_rep(r, loc)` for an `r` that is no report).
 
-  The label theory makes `rep` transparent (D97), as a pair: a publishable `rep(m, loc)` says
+  The label theory makes `rep` transparent, as a pair: a publishable `rep(m, loc)` says
   nothing about who built it. These lemmas use the attacker's knowledge itself instead, DyLean's
   least fixpoint (`Bytes.AttackerKnows.induction`, as `MiscSubtermWitnessPublicProofs`):
   a property of every subterm of a value (`AllSub Q`) that the messages on the network have and

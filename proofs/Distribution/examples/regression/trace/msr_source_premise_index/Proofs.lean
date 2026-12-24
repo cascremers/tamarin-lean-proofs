@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `impossible_default`, `impossible_second_first` and
+  `impossible_default`, `impossible_second_first` and
   `impossible_third_first` of `examples/regression/trace/msr-source-premise-index.spthy`, without
   hypotheses; and the negations of the exists-trace lemmas `no_witness_default`,
   `no_witness_second_first` and `no_witness_third_first`, which Tamarin falsifies.

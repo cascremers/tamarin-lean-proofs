@@ -1,8 +1,8 @@
 /-
-  Design document §14 item 31, §16 (D70, D152): `cannot_obtain_key` of
+  `cannot_obtain_key` of
   `examples/sapic/fast/basic/running-example.spthy` (a security device with keys under handles,
   their attributes `dec` and `wrap` in the store, decryption and wrapping), on Tamarin's translation
-  of the processes, proven with Bob DyLean's methodology, without hypotheses.
+  of the processes, proven with DyLean's methodology, without hypotheses.
 
   The proof runs in the restricted transition system (`TamarinDyLean/ProtocolProofs/Restricted.lean`), whose steps
   keep `P`: the restrictions `set_in`, `predicate_eq` and `Restr_ifSencSuccck_0_1121111_1` (the `if`
@@ -24,7 +24,7 @@
   `Insert(<'att', h>, 'dec')` (`DecOnce`) is before `t_w`; but the lookup of `dec` returns the last
   insert (`set_in`), which is after `t_w`. So `c`'s message is publishable, and so is the output.
   Tamarin proves the lemma with the induction lemma `cannot_obtain_key_ind` and the sources lemma
-  `dec_limits`, which the translation omits (they use `KU`, D15).
+  `dec_limits`, which the translation omits (they use `KU`).
 -/
 import Distribution.examples.sapic.fast.basic.running_example.Theory
 import Distribution.Shared.SAPIC.TraceLemmas
@@ -38,7 +38,7 @@ namespace RunningExample
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the encryption predicate -/
@@ -172,10 +172,10 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
--- origin and uniqueness lemmas, and the stored premises of rule steps (D82)
+-- origin and uniqueness lemmas, and the stored premises of rule steps
 #sapic_origin_kit
 
 /-! ## Messages -/
@@ -622,7 +622,7 @@ local macro "rule_cases " h:ident hm:ident : tactic => `(tactic| (
     pair_inj, pub_eq_pub] at $hm:ident; done)))
 
 /-- **Each handle gets the attribute `dec` once**: only the step that creates the handle inserts
-    it, and two such steps with the same (fresh) handle are one (`unique_h.1`, D82). -/
+    it, and two such steps with the same (fresh) handle are one (`unique_h.1`). -/
 theorem decOnce {tr : ExecTrace} (h : tr.Reachable transition) (hlin : Linear Action tr) : DecOnce tr := by
   obtain ⟨es, rfl, hes⟩ := build_of_reachable trace_disjoint h
   have hl := (linear_build trace_disjoint es).1 hlin

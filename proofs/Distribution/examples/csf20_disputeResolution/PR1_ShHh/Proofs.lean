@@ -1,7 +1,7 @@
 /-
-  Design document §16, dispute resolution (D55): the lemmas `TimelyP` and `AuthP` of
+  The lemmas `TimelyP` and `AuthP` of
   `examples/csf20-disputeResolution/PR1_ShHh.spthy` (protocol PR1 with an honest server and
-  an honest voter), proven with Bob DyLean's methodology.
+  an honest voter), proven with DyLean's methodology.
 
   All values are public; the lemmas follow from the channel restrictions and the actions
   that a step logs together:
@@ -26,7 +26,7 @@ namespace PR1_ShHh
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 instance preds : AppPreds where
@@ -95,7 +95,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -309,7 +309,7 @@ theorem received_prefix {b : Bytes} {trP : ProofTrace} {i : Nat} (h : received b
   rw [Trace.erase_prefix] at hj
   exact ⟨j, Q, S, (actionAt_prefix hj).2⟩
 
-/-- **`TimelyP`**, proven with Bob DyLean's methodology: the voter's ballot reaches `P`
+/-- **`TimelyP`**, proven with DyLean's methodology: the voter's ballot reaches `P`
     (`Chan_R`), which publishes it; the board's `End()` comes with a recorded ballot. -/
 theorem TimelyP_proof : TimelyP := by
   intro tr h _ hres H b i j ⟨hi, hj, _⟩
@@ -370,7 +370,7 @@ theorem receiveU_unique (hd : TraceDisjoint Fact Action) {tr : ExecTrace} (h : t
   obtain rfl := hres.2.2.1 ea eb ⟨hsa, hsb⟩
   exact (hl a b 0 0 (ea + 4) ra rb hra hrb hla hlb).1
 
-/-- **`AuthP`**, proven with Bob DyLean's methodology: a recorded ballot and a published
+/-- **`AuthP`**, proven with DyLean's methodology: a recorded ballot and a published
     ballot were both received by `S_1` (the published one through `Chan_U`), which runs
     once. -/
 theorem AuthP_proof : AuthP := by

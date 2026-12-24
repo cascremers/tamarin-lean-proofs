@@ -1,22 +1,22 @@
 /-
-  Design document §14 item 38 (D204, D205): `CK_secure_UM3` of
+  `CK_secure_UM3` of
   `examples/csf26-ac/multiset-UD/dh/UM_three_pass.spthy` (and its identical copy in `fast/`), the copy whose
-  multiset union is the user-defined AC symbol `add`, with Bob DyLean's labels: the proof of
-  `Distribution/examples/ake/dh/UM_three_pass/Proofs.lean` ported (`scripts/port_ac_multiset.py`; `KnownEqsAC` and the `_ac`
+  multiset union is the user-defined AC symbol `add`, with DyLean's labels: the proof of
+  `Distribution/examples/ake/dh/UM_three_pass/Proofs.lean` ported (`KnownEqsAC` and the `_ac`
   proof setup). The printed rules have no `let`s: the original's `I_Complete.sid`, `R_Activate.conf`, …
   are defined here, written out (`@[simp]`); the statement's disjunctions nest to the left, which the
   final step converts from the original's (`Concl`). The original's description follows.
 -/
 /-
-  Design document §16 (D95): the lemma `CK_secure_UM3` of `examples/ake/dh/UM_three_pass.spthy` (the
-  three-pass Unified Model with key confirmation), proven with Bob DyLean's methodology, without
+  The lemma `CK_secure_UM3` of `examples/ake/dh/UM_three_pass.spthy` (the
+  three-pass Unified Model with key confirmation), proven with DyLean's methodology, without
   hypotheses.
 
-  The equation `concat(first(x), second(x)) = x` gives `concat` the role `eta first second` (D95):
+  The equation `concat(first(x), second(x)) = x` gives `concat` the role `eta first second`:
   `first`, `second` and `concat` keep the generic labels (the meet of their arguments' labels).
   The session key is `second(kstring)` and the confirmations are `MAC(first(kstring), …)`, with
   `kstring = h(<Y^ex, pB^ea, A, B, X, Y>)` (initiator) or `h(<X^ey, pA^eb, A, B, X, Y>)` (responder).
-  `MAC` is declared a MAC (D57): public, and a received MAC was made by an honest session (`honestMac`)
+  `MAC` is declared a MAC: public, and a received MAC was made by an honest session (`honestMac`)
   or its key `first(kstring)` was publishable when it was received.
 
   The labels: a long-term key of `A` is corrupt once `Corrupt(A)` is logged; ephemeral exponents are
@@ -46,7 +46,7 @@ namespace UM_three_pass
 
 #tamarin_proof_traces roles [("MAC", Tamarin.Role.mac)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and predicates -/
@@ -237,10 +237,10 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant_ac
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit_ac
 
-/-! ## Messages and Diffie-Hellman values (as in `UMOnePassFixProofs`) -/
+/-! ## Messages and Diffie-Hellman values (as in `Distribution/examples/ake/dh/UM_one_pass_fix/Proofs.lean`) -/
 
 theorem eh (xs : List Bytes) : app sig "h" xs = node "h" xs := app_reservedAC sig_knownAC rfl (by decide) (by decide)
 theorem efirst (xs : List Bytes) : app sig "first" xs = node "first" xs := TamarinDyLean.app_of_freeSym sig (by decide) _
@@ -254,7 +254,7 @@ theorem key_node (x : Bytes) : second(h(x)) = node "second" [node "h" [x]] := by
 theorem ltk_ne : ∀ {A : Bytes}, ltkUsage A ≠ Usage.nothing := by intro A; simp [ltkUsage, Usage.nothing]
 theorem eph_ne : ∀ {A : Bytes}, ephUsage A ≠ Usage.nothing := by intro A; simp [ephUsage, Usage.nothing]
 
-/-- `first` and `second` have the generic shape: `f(y)` has `y`'s label (D95). -/
+/-- `first` and `second` have the generic shape: `f(y)` has `y`'s label. -/
 theorem gen_corrupt {f : String} (hf : f = "first" ∨ f = "second") (y : Bytes) (tr : ProofTrace) (trL : ExecTrace) :
     ((node f [y]).label tr).IsCorrupt trL ↔ (y.label tr).IsCorrupt trL := by
   have hr : f ∉ reserved := by rcases hf with rfl | rfl <;> decide
@@ -1294,7 +1294,7 @@ theorem early_of {trP : ProofTrace} (hinv : trP.Invariant) {s : Bytes} {P : Prop
     · exact .inl hP
     · exact .inr ⟨c, hq, fun ⟨l, hl, _⟩ => hE ⟨l, hl⟩⟩
 
-/-- **`CK_secure_UM3`**, proven with Bob DyLean's methodology: a known session key was revealed by the
+/-- **`CK_secure_UM3`**, proven with DyLean's methodology: a known session key was revealed by the
     session or a matching one, or the components of its `kstring` are corrupt; then the peer's half-key
     is not an honest one, there is no matching session, and a long-term key of the actor or the peer
     was corrupted before the session completed. -/

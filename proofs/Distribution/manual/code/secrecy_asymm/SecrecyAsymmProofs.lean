@@ -10,9 +10,9 @@
   values are disjoint (`TraceDisjoint`, `BytesDisjoint`) and that the attacker is the one
   the DSL builds (`AttackerExact`).
 
-  Superseded under D70 (design document §10): this proof assumes `AttackerExact` (§17, item 3);
-  `SecrecyAsymmDyLeanProofs.lean` proves the lemma with Bob DyLean's methodology, without hypotheses. Kept as
-  an example of the safety invariant (§14).
+  Earlier conditional proof: this proof assumes `AttackerExact`;
+  `Distribution/manual/code/secrecy_asymm/Proofs.lean` proves the lemma with DyLean's methodology, without hypotheses. Kept as
+  an example of the safety invariant.
 -/
 import Distribution.manual.code.secrecy_asymm.Theory
 import TamarinDyLean.ProtocolProofs.Secrecy
@@ -22,7 +22,7 @@ open Tamarin.Notation
 
 namespace secrecy_asym_enc.Proofs
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 open secrecy_asym_enc

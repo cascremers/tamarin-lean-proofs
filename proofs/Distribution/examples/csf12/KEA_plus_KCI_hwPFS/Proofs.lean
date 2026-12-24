@@ -1,16 +1,16 @@
 /-
-  Design document §16 (D63): `keaplus_initiator_key` and `keaplus_responder_key` of
+  `keaplus_initiator_key` and `keaplus_responder_key` of
   `examples/csf12/KEA_plus_KCI_hwPFS.spthy` (KEA+ with key-compromise impersonation and a half of
   weak perfect forward secrecy: the peer's long-term key may be revealed after the test session if
-  a partner exists, but not both agents' keys), proven with Bob DyLean's methodology.
+  a partner exists, but not both agents' keys), proven with DyLean's methodology.
 
-  The lemmas assume that every agent registered at most one key, so an agent has one key (D62).
+  The lemmas assume that every agent registered at most one key, so an agent has one key.
   Without a reveal of the peer's key, the proof of `KEA_plus_KI_KCI` applies (`init_core`,
   `resp_core`). With one, there is a partner, whose half-key fixes the test's received one: the
   component with the partner's exponent and the actor's key is secret, and a revealed session with
   the test's key is the test session or the partner.
 
-  Proven for this theory, not assumed (`#tamarin_disjointness`, D70): `BytesDisjoint` (design document §17, item 2).
+  Proven for this theory, not assumed (`#tamarin_disjointness`): `BytesDisjoint`.
 -/
 import Distribution.examples.csf12.KEA_plus_KCI_hwPFS.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup
@@ -23,7 +23,7 @@ namespace KEA_plus_KCI_hwPFS
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the messages -/
@@ -82,7 +82,7 @@ def ltkOk (l A : Bytes) (tr : ProofTrace) : Prop :=
 def ephOk (e : Bytes) (tr : ProofTrace) : Prop :=
   e.Invariant tr ∧ e.label tr = ephLabel e ∧ e.HasUsage ephUsage tr
 
-/-- `l` is the key of a registration of `A`: the fresh value just before a `RegKey(A)` event (D62). -/
+/-- `l` is the key of a registration of `A`: the fresh value just before a `RegKey(A)` event. -/
 def regOk (l A : Bytes) (tr : ExecTrace) : Prop :=
   ∃ j, ActionAt tr j (LAction.user (Action.RegKey A)) ∧ l = freshAt (j - 1)
 
@@ -132,7 +132,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages and Diffie-Hellman values -/
 
@@ -181,7 +181,7 @@ theorem dh_right_inj (hbd : BytesDisjoint) {l x y : Bytes} (hl : l.view? AppF = 
   have := mkMult_cancel h'
   rwa [mkMult_atom (dhFactors_of_none hx), mkMult_atom (dhFactors_of_none hy)] at this
 
-/-- A received half-key `X` with `X^l = (g^l)^e` is `g^e` (D59). -/
+/-- A received half-key `X` with `X^l = (g^l)^e` is `g^e`. -/
 theorem half_key (hbd : BytesDisjoint) {X l e : Bytes} (hX : IsNormal sig X) (hl : l.view? AppF = none)
     (he : e.view? AppF = none) (h : X ^ₜ l = (pub "g" ^ₜ l) ^ₜ e) :
     X = pub "g" ^ₜ e := by
@@ -474,7 +474,7 @@ theorem eph_nc {trP : ProofTrace} {j : Nat} {e : Bytes} (h : ephOk e (trP.prefix
   obtain ⟨r, hr⟩ := eph_revealed h hc
   exact hn r hr
 
-/-- With one registration per agent, an agent has one long-term key (D62). -/
+/-- With one registration per agent, an agent has one long-term key. -/
 theorem reg_unique {tr : ExecTrace}
     (hreg : ∀ (A : Bytes) (i j : Nat), ActionAt tr i (LAction.user (Action.RegKey A)) ∧
       ActionAt tr j (LAction.user (Action.RegKey A)) → i = j)
@@ -595,7 +595,7 @@ theorem resp_core (hbd : BytesDisjoint) {trP : ProofTrace} (hinv : trP.Invariant
       obtain rfl := dh_right_inj hbd (view_of_fresh hbd hIf) (view_of_fresh hbd htf) (view_of_fresh hbd htf') h1
       exact hns i hi'
 
-/-- **`keaplus_initiator_key`**, proven with Bob DyLean's methodology. Without a reveal of the
+/-- **`keaplus_initiator_key`**, proven with DyLean's methodology. Without a reveal of the
     peer's key, `init_core`. With one, there is a partner `tp` with `Y = g^tp`, and the actor's key is
     not revealed: the component `(g^tp)^lkI` is secret; a revealed session with the test's key is the
     test session or has the exponent `tp`, the partner. -/

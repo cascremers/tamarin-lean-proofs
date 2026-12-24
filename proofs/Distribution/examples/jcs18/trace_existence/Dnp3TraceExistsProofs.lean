@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `countervalue_uniqueness` of `examples/jcs18/trace-existence.spthy` (Tamarin's export of
+  `countervalue_uniqueness` of `examples/jcs18/trace-existence.spthy` (Tamarin's export of
   `dnp3.spthy`'s model, with a rule `authority_asymm_priv_key_reveal` that never fires), without
   hypotheses, as for `dnp3.spthy` (`Dnp3Proofs`).
 

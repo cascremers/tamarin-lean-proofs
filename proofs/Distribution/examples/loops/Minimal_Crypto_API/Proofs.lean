@@ -1,6 +1,6 @@
 /-
-  Design document §16 (D70): the lemma `NewKey_secrecy` of `examples/loops/Minimal_Crypto_API.spthy`
-  (a handle-based crypto coprocessor), proven with Bob DyLean's methodology, without hypotheses.
+  The lemma `NewKey_secrecy` of `examples/loops/Minimal_Crypto_API.spthy`
+  (a handle-based crypto coprocessor), proven with DyLean's methodology, without hypotheses.
   (`MinimalCryptoAPIProofs.lean` proves it with the safety invariant, assuming `AttackerExact`.)
 
   `NewKey` generates a public handle and a secret key. `EncryptMsg` encrypts a known message under
@@ -118,7 +118,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
   · exact ⟨_, encrypt_ok⟩
   · exact ⟨_, wrap_ok⟩
 
-/-- **`NewKey_secrecy`**, proven with Bob DyLean's methodology, without hypotheses. -/
+/-- **`NewKey_secrecy`**, proven with DyLean's methodology, without hypotheses. -/
 theorem NewKey_secrecy_proof : NewKey_secrecy := by
   intro tr h _ _ ⟨i, j, hh, k, hi, hj⟩
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariant' rules rules_ok tr h

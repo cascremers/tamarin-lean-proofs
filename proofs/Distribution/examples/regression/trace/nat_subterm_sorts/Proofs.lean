@@ -1,5 +1,5 @@
 /-
-  Design document §14, item 32 (natural numbers) and §16 (D70): all twelve lemmas of
+  All twelve lemmas of
   `examples/regression/trace/nat-subterm-sorts.spthy`, without hypotheses.
   * The five that Tamarin verifies: below a number there are only smaller numbers
     (`lt_of_strictSubtermN`), so a hash is never below a number (`hash_is_not_smaller`), no number
@@ -7,9 +7,8 @@
     (`typed_total_order`), and a value below or equal to a number would make `Restricted` log
     `A` of a number, which the restriction `no_nat` forbids (`restricted_subterm`,
     `restricted_equality`).
-  * The six witnesses and the counterexample to `hash_is_smaller` are the replay's traces
-    (design document §14, items 25 and 31). The replay cannot prove them: theories with numbers
-    have no data for the model of §15 (D128), so the restriction and the formulas are proven
+  * The six witnesses and the counterexample to `hash_is_smaller` are the replay's traces. The replay cannot prove them: theories with numbers
+    have no data for the DyLean model, so the restriction and the formulas are proven
     here directly, the actions by `actionAt_iff` on the concrete trace.
 -/
 import Distribution.examples.regression.trace.nat_subterm_sorts.Theory

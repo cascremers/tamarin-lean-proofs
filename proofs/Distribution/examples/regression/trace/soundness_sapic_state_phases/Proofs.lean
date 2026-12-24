@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31, §16 (D70): `branch_value`, `parallel_value` and `stopped_value` of
+  `branch_value`, `parallel_value` and `stopped_value` of
   `examples/regression/trace/soundness-sapic-state-phases.spthy`, on Tamarin's translation of the
   processes `Branch | Parallel | StopLocked`, without hypotheses.
 

@@ -15,7 +15,7 @@ theorem noninjectiveagreement_ue_hss_keyConf_supi_noKeyRev_semantics :
   obtain ⟨trP, rfl, inv⟩ := reachable_invariantF rules rules_ok tr h
   exact (commit_agree inv (.inr rfl) event).1 t (.inr (.inr rfl))
 
--- The corpus audit also checks the original named proposition.
+-- This theorem checks the original named proposition.
 theorem noninjectiveagreement_ue_hss_keyConf_supi_noKeyRev_proof : noninjectiveagreement_ue_hss_keyConf_supi_noKeyRev :=
   noninjectiveagreement_ue_hss_keyConf_supi_noKeyRev.semantics_iff.1 noninjectiveagreement_ue_hss_keyConf_supi_noKeyRev_semantics
 

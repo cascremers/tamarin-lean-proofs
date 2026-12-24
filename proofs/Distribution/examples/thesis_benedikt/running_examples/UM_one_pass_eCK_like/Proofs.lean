@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D70): the lemma `UM_secure_responder` of
+  The lemma `UM_secure_responder` of
   `examples/thesis-benedikt/running-examples/UM_one_pass_eCK_like.spthy` (the one-pass Unified Model),
-  proven with Bob DyLean's methodology, without hypotheses.
+  proven with DyLean's methodology, without hypotheses.
 
   The labels: a long-term key of `A` is corrupt once `RevealLtk(A)` is logged; the ephemeral key `x`
   of an initiator session `<A, B, g^x, 'I'>` once `RevealEphk` of that session is. The responder's
@@ -22,7 +22,7 @@ namespace UM_one_pass_eCK_like
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 instance preds : AppPreds where
@@ -87,7 +87,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_kit
 
-/-! ## Diffie-Hellman (as in `NAXOSeCKProofs`) -/
+/-! ## Diffie-Hellman (as in `Distribution/examples/csf12/NAXOS_eCK/Proofs.lean`) -/
 
 theorem ex (x e : Bytes) : x ^ₜ e = mkExp x e := app_exp rfl x e
 theorem eh (xs : List Bytes) : app sig "h" xs = node "h" xs := app_free sig_known rfl (by decide)
@@ -258,7 +258,7 @@ theorem keyOf_trP {L : Label} {x : Bytes} {trP : ProofTrace} {i : Nat} (h : keyO
     x.label trP = L := by
   rw [← label_trP (Bytes.wellFormed_of_invariant _ _ h.1)]; exact h.2
 
-/-- **`UM_secure_responder`**, proven with Bob DyLean's methodology: a known responder key has a
+/-- **`UM_secure_responder`**, proven with DyLean's methodology: a known responder key has a
     corrupt `(g^ea)^eb` (a revealed long-term key) and a corrupt `X^eb`, which with a matching
     session `X = g^x` needs `x`, revealed only by `RevealEphk` of the matching session. -/
 theorem UM_secure_responder_proof : UM_secure_responder := by

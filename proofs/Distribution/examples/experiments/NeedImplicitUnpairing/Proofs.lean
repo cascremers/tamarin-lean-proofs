@@ -1,11 +1,9 @@
 /-
-  Beyond Tamarin (improvement item 20, D267): `Secret` of `examples/experiments/NeedImplicitUnpairing.spthy`,
+  `Secret` of `examples/experiments/NeedImplicitUnpairing.spthy`,
   which Tamarin does not decide within the corpus's limits (`results/replay.tsv` status
   `tamarin-timeout`). The theory "illustrates why we require implicit unpairing to avoid
   non-termination": the responder's `In(aenc{'1', <~ni, $I>}pk(skR))` leaves `~ni` a partial
-  deconstruction. Proven with Bob DyLean's methodology, without hypotheses (D70), as
-  `BeyondRunningV2Proofs`; listed in the historical `beyond.tsv` inventory (coverage counts the lemmas that Tamarin
-  decides, D80).
+  deconstruction. Proven with DyLean's methodology, without hypotheses.
 
   The initiator sends `aenc{'1', <~ni, $I>}pk(R)`, the responder returns `aenc{'2', <ni, $R>}pk(I)`
   for the `I` it read. The labels, usages and predicates:
@@ -282,7 +280,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`Secret`**, proven with Bob DyLean's methodology: `K(m)` makes `m` publishable, so its label
+/-- **`Secret`**, proven with DyLean's methodology: `K(m)` makes `m` publishable, so its label
     `keyLabel I R` is corrupt: `Rev(I)` or `Rev(R)` is logged. -/
 theorem Secret_proof : Secret := by
   intro tr h _ _ m I R i j ⟨hi, hj⟩

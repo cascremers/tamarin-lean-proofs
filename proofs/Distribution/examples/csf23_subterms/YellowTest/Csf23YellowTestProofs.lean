@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D70): the two lemmas of `examples/csf23-subterms/YellowTest.spthy` that
+  The two lemmas of `examples/csf23-subterms/YellowTest.spthy` that
   Tamarin settles with a trace: the witness of `GreenYellow` and the counterexample to `RedYellow`,
-  on the trace of the replay (design document §14, item 25: `Start`, then `End(~s, <~s, ~s>)`). The
+  on the trace of the replay (`Start`, then `End(~s, <~s, ~s>)`). The
   replay cannot prove them: the restriction `Start2Complication` uses `<<`, which has no
   `deep_iff`, so here it is proven directly on the trace: its one `Start` action has
   `t = <s, s>`, and `s << <s, s>`.

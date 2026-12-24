@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31 (D99): `B_impossible` of
+  `B_impossible` of
   `examples/sapic/fast/feature-progress/mini1.spthy`, on Tamarin's translation of the process
   `(in('r', m); event A()) + (new n; out('r', n); event B())` with a reliable channel `'r'`.
 

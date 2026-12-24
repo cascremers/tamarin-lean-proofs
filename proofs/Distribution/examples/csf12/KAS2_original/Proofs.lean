@@ -1,13 +1,13 @@
 /-
-  Design document §16 (D65, D66): `KAS_key_secrecy` of `examples/csf12/KAS2_original.spthy`
-  (NIST's KAS2 key agreement in its original model, a restricted eCK), proven with Bob DyLean's
+  `KAS_key_secrecy` of `examples/csf12/KAS2_original.spthy`
+  (NIST's KAS2 key agreement in its original model, a restricted eCK), proven with DyLean's
   methodology.
 
   The labels, usages and predicates:
   * long-term keys are corrupt once `LtkRev` of their agent is logged;
   * a session's random `m`, encrypted for the peer `P`, is corrupt once `EphkRev(m)` or `LtkRev(P)`
     is logged;
-  * a stuck decryption `adec(c, k)` has the meet of the labels of `c` and `k` (D65): the attacker
+  * a stuck decryption `adec(c, k)` has the meet of the labels of `c` and `k`: the attacker
     cannot build it without `k`;
   * `MAC` is a MAC whose predicate is the `Sid` of the session that MACs, for its message;
     `KDF` a key derivation whose label is corrupt also once a session that accepted the key
@@ -22,8 +22,8 @@
   session's `Match` actions are those of one rule instance (`match_same_event`, from `Linear` and
   the uniqueness of fresh values).
 
-  Proven for this theory, not assumed (`#tamarin_disjointness`, D70): `TraceDisjoint` (design document §17, item 1), for `match_same_event`;
-  `BytesDisjoint` (§17, item 2) is not needed.
+  Proven for this theory, not assumed (`#tamarin_disjointness`): `TraceDisjoint`, for `match_same_event`;
+  `BytesDisjoint` is not needed.
 -/
 import Distribution.examples.csf12.KAS2_original.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup
@@ -36,10 +36,10 @@ namespace KAS2_original
 
 #tamarin_proof_traces roles [("MAC", Tamarin.Role.mac), ("KDF", Tamarin.Role.kdf)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
-/-! ## One instance per session (D66) -/
+/-! ## One instance per session -/
 
 /-- **The `Match` actions of a session are those of one rule instance**: an initiator's (of
     `Init_2`, which consumes the linear `Init_1` fact of its random, stored once) or a
@@ -247,7 +247,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -268,7 +268,7 @@ theorem adec_Invariant {c l : Bytes} {tr : ProofTrace} (hc : c.Publishable tr) (
   · rw [hd]; rw [hcm] at hc; exact (aenc_inv hc).1
   · rw [hd]; exact destructor_Invariant rfl (by simp [hc.1, hl])
 
-/-- **A corrupt decryption** decrypts a corrupt message, or its key is corrupt (D65). -/
+/-- **A corrupt decryption** decrypts a corrupt message, or its key is corrupt. -/
 theorem adec_corrupt {c l : Bytes} {tr : ProofTrace} {trL : ExecTrace}
     (h : (adec(c, l).label tr).IsCorrupt trL) :
     (∃ x, c = node "aenc" [x, node "pk" [l]] ∧ (x.label tr).IsCorrupt trL) ∨ (l.label tr).IsCorrupt trL := by
@@ -634,7 +634,7 @@ theorem rev_resp {trP : ProofTrace} (hinv : trP.Invariant) {tid s A B lkR c1 c2 
     simp only [List.cons.injEq] at this
     exact .inl this.2.1.symm
 
-/-- **`KAS_key_secrecy`**, proven with Bob DyLean's methodology. -/
+/-- **`KAS_key_secrecy`**, proven with DyLean's methodology. -/
 theorem KAS_key_secrecy_proof : KAS_key_secrecy := by
   have hdj : TraceDisjoint Fact Action := trace_disjoint
   intro tr h hlin _ ⟨i1, i2, s, A, B, k, hi, hK, hns, hmatch, hnomatch⟩

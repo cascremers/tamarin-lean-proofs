@@ -1,5 +1,5 @@
 /-
-  Design document §14 items 31 and 34, §16 (D70): `no_success` of
+  `no_success` of
   `examples/regression/trace/soundness-sapic-nested-destructor-failure-chain.spthy`, on Tamarin's
   translation of its process, a chain of eight `let <'tag', x> = <'tag', d('bad')> in event
   Success() else …`, without hypotheses.

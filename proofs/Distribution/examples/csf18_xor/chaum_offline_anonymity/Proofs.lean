@@ -1,7 +1,7 @@
 /-
-  Design document §14 item 37 (D202): the lemma `coins` of
+  The lemma `coins` of
   `examples/csf18-xor/chaum_offline_anonymity.spthy` (Chaum's offline e-cash, with blind signatures
-  as `[convergent]` equations and exclusive or; the bank is corrupted), proven with Bob DyLean's
+  as `[convergent]` equations and exclusive or; the bank is corrupted), proven with DyLean's
   methodology, without hypotheses.
 
   The blinding `blind` gets the role `sencR` (`Labels.lean`, `TamarinDyLean/ProtocolProofs/BlindSig.lean`): as the
@@ -9,8 +9,7 @@
   and the encryption predicate of `r`, or a publishable `m` and `r`. A customer's factor `~r` is
   secret; its coin `~x` and the customers `~C` are public (the bank's key is revealed anyway). The
   encryption predicate of a factor `r = freshAt(t + 1)` says that `m` is publishable and that `C_1`
-  logged `Mint(m, freshAt(t), r)`: the coin `~x` is the fresh value generated right before `~r`
-  (D62). A `C_2` step receives the bank's signature of `blind(x, ~r)` for its stored `~y` and `~r`:
+  logged `Mint(m, freshAt(t), r)`: the coin `~x` is the fresh value generated right before `~r`. A `C_2` step receives the bank's signature of `blind(x, ~r)` for its stored `~y` and `~r`:
   the signature reveals `blind(x, ~r)`, whose factor is secret, so `Mint(x, ~y, ~r)` was logged.
 -/
 import Distribution.examples.csf18_xor.chaum_offline_anonymity.Theory

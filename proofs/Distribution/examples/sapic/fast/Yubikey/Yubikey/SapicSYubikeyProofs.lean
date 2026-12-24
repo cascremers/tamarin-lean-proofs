@@ -1,7 +1,7 @@
 /-
-  Design document §14 item 31, §16 (D70, D152): `init_server`, `one_count_foreach_login` and
+  `init_server`, `one_count_foreach_login` and
   `injective_correspondance` of `examples/sapic/fast/Yubikey/Yubikey.spthy`, on Tamarin's
-  translation of the processes, proven with Bob DyLean's methodology, without hypotheses (the
+  translation of the processes, proven with DyLean's methodology, without hypotheses (the
   theory copy and `no_replay` are those of `Distribution/examples/sapic/fast/Yubikey/Yubikey/SapicRYubikeyProofs.lean`).
 
   The proof runs in the restricted transition system (`TamarinDyLean/ProtocolProofs/Restricted.lean`), whose steps
@@ -284,7 +284,7 @@ theorem P_closed : PrefixClosed P := fun tr1 tr2 hle ⟨h1, h2, h3⟩ =>
    fun a0 a1 a2 a3 a4 b0 b1 b3 b4 hs hs' => h3 a0 a1 a2 a3 a4 b0 b1 b3 b4 (hs.later hle) (hs'.later hle)⟩
 
 /-- `SemiUniq` with the origin lemmas: one step of `p_0_1111111` stores `Semistate_11111111` for an
-    `SL_pid` (`same_Semistate_11111111_2`, D82). -/
+    `SL_pid` (`same_Semistate_11111111_2`). -/
 theorem semiUniq {tr : ExecTrace} (h : tr.Reachable transition) (hlin : Linear Action tr) : SemiUniq tr := by
   obtain ⟨es, rfl, hes⟩ := build_of_reachable trace_disjoint h
   have hl := (linear_build trace_disjoint es).1 hlin

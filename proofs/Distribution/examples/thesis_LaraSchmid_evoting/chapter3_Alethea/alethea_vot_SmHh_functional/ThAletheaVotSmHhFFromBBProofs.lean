@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70, D71): `vsFromBB` and `bsFromBB` of
+  `vsFromBB` and `bsFromBB` of
   `examples/thesis-LaraSchmid-evoting/chapter3_Alethea/alethea_vot_SmHh_functional.spthy`, without hypotheses.
 
   The auditor `A_1` reads the lists `<'v', v1 + v2>` and `<'b', b1 + b2>` over the authentic channel

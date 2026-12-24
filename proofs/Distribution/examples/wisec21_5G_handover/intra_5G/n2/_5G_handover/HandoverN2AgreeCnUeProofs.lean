@@ -1,6 +1,6 @@
 /-
   Proof of `injectiveagreement_cn_ue_k_amf` for
-  `examples/wisec21-5G-handover/intra-5G/n2/5G_handover.spthy` using the shared Bob DyLean
+  `examples/wisec21-5G-handover/intra-5G/n2/5G_handover.spthy` using the shared DyLean
   invariant (`HandoverN2KeyInv`) and origin lemmas (`HandoverN2AgreeOrigin`).
 -/
 import Distribution.examples.wisec21_5G_handover.intra_5G.n2._5G_handover.HandoverN2

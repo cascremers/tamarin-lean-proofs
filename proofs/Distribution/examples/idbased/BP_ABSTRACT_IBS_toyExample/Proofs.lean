@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D70): `nonInjectiveAgreementChallenge_Initiator_Acompro` and
+  `nonInjectiveAgreementChallenge_Initiator_Acompro` and
   `nonInjectiveAgreementChallenge_Responder_Bcompro` of `examples/idbased/BP_ABSTRACT_IBS_toyExample.spthy`,
-  proven with Bob DyLean's methodology, without hypotheses. The theory's equation
+  proven with DyLean's methodology, without hypotheses. The theory's equation
   `idverify(idsign(m, IBPriv(A, msk)), m, IBPub(A, GetIBMasterPublicKey(msk))) = true` is a user test
   (`RRule.isTest`).
 
@@ -25,7 +25,7 @@ namespace BP_ABSTRACT_IBS_toyExample
 #tamarin_proof_traces roles [("idsign", Tamarin.Role.macR), ("IBPriv", Tamarin.Role.kdf),
   ("GetIBMasterPublicKey", Tamarin.Role.kdf)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels and predicates -/
@@ -118,7 +118,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 /-! ## The equation and the roles -/

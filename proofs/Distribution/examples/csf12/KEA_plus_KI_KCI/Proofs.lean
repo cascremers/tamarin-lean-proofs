@@ -1,15 +1,15 @@
 /-
-  Design document §16 (D62): `keaplus_initiator_key` and `keaplus_responder_key` of
+  `keaplus_initiator_key` and `keaplus_responder_key` of
   `examples/csf12/KEA_plus_KI_KCI.spthy` (KEA+ with key-compromise impersonation: the test
-  session's own long-term key may be revealed), proven with Bob DyLean's methodology.
+  session's own long-term key may be revealed), proven with DyLean's methodology.
 
   The lemmas assume that every agent registered at most one key (`RegKey`). A long-term key is the
   fresh value of its `generate_ltk` instance, which sits just before the instance's `RegKey`
-  event (D62), so one registration means one key. Then a revealed session with the test's key
+  event, so one registration means one key. Then a revealed session with the test's key
   is the test session or its partner, by the key's components and the normal forms of the
-  received half-keys (`half_key`, D59); the component with the peer's long-term key is secret.
+  received half-keys (`half_key`); the component with the peer's long-term key is secret.
 
-  Proven for this theory, not assumed (`#tamarin_disjointness`, D70): `BytesDisjoint` (design document §17, item 2).
+  Proven for this theory, not assumed (`#tamarin_disjointness`): `BytesDisjoint`.
 -/
 import Distribution.examples.csf12.KEA_plus_KI_KCI.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup
@@ -22,7 +22,7 @@ namespace KEA_plus_KI_KCI
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the messages -/
@@ -81,7 +81,7 @@ def ltkOk (l A : Bytes) (tr : ProofTrace) : Prop :=
 def ephOk (e : Bytes) (tr : ProofTrace) : Prop :=
   e.Invariant tr ∧ e.label tr = ephLabel e ∧ e.HasUsage ephUsage tr
 
-/-- `l` is the key of a registration of `A`: the fresh value just before a `RegKey(A)` event (D62). -/
+/-- `l` is the key of a registration of `A`: the fresh value just before a `RegKey(A)` event. -/
 def regOk (l A : Bytes) (tr : ExecTrace) : Prop :=
   ∃ j, ActionAt tr j (LAction.user (Action.RegKey A)) ∧ l = freshAt (j - 1)
 
@@ -130,7 +130,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages and Diffie-Hellman values -/
 
@@ -179,7 +179,7 @@ theorem dh_right_inj (hbd : BytesDisjoint) {l x y : Bytes} (hl : l.view? AppF = 
   have := mkMult_cancel h'
   rwa [mkMult_atom (dhFactors_of_none hx), mkMult_atom (dhFactors_of_none hy)] at this
 
-/-- A received half-key `X` with `X^l = (g^l)^e` is `g^e` (D59). -/
+/-- A received half-key `X` with `X^l = (g^l)^e` is `g^e`. -/
 theorem half_key (hbd : BytesDisjoint) {X l e : Bytes} (hX : IsNormal sig X) (hl : l.view? AppF = none)
     (he : e.view? AppF = none) (h : X ^ₜ l = (pub "g" ^ₜ l) ^ₜ e) :
     X = pub "g" ^ₜ e := by
@@ -467,7 +467,7 @@ theorem eph_nc {trP : ProofTrace} {j : Nat} {e : Bytes} (h : ephOk e (trP.prefix
   obtain ⟨r, hr⟩ := eph_revealed h hc
   exact hn r hr
 
-/-- With one registration per agent, an agent has one long-term key (D62). -/
+/-- With one registration per agent, an agent has one long-term key. -/
 theorem reg_unique {tr : ExecTrace}
     (hreg : ∀ (A : Bytes) (i j : Nat), ActionAt tr i (LAction.user (Action.RegKey A)) ∧
       ActionAt tr j (LAction.user (Action.RegKey A)) → i = j)
@@ -480,7 +480,7 @@ theorem reg_trP {trP : ProofTrace} {j : Nat} {l A : Bytes} (h : regOk l A (trP.p
     regOk l A trP.erase :=
   regOk_later (Trace.erase.mono _ _ (Trace.prefix_le trP j)) h
 
-/-- **`keaplus_initiator_key`**, proven with Bob DyLean's methodology: the component `(g^lkR)^ekI`
+/-- **`keaplus_initiator_key`**, proven with DyLean's methodology: the component `(g^lkR)^ekI`
     of the key would be corrupt, which needs a revealed key of the peer or the test's ephemeral key;
     or a session that derived the same key revealed it, which is the test session or, as each agent
     has one key, its partner. -/

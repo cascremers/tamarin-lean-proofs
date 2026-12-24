@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `PCR_Write_charn` and `Secret_and_Denied_exclusive` of
+  `PCR_Write_charn` and `Secret_and_Denied_exclusive` of
   `examples/related_work/TPM_DKRS_CSF11/Envelope.spthy` (and its `auto-sources` copy), without
   hypotheses.
 
@@ -7,7 +7,7 @@
   `Alice1`) log `PCR_Write(v)`; the others that store `PCR(x)` read it first. So every stored
   `PCR(x)` was written (induction on positions), and so is every value read.
 
-  `Secret_and_Denied_exclusive`, with Bob DyLean's methodology: the attestation identity key and the
+  `Secret_and_Denied_exclusive`, with DyLean's methodology: the attestation identity key and the
   locked keys are secret; a certificate names a locked key whose usage names its PCR value, and a
   quote of `x` was made when the TPM read `x` (signature predicate). Alice's secret is corrupt once
   the TPM unbinds it, with the usage that names `h(h('pcr0', n), 'obtain')`. If Alice accepted a
@@ -797,7 +797,7 @@ theorem exists_min {P : Nat → Prop} : (∃ n, P n) → ∃ n, P n ∧ ∀ m, m
     · obtain ⟨m, hm, hpm⟩ := h; exact ih m hm hpm
     · exact ⟨n, hn, fun m hm hpm => h ⟨m, hm, hpm⟩⟩
 
-/-- **`Secret_and_Denied_exclusive`**, proven with Bob DyLean's methodology: if Alice accepted a quote
+/-- **`Secret_and_Denied_exclusive`**, proven with DyLean's methodology: if Alice accepted a quote
     of `h(h('pcr0', n), 'deny')` for her secret `s` and the attacker knows `s`, then the TPM read the
     PCR value `h(h('pcr0', n), 'deny')`, and unbound `s` in the PCR value of Alice's key,
     `h(h('pcr0', n), 'obtain')`. One of these PCR values extends the other, so they are equal. -/

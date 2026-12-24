@@ -1,5 +1,5 @@
 /-
-  Design document §14 items 31 and 34, §16 (D70): `no_failure` of
+  `no_failure` of
   `examples/regression/sapic/sapic-destructor-auxiliary.spthy`, on Tamarin's translation of the
   process `let z = <d(box('ok', 'hidden')), 'tag'> in event Seen(z) else event Failed()`, without
   hypotheses.

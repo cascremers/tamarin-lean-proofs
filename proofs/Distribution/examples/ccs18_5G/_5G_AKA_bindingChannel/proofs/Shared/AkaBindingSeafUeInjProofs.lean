@@ -92,7 +92,7 @@ theorem injectiveagreement_seaf_ue_kseaf_noKeyRev_noChanRev_semantics :
   apply injectiveagreement_seaf_ue_kseaf_noKeyRev_noChanRev.semantics_iff.2
   exact BB.L1_core
 
--- The corpus audit also checks the original named proposition.
+-- This theorem checks the original named proposition.
 theorem injectiveagreement_seaf_ue_kseaf_noKeyRev_noChanRev_proof : injectiveagreement_seaf_ue_kseaf_noKeyRev_noChanRev :=
   injectiveagreement_seaf_ue_kseaf_noKeyRev_noChanRev.semantics_iff.1 injectiveagreement_seaf_ue_kseaf_noKeyRev_noChanRev_semantics
 

@@ -1,5 +1,5 @@
 /-
-  Design document §16: the rule obligations of group G1 (channels, initialisation, reveals, sequence
+  The rule obligations of group G1 (channels, initialisation, reveals, sequence
   numbers) for the invariant of `Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/_5G_AKA/AKAInvSetup.lean` (5G AKA, the original model).
 -/
 import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA_fix.AKAFixInvSetup

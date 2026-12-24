@@ -1,7 +1,7 @@
 /-
   `injectiveagreement_ue_hss_kseaf_noKeyRev` for
   `examples/csf26-ac/ccs18-5G-multiset-UD/5G-AKA-nonBindingChannel/5G_AKA_fix.spthy`,
-  proven with Bob DyLean's methodology (`ACAKAFixInv`) and `ACAKAFixSourcesProofs.sqn_ue_unique_proof`.
+  proven with DyLean's methodology (`ACAKAFixInv`) and `ACAKAFixSourcesProofs.sqn_ue_unique_proof`.
 -/
 import Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_nonBindingChannel._5G_AKA_fix.Theory
 import Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_nonBindingChannel._5G_AKA_fix.ACAKAFixInjHelper

@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70, D71): `universalVerifiability_sel`, `individualVerifiability_votercode`,
+  `universalVerifiability_sel`, `individualVerifiability_votercode`,
   `individualVerifiability_sel` and `establishedIK` of `examples/csf18-alethea/alethea_selectionphase_malS.spthy`
   (malicious server), without hypotheses.
 
@@ -8,7 +8,7 @@
   `BB_YSG` (the environment sends constants); the auditor's states put its board at `'BB'`. The voter's
   code `yD` comes over the secure channel from its device `D_4`, so `yD = h(<H, x>)`; a device has a
   single `D_4` step (its state comes from the single `Setup` and is linear), so its `Commit` has the same
-  `x`. The witnesses below `+` are the voter's own values, normal by the lemmas' guards (D71).
+  `x`. The witnesses below `+` are the voter's own values, normal by the lemmas' guards.
 -/
 import Distribution.examples.csf18_alethea.alethea_selectionphase_malS.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup

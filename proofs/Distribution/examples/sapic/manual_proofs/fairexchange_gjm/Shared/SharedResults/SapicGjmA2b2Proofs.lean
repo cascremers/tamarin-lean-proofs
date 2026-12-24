@@ -2,7 +2,7 @@ import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.Shared.SapicGj
 import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.Shared.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.sapic.manual_proofs.fairexchange_gjm.Shared.SapicGjmA2b2Proofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.sapic.manual_proofs.fairexchange_gjm.Shared.SapicGjmA2b2Proofs` as statements of Tamarin's trace semantics. -/
 
 /-- `GJMLocks.timelinessA` of `examples/sapic/manual-proofs/fairexchange-gjm/GJMLocks_fakepcs_a2b2.spthy`, `examples/sapic/manual-proofs/fairexchange-gjm/GJMLocks_fakepcs_a3b3.spthy`, `examples/sapic/manual-proofs/fairexchange-gjm/GJMLocks_fakepcs_fullfairnessA.spthy` holds in Tamarin's trace semantics. -/
 theorem GJMLocks.timelinessA.holds :

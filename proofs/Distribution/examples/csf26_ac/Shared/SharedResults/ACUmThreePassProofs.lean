@@ -2,7 +2,7 @@ import Distribution.examples.csf26_ac.Shared.ACUmThreePassProofs
 import Distribution.examples.csf26_ac.Shared.Correspondence.ACUmThreePass
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.csf26_ac.Shared.ACUmThreePassProofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.csf26_ac.Shared.ACUmThreePassProofs` as statements of Tamarin's trace semantics. -/
 
 /-- `UM_three_pass.CK_secure_UM3` of `examples/csf26-ac/fast/UM_three_pass.spthy`, `examples/csf26-ac/multiset-UD/dh/UM_three_pass.spthy` holds in Tamarin's trace semantics. -/
 theorem UM_three_pass.CK_secure_UM3.holds :

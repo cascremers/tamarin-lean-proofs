@@ -1,19 +1,19 @@
 /-
-  Design document §14 item 31, §16 (D70, D152, D208): `cannot_obtain_key` of
+  `cannot_obtain_key` of
   `examples/sapic/fast/feature-predicates/decwrap-destr-restrict.spthy`, on Tamarin's translation of
-  the processes, proven with Bob DyLean's methodology, without hypotheses. (The theory is named
+  the processes, proven with DyLean's methodology, without hypotheses. (The theory is named
   `DecWrapDestr`, as the other `decwrap-destr` theories, so Lake builds it separately.)
 
   The theory is `basic/running-example.spthy` with a lock around the attacker's `insert <'att', h>,
   'wrap'`, and the check `if IsTrue(encSucc(c, k))` (the user equation
   `encSucc(senc(x, y), y) = true`) in the decryption process. The proof is that of
-  `Distribution/examples/sapic/fast/feature_predicates/decwrap_destr_restrict_variant/Proofs.lean` (see there, and `SapicSRunningExampleProofs.lean`),
+  `Distribution/examples/sapic/fast/feature_predicates/decwrap_destr_restrict_variant/Proofs.lean` (see there, and `Distribution/examples/sapic/fast/basic/running_example/Proofs.lean`),
   with the restriction of that `if` in `P`: `encSucc(c, k) = true` holds only for `c = senc_u(m, k)`.
 
-  The user equation over `senc` renames it `senc_u` (D72), so the builtin's
+  The user equation over `senc` renames it `senc_u`, so the builtin's
   `sdec(senc_u(x, y), y) = x` has a builtin's destructor over a user constructor, which `KnownEqs`
-  rejects. `TamarinDyLean/ProtocolProofs/RenamedDest.lean` (D208) handles it: `senc_u` has the role that the equation
-  gives it, `xenc` (D96), whose predicate `xencPred` plays the part of the encryption predicate, and
+  rejects. `TamarinDyLean/ProtocolProofs/RenamedDest.lean` handles it: `senc_u` has the role that the equation
+  gives it, `xenc`, whose predicate `xencPred` plays the part of the encryption predicate, and
   the proof setup is `#tamarin_proof_invariant_dest` and `#tamarin_proof_kit_dest`.
 -/
 import Distribution.examples.sapic.fast.feature_predicates.decwrap_destr_restrict.Theory
@@ -28,7 +28,7 @@ namespace DecWrapDestr
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the encryption predicate -/
@@ -165,10 +165,10 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant_dest
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit_dest
 
--- origin and uniqueness lemmas, and the stored premises of rule steps (D82)
+-- origin and uniqueness lemmas, and the stored premises of rule steps
 #sapic_origin_kit
 
 /-! ## Messages -/
@@ -679,7 +679,7 @@ local macro "rule_cases " h:ident hm:ident : tactic => `(tactic| (
     pair_inj, pub_eq_pub] at $hm:ident; done)))
 
 /-- **Each handle gets the attribute `dec` once**: only the step that creates the handle inserts
-    it, and two such steps with the same (fresh) handle are one (`unique_h.1`, D82). -/
+    it, and two such steps with the same (fresh) handle are one (`unique_h.1`). -/
 theorem decOnce {tr : ExecTrace} (h : tr.Reachable transition) (hlin : Linear Action tr) : DecOnce tr := by
   obtain ⟨es, rfl, hes⟩ := build_of_reachable trace_disjoint h
   have hl := (linear_build trace_disjoint es).1 hlin

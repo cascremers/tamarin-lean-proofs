@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D64): `KAS1_key_secrecy` of `examples/csf12/KAS1.spthy` (NIST's KAS1 key
+  `KAS1_key_secrecy` of `examples/csf12/KAS1.spthy` (NIST's KAS1 key
   agreement, the initiator's view, with reveals of session keys, long-term keys and the
-  initiator's ephemeral key), proven with Bob DyLean's methodology.
+  initiator's ephemeral key), proven with DyLean's methodology.
 
   The labels, usages and predicates:
   * long-term keys are corrupt once `LtkRev` of their agent is logged;
@@ -130,7 +130,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -369,7 +369,7 @@ theorem rev_cases {trP : ProofTrace} (hinv : trP.Invariant) {tid s A B nonceB c1
     obtain ⟨-, rfl, rfl, rfl, rfl⟩ := this
     exact .inr ⟨rfl, j, hj⟩
 
-/-- **`KAS1_key_secrecy`**, proven with Bob DyLean's methodology. -/
+/-- **`KAS1_key_secrecy`**, proven with DyLean's methodology. -/
 theorem KAS1_key_secrecy_proof : KAS1_key_secrecy := by
   intro tr h _ _ ⟨i1, i2, s, A, B, k, hi, hK, hns, hne, hmatch, hnomatch⟩
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariant' rules rules_ok tr h

@@ -1,6 +1,6 @@
 /-
-  Design document §16: the secrecy and agreement lemmas of
-  examples/ccs18-5G/5G-AKA-nonBindingChannel/5G_AKA.spthy (5G AKA, CCS'18), proven with Bob DyLean's methodology, without hypotheses: seven
+  The secrecy and agreement lemmas of
+  examples/ccs18-5G/5G-AKA-nonBindingChannel/5G_AKA.spthy (5G AKA, CCS'18), proven with DyLean's methodology, without hypotheses: seven
   secrecy lemmas (the subscriber key `k`, `K_seaf`, the SUPI, at the UE, the SEAF and the HSS) and seven
   agreements (the HSS with the UE on the serving network and the SUPI, the UE with the HSS on the SUPI, the
   SEAF with the HSS on `K_seaf` and the SUPI, also at key confirmation).
@@ -285,96 +285,96 @@ end Final
 
 /-! ## The lemmas -/
 
-/-- **`secrecy_ue_k_noKeyRev`**, with Bob DyLean's methodology. -/
+/-- **`secrecy_ue_k_noKeyRev`**, with DyLean's methodology. -/
 theorem secrecy_ue_k_noKeyRev_proof : secrecy_ue_k_noKeyRev := by
   intro tr h _ _ supi t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h
   exact secret_k hinv hi
 
-/-- **`secrecy_hss_k_noKeyRev`**, with Bob DyLean's methodology. -/
+/-- **`secrecy_hss_k_noKeyRev`**, with DyLean's methodology. -/
 theorem secrecy_hss_k_noKeyRev_proof : secrecy_hss_k_noKeyRev := by
   intro tr h _ _ supi t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h
   exact secret_k hinv hi
 
-/-- **`secrecy_hss_kseaf_noChanRev_noKeyRev`**, with Bob DyLean's methodology. -/
+/-- **`secrecy_hss_kseaf_noChanRev_noKeyRev`**, with DyLean's methodology. -/
 theorem secrecy_hss_kseaf_noChanRev_noKeyRev_proof : secrecy_hss_kseaf_noChanRev_noKeyRev := by
   intro tr h _ _ idHN t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h
   -- the original groups the disjuncts to the right
   exact or_assoc.mp (secret_key hinv hi)
 
-/-- **`secrecy_seaf_kseaf_noChanRev_noKeyRev`**, with Bob DyLean's methodology. -/
+/-- **`secrecy_seaf_kseaf_noChanRev_noKeyRev`**, with DyLean's methodology. -/
 theorem secrecy_seaf_kseaf_noChanRev_noKeyRev_proof : secrecy_seaf_kseaf_noChanRev_noKeyRev := by
   intro tr h _ _ idSN t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h
   -- the original groups the disjuncts to the right
   exact or_assoc.mp (secret_key hinv hi)
 
-/-- **`secrecy_hss_supi_noChanRevAtAll_noSupiRev_noAsyKeyRev`**, with Bob DyLean's methodology. -/
+/-- **`secrecy_hss_supi_noChanRevAtAll_noSupiRev_noAsyKeyRev`**, with DyLean's methodology. -/
 theorem secrecy_hss_supi_noChanRevAtAll_noSupiRev_noAsyKeyRev_proof : secrecy_hss_supi_noChanRevAtAll_noSupiRev_noAsyKeyRev := by
   intro tr h _ _ supi t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h
   -- the original groups the disjuncts to the right
   exact or_assoc.mp (or_assoc.mp (secret_supi hinv hi))
 
-/-- **`secrecy_seaf_supi_noChanRevAtAll_noSupiRev_noAsyKeyRev`**, with Bob DyLean's methodology. -/
+/-- **`secrecy_seaf_supi_noChanRevAtAll_noSupiRev_noAsyKeyRev`**, with DyLean's methodology. -/
 theorem secrecy_seaf_supi_noChanRevAtAll_noSupiRev_noAsyKeyRev_proof : secrecy_seaf_supi_noChanRevAtAll_noSupiRev_noAsyKeyRev := by
   intro tr h _ _ supi t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h
   -- the original groups the disjuncts to the right
   exact or_assoc.mp (or_assoc.mp (secret_supi hinv hi))
 
-/-- **`secrecy_ue_supi_noChanRevAtAll_noSupiRev_noAsyKeyRev`**, with Bob DyLean's methodology. -/
+/-- **`secrecy_ue_supi_noChanRevAtAll_noSupiRev_noAsyKeyRev`**, with DyLean's methodology. -/
 theorem secrecy_ue_supi_noChanRevAtAll_noSupiRev_noAsyKeyRev_proof : secrecy_ue_supi_noChanRevAtAll_noSupiRev_noAsyKeyRev := by
   intro tr h _ _ supi t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h
   -- the original groups the disjuncts to the right
   exact or_assoc.mp (or_assoc.mp (secret_supi hinv hi))
 
-/-- **`noninjectiveagreement_hss_ue_snname_noKeyRev`**, with Bob DyLean's methodology. -/
+/-- **`noninjectiveagreement_hss_ue_snname_noKeyRev`**, with DyLean's methodology. -/
 theorem noninjectiveagreement_hss_ue_snname_noKeyRev_proof : noninjectiveagreement_hss_ue_snname_noKeyRev := by
   intro tr h _ _ a b t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h
   exact (commit_agree hinv (.inl rfl) hi).1 t (.inl rfl)
 
-/-- **`noninjectiveagreement_hss_ue_supi_noKeyRev`**, with Bob DyLean's methodology. -/
+/-- **`noninjectiveagreement_hss_ue_supi_noKeyRev`**, with DyLean's methodology. -/
 theorem noninjectiveagreement_hss_ue_supi_noKeyRev_proof : noninjectiveagreement_hss_ue_supi_noKeyRev := by
   intro tr h _ _ a b t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h
   exact (commit_agree hinv (.inl rfl) hi).1 t (.inr (.inl rfl))
 
-/-- **`noninjectiveagreement_ue_hss_supi_noKeyRev`**, with Bob DyLean's methodology. -/
+/-- **`noninjectiveagreement_ue_hss_supi_noKeyRev`**, with DyLean's methodology. -/
 theorem noninjectiveagreement_ue_hss_supi_noKeyRev_proof : noninjectiveagreement_ue_hss_supi_noKeyRev := by
   intro tr h _ _ a b t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h
   exact (commit_agree hinv (.inl rfl) hi).1 t (.inr (.inr rfl))
 
-/-- **`noninjectiveagreement_seaf_hss_kseaf_noChanRev`**, with Bob DyLean's methodology. -/
+/-- **`noninjectiveagreement_seaf_hss_kseaf_noChanRev`**, with DyLean's methodology. -/
 theorem noninjectiveagreement_seaf_hss_kseaf_noChanRev_proof : noninjectiveagreement_seaf_hss_kseaf_noChanRev := by
   intro tr h _ _ a b t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h
   exact (commit_agree hinv (.inl rfl) hi).2 t (.inl rfl)
 
-/-- **`noninjectiveagreement_seaf_hss_supi_noChanRev`**, with Bob DyLean's methodology. -/
+/-- **`noninjectiveagreement_seaf_hss_supi_noChanRev`**, with DyLean's methodology. -/
 theorem noninjectiveagreement_seaf_hss_supi_noChanRev_proof : noninjectiveagreement_seaf_hss_supi_noChanRev := by
   intro tr h _ _ a b t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h
   exact (commit_agree hinv (.inl rfl) hi).2 t (.inr rfl)
 
-/-- **`noninjectiveagreement_seaf_hss_kseaf_keyConf_noChanRev`**, with Bob DyLean's methodology. -/
+/-- **`noninjectiveagreement_seaf_hss_kseaf_keyConf_noChanRev`**, with DyLean's methodology. -/
 theorem noninjectiveagreement_seaf_hss_kseaf_keyConf_noChanRev_proof : noninjectiveagreement_seaf_hss_kseaf_keyConf_noChanRev := by
   intro tr h _ _ a b t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h
   exact (commit_agree hinv (.inr rfl) hi).2 t (.inl rfl)
 
-/-- **`noninjectiveagreement_seaf_hss_keyConf_supi_noChanRev`**, with Bob DyLean's methodology. -/
+/-- **`noninjectiveagreement_seaf_hss_keyConf_supi_noChanRev`**, with DyLean's methodology. -/
 theorem noninjectiveagreement_seaf_hss_keyConf_supi_noChanRev_proof : noninjectiveagreement_seaf_hss_keyConf_supi_noChanRev := by
   intro tr h _ _ a b t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h
   exact (commit_agree hinv (.inr rfl) hi).2 t (.inr rfl)
 
-/-- **`secrecy_ue_kseaf_noKeyRev_noChanRev`**, with Bob DyLean's methodology. -/
+/-- **`secrecy_ue_kseaf_noKeyRev_noChanRev`**, with DyLean's methodology. -/
 theorem secrecy_ue_kseaf_noKeyRev_noChanRev_proof : secrecy_ue_kseaf_noKeyRev_noChanRev := by
   intro tr h _ _ supi t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h
@@ -383,13 +383,13 @@ theorem secrecy_ue_kseaf_noKeyRev_noChanRev_proof : secrecy_ue_kseaf_noKeyRev_no
   · exact .inr (.inr h1)
   · exact .inr (.inl h1)
 
-/-- **`noninjectiveagreement_ue_hss_keyConf_supi_noKeyRev`**, with Bob DyLean's methodology. -/
+/-- **`noninjectiveagreement_ue_hss_keyConf_supi_noKeyRev`**, with DyLean's methodology. -/
 theorem noninjectiveagreement_ue_hss_keyConf_supi_noKeyRev_proof : noninjectiveagreement_ue_hss_keyConf_supi_noKeyRev := by
   intro tr h _ _ a b t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h
   exact (commit_agree hinv (.inr rfl) hi).1 t (.inr (.inr rfl))
 
-/-- **`noninjectiveagreement_seaf_ue_supi_noKeyRev_noChanRev`**, with Bob DyLean's methodology. -/
+/-- **`noninjectiveagreement_seaf_ue_supi_noKeyRev_noChanRev`**, with DyLean's methodology. -/
 theorem noninjectiveagreement_seaf_ue_supi_noKeyRev_noChanRev_proof : noninjectiveagreement_seaf_ue_supi_noKeyRev_noChanRev := by
   intro tr h _ _ a b t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h
@@ -397,7 +397,7 @@ theorem noninjectiveagreement_seaf_ue_supi_noKeyRev_noChanRev_proof : noninjecti
   · exact .inl (h1 t rfl)
   · exact .inr h2
 
-/-- **`noninjectiveagreement_seaf_ue_keyConf_supi_noKeyRev_noChanRev`**, with Bob DyLean's methodology. -/
+/-- **`noninjectiveagreement_seaf_ue_keyConf_supi_noKeyRev_noChanRev`**, with DyLean's methodology. -/
 theorem noninjectiveagreement_seaf_ue_keyConf_supi_noKeyRev_noChanRev_proof : noninjectiveagreement_seaf_ue_keyConf_supi_noKeyRev_noChanRev := by
   intro tr h _ _ a b t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h
@@ -405,7 +405,7 @@ theorem noninjectiveagreement_seaf_ue_keyConf_supi_noKeyRev_noChanRev_proof : no
   · exact .inl (h1 t rfl)
   · exact .inr h2
 
-/-- **`weakagreement_seaf_ue_noKeyRev_noChanRev`**, with Bob DyLean's methodology. -/
+/-- **`weakagreement_seaf_ue_noKeyRev_noChanRev`**, with DyLean's methodology. -/
 theorem weakagreement_seaf_ue_noKeyRev_noChanRev_proof : weakagreement_seaf_ue_noKeyRev_noChanRev := by
   intro tr h _ _ a b t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h
@@ -413,7 +413,7 @@ theorem weakagreement_seaf_ue_noKeyRev_noChanRev_proof : weakagreement_seaf_ue_n
   · exact .inl h1
   · exact .inr h2
 
-/-- **`weakagreement_seaf_ue_KeyConf_noKeyRev_noChanRev`**, with Bob DyLean's methodology. -/
+/-- **`weakagreement_seaf_ue_KeyConf_noKeyRev_noChanRev`**, with DyLean's methodology. -/
 theorem weakagreement_seaf_ue_KeyConf_noKeyRev_noChanRev_proof : weakagreement_seaf_ue_KeyConf_noKeyRev_noChanRev := by
   intro tr h _ _ a b t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h
@@ -421,7 +421,7 @@ theorem weakagreement_seaf_ue_KeyConf_noKeyRev_noChanRev_proof : weakagreement_s
   · exact .inl h1
   · exact .inr h2
 
-/-- **`injectiveagreement_hss_ue_kseaf_noKeyRev`**, with Bob DyLean's methodology: the UE whose `RES_star`
+/-- **`injectiveagreement_hss_ue_kseaf_noKeyRev`**, with DyLean's methodology: the UE whose `RES_star`
     the HSS received ran on its `K_seaf` with the counter of the MAC it checked, whose `Src` is the HSS's own
     (one `Src` per `RAND`), so on the HSS's `K_seaf`, before the commit; the HSS's commits on one `K_seaf`
     are one step (`Orig.hss_kseaf_unique`). -/
@@ -454,7 +454,7 @@ theorem injectiveagreement_hss_ue_kseaf_noKeyRev_proof : injectiveagreement_hss_
       exact hne (Orig.hss_kseaf_unique hd hes hl (hes_eq ▸ hi) (hes_eq ▸ hi2)).symm
   · exact .inr ⟨X, key, r, act_full hr, ri, hri, hX⟩
 
-/-- **`injectiveagreement_hss_seaf_kseaf_noChanRev`**, with Bob DyLean's methodology: the SEAF whose `ac` the
+/-- **`injectiveagreement_hss_seaf_kseaf_noChanRev`**, with DyLean's methodology: the SEAF whose `ac` the
     HSS received ran on the `K_seaf` of the `aia` whose `RAND` it names (`SHA256(RES_star, RAND)`), from the HSS
     step with that `RAND`, whose `Src` is the HSS's own (one `Src` per `RAND`), so on the HSS's `K_seaf`, before
     the commit; the HSS's commits on one `K_seaf` are one step (`Orig.hss_kseaf_unique_seaf`). -/
@@ -487,7 +487,7 @@ theorem injectiveagreement_hss_seaf_kseaf_noChanRev_proof : injectiveagreement_h
       exact hne (Orig.hss_kseaf_unique_seaf hd hes hl (hes_eq ▸ hi) (hes_eq ▸ hi2)).symm
   · exact .inr ⟨X, r, act_full hr, ri, hri, hX⟩
 
-/-- **`injectiveagreement_seaf_hss_kseaf_noKeyRev_noChanRev`**, with Bob DyLean's methodology: the HSS ran
+/-- **`injectiveagreement_seaf_hss_kseaf_noKeyRev_noChanRev`**, with DyLean's methodology: the HSS ran
     with the SEAF on its `K_seaf` (`commitOk`), before the commit; another commit on that `K_seaf` would come from
     the same HSS step through the same channel steps, so it is the same step, unless the attacker injected an
     `aia` with that `K_seaf` (`Orig.seaf_kseaf_unique`), whose label is then corrupt: a reveal of the key or a
@@ -531,7 +531,7 @@ theorem injectiveagreement_seaf_hss_kseaf_noKeyRev_noChanRev_proof :
       omega
   · exact .inr (.inr ⟨X, r, act_full hr, ri, hri, hX⟩)
 
-/-- **`noninjectiveagreement_ue_hss_snname_keyConf_noKeyRev`**, with Bob DyLean's methodology: at key confirmation the
+/-- **`noninjectiveagreement_ue_hss_snname_keyConf_noKeyRev`**, with DyLean's methodology: at key confirmation the
     UE checked `f1(K_seaf, 'SEAF')` for its `K_seaf = KDF(KDF(<CK, IK>, <SNID, s>), SNID)`; the MAC was made by a
     SEAF with a `K_seaf` from an HSS that ran with the UE on `idSN`, or its `K_seaf` is known: then that HSS sent
     it to a compromised `idSN` (the label of `K_seaf`), or the key was revealed (`commitOk`). -/

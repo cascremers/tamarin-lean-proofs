@@ -1,12 +1,11 @@
 /-
-  Beyond Tamarin (improvement item 20, D267): `Tall_As_Rec_D_1…8` of
+  `Tall_As_Rec_D_1…8` of
   `examples/thesis-LaraSchmid-evoting/chapter3_Alethea/aletheaD_vot_SmHh_functional.spthy` (the copy of
   `aletheaD_vot_SmHh` that Tamarin printed: functions instead of builtins), on which Tamarin times out
   within the corpus's limits (`results/replay.tsv` status `tamarin-timeout`; it verifies them for
   `aletheaD_vot_SmHh`). `ThAletheaDVotSmHhFProofs` ported the original's proof file for `indivVerif_b`
   and `indivVerif_v` and left these out; here they are, from `ThAletheaDVotSmHhProofs` with the premise and conclusion nested to the left as printed, on the
-  helpers of `ThAletheaDVotSmHhFProofs` (`core_T`). Without hypotheses (D70); listed in
-  the historical `beyond.tsv` inventory.
+  helpers of `ThAletheaDVotSmHhFProofs` (`core_T`). Without hypotheses.
 -/
 import Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_vot_SmHh_functional.ThAletheaDVotSmHhF
 import Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_vot_SmHh_functional.ThAletheaDVotSmHhFProofs

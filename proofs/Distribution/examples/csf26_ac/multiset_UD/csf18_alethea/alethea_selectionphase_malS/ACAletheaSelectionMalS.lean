@@ -1,4 +1,4 @@
-/- The spthy file from `alethea_selectionphase_malS.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `alethea_selectionphase_malS.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

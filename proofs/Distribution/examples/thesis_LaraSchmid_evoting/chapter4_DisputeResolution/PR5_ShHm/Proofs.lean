@@ -1,10 +1,10 @@
 /-
   (The thesis's copy of the CSF'20 theory, with the lemmas `TimelyP` and `AuthP` renamed `DRvoterT` and
   `DRauth`; the proofs are those of `Distribution/examples/csf20_disputeResolution/PR5_ShHm/Proofs.lean`.)
-  Design document §16, dispute resolution (D55): the lemma `DRauth` of
+  The lemma `DRauth` of
   `examples/thesis-LaraSchmid-evoting/chapter4_DisputeResolution/PR5_ShHm.spthy` (protocol PR5 with an honest server and a
-  malicious voter, modelled by the attacker), proven with Bob DyLean's methodology, as for
-  `PR5_ShHh` (`PR5ShHhProofs.lean`), without the voter's rules. `DRauth` needs that `S_1`
+  malicious voter, modelled by the attacker), proven with DyLean's methodology, as for
+  `PR5_ShHh` (`../PR5_ShHh/Proofs.lean`), without the voter's rules. `DRauth` needs that `S_1`
   runs once (`TraceDisjoint`).
 -/
 import Distribution.examples.thesis_LaraSchmid_evoting.chapter4_DisputeResolution.PR5_ShHm.Theory
@@ -18,7 +18,7 @@ namespace PR5_ShHm
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 instance preds : AppPreds where
@@ -97,7 +97,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -405,7 +405,7 @@ theorem receivePS_unique (hd : TraceDisjoint Fact Action) {tr : ExecTrace} (h : 
   obtain rfl := hres.2.1 ea eb ⟨hsa, hsb⟩
   exact (hl a b 0 0 (ea + 3) ra rb hra hrb hla hlb).1
 
-/-- **`DRauth`**, proven with Bob DyLean's methodology: `S`'s published signature of `b` was
+/-- **`DRauth`**, proven with DyLean's methodology: `S`'s published signature of `b` was
     logged by `S_1` when it received `b`; so was the recorded ballot, and `S_1` runs once. -/
 theorem DRauth_proof : DRauth := by
   have hd : TraceDisjoint Fact Action := trace_disjoint

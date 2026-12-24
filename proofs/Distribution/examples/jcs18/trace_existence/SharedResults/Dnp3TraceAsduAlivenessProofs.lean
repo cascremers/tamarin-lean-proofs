@@ -2,7 +2,7 @@ import Distribution.examples.jcs18.trace_existence.Dnp3TraceAsduAlivenessProofs
 import Distribution.examples.jcs18.trace_existence.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.jcs18.trace_existence.Dnp3TraceAsduAlivenessProofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.jcs18.trace_existence.Dnp3TraceAsduAlivenessProofs` as statements of Tamarin's trace semantics. -/
 
 /-- `DNP3AsymmTraceExists.asdu_aliveness` of `examples/jcs18/trace-existence.spthy` holds in Tamarin's trace semantics. -/
 theorem DNP3AsymmTraceExists.asdu_aliveness.holds :

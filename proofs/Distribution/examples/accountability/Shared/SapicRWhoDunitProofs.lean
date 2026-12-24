@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31 (D120), §16 (D70): `acc_blamed_inj`, `acc_blamed_min` and
+  `acc_blamed_inj`, `acc_blamed_min` and
   `acc_verif_empty` of `examples/accountability/masters-thesis-morio/WhoDunit.spthy` (and of its
   copy `examples/accountability/csf21-acc-unbounded/previous/whodunit.spthy`, whose generated text
   differs only in a comment), without hypotheses.

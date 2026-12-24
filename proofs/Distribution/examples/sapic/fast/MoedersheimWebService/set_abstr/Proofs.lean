@@ -1,8 +1,8 @@
 /-
-  Design document §14 item 31, §16 (D70): `Knows_Honest_Key_imp_Revoked` of
+  `Knows_Honest_Key_imp_Revoked` of
   `examples/sapic/fast/MoedersheimWebService/set-abstr.spthy` (Mödersheim's PKI example, with the
   server's database and the clients' keys as linear facts `ServerDB`, `ClientKey`), on Tamarin's
-  translation of the processes, proven with Bob DyLean's methodology, without hypotheses.
+  translation of the processes, proven with DyLean's methodology, without hypotheses.
 
   An honest key `sk` (a fresh value of `new ~sk` of the server or `new ~nsk` of a client) has the
   label `revLab sk`: corrupt once `Revoked(sk)` is logged. The protocol publishes an honest key only
@@ -362,7 +362,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`Knows_Honest_Key_imp_Revoked`**, proven with Bob DyLean's methodology: an honest key that the
+/-- **`Knows_Honest_Key_imp_Revoked`**, proven with DyLean's methodology: an honest key that the
     attacker knows has a corrupt label, so it was revoked. -/
 theorem Knows_Honest_Key_imp_Revoked_proof : Knows_Honest_Key_imp_Revoked := by
   intro tr h _ _ sk i d ⟨hi, hd⟩

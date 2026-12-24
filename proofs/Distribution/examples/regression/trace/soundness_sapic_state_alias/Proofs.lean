@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31, §16 (D70): `stored_value` of
+  `stored_value` of
   `examples/regression/trace/soundness-sapic-state-alias.spthy`, on Tamarin's translation of the
   process `new s; insert s,'0'; out(s); in(t); lock t; lookup t as v in event B(v); insert t,v;
   unlock t`, without hypotheses.

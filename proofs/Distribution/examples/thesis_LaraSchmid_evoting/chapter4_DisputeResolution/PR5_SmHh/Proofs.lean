@@ -1,10 +1,10 @@
 /-
   (The thesis's copy of the CSF'20 theory, with the lemmas `TimelyP` and `AuthP` renamed `DRvoterT` and
   `DRauth`; the proofs are those of `Distribution/examples/csf20_disputeResolution/PR5_SmHh/Proofs.lean`.)
-  Design document §16, dispute resolution (D55): the lemma `DRvoterT` of
+  The lemma `DRvoterT` of
   `examples/thesis-LaraSchmid-evoting/chapter4_DisputeResolution/PR5_SmHh.spthy` (protocol PR5 with a malicious server:
-  `Setup` publishes its key; the rule `S_1` remains), proven with Bob DyLean's methodology,
-  as for `PR5_ShHh` (`PR5ShHhProofs.lean`). The keys are public in both labellings, so only
+  `Setup` publishes its key; the rule `S_1` remains), proven with DyLean's methodology,
+  as for `PR5_ShHh` (`../PR5_ShHh/Proofs.lean`). The keys are public in both labellings, so only
   `Setup`'s obligation changes. No hypotheses.
 -/
 import Distribution.examples.thesis_LaraSchmid_evoting.chapter4_DisputeResolution.PR5_SmHh.Theory
@@ -93,7 +93,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -361,7 +361,7 @@ theorem bbPk_prefix {sk : Bytes} {trP : ProofTrace} {i : Nat} (h : bbPk sk (trP.
   rw [Trace.erase_prefix] at hm
   exact ⟨m, (actionAt_prefix hm).2⟩
 
-/-- **`DRvoterT`**, proven with Bob DyLean's methodology: the voter's ballot reaches `P` and
+/-- **`DRvoterT`**, proven with DyLean's methodology: the voter's ballot reaches `P` and
     then `S` on the reliable channels, and `S` publishes its signature under the key that
     `Setup` gave the board; the board's `End()` comes with a recorded ballot. -/
 theorem DRvoterT_proof : DRvoterT := by

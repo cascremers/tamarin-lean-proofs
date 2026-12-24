@@ -1,9 +1,9 @@
 /-
-  Design document §16 (D70, D74): `test1`, `test2` and `test3` of
-  `examples/experiments/verify_checksign_test.spthy`, proven with Bob DyLean's methodology, without
+  `test1`, `test2` and `test3` of
+  `examples/experiments/verify_checksign_test.spthy`, proven with DyLean's methodology, without
   hypotheses. The theory's equation `checksign(sign(m, k), pk(k)) = m` takes the message out of the
   builtin `sign`; it gives `sign` the role `recSig`, so `sign(m, k)` has the label of `m`, as
-  `revealSign` (D74). The translation is unchanged.
+  `revealSign`. The translation is unchanged.
 
   The labels: signing keys are never revealed (label `secret`, usage `SignKey`); the messages that
   `A_1` signs are public. The signature predicate says that a key of usage `SignKey` signs `m` only
@@ -20,7 +20,7 @@ namespace SignTest
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels and predicates -/
@@ -74,7 +74,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 /-! ## Terms -/
@@ -84,7 +84,7 @@ theorem sign_role : AppRoles.role "sign" = some .recSig := rfl
 theorem hpk (xs : List Bytes) : app sig "pk" xs = node "pk" xs := app_reserved sig_known rfl (by decide) (by decide)
 theorem hsign (xs : List Bytes) : app sig "sign" xs = node "sign" xs := app_reserved sig_known rfl (by decide) (by decide)
 
-/-- With the role `recSig`, a signature has its message's label (D74). -/
+/-- With the role `recSig`, a signature has its message's label. -/
 theorem sgn_pub {tr : ProofTrace} {m k : Bytes} (hm : m.Publishable tr) (hk : k.Invariant tr)
     (hp : AppPreds.signPred (k.usage tr) m tr ∨ k.Publishable tr) : (node "sign" [m, k]).Publishable tr :=
   ⟨(node_Invariant _ _ _).2 ⟨by simp [hm.1, hk], by rw [shape_sign_rec m k sign_role]; exact hp⟩,

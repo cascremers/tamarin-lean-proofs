@@ -1,15 +1,15 @@
 /-
-  Design document §16 (D70, D73, D81): the five lemmas of
+  The five lemmas of
   `examples/features/noise/secrecy_3_passive_K1X1.spthy` that Tamarin verifies
   (`Secrecy_K1X1_3_for_Responder_unless_active_or_reveal_…_end` with three or four of the reveals of
-  `e`, `s`, `re`, `rs`), proven with Bob DyLean's methodology, without hypotheses. D72 renamed the
-  theory's `verify` to `verify_u`; its `aead/4` has the label library's role `aead` (D73).
+  `e`, `s`, `re`, `rs`), proven with DyLean's methodology, without hypotheses. The translation renamed the
+  theory's `verify` to `verify_u`; its `aead/4` has the label library's role `aead`.
 
   The responder receives the secret: the initiator's fresh `msg` of `Instrumentation_Initiator_3`,
   sent in the third handshake message `aead(k3, '0', h, msg)`. Its label `secL id` is corrupt once a
   stored `HandshakeState_Initiator_2` of the initiator's session `id` has a corrupt Diffie-Hellman
   part `dhI` (`ee`, `se`, `es` of the initiator's `e`, `s` and the responder's `re`, `rs`): the label
-  reads a stored entry (D81), as the handshake's values are not known when `msg` is created. The
+  reads a stored entry, as the handshake's values are not known when `msg` is created. The
   channel records that a ciphertext `aead(k, n, a, p)` is a third message: `k` is the key of a stored
   initiator state, `p` has its label, and `k` is corrupt once that state's `dhI` is (`dh_rev`,
   `k1_rev`). The first message carries an honest ephemeral, the second an honest ephemeral and an
@@ -17,7 +17,7 @@
   Diffie-Hellman part `dhR` is (`dh_corrupt`); as the received key is the initiator's, the claim
   records `dhI → dhR`. At lemma level, a session's `HandshakeState_Initiator_2` is stored once
   (Tamarin's injective facts: a fresh `id`, linear handshake states; `same_…` of
-  `#tamarin_origin_kit`, D82), so the corrupt state of the label is the claim's.
+  `#tamarin_origin_kit`), so the corrupt state of the label is the claim's.
 -/
 import Distribution.examples.features.noise.secrecy_3_passive_K1X1.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup
@@ -28,8 +28,7 @@ import TamarinDyLean.Traces.Origin
 open DY Tamarin
 open Tamarin.Notation
 
-/- Proof search treats `app`, the normalising constructor, as opaque (D281, design document §11.1
-    F1): comparing two message terms never runs the normaliser, so `assumption` and `apply` fail
+/- Proof search treats `app`, the normalising constructor, as opaque: comparing two message terms never runs the normaliser, so `assumption` and `apply` fail
     or succeed at once where they used to unfold `app` and the Diffie-Hellman normaliser (the
     file's own hypothesis matcher is gone). The kernel, which checks the proofs, is unaffected. -/
 attribute [local irreducible] Tamarin.app
@@ -40,7 +39,7 @@ namespace Proofs
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels and predicates -/
@@ -67,7 +66,7 @@ def dhR (E ME RE PEER : Bytes) : Label :=
   ((ekL E).join (ekL RE)).meet (((ltkL PEER).join (ekL E)).meet ((ekL RE).join (ltkL ME)))
 
 /-- The label of the initiator's secret of session `id`: a stored `HandshakeState_Initiator_2` of `id`
-    whose Diffie-Hellman part is corrupt (D81). -/
+    whose Diffie-Hellman part is corrupt. -/
 def secL (id : Bytes) : Label where
   IsCorrupt tr := ∃ i hash ck k e re s rs, (tr.at? i : Option (StE Fact)) =
     some ⟨LFact.user (Fact.HandshakeState_Initiator_2 id hash ck k e re s rs)⟩ ∧ (dhI (gx e) (gx s) re rs).IsCorrupt tr
@@ -247,10 +246,10 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
--- origin and uniqueness lemmas, and the stored premises of rule steps (D82)
+-- origin and uniqueness lemmas, and the stored premises of rule steps
 #tamarin_origin_kit
 
 /-! ## Terms -/
@@ -397,7 +396,7 @@ theorem pub_ne_node {s f : String} {args : List Bytes} : pub s ≠ node f args :
   rw [h, node_view] at this
   cases this
 
-/-- `(g^b)^a` is corrupt only if `a` or `b` is, for fresh `a`, `b` (`exp_exp_corrupt`, D82). -/
+/-- `(g^b)^a` is corrupt only if `a` or `b` is, for fresh `a`, `b` (`exp_exp_corrupt`). -/
 theorem dh_corrupt {a b : Bytes} {tr : ProofTrace} {trL : ExecTrace} (ha : isFresh a = true) (hb : isFresh b = true)
     (h : ((gx b ^ₜ a).label tr).IsCorrupt trL) :
     (a.label tr).IsCorrupt trL ∨ (b.label tr).IsCorrupt trL := by
@@ -435,14 +434,14 @@ theorem k2_rev {a b : Bytes} {tr : ProofTrace} {trL : ExecTrace} (ha : (a.label 
   exact ⟨⟨ha, hb, Label.isCorrupt_pub _⟩, Label.isCorrupt_pub _⟩
 
 /-- `(g^b)^a` is corrupt if `a` or `b` is, for fresh `a`, `b` (the converse of `dh_corrupt`;
-    `exp_exp_corrupt_of`, D82). -/
+    `exp_exp_corrupt_of`). -/
 theorem dh_rev {a b : Bytes} {tr : ProofTrace} {trL : ExecTrace} (ha : isFresh a = true) (hb : isFresh b = true)
     (h : (a.label tr).IsCorrupt trL ∨ (b.label tr).IsCorrupt trL) : ((gx b ^ₜ a).label tr).IsCorrupt trL := by
   simp only [gx, ex]
   exact exp_exp_corrupt_of (bytes_disjoint.app_lit _) (pub_corrupt "g" tr trL) (.of_view (view_fresh ha))
     (.of_view (view_fresh hb)) h
 
-/-- `g^x = g^y` for a fresh `y`: `x = y` (`mkExp_atom_inj`, D82). -/
+/-- `g^x = g^y` for a fresh `y`: `x = y` (`mkExp_atom_inj`). -/
 theorem gx_inj {x y : Bytes} (hy : isFresh y = true) (h : gx x = gx y) : x = y := by
   simp only [gx, ex] at h
   exact mkExp_atom_inj (bytes_disjoint.app_lit _) (.of_view (view_fresh hy)) h
@@ -1151,7 +1150,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## Origin lemmas: a session's initiator handshake chain is stored once -/
 
--- From `#tamarin_origin_kit` above (D82): here `same_HandshakeState_Initiator_2_0`, through
+-- From `#tamarin_origin_kit` above: here `same_HandshakeState_Initiator_2_0`, through
 -- `Create_Initiator`'s fresh `id`.
 
 /-! ## The lemmas -/

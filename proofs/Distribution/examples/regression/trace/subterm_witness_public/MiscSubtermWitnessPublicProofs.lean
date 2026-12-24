@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 34, §16 (D70): eight lemmas of
+  Eight lemmas of
   `examples/regression/trace/subterm-witness-public.spthy` (`dest-pairing` and a destructor
   `absent/1` without equations), without hypotheses.
 
@@ -351,7 +351,7 @@ theorem noAbs_app {f : String} {args : List Bytes} (hc : sig.canApply f args = t
       · exact noAbs_arg hp (by simp)
       · exact noAbs_arg hp (by simp)
 
--- `whole_cases` and `base_cases` (D148), proven for this theory
+-- `whole_cases` and `base_cases`, proven for this theory
 #tamarin_attacker_cases
 
 /-- **The attacker knows no message with `absent`**: the messages on the network are the attacker's

@@ -2,8 +2,8 @@
 (`examples/regression/trace/sapic-lookup-destructor-progress+NESTED.spthy`).
 
 Tamarin's proofs of the lemmas below hold of this configuration only: the file's proofs do not
-give them (design decision D415). Each is proved in the DyLean model that `#tamarin_dylean`
-derives from the configuration's theory, with Bob DyLean's method: `<lemma>_model` follows a
+give them. Each is proved in the DyLean model that `#tamarin_dylean`
+derives from the configuration's theory, with DyLean's method: `<lemma>_model` follows a
 trace back through the rule instances that logged its actions and concluded their premises, and
 uses the restrictions; `<lemma>_proof` carries it to Tamarin's semantics with the model's
 `semantics_iff`, which `#tamarin_model_correspondence` proves for this theory. -/

@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `Order` and `Order2` of `examples/csf23-subterms/FreshOrderingTest.spthy`,
+  `Order` and `Order2` of `examples/csf23-subterms/FreshOrderingTest.spthy`,
   without hypotheses.
 
   `Start` stores `Starting(s)` for its fresh `s`; `Start2` consumes it and stores `State(s, h(s))`;

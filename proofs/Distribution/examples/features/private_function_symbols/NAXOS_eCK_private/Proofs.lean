@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D70): `eCK_key_secrecy` of
+  `eCK_key_secrecy` of
   `examples/features/private_function_symbols/NAXOS_eCK_private.spthy` (the October 2012 NAXOS model
-  with a private function symbol: `A`'s long-term key is `sk(A)`), proven with Bob DyLean's
+  with a private function symbol: `A`'s long-term key is `sk(A)`), proven with DyLean's
   methodology, without hypotheses, as for `ake/dh/NAXOS_eCK.spthy` (`Distribution/examples/ake/dh/NAXOS_eCK/Proofs.lean`).
 
   The label of `sk(A)` is the protocol's label of a private symbol (`privLabel`): corrupt once
@@ -20,7 +20,7 @@ namespace NAXOS_eCK
 
 #tamarin_proof_traces roles [("h2", Tamarin.Role.kdf)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## One instance per session -/
@@ -195,7 +195,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages and Diffie-Hellman values -/
 
@@ -575,7 +575,7 @@ theorem mult0_ne_one {e0 b : Bytes} (hb : DA b) (h : 0 ≤ fw (dhFactors e0) b) 
     simp only [fw_mkMult, List.flatMap_cons, List.flatMap_nil, List.append_nil, fw_append, fw_atomic hb.1]
     simp only [↓reduceIte]; omega)
 
-/-- **`eCK_key_secrecy`**, proven with Bob DyLean's methodology. -/
+/-- **`eCK_key_secrecy`**, proven with DyLean's methodology. -/
 theorem eCK_key_secrecy_proof : eCK_key_secrecy := by
   have hbd : BytesDisjoint := bytes_disjoint
   have hdj : TraceDisjoint Fact Action := trace_disjoint

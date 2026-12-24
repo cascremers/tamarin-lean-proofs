@@ -2,7 +2,7 @@ import Distribution.examples.sapic.export.ExistingSapicModels.OTP.SapicXOTPExpor
 import Distribution.examples.sapic.export.ExistingSapicModels.OTP.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.sapic.export.ExistingSapicModels.OTP.SapicXOTPExportProofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.sapic.export.ExistingSapicModels.OTP.SapicXOTPExportProofs` as statements of Tamarin's trace semantics. -/
 
 /-- `OTP.unic` of `examples/sapic/export/ExistingSapicModels/OTP.spthy` holds in Tamarin's trace semantics. -/
 theorem OTP.unic.holds :

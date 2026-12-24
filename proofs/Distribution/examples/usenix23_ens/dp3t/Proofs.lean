@@ -1,6 +1,6 @@
 /-
-  Design document §16 (D70, D72): `upload_auth` of `examples/usenix23-ens/dp3t.spthy`, proven with
-  Bob DyLean's methodology, without hypotheses. D72 renamed the theory's `sign` and `verify` to
+  `upload_auth` of `examples/usenix23-ens/dp3t.spthy`, proven with
+  DyLean's methodology, without hypotheses. The translation renamed the theory's `sign` and `verify` to
   `sign_u` and `verify_u`; the proof gives `sign_u` the role `mac` (a signature `sign_u(sk(x), m)` is
   public, and honest only under the MAC predicate of `sk(x)` or a known `x`) and `prf` the role
   `kdf` with a public label (the broadcast `prg(prf(k, 'DP3T_HYBRID'), $ctr)` is public).
@@ -19,7 +19,7 @@
   gives a positive test of `k`'s phone or `MaliciousUpload`'s second case; a forged one needs the
   authority's key, and, for an honest phone's upload after a forged notification, the hash, which
   needs `k` and `r` revealed; for an adversary's upload, `k`. A key's creator is unique: its value
-  is the fresh value of the position before its `CreateKey` (D62).
+  is the fresh value of the position before its `CreateKey`.
 -/
 import Distribution.examples.usenix23_ens.dp3t.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup
@@ -31,7 +31,7 @@ namespace DP3T
 
 #tamarin_proof_traces roles [("sign_u", Tamarin.Role.mac), ("prf", Tamarin.Role.kdf)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels and predicates -/
@@ -301,7 +301,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 

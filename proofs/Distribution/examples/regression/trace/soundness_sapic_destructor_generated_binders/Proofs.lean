@@ -1,5 +1,5 @@
 /-
-  Design document §14 items 31 and 34, §16 (D70): `state_failure_unreachable` and
+  `state_failure_unreachable` and
   `lock_failure_unreachable` of
   `examples/regression/trace/soundness-sapic-destructor-generated-binders.spthy`, on Tamarin's
   translation of its processes, without hypotheses.

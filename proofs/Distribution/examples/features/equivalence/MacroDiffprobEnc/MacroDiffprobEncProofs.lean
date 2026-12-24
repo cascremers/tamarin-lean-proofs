@@ -2,7 +2,7 @@
    `pubkey(x) = pk(x)` expands to the rules of `ccs15/probEnc` (the generated expansions are the
    same). Tamarin verifies its `Observational_equivalence` in 75 steps. -/
 /-
-  Observational equivalence of `ccs15/probEnc` (diff mode, decisions D90–D92): the pilot proof.
+  Observational equivalence of `ccs15/probEnc` in diff mode.
 
   The bi-system: `gen` makes a key `~k` and sends `pk(~k)`; `enc` takes a message `x` and sends
   `diff(~r1, penc(x, pk(k), ~r2))`, a fresh value on the left and a probabilistic encryption
@@ -17,7 +17,7 @@
   * On clean values `Corr θ` is functional and injective, and commutes with `app` and with root
     rewriting (`app_corr`): a `pdec` redex across a replaced atom would need the key `k`.
   * The traces correspond (`TrInv`: same shapes, corresponding network messages), and the two
-    sides' views take the same network messages (D291, D292: the environment's view is fed by
+    sides' views take the same network messages (the environment's view is fed by
     its visible steps, `recv` and `fresh`); so the views correspond too (`viewOf_pointwise`).
 -/
 import Distribution.examples.features.equivalence.MacroDiffprobEnc.Theory

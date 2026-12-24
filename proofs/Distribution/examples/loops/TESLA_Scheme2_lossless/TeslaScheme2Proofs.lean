@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `chain_keys_unique` of `examples/loops/TESLA_Scheme2_lossless.spthy`,
+  `chain_keys_unique` of `examples/loops/TESLA_Scheme2_lossless.spthy`,
   without hypotheses.
 
   `Gen_Start` stores `Gen(~seed)` for a fresh seed; `Gen_Step` consumes `Gen(chain)`, logs

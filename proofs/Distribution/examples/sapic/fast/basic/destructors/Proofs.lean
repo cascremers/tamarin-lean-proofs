@@ -1,6 +1,6 @@
 /-
-  Design document §14 items 31 and 34, D148: `main2` of `examples/sapic/fast/basic/destructors.spthy`
-  (a `let` with the destructor `sdec`, renamed `sdec_u`, D72), on Tamarin's translation of the process
+  `main2` of `examples/sapic/fast/basic/destructors.spthy`
+  (a `let` with the destructor `sdec`, renamed `sdec_u`), on Tamarin's translation of the process
   `new k; out(senc(k, '1')); in(x); let y = sdec(k, x) in event Dec(y); out(y) else event Else()`,
   without hypotheses.
 
@@ -165,7 +165,7 @@ theorem kSafe_app (hSec : ∀ b, Sec b → b.view? AppF = none) {f : String} {ar
         obtain ⟨rfl, -⟩ := he
         exact ((h k (by simp)).not_sec hSec hk).elim
 
--- `whole_cases` and `base_cases` (D148), proven for this theory
+-- `whole_cases` and `base_cases`, proven for this theory
 #tamarin_attacker_cases
 
 /-- A message on the network of a prefix of `es` is a message on the network of `es`. -/

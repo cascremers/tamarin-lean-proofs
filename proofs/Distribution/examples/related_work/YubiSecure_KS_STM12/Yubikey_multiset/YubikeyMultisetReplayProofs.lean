@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D70): `Login_reachable` of
+  `Login_reachable` of
   `examples/related_work/YubiSecure_KS_STM12/Yubikey_multiset.spthy`, an exists-trace lemma that
-  Tamarin verifies, on the trace of the replay (design document §14, item 25). The replay cannot
+  Tamarin verifies, on the trace of the replay. The replay cannot
   prove it: the restriction `smaller` (`Smaller(a, b) ==> Ex z. a + z = b`) needs a witness `z`
   modulo AC, which `TamarinDyLean.ev` does not search. On the trace, the one `Smaller` action is
   `Smaller('1', '1' + '1')`, with `z = '1'`.

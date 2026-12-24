@@ -1,5 +1,5 @@
 /-
-  Shared Bob DyLean invariant (TraceInvP / RuleInvP) and helper lemmas for the remaining five
+  Shared DyLean invariant (TraceInvP / RuleInvP) and helper lemmas for the remaining five
   security lemmas of `examples/wisec21-5G-handover/intra-5G/xn/5G_handover.spthy`:
   `secret_k_amf`, `secret_k_gnb`, `secret_k_gnb_star`,
   `injectiveagreement_ue_tran_k_gnb`, and `injectiveagreement_tran_ue_k_gnb`.

@@ -1,6 +1,5 @@
 /- Proofs about `Soundproof_EA.spthy` read with `-D=ruleBased`
-(`examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Soundproof_EA+ruleBased.spthy`,
-design decision D414).
+(`examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Soundproof_EA+ruleBased.spthy`).
 
 The flag `ruleBased` adds only restrictions: the configuration has the rules and the signature of
 the file, and it admits only traces that the file admits. So an all-traces lemma that holds of the

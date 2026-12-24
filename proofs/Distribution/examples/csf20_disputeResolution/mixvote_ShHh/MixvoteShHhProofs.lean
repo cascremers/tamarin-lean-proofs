@@ -1,8 +1,8 @@
 /-
-  Design document §16 (D70): the `onlyonce` lemmas of `examples/csf20-disputeResolution/mixvote_ShHh.spthy`, without hypotheses. Each is proven
+  The `onlyonce` lemmas of `examples/csf20-disputeResolution/mixvote_ShHh.spthy`, without hypotheses. Each is proven
   from the origin lemmas and `Linear`: the rule that logs the action consumes a linear state fact that
   one rule stores once (`Setup`, by the restriction `OneSetup`, or a rule whose action is already
-  unique). The proofs were written by `scripts/onlyonce.py` and are checked by Lean.
+  unique). Lean checks the generated uniqueness proofs below.
 -/
 import Distribution.examples.csf20_disputeResolution.mixvote_ShHh.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup
@@ -12,7 +12,7 @@ open DY Tamarin
 
 namespace mixvote_ShHh
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-- **`onlyonce1`**: `H_1` consumes the linear `AgSt_H0`, which only `Setup` stores, once by `OneSetup`. -/

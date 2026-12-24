@@ -15,10 +15,10 @@ namespace «5G_aka»
 
 scoped instance acXorTrace : DY.ExecTrace.Def := ⟨TracePart.Exec⟩
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
--- origins of stored facts and their uniqueness (D82)
+-- origins of stored facts and their uniqueness
 #tamarin_origin_kit
 
 -- Only freeness of pairing is needed for the AIA tag check.

@@ -1,7 +1,7 @@
 /-
-  Design document §16, user equations (D54): the lemmas `onlyonce3`, `onlyonce5` and `AuthP`
+  The lemmas `onlyonce3`, `onlyonce5` and `AuthP`
   of `examples/csf20-disputeResolution/PR7_ShHm.spthy` (dispute resolution in voting, protocol
-  PR7), proven with Bob DyLean's methodology.
+  PR7), proven with DyLean's methodology.
 
   The theory signs with a user-defined signature that reveals its message,
   `ver(sg(m, sk), pk(sk)) = m`; the label theory gives `sg` the role of `revealSign`
@@ -15,7 +15,7 @@
     the same way; the bulletin board records only those.
   `AuthP` then needs that `S_1` runs once (`onlyonce3`): `OneSetup` allows one `Setup`,
   which stores the linear state of `S_1`. That part uses the origin lemmas, hence
-  `TraceDisjoint` (design document §17 item 1).
+  `TraceDisjoint`.
 -/
 import Distribution.examples.csf20_disputeResolution.PR7_ShHm.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup
@@ -28,7 +28,7 @@ namespace PR7_ShHm
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and predicates -/
@@ -114,7 +114,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -449,7 +449,7 @@ theorem s1With_prefix {b : Bytes} {trP : ProofTrace} {i : Nat} (h : s1With b (tr
   rw [Trace.erase_prefix] at h1 h2
   exact ⟨j, H, S, (actionAt_prefix h1).2, (actionAt_prefix h2).2⟩
 
-/-- **`AuthP`**, proven with Bob DyLean's methodology: evidence `sg(b, skS)` for the key of
+/-- **`AuthP`**, proven with DyLean's methodology: evidence `sg(b, skS)` for the key of
     `BBpkS` was signed by `S_1` for the ballot `b`, a recorded ballot was received by `S_1`,
     and `S_1` runs once. -/
 theorem AuthP_proof : AuthP := by

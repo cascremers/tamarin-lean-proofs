@@ -1,8 +1,8 @@
 /-
-  Design document §16, dispute resolution (D55): the lemma `TimelyP` of
+  The lemma `TimelyP` of
   `examples/csf20-disputeResolution/PR3_SmHh.spthy` (protocol PR3 with a malicious server,
-  modelled by the attacker, and an honest voter), proven with Bob DyLean's methodology, as for
-  `PR3_ShHh` (`PR3ShHhProofs.lean`): the voter's ballot reaches `P` (`Chan_R_HP`), which logs
+  modelled by the attacker, and an honest voter), proven with DyLean's methodology, as for
+  `PR3_ShHh` (`../PR3_ShHh/Proofs.lean`): the voter's ballot reaches `P` (`Chan_R_HP`), which logs
   evidence under the key that `Setup` gave the board. No hypotheses.
 -/
 import Distribution.examples.csf20_disputeResolution.PR3_SmHh.Theory
@@ -75,7 +75,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -297,7 +297,7 @@ theorem bbPk_prefix {sk : Bytes} {trP : ProofTrace} {i : Nat} (h : bbPk sk (trP.
   rw [Trace.erase_prefix] at hm
   exact ⟨m, (actionAt_prefix hm).2⟩
 
-/-- **`TimelyP`**, proven with Bob DyLean's methodology: the voter's ballot reaches `P`
+/-- **`TimelyP`**, proven with DyLean's methodology: the voter's ballot reaches `P`
     (`Chan_R_HP`), which logs evidence for it under the key that `Setup` gave the board; the
     board's `End()` comes with a recorded ballot. -/
 theorem TimelyP_proof : TimelyP := by

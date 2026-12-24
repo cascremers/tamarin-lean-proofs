@@ -1,19 +1,18 @@
 /-
-  Design document §14 item 38 (D204): the proof of `Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/proofs/Shared/AKAPrintedSourcesProofs.lean` ported to
+  The proof of `Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/proofs/Shared/PrintedModels/AKAPrintedSourcesProofs.lean` ported to
   `examples/csf26-ac/ccs18-5G-multiset-UD/5G-AKA-nonBindingChannel/5G_AKA_fix.spthy`, the copy whose multiset union is the user-defined AC symbol `add`
   (`add/2 [AC]`, element destructor `unionUD`). `x + y`, `mkUnion`, `unionArgs` and `UGood` become
   `add(x, y)`, `mkUnionN "add"`, `unionArgsN "add"` and `UGoodN "add"` (`TamarinDyLean/ProtocolProofs/ACMultiset.lean`:
   `add` is normalised as the builtin union), and Tamarin printed the copy's statements with their
-  conjunctions nested to the left and some AC arguments in another order. Made by
-  `scripts/port_ac_multiset.py` and adapted by hand. The original's description follows.
+  conjunctions nested to the left and some AC arguments in another order. The port combines automatic translation and manual adjustments. The original's description follows.
 -/
 /-
-  Design document §16: the bookkeeping lemmas `dummy`, `rand_autn_src`, `sqn_ue_invariance`,
+  The bookkeeping lemmas `dummy`, `rand_autn_src`, `sqn_ue_invariance`,
   `sqn_hss_invariance`, `sqn_ue_src`, `sqn_hss_src` and `sqn_ue_unique` of
   `examples/ccs18-5G/5G-AKA-nonBindingChannel/proofs/5G_aka_attack_cleanAttack_injectiveagreement_seaf_ue_supi_noRev.spthy`,
   one of the copies of 5G AKA (CCS'18) that Tamarin printed (flat tuples, `let`s expanded, other orders
   of AC arguments), proven as for `5G_AKA.spthy` (`AKASourcesProofs.lean`), without
-  hypotheses, from the origins of stored facts (`TamarinDyLean/Traces/Origin.lean`, the origin kit, D82)
+  hypotheses, from the origins of stored facts (`TamarinDyLean/Traces/Origin.lean`, the origin kit)
   and the multiset normal form (`TamarinDyLean/ProtocolProofs/Multiset.lean`).
 
   The counters are multisets: `Sqn_UE(supi, HN, Sqn, sqn_root, count)` and `Sqn_HSS(…)` keep
@@ -36,10 +35,10 @@ open Tamarin.Notation
 
 namespace «5G_aka_fix»
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
--- origins of stored facts and their uniqueness (D82)
+-- origins of stored facts and their uniqueness
 #tamarin_origin_kit
 
 -- the roles of the theory's constructors (for `KnownEqs`)

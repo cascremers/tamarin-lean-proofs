@@ -1,8 +1,8 @@
 /-
-  Design document §14 item 37 (D201, D202): the lemma `aborted_and_resolved_exclusive` of
+  The lemma `aborted_and_resolved_exclusive` of
   `examples/related_work/StatVerif_ARR_CSF11/StatVerif_GM_Contract_Signing.spthy` (the contract
   signing protocol of Garay, Jakobsson and MacKenzie, as modelled for StatVerif, with private contract
-  signatures `pcs`), proven with Bob DyLean's methodology, without hypotheses.
+  signatures `pcs`), proven with DyLean's methodology, without hypotheses.
 
   Labels (`TamarinDyLean/ProtocolProofs/BlindSig.lean`): the signature `sign(sk, m)` has the role `recSigR` (a
   signature that reveals its message, key first: `check_getmsg(pk(sk), sign(sk, m)) = m`); `pcs` is

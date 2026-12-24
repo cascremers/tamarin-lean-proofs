@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31 (D99): `A_once` of
+  `A_once` of
   `examples/sapic/fast/feature-progress/mini3.spthy`, on Tamarin's translation of the process
   `(in('r', m); event A()) + !(in('r', m); event B())`.
 

@@ -1,9 +1,9 @@
 /-
-  Design document §16, step 4 (D51 batch): the lemmas of `manual/code/FirstExample.spthy`
+  The lemmas of `manual/code/FirstExample.spthy`
   (the Tamarin manual's first example) that Tamarin verifies for all traces, proven with
-  Bob DyLean's methodology. The protocol is the Tutorial's without the tag `'1'`: the client
+  DyLean's methodology. The protocol is the Tutorial's without the tag `'1'`: the client
   sends `aenc(k, pk(ltkS))`, the server answers `h(adec(request, ltkS))`. The proof is the
-  Tutorial's (`TutorialProofs.lean`), with the encryption predicate on `k` itself.
+  Tutorial's (`Distribution/examples/Tutorial/Proofs.lean`), with the encryption predicate on `k` itself.
   (`FirstExampleProofs.lean` proves the secrecy lemma with the safety invariant.)
 -/
 import Distribution.manual.code.FirstExample.Theory
@@ -15,7 +15,7 @@ open Tamarin.Notation
 
 namespace FirstExample
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Proof traces -/
@@ -289,7 +289,7 @@ theorem sessKeyC_inv {tr : ExecTrace} (h : tr.Reachable transition) {S k : Bytes
   obtain ⟨ri, hri, hmem⟩ := hi
   exact ⟨trP, rfl, hinv, _, Trace.eventInv_of_eventLoggedAt ri i trP hinv hri _ hmem⟩
 
-/-- **`Client_auth`**, proven with Bob DyLean's methodology. -/
+/-- **`Client_auth`**, proven with DyLean's methodology. -/
 theorem client_auth : Client_auth := by
   intro tr h _ _ S k i hi
   obtain ⟨trP, rfl, -, -, hor, -, -⟩ := sessKeyC_inv h hi
@@ -299,7 +299,7 @@ theorem client_auth : Client_auth := by
   · obtain ⟨hlt, hr'⟩ := actionAt_prefix hr
     exact .inr ⟨r, hr', hlt⟩
 
-/-- **`Client_session_key_secrecy`**, proven with Bob DyLean's methodology: `K(k)` makes `k`
+/-- **`Client_session_key_secrecy`**, proven with DyLean's methodology: `K(k)` makes `k`
     publishable, so its label, `S`'s, is corrupt. -/
 theorem client_session_key_secrecy : Client_session_key_secrecy := by
   intro tr h _ _ ⟨S, k, i, j, hi, hj, hno⟩

@@ -1,10 +1,8 @@
 /-
-  Beyond Tamarin (improvement item 20, D267): the eleven lemmas of
+  The eleven lemmas of
   `examples/features/noise/secrecy_3_passive_K1X1.spthy` that Tamarin does not decide within the
   corpus's limits (60 s, 4 GB; `results/replay.tsv` status `tamarin-timeout`), proven with the labels
-  and invariants of `NoiseK1X1Proofs` (D81), without hypotheses (D70). They are listed in
-  the historical `beyond.tsv` inventory with Tamarin's result under a longer limit; coverage counts in-scope lemmas
-  only (D80), so it does not count them.
+  and invariants of `NoiseK1X1Proofs`, without hypotheses.
 
   The adversary is passive (`channel_send`/`channel_receive`): Tamarin must still explore every
   misdelivery of the honest messages and every order of the reveals, and the theory's tactic
@@ -20,8 +18,7 @@
     `HandshakeState_Initiator_2` of `id` has a corrupt `dhI` (`ee`: `e` or `re`; `se`: `s` or `re`;
     `es`: `rs` or `e`). The claim `Secret_K1X1_3_Initiator` of `Handshake_Initiator_Snd_3` records
     the state it consumed (the action invariant added to `NoiseK1X1Proofs` for these lemmas); a
-    session's `HandshakeState_Initiator_2` is stored once (`same_HandshakeState_Initiator_2_0`,
-    D82), so the corrupt state of the label is the claim's (`init_secret`).
+    session's `HandshakeState_Initiator_2` is stored once (`same_HandshakeState_Initiator_2_0`), so the corrupt state of the label is the claim's (`init_secret`).
 -/
 import Distribution.examples.features.noise.secrecy_3_passive_K1X1.Theory
 import Distribution.examples.features.noise.secrecy_3_passive_K1X1.NoiseK1X1Proofs

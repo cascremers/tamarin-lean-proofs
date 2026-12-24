@@ -9,7 +9,7 @@ open Tamarin.Notation
 
 namespace «5G_aka».AE
 
--- origins of stored facts and their uniqueness (D82)
+-- origins of stored facts and their uniqueness
 #tamarin_origin_kit
 
 namespace Orig

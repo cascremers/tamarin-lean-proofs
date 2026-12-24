@@ -2,7 +2,7 @@ import Distribution.examples.related_work.TPM_DKRS_CSF11.TPM_Exclusive_Secrets.P
 import Distribution.examples.related_work.TPM_DKRS_CSF11.TPM_Exclusive_Secrets.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.related_work.TPM_DKRS_CSF11.TPM_Exclusive_Secrets.Proofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.related_work.TPM_DKRS_CSF11.TPM_Exclusive_Secrets.Proofs` as statements of Tamarin's trace semantics. -/
 
 /-- `TPM_Exclusive_Secrets.Unbind_PCR_charn` of `examples/features/auto-sources/tamarin-repo/related_work/TPM_DKRS_CSF11/TPM_Exclusive_Secrets.spthy`, `examples/related_work/TPM_DKRS_CSF11/TPM_Exclusive_Secrets.spthy` holds in Tamarin's trace semantics. -/
 theorem TPM_Exclusive_Secrets.Unbind_PCR_charn.holds :

@@ -1,12 +1,12 @@
 /-
-  Design document §14 item 31 (D99): `recentalive_reader`, `noninjectiveagreement_tag` and
+  `recentalive_reader`, `noninjectiveagreement_tag` and
   `noninjectiveagreement_reader` of `examples/sapic/fast/feature-xor/CH07.spthy`, on Tamarin's
   translation of the process `!(new ~k; new ~id; !(Reader || Tag))` (an RFID protocol whose tag sends
   `lh(h(c) ⊕ rot(id, h(c)))` for `c = k ⊕ r2 ⊕ r1`, and whose reader answers `rh(h(c) ⊕ rot(id, h(c)))`
-  after its check), with Bob DyLean's methodology; built separately, as its theory is also named
-  `CH07` (as `examples/features/xor/CH07.spthy`, whose proof `XorCH07Proofs` this one follows).
+  after its check), with DyLean's methodology; built separately, as its theory is also named
+  `CH07` (as `examples/features/xor/CH07.spthy`, whose proof `Distribution/examples/csf18_xor/CH07/Proofs.lean` this one follows).
 
-  `lh` and `rh` are one-way functions (the role `hash`, D86), whose predicate sees the symbol: `lh(z)`
+  `lh` and `rh` are one-way functions (the role `hash`), whose predicate sees the symbol: `lh(z)`
   is a tag's, `rh(z)` a reader's, named by their stored states before the output (the tag's after
   `Challenge(r2, 'Tag')` and `Running(<'R','T', c>)`; the reader's after its check, `Response(k,
   'Reader')` and `Running(<'T','R', c>)`), whose invariants carry the labels and the events. The key
@@ -25,10 +25,10 @@ open Tamarin.Notation
 
 namespace CH07
 
--- `lh` and `rh` are one-way functions (design document §16, D86)
+-- `lh` and `rh` are one-way functions
 #tamarin_proof_traces roles [("lh", .hash), ("rh", .hash)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-- The sum that `lh` and `rh` hide: `h(c) ⊕ rot(id, h(c))`. -/
@@ -216,7 +216,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 theorem hh (x : Bytes) : h(x) = node "h" [x] := app_free sig_known rfl (by decide)

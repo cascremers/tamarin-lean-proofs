@@ -1,15 +1,15 @@
 /-
-  Design document §14 item 37 (D200, D201): the lemmas `types` and `eligibility` of
+  The lemmas `types` and `eligibility` of
   `examples/post17/okamoto_eligibility.spthy` (Okamoto's voting protocol, with blind signatures and
-  trapdoor commitments as `[convergent]` equations), proven with Bob DyLean's methodology, without
+  trapdoor commitments as `[convergent]` equations), proven with DyLean's methodology, without
   hypotheses.
 
-  As in `ConvFOOEligibilityProofs`: `blind` gets the role `ibe` with symbols the theory does not use
+  As in `Distribution/examples/post17/foo_eligibility/Proofs.lean`: `blind` gets the role `ibe` with symbols the theory does not use
   (`TamarinDyLean/ProtocolProofs/BlindSig.lean`), so `blind(m, b)` is public, reveals `m`, and its factor `b` may stay
   secret; the signature predicate sees the key's usage (a voter's key signs the blinded commitment
   `blind(tdcommit(v, r, td), b)` of a `V_1` step, with a secret `b`; the administrator's key signs a
   registered one, or its commitment). The trapdoor commitments `tdcommit`, `f` and `open` are generic
-  symbols, and their equations keep publishability (D201); a voter's `~r` and `~td` are public. So
+  symbols, and their equations keep publishability; a voter's `~r` and `~td` are public. So
   `A_1` receives the blinded commitment of a `V_1` step (`types`), and a voter's `V_2` that accepts the
   administrator's signature of `blind(x, b)` saw `Registered(blind(x, b))` before; the tallier's `T_1`
   publishes that `x` (`eligibility`).

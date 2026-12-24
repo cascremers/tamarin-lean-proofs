@@ -1,4 +1,4 @@
-/- The spthy file from `KCL07desired.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `KCL07desired.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

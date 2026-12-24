@@ -1,9 +1,9 @@
 /-
-  Design document §16 (D70): the lemmas `Secrecy` and `agreement_B` of
+  The lemmas `Secrecy` and `agreement_B` of
   `examples/features/auto-sources/spore/CCITT_X509_1c.spthy` (CCITT X.509, one message, with `Ya`
-  signed inside the encryption), proven with Bob DyLean's methodology, without hypotheses.
+  signed inside the encryption), proven with DyLean's methodology, without hypotheses.
 
-  As for `CCITT_X509_1` (`CcittX509_1Proofs`): `A` sends `B` a fresh `Ya`, here encrypted together
+  As for `CCITT_X509_1` (`Distribution/examples/features/auto_sources/spore/CCITT_X509_1/Proofs.lean`): `A` sends `B` a fresh `Ya`, here encrypted together
   with `h(Ya)` and `A`'s signature on `h(Ya)` under `B`'s public key, with a hash of the message's
   fields signed with `A`'s long-term key. The signature predicate of `A`'s key has two cases:
   * the outer signature: the signed value is `h(<ta, na, B, xa, aenc(<Ya, h(Ya), s>, pkB)>)`, `A`
@@ -315,7 +315,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemmas -/
 
-/-- **`agreement_B`**, proven with Bob DyLean's methodology. -/
+/-- **`agreement_B`**, proven with DyLean's methodology. -/
 theorem agreement_B_proof : agreement_B := by
   intro tr h _ _ A B t i hi
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules rules_ok tr h
@@ -328,7 +328,7 @@ theorem agreement_B_proof : agreement_B := by
     exact .inl ⟨j, hj', hlt⟩
   · exact .inr (.inl ⟨r, (actionAt_prefix hr).2⟩)
 
-/-- **`Secrecy`**, proven with Bob DyLean's methodology: `K(m)` makes `m` publishable, so its
+/-- **`Secrecy`**, proven with DyLean's methodology: `K(m)` makes `m` publishable, so its
     label, `A`'s or `B`'s, is corrupt. -/
 theorem secrecy_proof : Secrecy := by
   intro tr h _ _ ⟨A, B, m, i, hi, ⟨r, hr⟩, hnoB, hnoA⟩

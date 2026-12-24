@@ -2,7 +2,7 @@ import Distribution.examples.csf18_xor.LAK06_state_proof_executability.XorLAK06S
 import Distribution.examples.csf18_xor.LAK06_state_proof_executability.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.csf18_xor.LAK06_state_proof_executability.XorLAK06StateProofExecutabilityProofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.csf18_xor.LAK06_state_proof_executability.XorLAK06StateProofExecutabilityProofs` as statements of Tamarin's trace semantics. -/
 
 /-- `LAK06_state_proof_executability.helpingStackHash` of `examples/csf18-xor/LAK06_state_proof-executability.spthy`, `examples/jcs19-xor/LAK06_state_proof-executability.spthy` holds in Tamarin's trace semantics. -/
 theorem LAK06_state_proof_executability.helpingStackHash.holds :

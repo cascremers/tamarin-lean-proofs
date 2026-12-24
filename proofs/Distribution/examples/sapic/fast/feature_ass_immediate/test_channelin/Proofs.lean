@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31 (D99): `intuitiveTest` of
+  `intuitiveTest` of
   `examples/sapic/fast/feature-ass-immediate/test-channelin.spthy`, on Tamarin's translation of the
   process `new x; out(x); in(=x); event A()`.
 

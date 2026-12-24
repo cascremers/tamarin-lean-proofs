@@ -1,14 +1,14 @@
 /-
-  Design document §16 (D66, D67): `KI_Perfect_Forward_Secrecy_I` and `KI_Perfect_Forward_Secrecy_R`
+  `KI_Perfect_Forward_Secrecy_I` and `KI_Perfect_Forward_Secrecy_R`
   of `examples/csf12/STS_MAC_fix1.spthy` (Station-to-Station, MAC variant, fixed with a
   proof-of-possession check at key registration; the signatures carry no names or tags), proven
-  with Bob DyLean's methodology.
+  with DyLean's methodology.
 
   The labels, usages and predicates:
   * honest long-term keys are secret, with usage `ltkUsage A`; a key that the attacker registers
     for `E` is public, and `Corrupt(E)` is logged;
   * an initiator's exponent is secret, with usage `ekIUsage I R`; a responder's with usage
-    `ekRUsage I R X`, which records the half-key `X` it received, generated before it (D67);
+    `ekRUsage I R X`, which records the half-key `X` it received, generated before it;
   * the signature predicate of an honest key: the signed pair starts with `g^e` for a secret
     exponent `e`;
   * the MAC predicate: `mac(k, sign(<g^e, B>, sk))` is made by the session with exponent `e`, whose
@@ -19,10 +19,10 @@
   MAC of any session with the same key material. Two sessions with the same key have the same two
   exponents; their usages tell initiators from responders and name their agents. What is left is a
   reflection: for the initiator, two initiators that accepted each other's half-key, each after the
-  other (one acceptance per exponent, from `Linear`, D66); for the responder, a responder that
-  received its own half-key, generated before itself (D67).
+  other (one acceptance per exponent, from `Linear`); for the responder, a responder that
+  received its own half-key, generated before itself.
 
-  Proven for this theory, not assumed (`#tamarin_disjointness`, D70): `BytesDisjoint` (design document §17, item 2); `TraceDisjoint` (§17, item 1) for the
+  Proven for this theory, not assumed (`#tamarin_disjointness`): `BytesDisjoint`; `TraceDisjoint` for the
   initiator's lemma.
 -/
 import Distribution.examples.csf12.STS_MAC_fix1.Theory
@@ -37,10 +37,10 @@ namespace STS_MAC_fix1
 
 #tamarin_proof_traces roles [("mac", Tamarin.Role.mac), ("KDF", Tamarin.Role.kdf)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
-/-! ## One acceptance per initiator's exponent (D66) -/
+/-! ## One acceptance per initiator's exponent -/
 
 /-- **An initiator's exponent is accepted once**: `Init_2` consumes the linear `Init_1` fact of its
     exponent, stored once, by the step of `Init_1` that generated it. -/
@@ -120,7 +120,7 @@ def revLabel (k : Bytes) : Label where
   isCorrupt_mono _ _ hle := fun ⟨tid, i, hi, hd⟩ => ⟨tid, i, actionAt_later hle hi, derived_later hle hd⟩
 
 /-- A responder's exponent `y`, a fresh value generated after the fresh value of the half-key `X`
-    it received (D67). -/
+    it received. -/
 def early (X y : Bytes) : Prop := ∃ ty, y = freshAt ty ∧ ∀ t, X = node "exp" [pub "g", freshAt t] → t ≤ ty
 
 section Forms
@@ -258,7 +258,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages and Diffie-Hellman values -/
 
@@ -735,7 +735,7 @@ theorem macFrom_view {trP : ProofTrace} {j : Nat} {e B sk : Bytes} (h : macFrom 
   · exact view_ephR h'
   · exact view_ephI h'
 
-/-- **`KI_Perfect_Forward_Secrecy_I`**, proven with Bob DyLean's methodology. -/
+/-- **`KI_Perfect_Forward_Secrecy_I`**, proven with DyLean's methodology. -/
 theorem KI_Perfect_Forward_Secrecy_I_proof :
     KI_Perfect_Forward_Secrecy_I := by
   have hbd : BytesDisjoint := bytes_disjoint
@@ -807,7 +807,7 @@ theorem KI_Perfect_Forward_Secrecy_I_proof :
       obtain rfl := ltk_agent hl1 hlo' hnI
       exact hnp ⟨i, j, e, _, hi', hj⟩
 
-/-- **`KI_Perfect_Forward_Secrecy_R`**, proven with Bob DyLean's methodology. -/
+/-- **`KI_Perfect_Forward_Secrecy_R`**, proven with DyLean's methodology. -/
 theorem KI_Perfect_Forward_Secrecy_R_proof : KI_Perfect_Forward_Secrecy_R := by
   have hbd : BytesDisjoint := bytes_disjoint
   intro tr h _ _ ⟨ttest, I, R, sk, i1, k, hki, hkr, hi, hnI, hnR, hK, hns, hnp⟩

@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `Tall_As_Rec_D` of
+  `Tall_As_Rec_D` of
   `examples/thesis-LaraSchmid-evoting/chapter4_DisputeResolution/aletheaDR_ShHh.spthy`, without
   hypotheses.
 

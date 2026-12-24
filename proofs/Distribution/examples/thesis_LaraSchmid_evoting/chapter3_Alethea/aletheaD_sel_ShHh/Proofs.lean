@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `indivVerif_D_ps`, `indivVerif_D_sel` and `univVerif_sel` of
+  `indivVerif_D_ps`, `indivVerif_D_sel` and `univVerif_sel` of
   `examples/thesis-LaraSchmid-evoting/chapter3_Alethea/aletheaD_sel_ShHh.spthy`, without hypotheses.
 
   The voters and the auditor read the board `'BB'` (their states come from `Setup`) over the authentic

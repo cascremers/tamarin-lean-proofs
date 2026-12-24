@@ -25,7 +25,7 @@ theorem injectiveagreement_ue_hss_kseaf_keyConf_noKeyRev_semantics :
       (eq ▸ other) (eq ▸ hi))
   · exact .inr ⟨X, k, r, act_full rev, ri, hri, honest⟩
 
--- The corpus audit also checks the original named proposition.
+-- This theorem checks the original named proposition.
 theorem injectiveagreement_ue_hss_kseaf_keyConf_noKeyRev_proof : injectiveagreement_ue_hss_kseaf_keyConf_noKeyRev :=
   injectiveagreement_ue_hss_kseaf_keyConf_noKeyRev.semantics_iff.1 injectiveagreement_ue_hss_kseaf_keyConf_noKeyRev_semantics
 

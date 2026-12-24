@@ -1,7 +1,7 @@
 /-
-  Design document §16, step 4 (D51 batch): the lemma `nonce_secret_initiator` of
+  The lemma `nonce_secret_initiator` of
   `manual/code/ChannelExample_conf.spthy` (a confidential channel, which the attacker may also
-  write to), proven with Bob DyLean's methodology. Nothing is ever sent, so the facts need
+  write to), proven with DyLean's methodology. Nothing is ever sent, so the facts need
   no invariant; the initiator's nonce is secret. (The other two lemmas are false; the replay
   refutes them.)
 -/
@@ -70,7 +70,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
   · exact ⟨_, i1_ok⟩
   · exact ⟨_, trivial_ok _ (fun _ _ => rfl) (by simp [R_1])⟩
 
-/-- **`nonce_secret_initiator`**, proven with Bob DyLean's methodology. -/
+/-- **`nonce_secret_initiator`**, proven with DyLean's methodology. -/
 theorem nonce_secret_initiator_proof : nonce_secret_initiator := by
   intro tr h _ _ n i j ⟨hi, hj⟩
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariant' rules rules_ok tr h

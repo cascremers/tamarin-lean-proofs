@@ -1,7 +1,7 @@
 import Distribution.examples.csf26_ac.Shared.Csf26ChaumOfflineAnonymityExecutableProofs
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.csf26_ac.Shared.Csf26ChaumOfflineAnonymityExecutableProofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.csf26_ac.Shared.Csf26ChaumOfflineAnonymityExecutableProofs` as statements of Tamarin's trace semantics. -/
 
 /-- `Chaum_Offline_Anonymity.exec` of `examples/csf26-ac/fast/chaum_offline_anonymity.spthy`, `examples/csf26-ac/jcs19-xor-UD/chaum_offline_anonymity.spthy` holds in Tamarin's trace semantics. -/
 theorem Chaum_Offline_Anonymity.exec.holds :

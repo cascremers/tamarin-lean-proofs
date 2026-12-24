@@ -1,7 +1,7 @@
 /-
   `features/equivalence/InputOutput` (diff mode): Tamarin reports an attack on observational
   equivalence (found trace, 8 steps), but the two sides are observationally equivalent; Lean
-  proves it (decision D103).
+  proves it.
 
   `Register_pk` consumes an input `x` and a stored `Test(diff(x, y))` and outputs a fresh
   `~ltk`. On the left the input must be a stored value; on the right any input will do. The

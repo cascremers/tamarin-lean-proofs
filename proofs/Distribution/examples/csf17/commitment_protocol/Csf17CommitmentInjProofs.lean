@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `sessions_injective` of `examples/csf17/commitment-protocol.spthy`, from
+  `sessions_injective` of `examples/csf17/commitment-protocol.spthy`, from
   the origin lemmas, `Linear` and the restriction `pairings_unique`, without hypotheses.
 
   An initiator session's states `St_I(id, …)` form a chain: each is stored by `BindState_Init` (for a

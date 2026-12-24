@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D59, D60): `keaplus_initiator_key` and `keaplus_responder_key` of
+  `keaplus_initiator_key` and `keaplus_responder_key` of
   `examples/csf12/KEA_plus_AdvKey-fix.spthy` (KEA+ with adversarial key registration, fixed by
-  putting both public keys in the key derivation), proven with Bob DyLean's methodology.
+  putting both public keys in the key derivation), proven with DyLean's methodology.
 
   The labels: a long-term key `lk` is corrupt once `LtkRev(g^lk)` is logged, an ephemeral exponent
   once `EphkRev` of it is; the hash of a session key also once a session that derived it revealed
@@ -9,10 +9,10 @@
   The initiator's key `h(<Y^lkI, pkR^ekI, I, R, pkI, pkR>)` is a hash of a tuple, corrupt only if
   every component is; `pkR^ekI` needs `lkR` or `ekI`. A session that derived the same key and
   revealed it is the test session, or its partner: the key's components fix the other half-keys,
-  by the normal forms of received half-keys (`exp_half_key`, D59), which needs the sessions'
-  exponents to be atoms; the fresh values of a rule are (D60).
+  by the normal forms of received half-keys (`exp_half_key`), which needs the sessions'
+  exponents to be atoms; the fresh values of a rule are.
 
-  Proven for this theory, not assumed (`#tamarin_disjointness`, D70): `BytesDisjoint` (design document §17, item 2).
+  Proven for this theory, not assumed (`#tamarin_disjointness`): `BytesDisjoint`.
 -/
 import Distribution.examples.csf12.KEA_plus_AdvKey_fix.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup
@@ -25,7 +25,7 @@ namespace KEA_plus_AdvKey_fix
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the messages -/
@@ -137,7 +137,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages and Diffie-Hellman values -/
 
@@ -186,7 +186,7 @@ theorem dh_right_inj (hbd : BytesDisjoint) {l x y : Bytes} (hl : l.view? AppF = 
   have := mkMult_cancel h'
   rwa [mkMult_atom (dhFactors_of_none hx), mkMult_atom (dhFactors_of_none hy)] at this
 
-/-- A received half-key `X` with `X^l = (g^l)^e` is `g^e` (D59). -/
+/-- A received half-key `X` with `X^l = (g^l)^e` is `g^e`. -/
 theorem half_key (hbd : BytesDisjoint) {X l e : Bytes} (hX : IsNormal sig X) (hl : l.view? AppF = none)
     (he : e.view? AppF = none) (h : X ^ₜ l = (pub "g" ^ₜ l) ^ₜ e) :
     X = pub "g" ^ₜ e := by
@@ -474,7 +474,7 @@ theorem pk_honest {trP : ProofTrace} {j : Nat} {p : Bytes} (h : pkOk p (trP.pref
   · exact h
   · exact (hn r (actionAt_later (Trace.erase.mono _ _ (Trace.prefix_le trP j)) hr)).elim
 
-/-- **`keaplus_initiator_key`**, proven with Bob DyLean's methodology: the component `pkR^ekI` of
+/-- **`keaplus_initiator_key`**, proven with DyLean's methodology: the component `pkR^ekI` of
     the key would be corrupt, which needs a revealed long-term or ephemeral key; or a session that
     derived the same key revealed it, which is the test session or, by the key's components, its
     partner. -/

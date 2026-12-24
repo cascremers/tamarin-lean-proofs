@@ -1,6 +1,6 @@
 /-
-  Design document §16, step 4 (D48): the lemmas `nonce_secrecy` and `injective_agree` of
-  `examples/classic/NSLPK3.spthy` (Needham-Schroeder-Lowe), proven with Bob DyLean's
+  The lemmas `nonce_secrecy` and `injective_agree` of
+  `examples/classic/NSLPK3.spthy` (Needham-Schroeder-Lowe), proven with DyLean's
   methodology. (`NSLPK3Proofs.lean` proves `nonce_secrecy` with the safety invariant.)
 
   The labels, usages and predicates:
@@ -25,7 +25,7 @@ namespace NSLPK3
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the messages -/
@@ -137,7 +137,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -554,7 +554,7 @@ theorem run_corrupt {A B : Bytes} {tr : ExecTrace} (h : (runLabel A B).IsCorrupt
   simp only [runLabel, Label.isCorrupt_join] at h
   exact h
 
-/-- **`nonce_secrecy`**, proven with Bob DyLean's methodology: `Secret(A, B, s)` gives `s` the
+/-- **`nonce_secrecy`**, proven with DyLean's methodology: `Secret(A, B, s)` gives `s` the
     label of the run between `A` and `B`, and `K(s)` would make it publishable. -/
 theorem nonce_secrecy_proof : nonce_secrecy := by
   intro tr h _ _ ⟨A, B, s, i, hi, ⟨j, hj⟩, hA, hB⟩
@@ -659,7 +659,7 @@ theorem commit_unique (hd : TraceDisjoint Fact Action) {tr : ExecTrace} (hr : tr
   subst ht
   exact (hl a b 0 0 (ta + 2) ra rb hra hrb hla hlb).1
 
-/-- **`injective_agree`**, proven with Bob DyLean's methodology: the invariant of
+/-- **`injective_agree`**, proven with DyLean's methodology: the invariant of
     `Commit(A, B, p)` gives `Running(A, B, p)` or a corrupt run label, and `Commit` is logged
     once for each `p`. -/
 theorem injective_agree_proof : injective_agree := by

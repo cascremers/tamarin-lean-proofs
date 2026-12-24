@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31, §16 (D70): `delivery_wo_order` of
+  `delivery_wo_order` of
   `examples/sapic/fast/SCADA/opc_ua_secure_conversation.spthy` (OPC UA Secure Conversation, with
   Tamarin's `reliable-channel` and `translation-progress`), on Tamarin's translation of the
   processes, without hypotheses.

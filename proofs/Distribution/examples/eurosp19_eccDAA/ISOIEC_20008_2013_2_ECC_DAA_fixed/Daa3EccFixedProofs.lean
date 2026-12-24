@@ -1,10 +1,10 @@
 /-
-  Design document §14 item 37 (D221, D222): the lemmas `weak_agreement`, `ni_agreement` and
-  `secrecy_cre` of `examples/eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.fixed.spthy`, proven with Bob
+  The lemmas `weak_agreement`, `ni_agreement` and
+  `secrecy_cre` of `examples/eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.fixed.spthy`, proven with
   DyLean's methodology, without hypotheses. (`Distribution/examples/eurosp19_eccDAA/ISOIEC_20008_2013_2_ECC_DAA_fixed/Daa2EccFixedProofs.lean` proves the theory's
   other all-traces lemmas with coarser labels.)
 
-  **Labels of `multp` (D221).** `multp` and `s` get the role `kdf`: `multp(x, y)` is corrupt if both
+  **Labels of `multp`.** `multp` and `s` get the role `kdf`: `multp(x, y)` is corrupt if both
   arguments are (the attacker multiplies what it knows), or if the protocol's part `multpL x y` is.
   That part depends on both arguments; it is corrupt for the values the protocol publishes, and for the
   credential parts that a revealed endorsement key exposes:
@@ -16,7 +16,7 @@
   * `B = multp(isk, A)` and `multp(multp(cr, isk), Q2)` of a credential `<'creI', A, B, C>` that the issuer
     issued to a platform (`Running(PS, I, …)`) whose endorsement key is revealed (`RevealEK(PS)`).
   `s(r, tsk)` is public. All other user symbols are generic nodes. The seven equations keep
-  publishability by the theory's proof (`App.attackerPublishable_obl`, D213): their right-hand sides are
+  publishability by the theory's proof (`App.attackerPublishable_obl`): their right-hand sides are
   constants, or arguments of a generic node `H2(…)`/`H4(…)` that the left-hand side shows as the first
   argument of a `multp` whose protocol part is never corrupt for that shape.
 
@@ -41,7 +41,7 @@ import TamarinDyLean.ProtocolProofs.DeepEqs
 open DY Tamarin
 open Tamarin.Notation
 
--- the printed copy (`scripts/gen_daa3_copies.py`) drops the `let` names from the `simp` lists
+-- the printed copy drops the `let` names from the `simp` lists
 set_option linter.unusedSimpArgs false
 
 namespace ISOIEC_20008_2013_2_ECC_DAA_FIXED
@@ -50,7 +50,7 @@ namespace Auth3
 
 #tamarin_proof_traces roles [("multp", .kdf), ("s", .kdf)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and predicates -/
@@ -108,7 +108,7 @@ theorem at_later {tr1 tr2 : ExecTrace} (hle : tr1 ≤ tr2) {h : Nat} {f : LFact 
   rw [hh] at this
   exact this
 
-/-- **The protocol's part of the label of `multp(x, y)`** (D221). -/
+/-- **The protocol's part of the label of `multp(x, y)`**. -/
 def multpL (x y : Bytes) : Label where
   IsCorrupt tr :=
     (SignRand tr x ∧ CredPart tr y) ∨
@@ -312,7 +312,7 @@ instance actInv : ActInv Action where
   DY.PersistentGlobalState.State (Tamarin.LFact Fact),
   DY.ProtocolEvent (Tamarin.RuleInstance Action)
 
-/-- The theory's seven equations (D212), which the proof shows to keep publishability (D213). -/
+/-- The theory's seven equations, which the proof shows to keep publishability. -/
 def userEq (r : Semantics.RRule) : Bool :=
   match r.lhs with
   | .app f _ => ["verifyMAC", "calcU", "verifyCre", "verifyBlindCre", "calcR1", "calcR2", "checkAnon"].contains f
@@ -328,7 +328,7 @@ instance : BPDrop := ⟨fun _ _ => Or.inl rfl⟩
 
 theorem blindSyms_eqO : ((sig.keep (fun r => !userEq r)).keep keepDeep).blindSyms = [] := by decide
 
-/-! ### The seven equations keep publishability (D213's obligation) -/
+/-! ### The seven equations keep publishability -/
 
 theorem isFresh_node (f : String) (args : List Bytes) : isFresh (node f args) = false := by
   simp [isFresh, bytes_disjoint.rnd_node]

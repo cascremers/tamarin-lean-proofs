@@ -1,10 +1,10 @@
 /-
-  Design document §16 (D70): `Loop_Start`, `Loop_Success_ord` and `Loop_charn` of
+  `Loop_Start`, `Loop_Success_ord` and `Loop_charn` of
   `examples/loops/Minimal_HashChain.spthy`, without hypotheses.
 
   `Check0` stores a token `Loop(lid, kOrig, kOrig)` for its fresh `lid`; `Check` consumes
   `Loop(lid, k, kOrig)` and stores `Loop(lid, f(k), kOrig)`, logging `Loop(lid, k, kOrig)`; `Success`
-  consumes the token. As in `LoopMinimalLoopProofs.lean`: `Check0` comes before every token of
+  consumes the token. As in `Distribution/examples/loops/Minimal_Loop_Example/Proofs.lean`: `Check0` comes before every token of
   `lid`, with the same `kOrig` (induction on the token's position), and the tokens form one chain
   (`chain_order`, with `Linear`). So `Success` comes after every `Check`, and the first `Check`, the
   one that consumed `Check0`'s token, logged `Loop(lid, kOrig, kOrig)`.

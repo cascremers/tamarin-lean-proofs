@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `countervalue_uniqueness` of `examples/jcs18/dnp3.spthy`, without hypotheses.
+  `countervalue_uniqueness` of `examples/jcs18/dnp3.spthy`, without hypotheses.
 
   `Initial_key_pre_distribution` stores `L_Counter(~uid, '0')` and `L_Counter(~oid, '0')` for fresh
   `~uid`, `~oid`; `CountUp` consumes `L_Counter(~id, val)` and stores `L_Counter(~id, h(val))`. Stored

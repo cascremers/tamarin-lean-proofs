@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70, D71): `Key_UsageImpliesInitialization`, `IV_Uniqueness` and
+  `Key_UsageImpliesInitialization`, `IV_Uniqueness` and
   `Counter_Monotonicity` of `examples/csf19-wrapping/gcm.spthy`, without hypotheses.
 
   Every rule that uses a key reads a stored `!Store(device, h, key, lvl)`, whose step logged
@@ -8,7 +8,7 @@
   between a fact and the step that consumes it (`no_overlap`), and every value is a union of ones,
   `U (n + 1)`, one more at each step. So later steps of a device hold larger counters (`grows`,
   `le_val`): the initialisation vectors `<…, device, ctr>` of two steps differ, and a later
-  `DCtrIs` value is an earlier one plus a union of ones, normal as the guards require (D71).
+  `DCtrIs` value is an earlier one plus a union of ones, normal as the guards require.
 -/
 import Distribution.examples.csf19_wrapping.gcm.Theory
 import TamarinDyLean.ProtocolProofs.Multiset

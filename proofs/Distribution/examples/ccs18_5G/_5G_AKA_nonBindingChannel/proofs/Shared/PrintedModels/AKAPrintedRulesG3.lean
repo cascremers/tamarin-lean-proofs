@@ -1,5 +1,5 @@
 /-
-  Design document §16: the obligations of the SEAF rules of the printed 5G AKA model
+  The obligations of the SEAF rules of the printed 5G AKA model
   (`AKAPrintedInvSetup.lean`): `seaf_receive_attachReq_send_air`, `seaf_receive_aia_send_authReq`,
   `seaf_receive_authResp_send_ac`, `seaf_receive_aca` and `seaf_key_confirmation_check`.
 -/

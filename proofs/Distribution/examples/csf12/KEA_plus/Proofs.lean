@@ -1,6 +1,6 @@
 /-
-  Design document §16 (D61): `keaplus_initiator_key` and `keaplus_responder_key` of
-  `examples/csf12/KEA_plus.spthy` (KEA+, the core security notion), proven with Bob DyLean's
+  `keaplus_initiator_key` and `keaplus_responder_key` of
+  `examples/csf12/KEA_plus.spthy` (KEA+, the core security notion), proven with DyLean's
   methodology.
 
   The labels: long-term keys are corrupt once `LtkRev` of their agent is logged, ephemeral
@@ -12,7 +12,7 @@
   `ekI` are both secret, and it was publishable when received, so one of them is corrupt. Long-term
   keys and ephemeral exponents that are not corrupt are distinct, by their usages.
 
-  Proven for this theory, not assumed (`#tamarin_disjointness`, D70): `BytesDisjoint` (design document §17, item 2).
+  Proven for this theory, not assumed (`#tamarin_disjointness`): `BytesDisjoint`.
 -/
 import Distribution.examples.csf12.KEA_plus.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup
@@ -25,7 +25,7 @@ namespace KEA_plus
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the messages -/
@@ -123,7 +123,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages and Diffie-Hellman values -/
 
@@ -172,7 +172,7 @@ theorem dh_right_inj (hbd : BytesDisjoint) {l x y : Bytes} (hl : l.view? AppF = 
   have := mkMult_cancel h'
   rwa [mkMult_atom (dhFactors_of_none hx), mkMult_atom (dhFactors_of_none hy)] at this
 
-/-- A received half-key `X` with `X^l = (g^l)^e` is `g^e` (D59). -/
+/-- A received half-key `X` with `X^l = (g^l)^e` is `g^e`. -/
 theorem half_key (hbd : BytesDisjoint) {X l e : Bytes} (hX : IsNormal sig X) (hl : l.view? AppF = none)
     (he : e.view? AppF = none) (h : X ^ₜ l = (pub "g" ^ₜ l) ^ₜ e) :
     X = pub "g" ^ₜ e := by
@@ -515,7 +515,7 @@ theorem pub_two_atoms {trP : ProofTrace} {j : Nat} {e0 p q : Bytes}
   rw [label_trP hw] at hc
   exact (dhPart_corrupt_two (exp_corrupt_iff.1 hc).2 hpq hfp hfq).elim hcp hcq
 
-/-- **`keaplus_initiator_key`**, proven with Bob DyLean's methodology: the component `(g^lkR)^ekI`
+/-- **`keaplus_initiator_key`**, proven with DyLean's methodology: the component `(g^lkR)^ekI`
     of the key would be corrupt, which needs a revealed long-term or ephemeral key; or a session
     that derived the same key revealed it, which is the test session or, by the key's components and
     the labels of the received half-keys, its partner. -/

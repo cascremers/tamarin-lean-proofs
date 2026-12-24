@@ -2,7 +2,7 @@ import Distribution.examples.csf26_ac.Shared.ACAletheaVotMalSAbstainProofs
 import Distribution.examples.csf26_ac.Shared.Correspondence.ACAletheaVotMalSAbstain
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.csf26_ac.Shared.ACAletheaVotMalSAbstainProofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.csf26_ac.Shared.ACAletheaVotMalSAbstainProofs` as statements of Tamarin's trace semantics. -/
 
 /-- `alethea_votingphase_malS_abstain.Universal_VerProofV_v1` of `examples/csf26-ac/fast/alethea_votingphase_malS_abstain.spthy`, `examples/csf26-ac/multiset-UD/csf18-alethea/alethea_votingphase_malS_abstain.spthy` holds in Tamarin's trace semantics. -/
 theorem alethea_votingphase_malS_abstain.Universal_VerProofV_v1.holds :

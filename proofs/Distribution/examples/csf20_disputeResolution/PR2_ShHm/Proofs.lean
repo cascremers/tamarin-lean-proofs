@@ -1,8 +1,8 @@
 /-
-  Design document §16, dispute resolution (D55): the lemma `AuthP` of
+  The lemma `AuthP` of
   `examples/csf20-disputeResolution/PR2_ShHm.spthy` (protocol PR2 with an honest server and a
-  malicious voter, modelled by the attacker), proven with Bob DyLean's methodology, as for
-  `PR2_ShHh` (`PR2ShHhProofs.lean`), without the voter's rules: only `P` logs `Pub`, with
+  malicious voter, modelled by the attacker), proven with DyLean's methodology, as for
+  `PR2_ShHh` (`../PR2_ShHh/Proofs.lean`), without the voter's rules: only `P` logs `Pub`, with
   `Receive_U`. `AuthP` needs that `S_1` runs once (`TraceDisjoint`).
 -/
 import Distribution.examples.csf20_disputeResolution.PR2_ShHm.Theory
@@ -16,7 +16,7 @@ namespace PR2_ShHm
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 instance preds : AppPreds where
@@ -84,7 +84,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -343,7 +343,7 @@ theorem pub_received {trP : ProofTrace} (hinv : trP.Invariant) {hres : Restricti
   obtain ⟨j', hj'⟩ := hres.1 Q S b j ⟨rj, hrj, hs⟩
   exact ⟨j', Q, S, hj'⟩
 
-/-- **`AuthP`**, proven with Bob DyLean's methodology: a recorded ballot and a published
+/-- **`AuthP`**, proven with DyLean's methodology: a recorded ballot and a published
     ballot were both received by `S_1`, which runs once. -/
 theorem AuthP_proof : AuthP := by
   have hd : TraceDisjoint Fact Action := trace_disjoint

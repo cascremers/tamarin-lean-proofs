@@ -1,5 +1,5 @@
 /-
-  Design document §16: the invariant of `AKABindFixInvSetup.lean` holds on every trace of
+  The invariant of `AKABindFixInvSetup.lean` holds on every trace of
   `examples/ccs18-5G/5G-AKA-bindingChannel/5G_AKA_fix.spthy` (each rule keeps it: `AKABindFixRules1`,
   `AKABindFixRules2`), and the lemma `anonymous_injectiveagreement_ue_seaf_kseaf_noKeyRev_noChanRev` follows
   from it and the bookkeeping lemma `sqn_ue_unique`.

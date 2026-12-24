@@ -1,9 +1,9 @@
 /-
-  Design document §16 (D70, D75): `secrecy_session_key` and
+  `secrecy_session_key` and
   `nonInjectiveAgreementChallenge_Initiator_Acompro` of `examples/idbased/BP_ABSTRACT_IBE_toyExample.spthy`,
-  proven with Bob DyLean's methodology, without hypotheses. The theory's equation
+  proven with DyLean's methodology, without hypotheses. The theory's equation
   `iddec(idenc(m, IBPub(A, GetIBMasterPublicKey(msk))), IBPriv(A, msk)) = m` gives `idenc` the role
-  `ibe` (identity-based encryption, D75): a ciphertext is public, and its invariant asks that the
+  `ibe` (identity-based encryption): a ciphertext is public, and its invariant asks that the
   plaintext's label flows to the label of the user key `IBPriv(A, msk)` and the encryption predicate,
   or a publishable plaintext.
 
@@ -24,7 +24,7 @@ namespace BP_ABSTRACT_IBE_toyExample
 
 #tamarin_proof_traces roles [("IBPriv", Tamarin.Role.kdf), ("GetIBMasterPublicKey", Tamarin.Role.kdf)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels and predicates -/
@@ -126,7 +126,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 /-! ## The equation and the roles -/

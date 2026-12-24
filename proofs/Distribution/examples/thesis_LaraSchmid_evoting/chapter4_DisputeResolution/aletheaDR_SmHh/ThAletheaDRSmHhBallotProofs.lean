@@ -1,6 +1,6 @@
 /-
-  Design document §16 (D70): the lemmas `secretSskD`, `ballotsFromVoters`, `Uniqueness` and
-  `EligVerif_DR` of `examples/thesis-LaraSchmid-evoting/chapter4_DisputeResolution/aletheaDR_SmHh.spthy`, proven with Bob DyLean's methodology, without hypotheses.
+  The lemmas `secretSskD`, `ballotsFromVoters`, `Uniqueness` and
+  `EligVerif_DR` of `examples/thesis-LaraSchmid-evoting/chapter4_DisputeResolution/aletheaDR_SmHh.spthy`, proven with DyLean's methodology, without hypotheses.
 
   Labels as for `secretSskD`: the long-term keys of `X` are corrupt iff `X = 'S'`. The device
   `'D1'` sends its ballot `sg(m, sskD1)` to the voter over the secure channel, where it need not be
@@ -22,7 +22,7 @@ namespace aletheaDR_SmHh
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-- `m = encp(v, r, p)` for a vote `v` that the voter `'H1'` sent. -/
@@ -166,7 +166,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 theorem hpk (x : Bytes) : pk(x) = node "pk" [x] := app_free sig_known rfl (by decide)
@@ -703,7 +703,7 @@ theorem skd_unique {tr : ExecTrace} (h : tr.Reachable transition) (hos : OneSetu
     rw [← h2]; simp [Rule.instAt, mkInstance, Setup]
   simpa [Rule.instAt, mkInstance, Setup] using hm
 
-/-- **`secretSskD`**, proven with Bob DyLean's methodology: a known device key has a corrupt
+/-- **`secretSskD`**, proven with DyLean's methodology: a known device key has a corrupt
     label, `ltkLabel 'D1'`, so `'D1' = 'S'`. -/
 theorem secretSskD_proof : secretSskD := by
   intro tr h _ _ sskD i hi ⟨j, hj⟩
@@ -714,7 +714,7 @@ theorem secretSskD_proof : secretSskD := by
     ← label_trP (Bytes.wellFormed_of_invariant _ _ hki), hkl] at hc
   exact pub_ne (by decide) hc
 
-/-- **`ballotsFromVoters`**, proven with Bob DyLean's methodology: the server's ballot is
+/-- **`ballotsFromVoters`**, proven with DyLean's methodology: the server's ballot is
     publishable and signed with the device key, so the voter forwarded it. -/
 theorem ballotsFromVoters_proof : ballotsFromVoters := by
   intro tr h _ hres S b i hi
@@ -725,7 +725,7 @@ theorem ballotsFromVoters_proof : ballotsFromVoters := by
   obtain rfl := skd_unique h hres.2.2.2.2.1 (actionAt_prefix hk).2 (actionAt_prefix hk').2
   exact ⟨pub "H1", S', j, (actionAt_prefix hc).2⟩
 
-/-- **`Uniqueness`**, proven with Bob DyLean's methodology: without the `Faulty` disjuncts, the
+/-- **`Uniqueness`**, proven with DyLean's methodology: without the `Faulty` disjuncts, the
     posted ballot is signed with the device key (`BB_pskDs` of `Setup`), and it is publishable, so
     the voter `'H1'` forwarded it (`Send`); `Setup` logs `BB_H` and `CastByCorresp`. -/
 theorem Uniqueness_proof : Uniqueness := by
@@ -756,7 +756,7 @@ theorem Uniqueness_proof : Uniqueness := by
       ← label_trP (Bytes.wellFormed_of_invariant _ _ hki), hkl] at hc
     exact pub_ne (by decide) hc
 
-/-- **`EligVerif_DR`**, proven with Bob DyLean's methodology: the auditor's step checked the
+/-- **`EligVerif_DR`**, proven with DyLean's methodology: the auditor's step checked the
     zero-knowledge proof for the posted ballot `sg(encp(xa, ra, pk(sk)), sskDa)` under the device key
     from the board; the ballot is publishable, so the voter forwarded it, and it encrypts the
     voter's vote `xa`, which the `BB` step tallied. -/

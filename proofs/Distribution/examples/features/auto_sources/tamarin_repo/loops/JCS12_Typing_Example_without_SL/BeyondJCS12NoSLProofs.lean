@@ -1,9 +1,8 @@
 /-
-  Beyond Tamarin (improvement item 20, D268): `Client_auth` of
+  `Client_auth` of
   `examples/features/auto-sources/tamarin-repo/loops/JCS12_Typing_Example-without-SL.spthy`, which
   Tamarin does not decide within the corpus's limits without the sources lemma
-  (`results/replay.tsv` status `tamarin-timeout`), proven without hypotheses (D70); listed in
-  the historical `beyond.tsv` inventory (coverage counts the lemmas that Tamarin decides, D80). A copy of the theory
+  (`results/replay.tsv` status `tamarin-timeout`), proven without hypotheses. A copy of the theory
   is needed because a separate proof establishes `Client_session_key_secrecy` of the same theory with
   invariants that do not record the server's `ReceivedKey` (`JCS12TypingExampleNoSLProofs`).
 
@@ -387,7 +386,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`Client_session_key_secrecy`**, proven with Bob DyLean's methodology: `K(k)` at `j` makes
+/-- **`Client_session_key_secrecy`**, proven with DyLean's methodology: `K(k)` at `j` makes
     `k` publishable on the prefix before `j`, so `C`'s or `S`'s long-term key was revealed
     before `j`. -/
 theorem Client_session_key_secrecy_proof : Client_session_key_secrecy := by
@@ -412,7 +411,7 @@ theorem Client_session_key_secrecy_proof : Client_session_key_secrecy := by
   · obtain ⟨hlt, hr'⟩ := actionAt_prefix hr
     exact .inl ⟨r, hr', hlt⟩
 
-/-- **`Client_auth`**, proven with Bob DyLean's methodology: the client's `k` came back under its
+/-- **`Client_auth`**, proven with DyLean's methodology: the client's `k` came back under its
     key from a server that logged `ReceivedKey(C, S, k)`, or the key is corrupt before `i`, so
     `S`'s or `C`'s long-term key was revealed before `i`. -/
 theorem Client_auth_proof : Client_auth := by

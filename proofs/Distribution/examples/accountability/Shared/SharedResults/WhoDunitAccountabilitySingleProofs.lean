@@ -2,7 +2,7 @@ import Distribution.examples.accountability.Shared.WhoDunitAccountabilitySingleP
 import Distribution.examples.accountability.Shared.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.accountability.Shared.WhoDunitAccountabilitySingleProofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.accountability.Shared.WhoDunitAccountabilitySingleProofs` as statements of Tamarin's trace semantics. -/
 
 /-- `WhoDunit.acc_blamed_single` of `examples/accountability/csf21-acc-unbounded/previous/whodunit.spthy`, `examples/accountability/masters-thesis-morio/WhoDunit.spthy` holds in Tamarin's trace semantics. -/
 theorem WhoDunit.acc_blamed_single.holds :

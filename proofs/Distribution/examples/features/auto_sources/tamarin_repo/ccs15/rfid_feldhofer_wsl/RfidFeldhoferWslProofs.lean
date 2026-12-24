@@ -3,7 +3,7 @@
    `ccs15/rfid-feldhofer` only in a lemma that is commented out (the rules are the same). -/
 /-
   `ccs15/rfid-feldhofer` (diff mode): Lean proves `Observational_equivalence`, which Tamarin
-  verifies in 383 steps (decision D104).
+  verifies in 383 steps.
 
   The two sides differ in which key of a setup the reader and the tag use: on the left both use
   the first key `~k1`, on the right both use the second key `~k2` (the reader's pattern
@@ -17,7 +17,7 @@
   each setup (`keys`: the setups' indices). The renaming grows with each setup; existing values
   are young (their fresh values are older than the new keys), so it does not change them
   (`Ren.mono`). The environment's view holds the same network messages on both sides (the same
-  entries `vs`, D291, D292), so the views correspond under the renaming too, and the
+  entries `vs`), so the views correspond under the renaming too, and the
   environment's recipes commute with it (`ren_eval`, `ren_test`, `TamarinDyLean/Diff/Rename.lean`).
 -/
 import Distribution.examples.features.auto_sources.tamarin_repo.ccs15.rfid_feldhofer_wsl.Theory

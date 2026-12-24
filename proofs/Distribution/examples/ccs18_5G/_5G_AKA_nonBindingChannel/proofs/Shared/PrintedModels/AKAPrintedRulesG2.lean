@@ -1,5 +1,5 @@
 /-
-  Design document §16: the rule obligations of the UE rules of 5G AKA (the printed copies of
+  The rule obligations of the UE rules of 5G AKA (the printed copies of
   `examples/ccs18-5G/5G-AKA-nonBindingChannel`), for the invariant of `AKAPrintedInvSetup.lean`:
   `ue_send_attachReq`, `ue_receive_authReq_freshness_success_send_authResp`,
   `ue_receive_authReq_fail_freshness_send_sync_failure` and `ue_key_confirmation`.

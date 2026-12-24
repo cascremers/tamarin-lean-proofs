@@ -1,14 +1,14 @@
 /-
-  Design document §14 item 38 (D204, D205): `lesser_senc_secret` of
+  `lesser_senc_secret` of
   `examples/csf26-ac/multiset-UD/multiset/counter.spthy` (and its identical copy in `fast/`), the copy
-  whose multiset union is the user-defined AC symbol `add`, with Bob DyLean's labels: the proof of
-  `Distribution/examples/features/multiset/counter/MultisetCounterDYProofs.lean` ported (`scripts/port_ac_multiset.py`), with the label
+  whose multiset union is the user-defined AC symbol `add`, with DyLean's labels: the proof of
+  `Distribution/examples/features/multiset/counter/MultisetCounterDYProofs.lean` ported, with the label
   theory for user multisets (`TamarinDyLean/ProtocolProofs/ACLabels.lean`: `KnownEqsAC`, `App.attackerPublishableAC`)
   in place of `#tamarin_proof_invariant`'s `KnownEqs`. The original's description follows.
 -/
 /-
-  Design document §16 (D70): the lemma `lesser_senc_secret` of `examples/features/multiset/counter.spthy`,
-  proven with Bob DyLean's methodology, without hypotheses.
+  The lemma `lesser_senc_secret` of `examples/features/multiset/counter.spthy`,
+  proven with DyLean's methodology, without hypotheses.
 
   The counter's key `s` is secret, and the protocol encrypts under it only counter values, which
   are `'1'` or multiset unions, never hashes: the encryption predicate says that the plaintext is
@@ -61,7 +61,7 @@ instance actInv : ActInv Action where
     | _ => True
 
 -- `#tamarin_proof_invariant`, with `KnownEqsAC` for the user multiset `add` (`KnownEqs` excludes user AC
--- symbols; design document §14 item 38, D205)
+-- symbols)
 #combine +toplevel into Trace.Invariant, Trace.publishable_of_baseAttackerKnows from
   DY.Network, DY.Random,
   DY.PersistentGlobalState.State (Tamarin.LFact Fact),
@@ -164,7 +164,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`lesser_senc_secret`**, proven with Bob DyLean's methodology: an encryption under a counter's
+/-- **`lesser_senc_secret`**, proven with DyLean's methodology: an encryption under a counter's
     key that the attacker knows was made by the protocol (the key is secret), so its plaintext is
     no hash; so the premise never holds. -/
 theorem lesser_senc_secret_proof : lesser_senc_secret := by

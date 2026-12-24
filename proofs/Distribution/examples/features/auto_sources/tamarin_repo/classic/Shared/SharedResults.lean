@@ -2,7 +2,7 @@ import Distribution.examples.features.auto_sources.tamarin_repo.classic.Shared.B
 import Distribution.examples.features.auto_sources.tamarin_repo.classic.Shared.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.features.auto_sources.tamarin_repo.classic.Shared.BeyondNSLPK3UntaggedNoSLProofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.features.auto_sources.tamarin_repo.classic.Shared.BeyondNSLPK3UntaggedNoSLProofs` as statements of Tamarin's trace semantics. -/
 
 /-- `NSLPK3_untagged.nonce_secrecy` of `examples/features/auto-sources/tamarin-repo/classic/NSLPK3_untagged-without-SL-manual.spthy`, `examples/features/auto-sources/tamarin-repo/classic/NSLPK3_untagged-without-SL.spthy` holds in Tamarin's trace semantics. -/
 theorem NSLPK3_untagged.nonce_secrecy.holds :

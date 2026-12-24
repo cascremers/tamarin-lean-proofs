@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D70): the lemma `Client_session_key_secrecy` of
+  The lemma `Client_session_key_secrecy` of
   `examples/features/auto-sources/tamarin-repo/loops/JCS12_Typing_Example-without-SL.spthy`, proven
-  with Bob DyLean's methodology, without hypotheses.
+  with DyLean's methodology, without hypotheses.
 
   The client sends a fresh `k` encrypted with `'1'` and its name under the server's public key;
   the server decrypts with explicit destructors and returns `k` with `'2'` under the public key
@@ -337,7 +337,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`Client_session_key_secrecy`**, proven with Bob DyLean's methodology: `K(k)` at `j` makes
+/-- **`Client_session_key_secrecy`**, proven with DyLean's methodology: `K(k)` at `j` makes
     `k` publishable on the prefix before `j`, so `C`'s or `S`'s long-term key was revealed
     before `j`. -/
 theorem Client_session_key_secrecy_proof : Client_session_key_secrecy := by

@@ -1,13 +1,12 @@
 /-
-  Beyond Tamarin (improvement item 20, D267): `countervalue_uniqueness` of `examples/jcs18/dnp3-proven.spthy`, the copy of `examples/jcs18/dnp3.spthy` that
+  `countervalue_uniqueness` of `examples/jcs18/dnp3-proven.spthy`, the copy of `examples/jcs18/dnp3.spthy` that
   Tamarin printed with its proofs (functions instead of builtins, `let`s expanded, conjunctions
   nested to the left), on which Tamarin times out within the corpus's limits (`results/replay.tsv`
   status `tamarin-timeout`; it verifies these lemmas of the original). The proof of `Distribution/examples/jcs18/dnp3/Dnp3Proofs.lean`,
-  unchanged except for the import, the namespace and the left-nested premise. Without hypotheses
-  (D70); listed in the historical `beyond.tsv` inventory. The original's description follows.
+  unchanged except for the import, the namespace and the left-nested premise. Without hypotheses. The original's description follows.
 -/
 /-
-  Design document §16 (D70): `countervalue_uniqueness` of `examples/jcs18/dnp3.spthy`, without hypotheses.
+  `countervalue_uniqueness` of `examples/jcs18/dnp3.spthy`, without hypotheses.
 
   `Initial_key_pre_distribution` stores `L_Counter(~uid, '0')` and `L_Counter(~oid, '0')` for fresh
   `~uid`, `~oid`; `CountUp` consumes `L_Counter(~id, val)` and stores `L_Counter(~id, h(val))`. Stored

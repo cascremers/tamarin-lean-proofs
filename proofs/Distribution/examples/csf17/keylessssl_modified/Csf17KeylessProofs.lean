@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `invariant_sources` and `nonces_unique` of
+  `invariant_sources` and `nonces_unique` of
   `examples/csf17/keylessssl-modified.spthy`, without hypotheses.
 
   `St_C(id, ltkA, pkB, …)` is stored by `BindState_C` (logging `F_InvariantSource_C(id, ltkA, pkB)`, with

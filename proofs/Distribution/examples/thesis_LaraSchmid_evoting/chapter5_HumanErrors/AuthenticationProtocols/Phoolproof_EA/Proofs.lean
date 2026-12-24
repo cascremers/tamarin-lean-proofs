@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D70): the lemma `device_authentication` of
+  The lemma `device_authentication` of
   `thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Phoolproof_EA.spthy`,
-  proven with Bob DyLean's methodology, without hypotheses.
+  proven with DyLean's methodology, without hypotheses.
 
   The server signs a fresh challenge `chall` (`S_3`, logging `Sstart(S)`); the device of its human
   signs `<idH, chall>` with its long-term key (`D_5`, logging `D(D)`); the server checks it (`S_7`)
@@ -751,7 +751,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`device_authentication`**, proven with Bob DyLean's methodology: the device signed the
+/-- **`device_authentication`**, proven with DyLean's methodology: the device signed the
     server's challenge after it was generated, so after `Sstart(S)`. -/
 theorem device_authentication_proof : device_authentication := by
   intro tr h _ _ S k hk

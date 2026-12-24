@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D70): the lemmas `Client_session_key_secrecy` and `Client_auth` of
+  The lemmas `Client_session_key_secrecy` and `Client_auth` of
   `examples/loops/JCS12_Typing_Example.spthy` (the version whose server checks the client's name
-  with `_restrict`), proven with Bob DyLean's methodology, without hypotheses: the proof of the copy
+  with `_restrict`), proven with DyLean's methodology, without hypotheses: the proof of the copy
   in `auto-sources` (`Distribution/examples/features/auto_sources/tamarin_repo/loops/JCS12_Typing_Example/Proofs.lean`), whose text differs only in a `let`
   and the position of the restriction among the actions.
 
@@ -423,7 +423,7 @@ theorem corrupt_reveal {trP : ProofTrace} (hres : Restr_Serv_1_1 trP.erase) {C S
     exact .inl ⟨r, hr', hlt⟩
   · exact (hne (hres x y r (actionAt_prefix hr).2)).elim
 
-/-- **`Client_session_key_secrecy`**, proven with Bob DyLean's methodology: `K(k)` at `j` makes
+/-- **`Client_session_key_secrecy`**, proven with DyLean's methodology: `K(k)` at `j` makes
     `k` publishable on the prefix before `j`, so `C`'s or `S`'s long-term key was revealed
     before `j` (the restriction excludes the violating server steps). -/
 theorem Client_session_key_secrecy_proof : Client_session_key_secrecy := by
@@ -441,7 +441,7 @@ theorem Client_session_key_secrecy_proof : Client_session_key_secrecy := by
   rw [e2, ← e1, hkl] at hflow
   exact corrupt_reveal hres.1 (corrupt_of_canFlow hflow)
 
-/-- **`Client_auth`**, proven with Bob DyLean's methodology: the client's `k` came back under its
+/-- **`Client_auth`**, proven with DyLean's methodology: the client's `k` came back under its
     key from a server that logged `ReceivedKey(C, S, k)`, or the key is corrupt before `i`. -/
 theorem Client_auth_proof : Client_auth := by
   intro tr h _ hres _ C S k i hi

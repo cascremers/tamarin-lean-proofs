@@ -1,6 +1,6 @@
 /-
-  Design document §16 (D70): the lemma `lesser_senc_secret` of `examples/features/multiset/counter.spthy`,
-  proven with Bob DyLean's methodology, without hypotheses.
+  The lemma `lesser_senc_secret` of `examples/features/multiset/counter.spthy`,
+  proven with DyLean's methodology, without hypotheses.
 
   The counter's key `s` is secret, and the protocol encrypts under it only counter values, which
   are `'1'` or multiset unions, never hashes: the encryption predicate says that the plaintext is
@@ -136,7 +136,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`lesser_senc_secret`**, proven with Bob DyLean's methodology: an encryption under a counter's
+/-- **`lesser_senc_secret`**, proven with DyLean's methodology: an encryption under a counter's
     key that the attacker knows was made by the protocol (the key is secret), so its plaintext is
     no hash; so the premise never holds. -/
 theorem lesser_senc_secret_proof : lesser_senc_secret := by

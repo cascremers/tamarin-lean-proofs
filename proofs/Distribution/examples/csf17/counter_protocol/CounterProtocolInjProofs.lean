@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `injectivity` of `examples/csf17/counter-protocol.spthy`, from the
+  `injectivity` of `examples/csf17/counter-protocol.spthy`, from the
   origin lemmas and `Linear`, without hypotheses.
 
   Every `Injectivity(id, a, b)` is logged by a step of a session's state chain, which consumes a

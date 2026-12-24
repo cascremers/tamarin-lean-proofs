@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D70): the lemma `Responder_secrecy` of
+  The lemma `Responder_secrecy` of
   `examples/features/auto-sources/tamarin-repo/loops/Minimal_Typing_Example.spthy`, proven with
-  Bob DyLean's methodology, without hypotheses.
+  DyLean's methodology, without hypotheses.
 
   The shared keys are fresh values `k` (`!Key(k)`), revealed by `Rev(k)`. The labels, usages and
   predicates:
@@ -204,7 +204,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`Responder_secrecy`**, proven with Bob DyLean's methodology: `K(sec)` makes `sec`
+/-- **`Responder_secrecy`**, proven with DyLean's methodology: `K(sec)` makes `sec`
     publishable, so its label, the key's, is corrupt: `Rev(key)` is logged. -/
 theorem Responder_secrecy_proof : Responder_secrecy := by
   intro tr h _ _ sec key i j ⟨hi, hj⟩

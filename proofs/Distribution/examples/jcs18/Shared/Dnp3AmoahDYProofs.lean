@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D70): the lemmas `update_key_sourced` and `sessionkeys_sourced` of
+  The lemmas `update_key_sourced` and `sessionkeys_sourced` of
   `examples/jcs18/dnp3-amoah-attack.spthy` (and its copy in `ESORICS-symmetric-only`), proven with
-  Bob DyLean's methodology, without hypotheses: the invariants and proofs of `dnp3.spthy`'s
+  DyLean's methodology, without hypotheses: the invariants and proofs of `dnp3.spthy`'s
   (`Distribution/examples/jcs18/ESORICS_symmetric_only/dnp3/Dnp3SymmDYProofs.lean` before its ASDU lemmas), with the model's variable names. The
   model's aggressive-mode MACs lack the `'amode'` tag (Amoah's attack); these lemmas do not depend
   on it.
@@ -14,7 +14,7 @@
   An authority key's usage names it; an update key's usage names it, its link `l` and the link's
   pairing `(AK, USR, OSID)` (`ukUsage`, with `RuleInvU`). A link records its pairing through the
   actions `Unique(<AK, USR, OSID>)` and `Distinct(USR, OSID)` of its initial step, of which it is the
-  fresh value of the position before (`pairing`, D62); a user's or outstation's link is the fresh
+  fresh value of the position before (`pairing`); a user's or outstation's link is the fresh
   value six (five) positions after its identifier. The encryption predicate of an authority key
   says that `<USR, uk, cd>` carries an update key of a link of a pairing `(AK, USR, o)`; that of an
   update key says that `<c, m, s>` carries session keys whose labels name it and that the key's link
@@ -37,7 +37,7 @@ namespace DNP3_incorrect
 
 #tamarin_proof_traces roles [("hmac", Tamarin.Role.macR)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and predicates -/
@@ -87,7 +87,7 @@ theorem ak_ne_uk {A K l a u o : Bytes} (h : akUsage A = ukUsage K l a u o) : Fal
 theorem akUsage_inj {A A' : Bytes} (h : akUsage A = akUsage A') : A = A' := by
   simp only [akUsage, Usage.mk.injEq, Option.some.injEq, true_and] at h; exact h
 
-/-- The fresh value `n` positions after the fresh value `v` (D62). -/
+/-- The fresh value `n` positions after the fresh value `v`. -/
 def shiftFresh (v : Bytes) (n : Nat) : Bytes :=
   match v.view? Random.BytesPart.Functor with
   | some r => freshAt (r.timestamp + n)
@@ -97,7 +97,7 @@ theorem shiftFresh_freshAt (t n : Nat) : shiftFresh (freshAt t) n = freshAt (t +
   simp [shiftFresh, freshAt, BytesView.view?_pack]
 
 /-- The link `l` of the pairing `(a, u, o)`: its initial step logged `Unique(<a, u, o>)` and
-    `Distinct(u, o)`, and `l` is the fresh value of the position before that step (D62). -/
+    `Distinct(u, o)`, and `l` is the fresh value of the position before that step. -/
 def pairing (l a u o : Bytes) (tr : ExecTrace) : Prop :=
   ∃ j, ActionAt tr j (LAction.user (Action.Unique ⟪a, u, o⟫)) ∧
     ActionAt tr j (LAction.user (Action.Distinct u o)) ∧ l = freshAt (j - 1)
@@ -165,7 +165,7 @@ theorem ukI_key {k l a u o : Bytes} {tr : ProofTrace} (h : ukI k l a u o tr) : u
   ⟨Bytes.wellFormed_of_invariant _ _ h.1, h.2.1, h.2.2.1, h.2.2.2.1, h.2.2.2.2⟩
 
 /-- The link of a user `uid` and of an outstation `oid`: the fresh value six (five) positions later in
-    their initial step (D62). -/
+    their initial step. -/
 abbrev linkU (uid : Bytes) : Bytes := shiftFresh uid 6
 abbrev linkO (oid : Bytes) : Bytes := shiftFresh oid 5
 
@@ -290,7 +290,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 theorem ukUsage_inj {K l a u o K' l' a' u' o' : Bytes} (h : ukUsage K l a u o = ukUsage K' l' a' u' o') :
@@ -1091,7 +1091,7 @@ theorem uk_not_corrupt {trP : ProofTrace} {i : Nat} {uk : Bytes}
   · exact hnor ⟨r, (actionAt_prefix hr).2, (actionAt_prefix hr).1⟩
   · exact hnoak ⟨ak, r, (actionAt_prefix hr).2⟩
 
-/-- **`update_key_sourced`**, proven with Bob DyLean's methodology: an update key that a step uses
+/-- **`update_key_sourced`**, proven with DyLean's methodology: an update key that a step uses
     for its link is the update key of a link of the same pairing (the user's own, or, for an
     outstation, the one it received under its authority key, whose MAC names the pairing's
     outstation or user), unless it is corrupt; the restrictions make the two links one. -/
@@ -1106,7 +1106,7 @@ theorem update_key_sourced_proof : update_key_sourced := by
     rw [Trace.erase_prefix] at hj
     exact ⟨j, (actionAt_prefix hj).1, (actionAt_prefix hj).2⟩
 
-/-- **`sessionkeys_sourced`**, proven with Bob DyLean's methodology: session keys that an outstation
+/-- **`sessionkeys_sourced`**, proven with DyLean's methodology: session keys that an outstation
     received under its update key were made for the update key's link (the encryption predicate of
     an update key names its link's `NewSKs`), unless the update key is corrupt; that link is the
     outstation's by the restrictions. -/

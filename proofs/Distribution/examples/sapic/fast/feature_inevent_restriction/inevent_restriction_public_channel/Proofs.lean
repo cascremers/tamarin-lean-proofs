@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31 (D99): `test` of
+  `test` of
   `examples/sapic/fast/feature-inevent-restriction/inevent-restriction-public-channel.spthy`, on
   Tamarin's translation of the process `event A(); in('a'); event B()`.
 

@@ -1,7 +1,7 @@
 /-
   `manual/code_ObsEquiv/ObservationalEquivalenceExample` (diff mode, the example of Tamarin's
   manual): Tamarin finds an attack on observational equivalence (found trace, 9 steps); Lean
-  refutes the equivalence (decision D103).
+  refutes the equivalence.
 
   The rule `Example` outputs `pk(~ltk)`, `~a` and `aenc(diff(~a, ~b), pk(~ltk))`. Encryption is
   deterministic, so the environment receives the three outputs (in the order of the rule's

@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31 (D99): `A_forced` of
+  `A_forced` of
   `examples/sapic/fast/feature-progress/mini7.spthy`, on Tamarin's translation of the process
   `event A(); !(event B() + (!event C()))` with progress.
 

@@ -1,10 +1,10 @@
 /-
-  Design document §16 (D70, D89): `Key_UniqueLevelandHandle` of `examples/csf19-wrapping/gcm.spthy`,
-  proven with Bob DyLean's methodology and origin reasoning, without hypotheses.
+  `Key_UniqueLevelandHandle` of `examples/csf19-wrapping/gcm.spthy`,
+  proven with DyLean's methodology and origin reasoning, without hypotheses.
 
-  The theory's `senc/4` (renamed `senc_u`, D72) is an authenticated encryption whose nonce and
+  The theory's `senc/4` (renamed `senc_u`) is an authenticated encryption whose nonce and
   associated data (the tag) the projections `getIV` and `getTag` read off the ciphertext: the role
-  `aead4` (D89) makes it public, with an invariant that asks for a publishable nonce and tag, and
+  `aead4` makes it public, with an invariant that asks for a publishable nonce and tag, and
   for the AEAD predicate of the key (or a publishable plaintext and key). `sdecSuc(…) = true` is a
   user test.
 
@@ -31,7 +31,7 @@ namespace PKCS11_aead.KeyProofs
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels and predicates -/
@@ -123,7 +123,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 /-! ## The equations -/
@@ -697,7 +697,7 @@ end
 
 /-! ## The lemma -/
 
-/-- **`Key_UniqueLevelandHandle`**, proven with Bob DyLean's methodology and origin reasoning, without
+/-- **`Key_UniqueLevelandHandle`**, proven with DyLean's methodology and origin reasoning, without
     hypotheses: the restrictions hold, so no check failed, and both `InitKey`s have the `CreateKey`
     of their key, handle and level; a key is created once. -/
 theorem Key_UniqueLevelandHandle_proof : Key_UniqueLevelandHandle := by

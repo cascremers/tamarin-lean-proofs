@@ -1,6 +1,6 @@
 /-
-  Design document §16 (D70): the lemma `Knows_Honest_Key_imp_Revoked` of
-  `examples/related_work/AIF_Moedersheim_CCS10/Keyserver.spthy`, proven with Bob DyLean's
+  The lemma `Knows_Honest_Key_imp_Revoked` of
+  `examples/related_work/AIF_Moedersheim_CCS10/Keyserver.spthy`, proven with DyLean's
   methodology, without hypotheses.
 
   An honest client key `sk` has the label that is corrupt once `Revoked(sk)` is logged: it is only
@@ -19,7 +19,7 @@ namespace Keyserver
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 instance preds : AppPreds where
@@ -67,7 +67,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 theorem hpk (x : Bytes) : pk(x) = node "pk" [x] := app_free sig_known rfl (by decide)
@@ -206,7 +206,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`Knows_Honest_Key_imp_Revoked`**, proven with Bob DyLean's methodology: a known honest key
+/-- **`Knows_Honest_Key_imp_Revoked`**, proven with DyLean's methodology: a known honest key
     has a corrupt label, so `Revoked(sk)` was logged. -/
 theorem Knows_Honest_Key_imp_Revoked_proof : Knows_Honest_Key_imp_Revoked := by
   intro tr h _ _ sk i d ⟨hi, hd⟩

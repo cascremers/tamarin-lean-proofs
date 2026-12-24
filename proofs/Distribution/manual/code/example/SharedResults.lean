@@ -2,7 +2,7 @@ import Distribution.manual.code.example.Proofs
 import Distribution.manual.code.example.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.manual.code.example.Proofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.manual.code.example.Proofs` as statements of Tamarin's trace semantics. -/
 
 /-- `ex1.Accept_Secret` of `examples/cav13/DH_example.spthy`, `manual/code/example.spthy` holds in Tamarin's trace semantics. -/
 theorem ex1.Accept_Secret.holds :

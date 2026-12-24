@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): the lemmas `PDUidunique`, `PDUorigin`, `PDUargsconstant`, `ValueOrigin` and `ValueReset` of
+  The lemmas `PDUidunique`, `PDUorigin`, `PDUargsconstant`, `ValueOrigin` and `ValueReset` of
   `examples/wisec21-5G-handover/intra-5G/n2/5G_handover.spthy`, without hypotheses (as for the
   `xn` model, `HandoverXnProofs`).
 
@@ -23,7 +23,7 @@ open Tamarin.Notation
 
 namespace «5G_n2_handover»
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 section

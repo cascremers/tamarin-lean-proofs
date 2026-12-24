@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): the lemma `secretRandomness` of `examples/thesis-LaraSchmid-evoting/chapter3_Alethea/alethea_vot_SmHh.spthy`, proven with Bob DyLean's
+  The lemma `secretRandomness` of `examples/thesis-LaraSchmid-evoting/chapter3_Alethea/alethea_vot_SmHh.spthy`, proven with DyLean's
   methodology, without hypotheses. The long-term key of `X` (rule `publickeyinfrastructure`)
   has the label that is corrupt iff `X = 'S'`: the malicious server's key is published by `Setup`. The voters' secrets are published too,
   so the devices' keys `h(<H, x>)` are publishable. The randomness of the device's encryption
@@ -17,7 +17,7 @@ namespace alethea_vot_SmHh
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 instance preds : AppPreds where
@@ -71,7 +71,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 theorem hpk (x : Bytes) : pk(x) = node "pk" [x] := app_free sig_known rfl (by decide)
@@ -347,7 +347,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`secretRandomness`**, proven with Bob DyLean's methodology: the randomness of the
+/-- **`secretRandomness`**, proven with DyLean's methodology: the randomness of the
     device's encryption has the label `secret`. -/
 theorem secretRandomness_proof : secretRandomness := by
   intro tr h _ _ r i hi ⟨j, hj⟩

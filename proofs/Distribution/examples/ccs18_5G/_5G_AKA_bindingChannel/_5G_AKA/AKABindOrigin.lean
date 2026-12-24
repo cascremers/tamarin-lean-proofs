@@ -1,8 +1,8 @@
 /-
-  Design document §16: the uniqueness facts behind `injectiveagreement_seaf_ue_kseaf_noKeyRev_noChanRev` and
+  The uniqueness facts behind `injectiveagreement_seaf_ue_kseaf_noKeyRev_noChanRev` and
   `injectiveagreement_ue_seaf_kseaf_keyConf_noKeyRev_noChanRev` of
   examples/ccs18-5G/5G-AKA-bindingChannel/5G_AKA.spthy (5G AKA with binding channels, CCS'18), from the origins
-  of stored facts and events (`TamarinDyLean/Traces/Origin.lean`, the origin kit, D82), and the two lemmas' cores
+  of stored facts and events (`TamarinDyLean/Traces/Origin.lean`, the origin kit), and the two lemmas' cores
   (with the invariant of `AKABindInv.lean`).
 
   The binding channel: the SEAF sends `air` on a fresh channel identifier `cid` and receives `aia` and `aca`
@@ -24,7 +24,7 @@ open Tamarin.Notation
 
 namespace «5G_aka».BB
 
--- origins of stored facts and their uniqueness (D82)
+-- origins of stored facts and their uniqueness
 #tamarin_origin_kit
 
 namespace Orig

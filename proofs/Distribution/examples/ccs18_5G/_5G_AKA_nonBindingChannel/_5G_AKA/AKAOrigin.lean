@@ -1,8 +1,8 @@
 /-
-  Design document §16: the uniqueness facts behind `injectiveagreement_hss_ue_kseaf_noKeyRev` and
+  The uniqueness facts behind `injectiveagreement_hss_ue_kseaf_noKeyRev` and
   `injectiveagreement_hss_seaf_kseaf_noChanRev` of
   examples/ccs18-5G/5G-AKA-nonBindingChannel/5G_AKA.spthy (5G AKA, CCS'18), from the origins of stored facts
-  and events (`TamarinDyLean/Traces/Origin.lean`, the origin kit, D82), for the label proofs (`AKALabelProofs.lean`):
+  and events (`TamarinDyLean/Traces/Origin.lean`, the origin kit), for the label proofs (`AKALabelProofs.lean`):
   one HSS step logs `Src(RAND, AUTN)` for its fresh `RAND`, and the HSS's commits on one `K_seaf` (with the
   UE, or with the SEAF) are one step (`K_seaf` names the fresh `RAND`, which names the `St_1_HSS` that the step consumes).
 -/
@@ -15,7 +15,7 @@ open Tamarin.Notation
 
 namespace «5G_aka»
 
--- origins of stored facts and their uniqueness (D82)
+-- origins of stored facts and their uniqueness
 #tamarin_origin_kit
 
 namespace Orig

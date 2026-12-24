@@ -1,6 +1,5 @@
 /-
-  Helpers for the proofs of the SAPIC feature tests (`Distribution/examples/sapic/fast/`; design
-  document §14 item 31, D99).
+  Helpers for the proofs of the SAPIC feature tests (`Distribution/examples/sapic/fast/`).
 
   A SAPIC theory is Tamarin's translation of its processes into multiset rewriting rules: a state
   fact `State_p(…)` per process position `p`, consumed by the rule of the next step. The lemmas of
@@ -26,7 +25,7 @@
   * `rule_cases mem_rules h.mem at ha`: a case split over the rule of a step, closing the cases
     where `simp` refutes `ha` (with the rules declared `local simp`).
 
-  `#sapicf_origin_kit` elaborates the theory's origin kit (D82) like `#tamarin_origin_kit`, but
+  `#sapicf_origin_kit` elaborates the theory's origin kit like `#tamarin_origin_kit`, but
   repairs the names of the uniqueness lemmas of rules whose fresh variable has a dot (SAPIC's `n.1`:
   the kit's text has `R.«unique_«n.1»»`, which does not parse, for `R.«unique_n.1»`) and skips a
   lemma whose text still does not parse.

@@ -1,21 +1,20 @@
 /-
-  Design document §14 item 38 (D204): the proof of `Distribution/examples/csf18_alethea/alethea_votingphase_malS_abstain/Proofs.lean` ported to
+  The proof of `Distribution/examples/csf18_alethea/alethea_votingphase_malS_abstain/Proofs.lean` ported to
   `examples/csf26-ac/multiset-UD/csf18-alethea/alethea_votingphase_malS_abstain.spthy` (and its identical copy in `fast/`), the copy whose multiset union is the user-defined AC symbol `add`
   (`add/2 [AC]`, element destructor `unionUD`). `x + y`, `mkUnion`, `unionArgs` and `UGood` become
   `add(x, y)`, `mkUnionN "add"`, `unionArgsN "add"` and `UGoodN "add"` (`TamarinDyLean/ProtocolProofs/ACMultiset.lean`:
   `add` is normalised as the builtin union), and Tamarin printed the copy's statements with their
-  conjunctions nested to the left and some AC arguments in another order. Made by
-  `scripts/port_ac_multiset.py` and adapted by hand. The original's description follows.
+  conjunctions nested to the left and some AC arguments in another order. The port combines automatic translation and manual adjustments. The original's description follows.
 -/
 /-
-  Design document §16 (D70, D71): the 16 lemmas `Universal_VerProofV_v1…v8` and
+  The 16 lemmas `Universal_VerProofV_v1…v8` and
   `Universal_VerProofY_v1…v8` of `examples/csf18-alethea/alethea_votingphase_malS_abstain.spthy`, without
   hypotheses.
 
   The auditor reads the bulletin board over the authentic channel: an `In_A(BB, m)` comes from an
   `Out_A(BB, m)`, stored by `Setup` (the list `ySG`) or by the single `BB` step (`OneSetup`: one
   `Setup`, whose `AgSt_BB0` the `BB` step consumes, `Linear`). So both auditor steps of a lemma
-  (`@a` and `@i`) read the same lists. The lemma's variables below `+` range over normal forms (D71),
+  (`@a` and `@i`) read the same lists. The lemma's variables below `+` range over normal forms,
   and a union of two normal forms equals a union of two non-unions only if their elements agree up to
   order (`union2_eqN`): the votes are public names, the voter codes `ySG` hashes. The eight variants
   of each lemma permute the components of the proof's arguments; `codes` is then the auditor's union
@@ -728,7 +727,7 @@ theorem Universal_VerProofY_v8_proof : Universal_VerProofY_v8 := by
     | exact finish_Y hbc hn1 hn2 hcodes hperm hh1 hh2 hf1 hf2
     | exact finish_Y hbc hn1 hn2 hcodes (perm_swap hperm) hh2 hh1 hf1 hf2
 
-/-! ## `indivVerif` (D71) -/
+/-! ## `indivVerif` -/
 
 theorem tuple_cons' (x y : Bytes) (rest : List Bytes) :
     tuple sig (x :: y :: rest) = node "pair" [x, tuple sig (y :: rest)] := by

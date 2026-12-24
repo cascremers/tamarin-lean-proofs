@@ -1,15 +1,15 @@
 /-
-  Design document §16 (D58): `JKL2008_1_initiator_key` and `JKL2008_1_responder_key` of
+  `JKL2008_1_initiator_key` and `JKL2008_1_responder_key` of
   `examples/experiments/JKL_TS2_2008-KI.spthy` (Jeong, Katz and Lee's TS2 with the key-independence
-  lemmas of TS1), proven with Bob DyLean's methodology.
+  lemmas of TS1), proven with DyLean's methodology.
 
-  As for `JKL_TS1_2008_KI` (`JKLTS12008KIProofs.lean`), with ephemeral Diffie-Hellman: the half-keys
+  As for `JKL_TS1_2008_KI` (`Distribution/examples/csf12/JKL_TS1_2008_KI/Proofs.lean`), with ephemeral Diffie-Hellman: the half-keys
   are `g^ekI` and `g^ekR`, and the key `h(<I, R, X, Y, Y^ekI, g^(lkR*lkI)>)` has the ephemeral key as
   a further component. An ephemeral exponent is corrupt once `EphkRev` is logged, with usage
   `ephUsage`; the lemmas exclude all ephemeral reveals, so the usage is exact and `g^tid = g^ttest`
   gives `tid = ttest`.
 
-  Proven for this theory, not assumed (`#tamarin_disjointness`, D70): `BytesDisjoint` (design document §17, item 2).
+  Proven for this theory, not assumed (`#tamarin_disjointness`): `BytesDisjoint`.
 -/
 import Distribution.examples.experiments.JKL_TS2_2008_KI.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup
@@ -22,7 +22,7 @@ namespace JKL_TS2_2008
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the messages -/
@@ -119,7 +119,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages and Diffie-Hellman values -/
 
@@ -414,7 +414,7 @@ theorem gx_inj (hbd : BytesDisjoint) {x x' : Bytes} (hx : x.view? AppF = none) (
   simp only [List.cons.injEq, and_true, true_and] at this
   exact this
 
-/-- **`JKL2008_1_initiator_key`**, proven with Bob DyLean's methodology: the initiator's key is a
+/-- **`JKL2008_1_initiator_key`**, proven with DyLean's methodology: the initiator's key is a
     hash whose static key needs a long-term key, and whose protocol label needs a reveal by a
     session with equal components, the test session or its partner. -/
 theorem JKL2008_1_initiator_key_proof : JKL2008_1_initiator_key := by

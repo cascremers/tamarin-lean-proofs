@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31, §16 (D70): `success_matches` of
+  `success_matches` of
   `examples/regression/trace/soundness-sapic-progress-let.spthy`, on Tamarin's translation of the
   process `in(x); event Recv(x); let <a, b> = x in event A(a, b)`, without hypotheses.
 

@@ -1,7 +1,7 @@
 /-
-  Design document §16, multisets (D53): the lemmas `indivVerif_ps`, `indivVerif_sel` and
+  The lemmas `indivVerif_ps`, `indivVerif_sel` and
   `univVerif_sel` of `examples/thesis-LaraSchmid-evoting/chapter3_Alethea/alethea_sel_SmHh.spthy`
-  (Alethea's selection phase with a malicious server), proven with Bob DyLean's methodology.
+  (Alethea's selection phase with a malicious server), proven with DyLean's methodology.
 
   The theory declares the `multiset` builtin, so the attacker may take multisets apart
   (`d_union`); the label theory's attacker part covers that. The server is malicious and
@@ -109,7 +109,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -402,7 +402,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemmas -/
 
-/-- **`indivVerif_ps`**, proven with Bob DyLean's methodology: the voter `H` verifies its own
+/-- **`indivVerif_ps`**, proven with DyLean's methodology: the voter `H` verifies its own
     pseudonym among candidates that the bulletin board published. -/
 theorem indivVerif_ps_proof : indivVerif_ps := by
   intro tr h _ _
@@ -419,7 +419,7 @@ theorem indivVerif_ps_proof : indivVerif_ps := by
   · obtain ⟨⟨x, hx⟩, j, hj⟩ := key _ _ _ _ i hi
     exact .inr ⟨_, _, x, j, hj, hx⟩
 
-/-- **`indivVerif_sel`**, proven with Bob DyLean's methodology. -/
+/-- **`indivVerif_sel`**, proven with DyLean's methodology. -/
 theorem indivVerif_sel_proof : indivVerif_sel := by
   intro tr h _ _ H dd i ⟨ri, hri, hmem⟩
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariant' rules rules_ok tr h
@@ -427,7 +427,7 @@ theorem indivVerif_sel_proof : indivVerif_sel := by
   rw [Trace.erase_prefix] at hj
   exact ⟨x, _, j, (actionAt_prefix hj).2, hx⟩
 
-/-- **`univVerif_sel`**, proven with Bob DyLean's methodology: the auditor verifies
+/-- **`univVerif_sel`**, proven with DyLean's methodology: the auditor verifies
     candidates and a selection that the same bulletin board published. -/
 theorem univVerif_sel_proof : univVerif_sel := by
   intro tr h _ _

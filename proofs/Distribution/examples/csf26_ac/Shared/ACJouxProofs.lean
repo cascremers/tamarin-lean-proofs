@@ -1,17 +1,17 @@
 /-
-  Design document §14 item 38 (D204, D205): `Session_Key_Secrecy_PFS` of
+  `Session_Key_Secrecy_PFS` of
   `examples/csf26-ac/multiset-UD/bilinear/Joux.spthy` (and its identical copy in `fast/`), the copy whose
-  multiset union is the user-defined AC symbol `add`, with Bob DyLean's labels: the proof of
-  `Distribution/examples/ake/bilinear/Joux/Proofs.lean` ported (`scripts/port_ac_multiset.py`; `KnownEqsAC` and the `_ac` proof
+  multiset union is the user-defined AC symbol `add`, with DyLean's labels: the proof of
+  `Distribution/examples/ake/bilinear/Joux/Proofs.lean` ported (`KnownEqsAC` and the `_ac` proof
   setup). `BPLabels.lean`'s `normal_ugood_bp` (normal forms with Diffie-Hellman and bilinear pairing are
   good) is restated here for `add` (`normal_ugood_bpA`, with the `UGoodA_*` lemmas), the original's `let`
   `Proto1.hkA` is defined (the printed rule writes it out), and the conclusion's disjunctions nest to the
   left. The original's description follows.
 -/
 /-
-  Design document §14 item 33 (step 4, D153) and §16: `Session_Key_Secrecy_PFS` of
+  `Session_Key_Secrecy_PFS` of
   `examples/ake/bilinear/Joux.spthy` (Joux's tripartite key agreement with signatures, perfect
-  forward secrecy), proven with Bob DyLean's methodology and the label rule of points.
+  forward secrecy), proven with DyLean's methodology and the label rule of points.
 
   The protocol: `A` sends `pmult(~ekA, 'P')`, signed with its long-term key together with its
   group `B + C`; it accepts the key `em(XB, XC)^~ekA` for points `XB`, `XC` signed by `B` and `C`.
@@ -19,7 +19,7 @@
   The labels, usages and predicates:
   * a long-term key of `A` is corrupt once `LtkReveal(A)` is logged, with usage `ltkUsage A`;
   * an ephemeral scalar is secret (never revealed), with usage `ekUsage`;
-  * points (`AppPreds.ptPub`, D153): `pmult(~x, 'P')` of one atom is public, as every party sends
+  * points (`AppPreds.ptPub`): `pmult(~x, 'P')` of one atom is public, as every party sends
     its point; a pairing power `em(P, Q)^f` is public for a product `f` of two such scalars
     (`dhPub := DefaultPub2`), as the attacker pairs two public points;
   * the signature predicate of `A`'s key: `<A, U, pmult(x, 'P')>` for an honest scalar `x`.
@@ -32,8 +32,8 @@
   normal forms that equals the union of two public names has these elements (`union2_eqN`, with
   `normal_ugood_bp`).
 
-  Proven for this theory, not assumed (`#tamarin_disjointness`, D70): `BytesDisjoint` and
-  `TraceDisjoint` (design document §17).
+  Proven for this theory, not assumed (`#tamarin_disjointness`): `BytesDisjoint` and
+  `TraceDisjoint`.
 -/
 import TamarinDyLean.ProtocolProofs.ACProofSetup
 import TamarinDyLean.ProtocolProofs.BPLabels
@@ -48,7 +48,7 @@ namespace Joux
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the messages -/
@@ -125,12 +125,12 @@ instance actInv : ActInv Action where
 /-- The products of two default public scalars are closed under dropping known atoms. -/
 instance : Tamarin.DHDrop := ⟨fun tr _ => Tamarin.dhDropAt_default2 (fun _ => rfl) tr⟩
 
-/-- The default public scalars and their products are closed (D153). -/
+/-- The default public scalars and their products are closed. -/
 instance : Tamarin.BPDrop := ⟨fun tr _ => .inr (Tamarin.bpDropAt_default rfl (fun _ => rfl) tr)⟩
 
 #tamarin_proof_attacker_bp_ac
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit_ac
 
 /-! ## Messages -/
@@ -160,7 +160,7 @@ theorem pmult_eq (hbd : BytesDisjoint) {x : Bytes} (hx : x.view? AppF = none) :
   rw [app_pmult sig_dh sig_bp]
   exact mkPMult_atom (atom_of_view hx) (ne_one_of_view hx) (pub_view hbd "P")
 
-/-- `pmult(x, 'P')` of an atom is publishable (D153). -/
+/-- `pmult(x, 'P')` of an atom is publishable. -/
 theorem pmult_publishable (hbd : BytesDisjoint) {x : Bytes} {tr : ProofTrace} (hxi : x.Invariant tr)
     (hx : x.view? AppF = none) : (node "pmult" [x, pub "P"]).Publishable tr :=
   pmult_atom_publishable rfl (pub_publishable "P" tr) hxi (atom_of_view hx)
@@ -574,7 +574,7 @@ theorem rules_ok (hbd : BytesDisjoint) :
 
 /-! ## The lemma -/
 
-/-- **`Session_Key_Secrecy_PFS`**, proven with Bob DyLean's methodology: the invariant of
+/-- **`Session_Key_Secrecy_PFS`**, proven with DyLean's methodology: the invariant of
     `SessionKey(A, B + C, k)` gives a secret `k`, which `K(k)` would make publishable, or a
     long-term key of `B` or `C` revealed before the session key. -/
 theorem Session_Key_Secrecy_PFS_proof : Session_Key_Secrecy_PFS := by

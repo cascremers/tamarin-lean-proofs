@@ -1,6 +1,6 @@
 /-
-  Design document §16 (D70, D89): `Key_UniqueLevelandHandle` of `examples/csf19-wrapping/siv.spthy`,
-  proven with Bob DyLean's methodology and origin reasoning, without hypotheses; as for `gcm.spthy`
+  `Key_UniqueLevelandHandle` of `examples/csf19-wrapping/siv.spthy`,
+  proven with DyLean's methodology and origin reasoning, without hypotheses; as for `gcm.spthy`
   (`Csf19GcmKeyProofs.lean`), whose proof this one follows.
 
   Here the nonce of `senc(k, iv, epsilon, m)` carries the level and handle: `<'1', 'none', d, c>` for an
@@ -21,7 +21,7 @@ namespace PKCS11_siv.KeyProofs
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels and predicates -/
@@ -113,7 +113,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 /-! ## The equations -/
@@ -689,7 +689,7 @@ end
 
 /-! ## The lemma -/
 
-/-- **`Key_UniqueLevelandHandle`**, proven with Bob DyLean's methodology and origin reasoning, without
+/-- **`Key_UniqueLevelandHandle`**, proven with DyLean's methodology and origin reasoning, without
     hypotheses: the restrictions hold, so no check failed, and both `InitKey`s have the `CreateKey`
     of their key, handle and level; a key is created once. -/
 theorem Key_UniqueLevelandHandle_proof : Key_UniqueLevelandHandle := by

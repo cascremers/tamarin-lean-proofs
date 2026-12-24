@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31, D148, D203: `attested_comput`, `unique` and `final` of
+  `attested_comput`, `unique` and `final` of
   `examples/sapic/fast/feature-locations/licensing.spthy` (software licensing: a party `p` at the
   location `<'loc', pk(skV)>` reports a session key to a vendor, receives the program, and runs it on
   an input only with a token that the vendor confirms), on Tamarin's translation of the processes,
@@ -71,9 +71,9 @@ theorem app_ask (xs : List Bytes) : Tamarin.app sig "ask" xs = node "ask" xs := 
 theorem app_ok (xs : List Bytes) : Tamarin.app sig "ok" xs = node "ok" xs := loc_app_node locSig (by decide) xs
 theorem app_run (xs : List Bytes) : Tamarin.app sig "run" xs = node "run" xs := loc_app_node locSig (by decide) xs
 
-/-! ## The attacker of the theory (as `SapicXAKELocProofs`) -/
+/-! ## The attacker of the theory (as `Distribution/examples/sapic/fast/feature_locations/AKE/Proofs.lean`) -/
 
--- `whole_cases` and `base_cases` (D148), proven for this theory
+-- `whole_cases` and `base_cases`, proven for this theory
 #tamarin_attacker_cases
 
 /-- A message on the network of a prefix of `es` is a message on the network of `es`. -/

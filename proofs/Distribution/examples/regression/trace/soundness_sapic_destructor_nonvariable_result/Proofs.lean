@@ -1,5 +1,5 @@
 /-
-  Design document §14 items 31 and 34, §16 (D70): `no_failure`, `no_wrong` and `success_okay` of
+  `no_failure`, `no_wrong` and `success_okay` of
   `examples/regression/trace/soundness-sapic-destructor-nonvariable-result.spthy`, on Tamarin's
   translation of its processes, without hypotheses.
 

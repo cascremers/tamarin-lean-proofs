@@ -1,6 +1,5 @@
 /- Proofs about `RYY.spthy` read with `-D=attack` `-D=executable` `-D=secure`
-(`examples/sp14/RYY+attack+executable+secure.spthy`,
-design decisions D414, D415).
+(`examples/sp14/RYY+attack+executable+secure.spthy`).
 
 An all-traces lemma that holds of a theory holds of every theory with the same rules and signature
 whose restrictions include the first theory's (`Tamarin.Semantics.Holds.of_restrictions_sublist`).

@@ -1,11 +1,10 @@
 /-
-  Beyond Tamarin (improvement item 20, D269): the six lemmas of
+  The six lemmas of
   `examples/regression/trace/subterm-witness-public.spthy` that Tamarin cannot decide: its search
   stops with "analysis cannot be finished" (`results/replay.tsv` status `incomplete`), because a
   residual subterm constraint `s << x` stays unresolved (a regression test of Tamarin's subterm
-  witnesses). Proven here without hypotheses (D70), with the helpers of
-  `MiscSubtermWitnessPublicProofs`; listed in the historical `beyond.tsv` inventory (coverage counts the lemmas that
-  Tamarin decides, D80).
+  witnesses). Proven here without hypotheses, with the helpers of
+  `MiscSubtermWitnessPublicProofs`.
 
   * **Three witnesses**, built by hand as in `MiscSubtermWitnessPublicProofs`: the attacker sends
     `h('c')` and `h(h('c'))`, which `RecvTwo` receives (`dependent_containers`: `'c' << x` and

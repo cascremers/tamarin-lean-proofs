@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31 (D99): `A_enforced` of
+  `A_enforced` of
   `examples/sapic/fast/feature-progress/mini8.spthy`, on Tamarin's translation of the process
   `event A(); in(…, m); event B()` with progress.
 

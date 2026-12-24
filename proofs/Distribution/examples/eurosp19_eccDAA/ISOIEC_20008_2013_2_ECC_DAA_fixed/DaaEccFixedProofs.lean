@@ -1,8 +1,8 @@
 /-
-  Design document §14 item 37: the lemma `user_controlled_independent_link_tokens` of
+  The lemma `user_controlled_independent_link_tokens` of
   `examples/eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.fixed.spthy` (the
   fixed model, whose sign operation is the original's), proven without hypotheses from the
-  origins of stored facts (`TamarinDyLean/Traces/Origin.lean`, the origin kit, D82).
+  origins of stored facts (`TamarinDyLean/Traces/Origin.lean`, the origin kit).
 
   `LINK` compares two signatures `Sigma(<'sigma', R, S, T, W, J, K, …>)`. Each was put together by
   `AS_SIGN_TWO` from its state `St_AS_SIGN_ONE(~sid, …, ~J, …)` and the response
@@ -20,10 +20,10 @@ open Tamarin.Notation Tamarin.DaaKit
 
 namespace ISOIEC_20008_2013_2_ECC_DAA_FIXED
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
--- origins of stored facts and their uniqueness (D82)
+-- origins of stored facts and their uniqueness
 #tamarin_origin_kit
 
 /-! The symbols of the messages below build plain nodes: no equation has them at its root. -/

@@ -15,7 +15,7 @@ theorem weakagreement_seaf_ue_noKeyRev_noChanRev_semantics :
   · exact .inl (.inl h1)
   · exact or_assoc.mpr (.inr h2)
 
--- The corpus audit also checks the original named proposition.
+-- This theorem checks the original named proposition.
 theorem weakagreement_seaf_ue_noKeyRev_noChanRev_proof : weakagreement_seaf_ue_noKeyRev_noChanRev :=
   weakagreement_seaf_ue_noKeyRev_noChanRev.semantics_iff.1 weakagreement_seaf_ue_noKeyRev_noChanRev_semantics
 

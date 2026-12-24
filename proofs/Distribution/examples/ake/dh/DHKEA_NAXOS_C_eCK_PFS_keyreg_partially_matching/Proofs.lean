@@ -1,8 +1,8 @@
 /-
-  Design document §16 (D95): the lemma `eCK_key_secrecy` of
-  `examples/ake/dh/DHKEA_NAXOS_C_eCK_PFS_keyreg_partially_matching.spthy`, proven with Bob DyLean's
+  The lemma `eCK_key_secrecy` of
+  `examples/ake/dh/DHKEA_NAXOS_C_eCK_PFS_keyreg_partially_matching.spthy`, proven with DyLean's
   methodology, without hypotheses: the proof of `DHKEA_NAXOS_C_eCK_PFS_partially_matching`
-  (`DhkeaNaxosCPartiallyMatchingProofs.lean`), where the attacker may also register any public key for an
+  (`Distribution/examples/ake/dh/DHKEA_NAXOS_C_eCK_PFS_partially_matching/Proofs.lean`), where the attacker may also register any public key for an
   agent (`generate_ltk_dishonest`).
 
   A registered public key is an honest key `g^l`, or any publishable value whose registering event logged
@@ -22,7 +22,7 @@ namespace DHKEA_NAXOS_C_eCK_PFS_keyreg_partially_matching
 
 #tamarin_proof_traces roles [("h2", Tamarin.Role.hash)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and predicates -/
@@ -125,7 +125,7 @@ def cRD (ks d A B X Y : Bytes) : Bytes := ⟪first(ks), d, pub "R", B, A, Y, X, 
 
 /-! ## Invariants of facts and actions -/
 
-/-- `l` is the fresh value of the position before a `RegKey(A)` action (D62). -/
+/-- `l` is the fresh value of the position before a `RegKey(A)` action. -/
 def keyReg (A l : Bytes) (tr : ExecTrace) : Prop :=
   ∃ j, ActionAt tr j (LAction.user (Action.RegKey A)) ∧ l = freshAt (j - 1)
 
@@ -289,10 +289,10 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
-/-! ## Messages and Diffie-Hellman values (as in `NAXOSeCKProofs`) -/
+/-! ## Messages and Diffie-Hellman values (as in `Distribution/examples/csf12/NAXOS_eCK/Proofs.lean`) -/
 
 theorem eh1 (xs : List Bytes) : app sig "h1" xs = node "h1" xs := app_free sig_known rfl (by decide)
 theorem eh2 (xs : List Bytes) : app sig "h2" xs = node "h2" xs := app_free sig_known rfl (by decide)
@@ -384,7 +384,7 @@ theorem exp_Inv {a b : Bytes} {tr : ProofTrace} (ha : a.Invariant tr) (hb : b.In
     (a ^ₜ b).Invariant tr := by
   rw [ex]; exact mkExp_Invariant ha hb
 
-/-- `first` and `second` have the generic shape: `f(y)` has `y`'s label (D95). -/
+/-- `first` and `second` have the generic shape: `f(y)` has `y`'s label. -/
 theorem gen_corrupt {f : String} (hf : f = "first" ∨ f = "second") (y : Bytes) (tr : ProofTrace) (trL : ExecTrace) :
     ((node f [y]).label tr).IsCorrupt trL ↔ (y.label tr).IsCorrupt trL := by
   have hr : f ∉ reserved := by rcases hf with rfl | rfl <;> decide
@@ -2143,7 +2143,7 @@ theorem concl_RD (hbd : BytesDisjoint) (hd : TraceDisjoint Fact Action) {trP : P
     · obtain ⟨k3, hacc, he3, hq'⟩ := honest_init_D hinv (lift_at hq)
       exact (hno s0 (match_acc hd hr hlin hinv hacc hq' hne hcomN he3)).elim
 
-/-- **`eCK_key_secrecy`**, proven with Bob DyLean's methodology: a known session key was revealed by the
+/-- **`eCK_key_secrecy`**, proven with DyLean's methodology: a known session key was revealed by the
     test session or a matching one; or the components of its `kstring` are corrupt, so a matching session's
     ephemeral key and the peer's key were revealed, or the test's own keys, or (without a matching session)
     the confirmation the test session received was not an honest one, so the peer's key was revealed

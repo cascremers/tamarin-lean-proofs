@@ -1,7 +1,7 @@
 /-
-  Design document §16, step 4 (D48): the lemma `message_authentication` of
+  The lemma `message_authentication` of
   `manual/code/auth-signing.spthy` (the manual's message authentication by signatures),
-  proven with Bob DyLean's methodology.
+  proven with DyLean's methodology.
 
   `A` signs `<A, ~na>` with its long-term key and sends it; `B` checks the signature with
   `A`'s public key, through the restriction `Eq(verify(sig, m, pkA), true)`. The labels,
@@ -20,7 +20,7 @@ open Tamarin.Notation
 
 namespace auth_signing
 
-/-! ## Configuration (design document §16; to be generated, D49) -/
+/-! ## Configuration -/
 
 #tamarin_proof_traces
 
@@ -192,7 +192,7 @@ theorem st_ok_rules : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Lab
 
 /-! ## The lemma -/
 
-/-- **`message_authentication`**, proven with Bob DyLean's methodology: the invariant of
+/-- **`message_authentication`**, proven with DyLean's methodology: the invariant of
     `Authentic(b, m)` at the prefix where it was logged, with the restriction `Equality`
     applied to its sibling `Eq` check. -/
 theorem message_authentication_proof : message_authentication := by

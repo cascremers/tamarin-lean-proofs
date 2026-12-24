@@ -1,6 +1,6 @@
 /-
-  The pilot of design document §16 (step 3): the lemmas of `examples/Tutorial.spthy` that
-  Tamarin verifies for all traces, proven with Bob DyLean's methodology.
+  The lemmas of `examples/Tutorial.spthy` that
+  Tamarin verifies for all traces, proven with DyLean's methodology.
 
   A client generates a key `k` and sends `aenc(<'1', k>, pk(ltkS))` to a server `S`, which
   answers `h(k)`. The labels and usages:
@@ -22,7 +22,7 @@ open Tamarin.Notation
 
 namespace Tutorial
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Proof traces -/
@@ -287,7 +287,7 @@ theorem sessKeyC_inv {tr : ExecTrace} (h : tr.Reachable transition) {S k : Bytes
   obtain ⟨ri, hri, hmem⟩ := hi
   exact ⟨trP, rfl, hinv, _, Trace.eventInv_of_eventLoggedAt ri i trP hinv hri _ hmem⟩
 
-/-- **`Client_auth`**, proven with Bob DyLean's methodology. -/
+/-- **`Client_auth`**, proven with DyLean's methodology. -/
 theorem client_auth : Client_auth := by
   intro tr h _ _ S k i hi
   obtain ⟨trP, rfl, -, -, hor, -, -⟩ := sessKeyC_inv h hi
@@ -297,7 +297,7 @@ theorem client_auth : Client_auth := by
   · obtain ⟨hlt, hr'⟩ := actionAt_prefix hr
     exact .inr ⟨r, hr', hlt⟩
 
-/-- **`Client_session_key_secrecy`**, proven with Bob DyLean's methodology: `K(k)` makes `k`
+/-- **`Client_session_key_secrecy`**, proven with DyLean's methodology: `K(k)` makes `k`
     publishable, so its label, `S`'s, is corrupt. -/
 theorem client_session_key_secrecy : Client_session_key_secrecy := by
   intro tr h _ _ ⟨S, k, i, j, hi, hj, hno⟩

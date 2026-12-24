@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): the lemma `secretSskD` of `examples/thesis-LaraSchmid-evoting/chapter4_DisputeResolution/aletheaDR_ShHm.spthy`, proven with Bob DyLean's
+  The lemma `secretSskD` of `examples/thesis-LaraSchmid-evoting/chapter4_DisputeResolution/aletheaDR_ShHm.spthy`, proven with DyLean's
   methodology, without hypotheses. The long-term key of `X` (rule `publickeyinfrastructure`)
   has the label that is corrupt iff `X = 'S'`: the server is honest, but no lemma needs its key to be secret. The voter's device `'D1'` signs its
   ballots with `sskD1`, and the signature predicate allows any signature; `sskD1` itself is
@@ -16,7 +16,7 @@ namespace aletheaDR_ShHm
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 instance preds : AppPreds where
@@ -80,7 +80,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 theorem hpk (x : Bytes) : pk(x) = node "pk" [x] := app_free sig_known rfl (by decide)
@@ -420,7 +420,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`secretSskD`**, proven with Bob DyLean's methodology: a known `sskD1` has a corrupt
+/-- **`secretSskD`**, proven with DyLean's methodology: a known `sskD1` has a corrupt
     label, `ltkLabel 'D1'`, so `'D1' = 'S'`. -/
 theorem secretSskD_proof : secretSskD := by
   intro tr h _ _ sskD i hi ⟨j, hj⟩

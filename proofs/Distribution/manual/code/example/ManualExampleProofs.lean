@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D57): `Accept_Secret` of `manual/code/example.spthy` (Diffie-Hellman
+  `Accept_Secret` of `manual/code/example.spthy` (Diffie-Hellman
   with a MAC under a shared private key), the same theory `ex1` as `examples/cav13/DH_example.spthy`
-  (`Distribution/manual/code/example/Proofs.lean`, from which this proof is copied), proven with Bob DyLean's methodology, without hypotheses.
+  (`Distribution/manual/code/example/Proofs.lean`, from which this proof is copied), proven with DyLean's methodology, without hypotheses.
 
   The labels, usages and predicates:
   * the private constant `shk` has the protocol's label for private symbols: corrupt once
@@ -89,7 +89,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -234,7 +234,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`Accept_Secret`**, proven with Bob DyLean's methodology, without hypotheses: the invariant
+/-- **`Accept_Secret`**, proven with DyLean's methodology, without hypotheses: the invariant
     of `Accept(tid, key)` gives a secret key, which `K(key)` would make publishable, or a
     `Reveal()` before it. -/
 theorem Accept_Secret_proof : Accept_Secret := by

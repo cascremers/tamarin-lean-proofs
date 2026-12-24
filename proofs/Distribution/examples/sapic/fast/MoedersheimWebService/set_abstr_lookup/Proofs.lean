@@ -1,8 +1,8 @@
 /-
-  Design document §14 item 31, §16 (D70, D152): `Knows_Honest_Key_imp_Revoked` of
+  `Knows_Honest_Key_imp_Revoked` of
   `examples/sapic/fast/MoedersheimWebService/set-abstr-lookup.spthy` (Mödersheim's PKI example, with
   the server's database and the clients' keys in the store), on Tamarin's translation of the
-  processes, proven with Bob DyLean's methodology, without hypotheses. (The theory is named
+  processes, proven with DyLean's methodology, without hypotheses. (The theory is named
   `SetAbst`, as `Distribution/examples/sapic/fast/MoedersheimWebService/set_abstr/Theory.lean`, so Lake builds it separately.)
 
   The proof is that of `set-abstr.spthy` (`Distribution/examples/sapic/fast/MoedersheimWebService/set_abstr/Proofs.lean`), where the
@@ -455,7 +455,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`Knows_Honest_Key_imp_Revoked`**, proven with Bob DyLean's methodology in the transition system
+/-- **`Knows_Honest_Key_imp_Revoked`**, proven with DyLean's methodology in the transition system
     restricted to `set_in`: an honest key that the attacker knows has a corrupt label, so it was
     revoked. -/
 theorem Knows_Honest_Key_imp_Revoked_proof : Knows_Honest_Key_imp_Revoked := by

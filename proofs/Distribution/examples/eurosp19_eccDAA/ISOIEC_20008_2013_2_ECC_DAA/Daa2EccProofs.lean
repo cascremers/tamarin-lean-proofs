@@ -1,7 +1,7 @@
 /-
-  Design document §14 item 37 (D212): the lemmas `aliveness`, `weak_agreement_any_reveal` and
+  The lemmas `aliveness`, `weak_agreement_any_reveal` and
   `ni_agreement_any_reveal` of `examples/eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.spthy`, proven
-  with Bob DyLean's methodology, without hypotheses.
+  with DyLean's methodology, without hypotheses.
 
   Labels (`TamarinDyLean/ProtocolProofs/DeepEqs.lean`): `multp(x, y)` has the role `recSig`, so it has `x`'s label
   (the signatures send `multp(~l, B)` with a public `~l` and a secret credential part `B`); every
@@ -37,7 +37,7 @@ namespace Auth
 
 #tamarin_proof_traces roles [("multp", .recSig)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and predicates -/

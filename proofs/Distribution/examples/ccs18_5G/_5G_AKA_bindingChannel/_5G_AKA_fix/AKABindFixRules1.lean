@@ -1,5 +1,5 @@
 /-
-  Design document §16: the rule obligations of the channels, initialisation, subscriptions, reveals,
+  The rule obligations of the channels, initialisation, subscriptions, reveals,
   sequence numbers and of the steps without the MAC of `examples/ccs18-5G/5G-AKA-bindingChannel/5G_AKA_fix.spthy`,
   for the invariant of `AKABindFixInvSetup.lean`.
 -/

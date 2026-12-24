@@ -1,6 +1,6 @@
 /-
-  Design document §16, step 4 (D51 batch): the lemma `secret_A` of
-  `manual/code/secrecy-asymm.spthy`, proven with Bob DyLean's methodology.
+  The lemma `secret_A` of
+  `manual/code/secrecy-asymm.spthy`, proven with DyLean's methodology.
   (`SecrecyAsymmProofs.lean` proves it with the safety invariant and its hypotheses.)
 
   `A` sends a fresh `na` encrypted under `B`'s public key. `na` is known to `A` and `B`; the
@@ -149,7 +149,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
   · exact ⟨_, send_ok⟩
   · exact ⟨_, receive_ok⟩
 
-/-- **`secret_A`**, proven with Bob DyLean's methodology. -/
+/-- **`secret_A`**, proven with DyLean's methodology. -/
 theorem secret_A_proof : secret_A := by
   intro tr h _ _ n i ⟨hs, hr⟩
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariant' rules rules_ok tr h

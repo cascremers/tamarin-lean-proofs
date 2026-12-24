@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D70): the lemmas `force_nonce_ordering`, `correct_dolevyao` and
+  The lemmas `force_nonce_ordering`, `correct_dolevyao` and
   `matching_detects_prior_misuse` of
-  `examples/csf17/commitment-protocol.spthy`, proven with Bob DyLean's methodology, without
+  `examples/csf17/commitment-protocol.spthy`, proven with DyLean's methodology, without
   hypotheses.
 
   An agent key `k` has the label that is corrupt once `Compromise(pk(k))` is logged; tokens,
@@ -29,7 +29,7 @@ namespace commitment_example
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-- A violated check `Eq(x, y)` was logged (excluded by the restriction `Eq_testing`). -/
@@ -136,7 +136,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 theorem hpk (x : Bytes) : pk(x) = node "pk" [x] := app_free sig_known rfl (by decide)
@@ -568,7 +568,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemmas -/
 
-/-- **`force_nonce_ordering`**, proven with Bob DyLean's methodology: a session's nonce satisfies
+/-- **`force_nonce_ordering`**, proven with DyLean's methodology: a session's nonce satisfies
     its invariant when the session is logged, so it was generated before (`freshAt_wellFormed`). -/
 theorem force_nonce_ordering_proof : force_nonce_ordering := by
   intro tr h _ _ role keys ni data i j ⟨hs, hg⟩
@@ -592,7 +592,7 @@ theorem force_nonce_ordering_proof : force_nonce_ordering := by
   have : min trP.length j = j := by omega
   omega
 
-/-- **`correct_dolevyao`**, proven with Bob DyLean's methodology: without compromised keys, the
+/-- **`correct_dolevyao`**, proven with DyLean's methodology: without compromised keys, the
     responder's signature on `m2` is honest, so the responder logged the same session before. -/
 theorem correct_dolevyao_proof : correct_dolevyao := by
   intro tr h _ hres pks data t1 ⟨hs, hnc⟩
@@ -605,7 +605,7 @@ theorem correct_dolevyao_proof : correct_dolevyao := by
   · rw [Trace.erase_prefix] at hj
     exact absurd ⟨k, j, (actionAt_prefix hj).2⟩ hnc
 
-/-- **`detect_sound`**, proven with Bob DyLean's methodology: unless `B`'s key was compromised, the
+/-- **`detect_sound`**, proven with DyLean's methodology: unless `B`'s key was compromised, the
     responder's `m2` proves that the initiator's commitment is signed with the token behind `proof`,
     and the initiator's commitment signs its stored message (`commitOk`), so the check
     `verify(commit, commitmsg, proof)` succeeds, contradicting the `InEq` of `I_detect`. -/
@@ -621,7 +621,7 @@ theorem detect_sound_proof : detect_sound := by
   · rw [Trace.erase_prefix] at hj
     exact absurd (hres.1 x y j (actionAt_prefix hj).2) hne
 
-/-- **`matching_detects_prior_misuse`**, proven with Bob DyLean's methodology: its premise is
+/-- **`matching_detects_prior_misuse`**, proven with DyLean's methodology: its premise is
     impossible. The responder's session at `t3` holds `sign(m, ~newtok)` for the fresh value of its
     step (`freshAt (t3 - 1)`); the initiator's session with the same data at `t2 < t3` holds it
     well-formed at `t2`, so `t3 - 1 < t2`. -/

@@ -10,9 +10,9 @@
   second one also that its values are (`BytesDisjoint`) and that the attacker is exactly
   the one the DSL builds (`AttackerExact`).
 
-  Superseded under D70 (design document §10): this proof assumes `AttackerExact` (§17, item 3);
-  `ArtificialDyLeanProofs.lean` proves the lemma with Bob DyLean's methodology, without hypotheses. Kept as
-  an example of the safety invariant (§14).
+  Earlier conditional proof: this proof assumes `AttackerExact`;
+  `ArtificialDyLeanProofs.lean` proves the lemma with DyLean's methodology, without hypotheses. Kept as
+  an example of the safety invariant.
 -/
 import Distribution.examples.csf12.Artificial.Theory
 import TamarinDyLean.Traces.Origin
@@ -22,7 +22,7 @@ open DY Tamarin
 
 namespace Artificial.Proofs
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 open Artificial

@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `no_link_chain`, from the restriction `no_link_chains`, of `examples/regression/trace/export-restriction-disjunction.spthy`, without hypotheses.
+  `no_link_chain`, from the restriction `no_link_chains`, of `examples/regression/trace/export-restriction-disjunction.spthy`, without hypotheses.
 -/
 import Distribution.examples.regression.trace.export_restriction_disjunction.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup

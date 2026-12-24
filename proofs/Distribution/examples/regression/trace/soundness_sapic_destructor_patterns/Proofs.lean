@@ -1,5 +1,5 @@
 /-
-  Design document §14 items 31 and 34, §16 (D70): twelve all-traces lemmas of
+  Twelve all-traces lemmas of
   `examples/regression/trace/soundness-sapic-destructor-patterns.spthy`, on Tamarin's translation
   of its processes, without hypotheses.
 

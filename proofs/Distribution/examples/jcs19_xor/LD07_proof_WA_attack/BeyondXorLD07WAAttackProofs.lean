@@ -1,11 +1,9 @@
 /-
-  Beyond Tamarin (improvement item 20, D267): `helping_reader_start`, `helping_keys_disjoint_challenge`,
+  `helping_reader_start`, `helping_keys_disjoint_challenge`,
   `helping_keys_disjoint_DD`, `helping_keys_disjoint_XX` and `helping_keys_disjoint_OutX` of
   `examples/jcs19-xor/LD07_proof-WA-attack.spthy` (a copy of `examples/jcs19-xor/LD07.spthy` that Tamarin printed with its proofs, its sums sorted), on which Tamarin times out within the corpus's limits
-  (`results/replay.tsv` status `tamarin-timeout`), with the origins of stored facts (the origin kit,
-  D82) and the parities of sums (`TamarinDyLean/ProtocolProofs/XorNormal.lean`), as in `Distribution/examples/jcs19_xor/LD07/BeyondXorLD07Proofs.lean` and for `OTYT06`
-  (`Distribution/examples/jcs19_xor/OTYT06/XorOTYT06Jcs19Proofs.lean`, `BeyondXorOTYT06Jcs19Proofs.lean`), without hypotheses
-  (D70); listed in the historical `beyond.tsv` inventory.
+  (`results/replay.tsv` status `tamarin-timeout`), with the origins of stored facts (the origin kit) and the parities of sums (`TamarinDyLean/ProtocolProofs/XorNormal.lean`), as in `Distribution/examples/jcs19_xor/LD07/BeyondXorLD07Proofs.lean` and for `OTYT06`
+  (`Distribution/examples/jcs19_xor/OTYT06/XorOTYT06Jcs19Proofs.lean`, `BeyondXorOTYT06Jcs19Proofs.lean`), without hypotheses.
 
   Keys are fresh values of the one `Setup` (its two) and of `reader2` (`KeyVal`), challenges of
   `reader1`, and fresh values of differently named rules differ: a key is no challenge

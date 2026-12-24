@@ -1,7 +1,7 @@
 /-
-  Design document §14 item 31 (D99): `A_impossible` of
+  `A_impossible` of
   `examples/sapic/fast/feature-progress/mini2.spthy`, on Tamarin's translation of the process
-  `new k; ((in('r', sign(m, =k)); event A()) + (in('r', m); out('c', m); event B()))`, with Bob
+  `new k; ((in('r', sign(m, =k)); event A()) + (in('r', m); out('c', m); event B()))`, with
   DyLean's methodology.
 
   The key `k` is secret (its fresh value has the label `secret`; `State_1` records it), and nothing

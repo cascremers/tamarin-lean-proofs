@@ -1,6 +1,6 @@
 /-
-  Design document §16: the lemma `alive` of `examples/features/xor/CRxor.spthy`, a challenge-response
-  protocol whose response is `h(na ⊕ k ⊕ nb)`, proven with Bob DyLean's methodology, without
+  The lemma `alive` of `examples/features/xor/CRxor.spthy`, a challenge-response
+  protocol whose response is `h(na ⊕ k ⊕ nb)`, proven with DyLean's methodology, without
   hypotheses.
 
   The keys of `Setup` are secret. The hash predicate says that `h(x)` hashes `na' ⊕ k' ⊕ nb'` for the
@@ -23,7 +23,7 @@ namespace CRXOR
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-- `x` is `na ⊕ k ⊕ nb` for a responder step at `j`: `Response(k)`, `Neq(na, zero)`, and its fresh
@@ -81,7 +81,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 theorem hh (x : Bytes) : h(x) = node "h" [x] := app_free sig_known rfl (by decide)
@@ -298,7 +298,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`alive`**, proven with Bob DyLean's methodology: the initiator's check `Eq(h(na ⊕ k ⊕ nb), m)`
+/-- **`alive`**, proven with DyLean's methodology: the initiator's check `Eq(h(na ⊕ k ⊕ nb), m)`
     holds (a restriction), and an accepted hash comes from a responder with the key `k`. -/
 theorem alive_proof : alive := by
   intro tr h _ hres x y i hi

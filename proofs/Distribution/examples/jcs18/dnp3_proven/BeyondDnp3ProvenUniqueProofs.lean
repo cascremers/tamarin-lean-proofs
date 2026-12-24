@@ -1,13 +1,12 @@
 /-
-  Beyond Tamarin (improvement item 20, D267): `sessions_unique` and `asdu_injective_agreement` (and, at the end, `CSQ_Uniqueness`, from its `csq_unique`) of `examples/jcs18/dnp3-proven.spthy`, the copy of `examples/jcs18/dnp3.spthy` that
+  `sessions_unique` and `asdu_injective_agreement` (and, at the end, `CSQ_Uniqueness`, from its `csq_unique`) of `examples/jcs18/dnp3-proven.spthy`, the copy of `examples/jcs18/dnp3.spthy` that
   Tamarin printed with its proofs (functions instead of builtins, `let`s expanded, conjunctions
   nested to the left), on which Tamarin times out within the corpus's limits (`results/replay.tsv`
   status `tamarin-timeout`; it verifies the first two for the original, not `CSQ_Uniqueness`). The proof of `Distribution/examples/jcs18/dnp3/Dnp3UniqueProofs.lean`,
-  unchanged except for the import, the namespace and the left-nested premise. Without hypotheses
-  (D70); listed in the historical `beyond.tsv` inventory. The original's description follows.
+  unchanged except for the import, the namespace and the left-nested premise. Without hypotheses. The original's description follows.
 -/
 /-
-  Design document §16 (D70): `sessions_unique` and `asdu_injective_agreement` of
+  `sessions_unique` and `asdu_injective_agreement` of
   `examples/jcs18/dnp3.spthy`, from the origin lemmas and `Linear`, without
   hypotheses and without labels.
 
@@ -438,7 +437,7 @@ theorem asdu_injective_agreement_proof : asdu_injective_agreement := by
   obtain ⟨es, rfl, hes⟩ := build_of_reachable trace_disjoint h
   exact hne (auth_unique hes ((linear_build trace_disjoint es).1 hlin) hk hi)
 
-/-- **`CSQ_Uniqueness`** (beyond Tamarin, D267): `csq_unique` above, for the lemma itself. -/
+/-- **`CSQ_Uniqueness`**: `csq_unique` above, for the lemma itself. -/
 theorem CSQ_Uniqueness_proof : CSQ_Uniqueness := by
   rintro tr h hlin - id csq i j ⟨hi, hj⟩
   obtain ⟨es, rfl, hes⟩ := build_of_reachable trace_disjoint h

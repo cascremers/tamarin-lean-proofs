@@ -1,6 +1,6 @@
 /-
-  Design document §16: the lemma `helpingSecrecy` of `examples/features/xor/LAK06.spthy`, an RFID
-  protocol with exclusive or, proven with Bob DyLean's methodology, without hypotheses.
+  The lemma `helpingSecrecy` of `examples/features/xor/LAK06.spthy`, an RFID
+  protocol with exclusive or, proven with DyLean's methodology, without hypotheses.
 
   The key of `setup` is secret. The protocol sends it only inside hashes of sums
   (`h(r0 ⊕ r1 ⊕ k)` and `h(h(…) ⊕ k ⊕ r0)`), and every hash is publishable (the hash predicate
@@ -19,7 +19,7 @@ namespace LAK06
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 instance preds : AppPreds where
@@ -64,7 +64,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 
 theorem hh (x : Bytes) : h(x) = node "h" [x] := app_free sig_known rfl (by decide)
@@ -183,7 +183,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`helpingSecrecy`**, proven with Bob DyLean's methodology: the key of `Create(k)` has the
+/-- **`helpingSecrecy`**, proven with DyLean's methodology: the key of `Create(k)` has the
     secret label, and a value the attacker knows has a corrupt one. -/
 theorem helpingSecrecy_proof : helpingSecrecy := by
   intro tr h _ _ k i hi ⟨j, hj⟩

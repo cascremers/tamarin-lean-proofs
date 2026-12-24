@@ -1,8 +1,8 @@
 /-
-  Design document §16: the lemmas `helping_keys_disjoint_XS` and `helping_tag_start` of
+  The lemmas `helping_keys_disjoint_XS` and `helping_tag_start` of
   `examples/jcs19-xor/LD07.spthy` (the RFID protocol LD07 of the journal: the reader sends its next
   key as `kp ⊕ k1`), proven without hypotheses, from the origins of stored facts
-  (`TamarinDyLean/Traces/Origin.lean`, the origin kit, D82) and the parities of sums
+  (`TamarinDyLean/Traces/Origin.lean`, the origin kit) and the parities of sums
   (`TamarinDyLean/ProtocolProofs/XorNormal.lean`).
 
   Every key of a `Reader` fact and every challenge of an `Initiated` fact is a fresh value, so
@@ -18,10 +18,10 @@ open Tamarin.Notation
 
 namespace LD07
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
--- origins of stored facts and their uniqueness (D82)
+-- origins of stored facts and their uniqueness
 #tamarin_origin_kit
 
 theorem xor2 (a b : Bytes) : xor(a, b) = mkXor [a, b] := app_xor sig_xor [a, b]

@@ -1,12 +1,11 @@
 /-
-  Design document §16 (D70, D81): the lemma `ballotsFromVoters` of
-  `examples/thesis-LaraSchmid-evoting/chapter3_Alethea/alethea_vot_ShHh.spthy`, proven with Bob
+  The lemma `ballotsFromVoters` of
+  `examples/thesis-LaraSchmid-evoting/chapter3_Alethea/alethea_vot_ShHh.spthy`, proven with
   DyLean's methodology, without hypotheses (as for `aletheaD_vot_ShHh` in
   `ThAletheaDVotShHhEligProofs`).
 
   The device keys are hashes `h(<'H1', ~x1>)`, `h(<'H2', ~x2>)` of secret fresh values of `Setup`, so
-  they have no usage of their own; the signature predicate sees the key (`signPredK`, design document
-  §17 item 8): a ballot `sg(m, k)` under a device key `h(<H, x>)` was made public by a voter's `H_2`
+  they have no usage of their own; the signature predicate sees the key (`signPredK`): a ballot `sg(m, k)` under a device key `h(<H, x>)` was made public by a voter's `H_2`
   step, which logged `Comm_H_ballot(H', S, sg(m, k))`. The device's ballot travels to the voter over
   the secure channel without being publishable; the voter's step makes it public. The server's
   state holds the union of the two device keys, so the keys `sskDa`, `sskDb` of its pattern are the
@@ -514,7 +513,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`ballotsFromVoters`**, proven with Bob DyLean's methodology: a ballot the server learnt is
+/-- **`ballotsFromVoters`**, proven with DyLean's methodology: a ballot the server learnt is
     publishable and under a device key, whose hash input is secret, so the signature predicate of
     the key holds: a voter made the ballot public (`Comm_H_ballot`). -/
 theorem ballotsFromVoters_proof : ballotsFromVoters := by

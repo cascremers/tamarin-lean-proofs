@@ -1,12 +1,11 @@
 /-
-  Design document §16, step 4 (D51 batch): the lemma `nonce_secret` of
-  `manual/code/FirstTimeUser.spthy`, proven with Bob DyLean's methodology.
+  The lemma `nonce_secret` of
+  `manual/code/FirstTimeUser.spthy`, proven with DyLean's methodology.
 
   A setup gives `I` a key `k` and a message `m`, and `R` the key `k`; `I` sends
   `senc(m, k)` and `R` receives a message encrypted under `k`. Nothing is revealed, so `k`
   and `m` are secret. The encryption predicate of `k`'s usage: the message is secret. A
-  received encryption under the secret `k` is therefore honest (design document §16:
-  otherwise the attacker would have needed `k`), so `R`'s message is secret.
+  received encryption under the secret `k` is therefore honest (otherwise the attacker would have needed `k`), so `R`'s message is secret.
 -/
 import Distribution.manual.code.FirstTimeUser.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup
@@ -167,7 +166,7 @@ theorem rules_ok : ∀ r ∈ rules, ∃ L : r.Vars → Nat → (Bytes → Label)
 
 /-! ## The lemma -/
 
-/-- **`nonce_secret`**, proven with Bob DyLean's methodology: a `Secret(m)` has a secret
+/-- **`nonce_secret`**, proven with DyLean's methodology: a `Secret(m)` has a secret
     label, and `K(m)` would make it publishable. -/
 theorem nonce_secret_proof : nonce_secret := by
   intro tr h _ _ m i j ⟨hi, hj⟩

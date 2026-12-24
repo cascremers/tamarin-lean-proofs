@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): `sibling` of `examples/regression/trace/proof-method-exhaustion.spthy`,
+  `sibling` of `examples/regression/trace/proof-method-exhaustion.spthy`,
   an exists-trace lemma that Tamarin verifies (`Ex x y #i. Seen(x, y)@i & x << y`). The replay's
   trace instantiates Tamarin's free variable `y` as the public name `'?y'`, which has no strict
   subterms, so it is no witness, and a formula with `<<` has no `deep_iff`. The witness here is

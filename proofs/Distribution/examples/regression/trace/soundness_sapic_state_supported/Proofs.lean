@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31, §16 (D70): `initial_value` and `updated_value` of
+  `initial_value` and `updated_value` of
   `examples/regression/trace/soundness-sapic-state-supported.spthy`, on Tamarin's translation of
   the process `new s; insert s,'0'; new other; insert other,'x'; delete other; lock s; lookup s as v
   in event Before(v); insert s,'1'; unlock s; lock s; lookup s as w in event After(w); insert s,w;

@@ -1,4 +1,4 @@
-/- The spthy file from `OTYT06.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `OTYT06.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

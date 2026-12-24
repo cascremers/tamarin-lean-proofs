@@ -46,7 +46,7 @@ theorem injectiveagreement_seaf_hss_kseaf_noKeyRev_noChanRev_semantics :
       omega
   · exact .inr (.inr ⟨X, r, act_full hr, ri, hri, hX⟩)
 
--- The corpus audit also checks the original named proposition.
+-- This theorem checks the original named proposition.
 theorem injectiveagreement_seaf_hss_kseaf_noKeyRev_noChanRev_proof : injectiveagreement_seaf_hss_kseaf_noKeyRev_noChanRev :=
   injectiveagreement_seaf_hss_kseaf_noKeyRev_noChanRev.semantics_iff.1 injectiveagreement_seaf_hss_kseaf_noKeyRev_noChanRev_semantics
 

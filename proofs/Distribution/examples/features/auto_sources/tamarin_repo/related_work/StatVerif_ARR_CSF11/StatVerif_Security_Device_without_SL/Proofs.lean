@@ -1,5 +1,5 @@
 /-
-  Beyond Tamarin (improvement item 20, D268): the proof below, copied unchanged from
+  The proof below, copied unchanged from
   `Distribution/examples/related_work/StatVerif_ARR_CSF11/StatVerif_Security_Device/Proofs.lean` except for this comment and the import, checked against
   `examples/features/auto-sources/tamarin-repo/related_work/StatVerif_ARR_CSF11/StatVerif_Security_Device-without-SL.spthy`, which is `examples/features/auto-sources/tamarin-repo/related_work/StatVerif_ARR_CSF11/StatVerif_Security_Device.spthy` without its sources lemma.
   Tamarin does not decide `secrecy` of this theory within the corpus's limits (60 s, 4 GB;
@@ -7,15 +7,14 @@
   meets partial deconstructions that it cannot close (the theory is an input of Tamarin's
   `--auto-sources` tests). The translator omits sources lemmas (they mention `KU`), so the Lean
   theories differ only in that lemma's text, and the proof never used it: invariants on labels
-  and stored facts do the work of a sources lemma. Listed in the historical `beyond.tsv` inventory; coverage
-  counts in-scope lemmas only (D80).
+  and stored facts do the work of a sources lemma.
 
   The sibling's comment follows.
 -/
 /-
-  Design document §16 (D70): the lemma `secrecy` of
+  The lemma `secrecy` of
   `examples/related_work/StatVerif_ARR_CSF11/StatVerif_Security_Device.spthy` (and its copy under
-  `features/auto-sources`), proven with Bob DyLean's methodology, without hypotheses.
+  `features/auto-sources`), proven with DyLean's methodology, without hypotheses.
 
   A device key `sk` is secret, with a usage that names it. Alice's secrets `x`, `y` are corrupt once
   `Access` of them is logged, and their usages name Alice's device key, as the left and the right
@@ -41,7 +40,7 @@ namespace StatVerif_Security_Device
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and predicates -/
@@ -433,7 +432,7 @@ theorem exists_min {P : Nat → Prop} : (∃ n, P n) → ∃ n, P n ∧ ∀ m, m
     · obtain ⟨m, hm, hpm⟩ := h; exact ih m hm hpm
     · exact ⟨n, hn, fun m hm hpm => h ⟨m, hm, hpm⟩⟩
 
-/-- **`secrecy`**, proven with Bob DyLean's methodology: if both of Alice's secrets were known, the
+/-- **`secrecy`**, proven with DyLean's methodology: if both of Alice's secrets were known, the
     first access of `x` was a left one and the first access of `y` a right one, on devices with
     Alice's key, so one device was configured both `'left'` and `'right'`. -/
 theorem secrecy_proof : secrecy := by

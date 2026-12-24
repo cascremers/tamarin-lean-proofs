@@ -1,6 +1,5 @@
 /- Proofs about `aletheaD_vot_HE_ShHh.spthy` read with `-D=untrained`
-(`examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/aletheaD_vot_HE_ShHh+untrained.spthy`,
-design decision D414).
+(`examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/aletheaD_vot_HE_ShHh+untrained.spthy`).
 
 The flag `untrained` adds only restrictions: the configuration has the rules and the signature of
 the file, and it admits only traces that the file admits. So an all-traces lemma that holds of the

@@ -1,12 +1,11 @@
 /-
-  Design document §16 (D69): `KAS_key_secrecy` of `examples/csf12/DH2_original.spthy` (a
+  `KAS_key_secrecy` of `examples/csf12/DH2_original.spthy` (a
   Diffie-Hellman variant of NIST's KAS2, in its original model, a restricted eCK), proven with
-  Bob DyLean's methodology.
+  DyLean's methodology.
 
   DH2 never sends a half-key `g^m` itself: the initiator sends `XB = (g^lkR)^m1`, the responder
   `YA = (g^lkI)^m2`, and the key is `KDF(<g^m1, g^m2, I, R, XB, YA>)`. So `g^m1` is secret until
-  `m1` or the peer's key is revealed, which the default Diffie-Hellman labels (every `g^x` public,
-  D56) cannot express. The theory declares its public powers instead (`pubPow`, D69):
+  `m1` or the peer's key is revealed, which the default Diffie-Hellman labels (every `g^x` public) cannot express. The theory declares its public powers instead (`pubPow`):
   * `g^l` for a long-term key `l` (the fresh value of an instance without actions,
     `Register_pk`);
   * a sent half-key `g^(l*s)`, once the `Sid` of the session `s` names it;
@@ -25,7 +24,7 @@
   lemma excludes when no session matches. A revealed session with the same key is the test session
   or matching.
 
-  No hypotheses (D70): the disjointness of values (for the normal forms of powers) and of trace
+  No hypotheses: the disjointness of values (for the normal forms of powers) and of trace
   entries (for `match_same_event`) is proven for this theory (`#tamarin_disjointness`).
 -/
 import Distribution.examples.csf12.DH2_original.Theory
@@ -40,10 +39,10 @@ namespace DH2_original
 
 #tamarin_proof_traces roles [("MAC", Tamarin.Role.mac), ("KDF", Tamarin.Role.kdf)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
-/-! ## One instance per session (D66) -/
+/-! ## One instance per session -/
 
 /-- **The `Match` actions of a session are those of one rule instance**: an initiator's (of
     `Init_2`, which consumes the linear `Init_1` fact of its exponent, stored once) or a
@@ -178,7 +177,7 @@ theorem sentHalf_later {E1 E2 : ExecTrace} (hle : E1 ≤ E2) {s P X : Bytes} (h 
   · exact ⟨A, j, .inl (actionAt_later hle h)⟩
   · exact ⟨A, j, .inr ⟨Z, actionAt_later hle h⟩⟩
 
-/-- **The public powers of DH2** (D69): `g^f` is public for `f` a long-term key, a sent half-key
+/-- **The public powers of DH2**: `g^f` is public for `f` a long-term key, a sent half-key
     `l*s`, or the exponent `s` of a session that sent its half-key, once its peer's key is
     revealed. -/
 def pubPow (f : Bytes) : Label where
@@ -321,7 +320,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_trace_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages and tuples -/
 
@@ -379,11 +378,11 @@ theorem sentHalf_inv {T : ProofTrace} (hinv : T.Invariant) {n : Nat} {s P X : By
     · exact absurd (tuple_third (by simp) (by simp) hf) resp_ne_init
     · exact .inl (tuple5_inj hf).2.2.2.1
 
-/-- **The public powers are closed under dropping known atoms** (D69): dropping `s` from a sent
+/-- **The public powers are closed under dropping known atoms**: dropping `s` from a sent
     half-key `g^(l*s)` leaves the long-term key's `g^l`; dropping `l` (corrupt only once its agent
     `P` is revealed) leaves `g^s`, public once `P` is revealed. -/
 theorem dh_drop (tr : ProofTrace) (hinv : tr.Invariant) : DHDropAt tr := by
-  -- the public powers are the same for every base (the default `dhPubB`, D210)
+  -- the public powers are the same for every base (the default `dhPubB`)
   intro _ f f' hf hd
   have hd' : ∀ a, fw (dhFactors f') a = fw (dhFactors f) a ∨
       (fw (dhFactors f') a = 0 ∧ (a.label tr).IsCorrupt tr.erase) := fun a => by
@@ -882,7 +881,7 @@ theorem eph_peer {T : ProofTrace} {n j1 j2 : Nat} (h1 : j1 ≤ n) (h2 : j2 ≤ n
   rw [u1] at u2
   simpa [ephUsage] using u2
 
-/-- A long-term key is not a session's exponent (D62: their instances differ). -/
+/-- A long-term key is not a session's exponent (their instances differ). -/
 theorem reg_ne_pos {E : ExecTrace} {l : Bytes} (hr : regAt E l) (hp : ephPos E l) : False := by
   obtain ⟨t, ri, rfl, h1, h2⟩ := hr
   obtain ⟨t', ri', he, h1', h2'⟩ := hp
@@ -1085,7 +1084,7 @@ theorem rev_resp {trP : ProofTrace} (hinv : trP.Invariant) {tid s A B X XB YA : 
     have h2 := (tuple6_inj h').2.1
     exact .inl (gx_inj bytes_disjoint he'.2 hs h2.symm)
 
-/-- **`KAS_key_secrecy`**, proven with Bob DyLean's methodology, without hypotheses (D69, D70). -/
+/-- **`KAS_key_secrecy`**, proven with DyLean's methodology, without hypotheses. -/
 theorem KAS_key_secrecy_proof : KAS_key_secrecy := by
   intro tr h hlin _ ⟨i1, i2, s, A, B, k, hi, hK, hns, hmatch, hnomatch⟩
   obtain ⟨trP, rfl, hinv⟩ := reachable_invariantF rules (rules_ok bytes_disjoint) tr h

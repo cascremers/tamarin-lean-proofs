@@ -80,7 +80,7 @@ theorem injectiveagreement_seaf_ue_kseaf_keyConf_noKeyRev_noChanRev_semantics :
   · exact .inr (.inl ⟨X, k, q, rev, honest X hX⟩)
   · exact .inr (.inr ⟨X, q, rev, honest X hX⟩)
 
--- The corpus audit also checks the original named proposition.
+-- This theorem checks the original named proposition.
 theorem injectiveagreement_seaf_ue_kseaf_keyConf_noKeyRev_noChanRev_proof : injectiveagreement_seaf_ue_kseaf_keyConf_noKeyRev_noChanRev :=
   injectiveagreement_seaf_ue_kseaf_keyConf_noKeyRev_noChanRev.semantics_iff.1 injectiveagreement_seaf_ue_kseaf_keyConf_noKeyRev_noChanRev_semantics
 

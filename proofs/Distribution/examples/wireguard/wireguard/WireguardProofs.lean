@@ -1,5 +1,5 @@
 /-
-  Design document §16 (D70): the lemmas `session_uniqueness` and `UKS_resistance` of
+  The lemmas `session_uniqueness` and `UKS_resistance` of
   `examples/wireguard/wireguard.spthy`, proven from the origin lemmas and `Linear`, without
   hypotheses and without labels.
 
@@ -30,7 +30,7 @@ namespace WireGuard
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Terms
@@ -446,7 +446,7 @@ theorem rkeys_full (hes : ReachableE rules es) {x : Nat} {pki pkr peki pekr psk 
 
 end
 
-/-! ### Diffie-Hellman equations (as in `NAXOSeCKProofs`) -/
+/-! ### Diffie-Hellman equations (as in `Distribution/examples/csf12/NAXOS_eCK/Proofs.lean`) -/
 
 /-- A Diffie-Hellman atom: a fresh value. -/
 def DA (x : Bytes) : Prop := dhFactors x = [(x, 1)] ∧ x ≠ node "one" []

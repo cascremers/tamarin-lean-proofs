@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 31, D148, D203: `key_ex` of
+  `key_ex` of
   `examples/sapic/export/ExistingSapicModels/OTP.spthy` (the one-time-password protocol with the
   destructor builtins `dest-pairing`, `dest-asymmetric-encryption` and `dest-symmetric-encryption`),
   on Tamarin's translation of the processes, without hypotheses.
@@ -197,7 +197,7 @@ theorem repOk_app' {es : List (Entry Fact Action)} {n : Nat} {f : String} {args 
     AllSub (RepOk es n) (Tamarin.app sig f args) :=
   repOk_app_gen hf.1 hf.2.1 (fun hc => absurd hc hf.2.2) h
 
--- `whole_cases` and `base_cases` (D148), proven for this theory
+-- `whole_cases` and `base_cases`, proven for this theory
 #tamarin_attacker_cases
 
 /-- A message on the network of a prefix of `es` is a message on the network of `es`. -/

@@ -2,7 +2,7 @@ import Distribution.examples.jcs19_xor.LAK06_state.StateLAK06TagAgreementProofs
 import Distribution.examples.jcs19_xor.LAK06_state.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.jcs19_xor.LAK06_state.StateLAK06TagAgreementProofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.jcs19_xor.LAK06_state.StateLAK06TagAgreementProofs` as statements of Tamarin's trace semantics. -/
 
 /-- `LAK06_state.noninjectiveagreementTAG` of `examples/features/xor/LAK06_state.spthy`, `examples/jcs19-xor/LAK06_state.spthy` holds in Tamarin's trace semantics. -/
 theorem LAK06_state.noninjectiveagreementTAG.holds :

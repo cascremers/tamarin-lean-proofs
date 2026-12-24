@@ -1,7 +1,7 @@
 /-
-  Design document §16 (D68): `eCK_key_secrecy` of `examples/csf12/NAXOS_eCK.spthy` (NAXOS in the
+  `eCK_key_secrecy` of `examples/csf12/NAXOS_eCK.spthy` (NAXOS in the
   eCK model: the exponents are hashes `h1(<esk, lk>)` of an ephemeral and a long-term key), proven
-  with Bob DyLean's methodology.
+  with DyLean's methodology.
 
   The labels: long-term keys are corrupt once `LtkRev` of their agent is logged, ephemeral keys
   once `EphkRev` of them is; an exponent `h1(<esk, lk>)` once both are (the meet of its arguments,
@@ -22,7 +22,7 @@
   The test session's `Match` actions are those of one rule instance (`match_same_event`, from
   `Linear` and the uniqueness of fresh values), so a matching session matches the test's own.
 
-  Proven for this theory, not assumed (`#tamarin_disjointness`, D70): `BytesDisjoint` (design document §17, item 2); `TraceDisjoint` (§17, item 1).
+  Proven for this theory, not assumed (`#tamarin_disjointness`): `BytesDisjoint`; `TraceDisjoint`.
 -/
 import Distribution.examples.csf12.NAXOS_eCK.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup
@@ -36,7 +36,7 @@ namespace NAXOS_eCK
 
 #tamarin_proof_traces roles [("h2", Tamarin.Role.kdf)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## One instance per session -/
@@ -219,7 +219,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages and Diffie-Hellman values -/
 
@@ -615,7 +615,7 @@ theorem mult0_ne_one {e0 b : Bytes} (hb : DA b) (h : 0 ≤ fw (dhFactors e0) b) 
     simp only [fw_mkMult, List.flatMap_cons, List.flatMap_nil, List.append_nil, fw_append, fw_atomic hb.1]
     simp only [↓reduceIte]; omega)
 
-/-- **`eCK_key_secrecy`**, proven with Bob DyLean's methodology. -/
+/-- **`eCK_key_secrecy`**, proven with DyLean's methodology. -/
 theorem eCK_key_secrecy_proof : eCK_key_secrecy := by
   have hbd : BytesDisjoint := bytes_disjoint
   have hdj : TraceDisjoint Fact Action := trace_disjoint

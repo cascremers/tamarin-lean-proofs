@@ -1,5 +1,5 @@
 /-
-  Beyond Tamarin (improvement item 20, D268): the proof below, copied unchanged from
+  The proof below, copied unchanged from
   `Distribution/examples/related_work/TPM_DKRS_CSF11/TPM_Exclusive_Secrets/Proofs.lean` except for this comment and the import, checked against
   `examples/features/auto-sources/tamarin-repo/related_work/TPM_DKRS_CSF11/TPM_Exclusive_Secrets-without-SL.spthy`, which is `examples/features/auto-sources/tamarin-repo/related_work/TPM_DKRS_CSF11/TPM_Exclusive_Secrets.spthy` without its sources lemma.
   Tamarin does not decide `Unbind_PCR_charn`, `exclusive_secrets` of this theory within the corpus's limits (60 s, 4 GB;
@@ -7,20 +7,19 @@
   meets partial deconstructions that it cannot close (the theory is an input of Tamarin's
   `--auto-sources` tests). The translator omits sources lemmas (they mention `KU`), so the Lean
   theories differ only in that lemma's text, and the proof never used it: invariants on labels
-  and stored facts do the work of a sources lemma. Listed in the historical `beyond.tsv` inventory; coverage
-  counts in-scope lemmas only (D80).
+  and stored facts do the work of a sources lemma.
 
   The sibling's comment follows.
 -/
 /-
-  Design document §16 (D70): `Unbind_PCR_charn` and `exclusive_secrets` of
+  `Unbind_PCR_charn` and `exclusive_secrets` of
   `examples/related_work/TPM_DKRS_CSF11/TPM_Exclusive_Secrets.spthy`, without hypotheses.
 
   `Unbind_PCR_charn`: a stored `PCR(x)` comes from `PCR_Init` (which logs `PCR_Init(x, aik)`), from
   `PCR_Extend` (which logs `PCR_Extend(xPrev, y, x)`), or from `PCR_Unbind`, which reads `PCR(x)`
   first (induction on positions).
 
-  `exclusive_secrets`, with Bob DyLean's methodology: the attestation identity key and the key-table
+  `exclusive_secrets`, with DyLean's methodology: the attestation identity key and the key-table
   keys are secret; a certificate names a key-table key whose usage names its PCR value
   `h('pcr0', $a)`. Alice's secrets are corrupt once the TPM unbinds them, and their usages name the
   PCR values of the keys she encrypted them under. A secret the attacker knows was unbound; at its
@@ -624,7 +623,7 @@ theorem exists_min {P : Nat → Prop} : (∃ n, P n) → ∃ n, P n ∧ ∀ m, m
     · obtain ⟨m, hm, hpm⟩ := h; exact ih m hm hpm
     · exact ⟨n, hn, fun m hm hpm => h ⟨m, hm, hpm⟩⟩
 
-/-- **`exclusive_secrets`**, proven with Bob DyLean's methodology: if both of Alice's secrets were
+/-- **`exclusive_secrets`**, proven with DyLean's methodology: if both of Alice's secrets were
     known, both were unbound, the first unbinding of each with the TPM in the PCR value of the key
     Alice used for it, `h('pcr0', b0)` and `h('pcr0', b1)`; one of these PCR values extends the
     other, so they are equal, but Alice checked that they differ. -/

@@ -1,14 +1,13 @@
 /-
-  Design document §14 item 38 (D204): the proof of `Distribution/examples/csf18_alethea/alethea_selectionphase_malS/Proofs.lean` ported to
+  The proof of `Distribution/examples/csf18_alethea/alethea_selectionphase_malS/Proofs.lean` ported to
   `examples/csf26-ac/multiset-UD/csf18-alethea/alethea_selectionphase_malS.spthy`, the copy whose multiset union is the user-defined AC symbol `add`
   (`add/2 [AC]`, element destructor `unionUD`). `x + y`, `mkUnion`, `unionArgs` and `UGood` become
   `add(x, y)`, `mkUnionN "add"`, `unionArgsN "add"` and `UGoodN "add"` (`TamarinDyLean/ProtocolProofs/ACMultiset.lean`:
   `add` is normalised as the builtin union), and Tamarin printed the copy's statements with their
-  conjunctions nested to the left and some AC arguments in another order. Made by
-  `scripts/port_ac_multiset.py` and adapted by hand. The original's description follows.
+  conjunctions nested to the left and some AC arguments in another order. The port combines automatic translation and manual adjustments. The original's description follows.
 -/
 /-
-  Design document §16 (D70, D71): `universalVerifiability_sel`, `individualVerifiability_votercode`,
+  `universalVerifiability_sel`, `individualVerifiability_votercode`,
   `individualVerifiability_sel` and `establishedIK` of `examples/csf18-alethea/alethea_selectionphase_malS.spthy`
   (malicious server), without hypotheses.
 
@@ -17,7 +16,7 @@
   `BB_YSG` (the environment sends constants); the auditor's states put its board at `'BB'`. The voter's
   code `yD` comes over the secure channel from its device `D_4`, so `yD = h(<H, x>)`; a device has a
   single `D_4` step (its state comes from the single `Setup` and is linear), so its `Commit` has the same
-  `x`. The witnesses below `+` are the voter's own values, normal by the lemmas' guards (D71).
+  `x`. The witnesses below `+` are the voter's own values, normal by the lemmas' guards.
 -/
 import Distribution.examples.csf26_ac.multiset_UD.csf18_alethea.alethea_selectionphase_malS.ACAletheaSelMalS
 import TamarinDyLean.ProtocolProofs.ACMultiset

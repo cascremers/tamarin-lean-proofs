@@ -1,9 +1,9 @@
 /-
-  Setup for `SapicGjmContractProofs` (labels, usages, fact and action invariants). Design document
-  §14 item 31, §16 (D70, D152, D208): the lemma `aborted_and_resolved_exclusive` of
+  Setup for `Distribution/examples/sapic/fast/GJM_contract/contract/Proofs.lean` (labels, usages, fact and action invariants).
+  The lemma `aborted_and_resolved_exclusive` of
   `examples/sapic/fast/GJM-contract/contract.spthy` (the contract-signing protocol of Garay,
   Jakobsson and MacKenzie, as a SAPIC process), on Tamarin's translation of the processes, proven
-  with Bob DyLean's methodology, without hypotheses.
+  with DyLean's methodology, without hypotheses.
 
   The trusted party (TTP, `!(new skT; out(pk(skT)); …)`) answers abort and resolve requests: each
   answer is a critical section on the contract `ct` (`lock ct; lookup ct …; insert ct, …; event …;
@@ -12,19 +12,19 @@
   `WitnessResolved` log `AbortCert(ct)` and `ResolveCert(ct)` for a signature of the TTP of the
   shape of an abort, resp. resolve, answer.
 
-  * **Labels** (§16). `skT` is secret, with the usage `ttpU`; `sign_u` (the theory's `sign`, renamed
-    by D72) has the role `recSig` (the user equation `check_getmsg(sign_u(m, sk), pk(sk)) = m`), so
+  * **Labels**. `skT` is secret, with the usage `ttpU`; `sign_u` (the theory's `sign`, renamed
+    by the translation) has the role `recSig` (the user equation `check_getmsg(sign_u(m, sk), pk(sk)) = m`), so
     a signature reveals its message, and `convertpcs` has the role `mac` with a true predicate, so
     the TTP's `convertpcs(skT, ypcs)` is publishable even when it does not reduce. The builtin
     equation `verify(sign_u(x.1, x.2), x.1, pk(x.2)) = true` (the builtin's destructor over the
     renamed `sign_u`) and the user conversion `convertpcs(…)` are handled by `RenamedDest.lean`
-    (D208, D209: `#tamarin_proof_invariant_dest`).
+    (`#tamarin_proof_invariant_dest`).
   * **The signature predicate** of `ttpU` (`TTPOK`): the TTP signed the answer of a section that
     reached its output: the abort answer `<<ct, pk1, pk2>, ysig>` of a stored
     `State_1111111112111(lock, ct, …)`, or a resolve answer `<convertpcs(skT, ypcs1), ysig2>`
     (`<ysig1, convertpcs(skT, ypcs2)>`) of a stored state of `Resolve2` (`Resolve1`), with the
     section's checks `checkpcs(…) = true` (and `check_getmsg(ysig1, pk1) = ct`).
-  * **The restricted transition system** (`TamarinDyLean/ProtocolProofs/Restricted.lean`, D152) with `P` =
+  * **The restricted transition system** (`TamarinDyLean/ProtocolProofs/Restricted.lean`) with `P` =
     `predicate_eq`: the `if` steps record their equations in the state facts.
 -/
 import Distribution.examples.sapic.fast.GJM_contract.contract.Theory
@@ -46,7 +46,7 @@ namespace Contract
 
 #tamarin_proof_traces roles [("convertpcs", .mac)]
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the signature predicate -/
@@ -318,10 +318,10 @@ instance actInv : ActInv Action where
         check_getmsg(xsig1, pk1) = check_getmsg(xsig2, pk2)
     | _ => True
 
--- the trace invariant, `KnownEqs (sig.keep keepD)` and the attacker-knowledge theorem (D208, D209)
+-- the trace invariant, `KnownEqs (sig.keep keepD)` and the attacker-knowledge theorem
 #tamarin_proof_invariant_dest
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit_dest
 
 

@@ -2,7 +2,7 @@ import Distribution.examples.loops.Minimal_Typing_Example.Proofs
 import Distribution.examples.loops.Minimal_Typing_Example.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.loops.Minimal_Typing_Example.Proofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.loops.Minimal_Typing_Example.Proofs` as statements of Tamarin's trace semantics. -/
 
 /-- `Minimal_Typing_Example.Responder_secrecy` of `examples/features/auto-sources/tamarin-repo/loops/Minimal_Typing_Example.spthy`, `examples/loops/Minimal_Typing_Example.spthy` holds in Tamarin's trace semantics. -/
 theorem Minimal_Typing_Example.Responder_secrecy.holds :

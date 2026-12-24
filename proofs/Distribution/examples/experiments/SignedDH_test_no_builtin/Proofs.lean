@@ -1,13 +1,13 @@
 /-
-  Design document §16 (D56): `Perfect_Forward_Secrecy` of
+  `Perfect_Forward_Secrecy` of
   `examples/experiments/SignedDH_test_no_builtin.spthy`: signed Diffie-Hellman with the signature
   equation as a user equation (the builtin's, `verify(sign(m, sk), m, pk(sk)) = true`), and the
   initiator's check as an action `Eq(verify(SIG, <'2', R, I, Y>, pkR), true)` with the
   restriction `Eq(x, y) ==> x = y` as the lemma's premise. The proof is that of
-  `SignedDHPFSProofs.lean`; the invariant of `SessionKey` holds if the sibling equality checks
+  `Distribution/examples/csf12/SignedDH_PFS/Proofs.lean`; the invariant of `SessionKey` holds if the sibling equality checks
   of its rule instance pass, which the lemma's premise gives.
 
-  Proven for this theory, not assumed (`#tamarin_disjointness`, D70): `BytesDisjoint` (design document §17, item 2), for `g^x`.
+  Proven for this theory, not assumed (`#tamarin_disjointness`): `BytesDisjoint`, for `g^x`.
 -/
 import Distribution.examples.experiments.SignedDH_test_no_builtin.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup
@@ -20,7 +20,7 @@ namespace SignedDH
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 /-! ## Labels, usages and the messages -/
@@ -98,7 +98,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -374,7 +374,7 @@ theorem rules_ok (hbd : BytesDisjoint) :
 
 /-! ## The lemma -/
 
-/-- **`Perfect_Forward_Secrecy`**, proven with Bob DyLean's methodology: the invariant of
+/-- **`Perfect_Forward_Secrecy`**, proven with DyLean's methodology: the invariant of
     `SessionKey(I, R, k)`, whose sibling equality checks pass by the lemma's premise, gives a
     secret `k`, which `K(k)` would make publishable, or a long-term key of `I` or `R` revealed
     before the session key. -/

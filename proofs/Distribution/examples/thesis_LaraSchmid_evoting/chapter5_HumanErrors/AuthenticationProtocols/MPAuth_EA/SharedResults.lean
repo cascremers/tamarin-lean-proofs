@@ -2,7 +2,7 @@ import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.Auth
 import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.MPAuth_EA.Correspondence
 import TamarinDyLean.SemanticsHolds
 
-/-! The theorems of `Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.MPAuth_EA.Proofs` as statements of Tamarin's trace semantics (D402). -/
+/-! The theorems of `Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.MPAuth_EA.Proofs` as statements of Tamarin's trace semantics. -/
 
 /-- `MPAuth_EA.weak_data_agreement_D_claims_wrt_known_S` of `examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/MPAuth_EA.spthy` holds in Tamarin's trace semantics. -/
 theorem MPAuth_EA.weak_data_agreement_D_claims_wrt_known_S.holds :

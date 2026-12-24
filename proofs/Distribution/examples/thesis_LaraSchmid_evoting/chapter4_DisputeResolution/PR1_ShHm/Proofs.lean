@@ -1,10 +1,10 @@
 /-
   (The thesis's copy of the CSF'20 theory, with the lemmas `TimelyP` and `AuthP` renamed `DRvoterT` and
   `DRauth`; the proofs are those of `Distribution/examples/csf20_disputeResolution/PR1_ShHm/Proofs.lean`.)
-  Design document §16, dispute resolution (D55): the lemma `DRauth` of
+  The lemma `DRauth` of
   `examples/thesis-LaraSchmid-evoting/chapter4_DisputeResolution/PR1_ShHm.spthy` (protocol PR1 with an honest server and
-  a malicious voter, modelled by the attacker), proven with Bob DyLean's methodology, as for
-  `PR1_ShHh` (`PR1ShHhProofs.lean`), without the voter's rules.
+  a malicious voter, modelled by the attacker), proven with DyLean's methodology, as for
+  `PR1_ShHh` (`../PR1_ShHh/Proofs.lean`), without the voter's rules.
 
   All values are public; the lemmas follow from the channel restrictions and the actions
   that a step logs together:
@@ -29,7 +29,7 @@ namespace PR1_ShHm
 
 #tamarin_proof_traces
 
--- `bytes_disjoint` and `trace_disjoint`, proven for this theory (design document §17, D70)
+-- `bytes_disjoint` and `trace_disjoint`, proven for this theory
 #tamarin_disjointness
 
 instance preds : AppPreds where
@@ -97,7 +97,7 @@ instance actInv : ActInv Action where
 
 #tamarin_proof_invariant
 
--- helpers on actions, known values, prefixes and tuples (design document §16)
+-- helpers on actions, known values, prefixes and tuples
 #tamarin_proof_kit
 /-! ## Messages -/
 
@@ -337,7 +337,7 @@ theorem receiveU_unique (hd : TraceDisjoint Fact Action) {tr : ExecTrace} (h : t
   obtain rfl := hres.2.1 ea eb ⟨hsa, hsb⟩
   exact (hl a b 0 0 (ea + 3) ra rb hra hrb hla hlb).1
 
-/-- **`DRauth`**, proven with Bob DyLean's methodology: a recorded ballot and a published
+/-- **`DRauth`**, proven with DyLean's methodology: a recorded ballot and a published
     ballot were both received by `S_1` (the published one through `Chan_U`), which runs
     once. -/
 theorem DRauth_proof : DRauth := by
