@@ -1,0 +1,66 @@
+"""Generate and verify the Lake dependencies of Lean modules that embed source text."""
+import argparse
+from collections import defaultdict
+import json
+from pathlib import Path
+import re
+
+ROOT = Path(__file__).resolve().parent
+PROOFS = ROOT / "proofs"
+START = "# BEGIN embedded sources (python3 proof_inputs.py --write)"
+END = "# END embedded sources"
+
+
+def modules():
+    for path in sorted((PROOFS / "Shared").rglob("*.lean")):
+        yield ".".join(path.relative_to(PROOFS).with_suffix("").parts), path
+
+
+def sources(path):
+    groups = defaultdict(set)
+    for name in re.findall(rb'\binclude_str\s+"([^"]+)"', path.read_bytes()):
+        source = (path.parent / name.decode()).resolve()
+        if not source.is_file() or not source.is_relative_to(PROOFS):
+            raise ValueError(f"{path}: missing or invalid input {source}")
+        groups[source.parent.relative_to(PROOFS)].add(source.name)
+    return groups
+
+
+def registration(module, groups):
+    """Keep inputs local to one library so a change only invalidates its consumers."""
+    target = module.replace(".", "_")
+    lines = []
+    needs = []
+    for i, (folder, names) in enumerate(sorted(groups.items()), 1):
+        key = f"{target}_input{i}"
+        needs.append(key)
+        single = len(names) == 1
+        path = folder / next(iter(names)) if single else folder
+        lines.extend(["[[input_file]]" if single else "[[input_dir]]",
+                      f'name = "{key}"', f'path = "{path.as_posix()}"', "text = true"])
+        if not single:
+            lines.append("filter = { fileName = " + json.dumps(sorted(names)) + " }")
+        lines.append("")
+    lines.extend(["[[lean_lib]]", f'name = "{target}"', f'roots = ["{module}"]',
+                  "needs = " + json.dumps(needs)])
+    return "\n".join(lines)
+
+
+def update(write=False):
+    entries = [registration(module, sources(path)) for module, path in modules()]
+    config = PROOFS / "lakefile.toml"
+    text = config.read_text()
+    if text.count(START) != 1 or text.count(END) != 1 or text.index(START) >= text.index(END):
+        raise ValueError(f"invalid generated section in {config}")
+    expected = text.partition(START)[0] + START + "\n" + "\n\n".join(entries) + "\n" + END + text.partition(END)[2]
+    if text != expected:
+        if not write:
+            raise ValueError(f"stale inputs in {config}, run python3 proof_inputs.py --write")
+        config.write_text(expected)
+    print(f"Verified Lake inputs for {len(entries)} shared modules")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--write", action="store_true", help="refresh the generated Lake configuration")
+    update(parser.parse_args().write)

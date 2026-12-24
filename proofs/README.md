@@ -104,3 +104,7 @@ The [`Tests/Inputs/`](Tests/Inputs/) directory contains small Tamarin inputs for
 The default `TamarinProofs` target lists the `Theorems/` directories in [lakefile.toml](lakefile.toml). When adding or moving a theory, update the sorted list of globs and the index together. Run `python3 check.py` from the repository root to verify them.
 
 Use `lake build Distribution Regression Correspondence` for the distribution and focused tests. Use `lake build CorrespondenceSample` for the separate sample after fetching the external models. See [the full build precautions](#large-5g-eap-tls-certificates) before checking the entire index.
+
+### Embedded sources and incremental builds
+
+Some proof commands use `include_str` to read Lean declarations as text and check them in another theory. Lake needs explicit file dependencies for these reads. For modules under [`Shared/`](Shared/), [proof_inputs.py](../proof_inputs.py) derives each library’s `needs` from the paths in the module. After moving a helper or changing the files it reads, run `python3 proof_inputs.py --write` at the repository root and commit the updated Lake configuration. The offline checker verifies the generated section.

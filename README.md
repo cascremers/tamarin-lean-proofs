@@ -38,7 +38,7 @@ If you have the archive, unpack it and enter `tamarin-lean-proofs/` instead. Run
 
 ## Verify the archived files offline
 
-Run `python3 check.py` with Python 3.10 or later. It checks the paths and frozen [statement hashes](results/statements.tsv) in the index, compares the default Lake targets with the index and verifies the [summary counts](results/summary.tsv). It also follows each public theorem to its implementation and checks the names used in the axiom check. Finally it verifies the [replay digests](results/replay.tsv) and hashes the [archived fixtures](results/proof-fixtures.tsv) and [input files](results/fixture-sources.tsv).
+Run `python3 check.py` with Python 3.10 or later. It checks the paths and frozen [statement hashes](results/statements.tsv) in the index, compares the default Lake targets with the index and verifies the [summary counts](results/summary.tsv). It verifies the [embedded source registrations](proofs/README.md#embedded-sources-and-incremental-builds) and follows each public theorem to its implementation and checks the names used in the axiom check. Finally it verifies the [replay digests](results/replay.tsv) and hashes the [archived fixtures](results/proof-fixtures.tsv) and [input files](results/fixture-sources.tsv).
 
 This offline check uses the standard library and runs before setup. It checks every external file present and reports missing files. For an absent replay input it uses the recorded model hash. To verify the model itself, fetch it as described below. To check a proof in Lean, follow [Recheck a result](#recheck-a-result).
 

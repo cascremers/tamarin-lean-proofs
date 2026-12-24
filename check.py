@@ -7,6 +7,7 @@ import re
 import sys
 
 from fetch_models import manifest
+import proof_inputs
 
 ROOT = Path(__file__).resolve().parent
 PROOFS = ROOT / "proofs"
@@ -169,6 +170,7 @@ def check_fixtures():
 
 if __name__ == "__main__":
     try:
+        proof_inputs.update()
         check_fixtures()
         missing = check_external()
         index = check_index(missing)
