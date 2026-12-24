@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.BluetoothBleLegOOBSecJWLegacySafetyProofs
+import Generated.SemanticResults.Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegOOBSecJW.BluetoothBleLegOOBSecJWLegacySafetyProofs
 
 theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.ble_LegOOBSecJW.legOOB_secJW_double_impersonation.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothLowEnergyPairing_LegOOBSecJW.deep _root_.BluetoothLowEnergyPairing_LegOOBSecJW.legOOB_secJW_double_impersonation.deep :=

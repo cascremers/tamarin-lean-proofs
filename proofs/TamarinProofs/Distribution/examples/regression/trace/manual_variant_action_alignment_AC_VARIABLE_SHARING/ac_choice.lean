@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.ManualVariantActionAlignmentAC_VARIABLE_SHARINGProofs
+import Generated.SemanticResults.Distribution.examples.regression.trace.manual_variant_action_alignment.Variants.AC_VARIABLE_SHARING.Proofs
 
 theorem TamarinProofs.Distribution.examples.regression.trace.manual_variant_action_alignment_AC_VARIABLE_SHARING.ac_choice.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ManualVariantActionAlignment_AC_VARIABLE_SHARING.deep _root_.ManualVariantActionAlignment_AC_VARIABLE_SHARING.ac_choice.deep :=

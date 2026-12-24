@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.BluetoothBleLegPEiLegPEioAttackProofs
+import Generated.SemanticResults.Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEiLegPEio.BluetoothBleLegPEiLegPEioAttackProofs
 
 theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.ble_LegPEiLegPEio.legPEi_legPEio_weaksecret_init.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothLowEnergyPairing_LegPEiLegPEio.deep _root_.BluetoothLowEnergyPairing_LegPEiLegPEio.legPEi_legPEio_weaksecret_init.deep :=

@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.BluetoothBredrSecNCSecNCAgreementProofs
+import Generated.SemanticResults.Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecNCSecNC.BluetoothBredrSecNCSecNCAgreementProofs
 
 theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_SecNCSecNC.secNC_secNC_auth_resp.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothClassicPairing_SecNCSecNC.deep _root_.BluetoothClassicPairing_SecNCSecNC.secNC_secNC_auth_resp.deep :=

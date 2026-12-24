@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.BluetoothBredrLegPINiSecNCAttackProofs
+import Generated.SemanticResults.Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINiSecNC.BluetoothBredrLegPINiSecNCAttackProofs
 
 theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_LegPINiSecNC.legPINi_secNC_weaksecret_resp.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothClassicPairing_LegPINiSecNC.deep _root_.BluetoothClassicPairing_LegPINiSecNC.legPINi_secNC_weaksecret_resp.deep :=

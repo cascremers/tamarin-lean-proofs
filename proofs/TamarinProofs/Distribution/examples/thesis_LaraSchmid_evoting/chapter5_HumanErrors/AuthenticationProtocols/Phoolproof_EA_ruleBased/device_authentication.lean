@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.PhoolproofEARuleBasedProofs
+import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Phoolproof_EA.Variants.ruleBased.Proofs
 
 theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Phoolproof_EA_ruleBased.device_authentication.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Phoolproof_EA_ruleBased.deep _root_.Phoolproof_EA_ruleBased.device_authentication.deep :=

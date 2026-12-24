@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.CrontoEAInfallibleProofs
+import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Cronto_EA.Variants.infallible.Proofs
 
 theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Cronto_EA_infallible.device_authentication.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Cronto_EA_infallible.deep _root_.Cronto_EA_infallible.device_authentication.deep :=

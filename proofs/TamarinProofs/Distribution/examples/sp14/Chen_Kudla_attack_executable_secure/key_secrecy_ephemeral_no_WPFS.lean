@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.ChenKudlaAttackExecutableSecureProofs
+import Generated.SemanticResults.Distribution.examples.sp14.Chen_Kudla.Variants.attack_executable_secure.Proofs
 
 theorem TamarinProofs.Distribution.examples.sp14.Chen_Kudla_attack_executable_secure.key_secrecy_ephemeral_no_WPFS.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Chen_Kudla_attack_executable_secure.deep _root_.Chen_Kudla_attack_executable_secure.key_secrecy_ephemeral_no_WPFS.deep :=

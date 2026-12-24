@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.BluetoothBredrSecOOBoSecOOBioSenderProofs
+import Generated.SemanticResults.Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBoSecOOBio.BluetoothBredrSecOOBoSecOOBioSenderProofs
 
 theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_SecOOBoSecOOBio.secOOBo_secOOBio_auth_init.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothClassicPairing_SecOOBoSecOOBio.deep _root_.BluetoothClassicPairing_SecOOBoSecOOBio.secOOBo_secOOBio_auth_init.deep :=

@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.ManualVariantActionAlignmentORDERED_EXTRA_ACTIONSProofs
+import Generated.SemanticResults.Distribution.examples.regression.trace.manual_variant_action_alignment.Variants.ORDERED_EXTRA_ACTIONS.Proofs
 
 theorem TamarinProofs.Distribution.examples.regression.trace.manual_variant_action_alignment_ORDERED_EXTRA_ACTIONS.late.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ManualVariantActionAlignment_ORDERED_EXTRA_ACTIONS.deep _root_.ManualVariantActionAlignment_ORDERED_EXTRA_ACTIONS.late.deep :=
