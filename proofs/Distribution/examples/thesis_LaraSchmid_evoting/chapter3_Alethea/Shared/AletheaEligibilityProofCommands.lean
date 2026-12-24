@@ -1,4 +1,4 @@
-import Shared.Inputs.AletheaEligibilityInputs
+import ProofReuse.Alethea.Eligibility
 import ProofReuse.Commands
 import TamarinDyLean.ProtocolProofs.Multiset
 import TamarinDyLean.ProtocolProofs.ProofSetup

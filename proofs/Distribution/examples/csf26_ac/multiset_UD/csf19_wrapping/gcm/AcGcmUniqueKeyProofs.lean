@@ -1,7 +1,7 @@
 import Distribution.examples.csf26_ac.multiset_UD.csf19_wrapping.gcm.Theory
 import TamarinDyLean.ProtocolProofs.ACProofSetup
 import TamarinDyLean.Traces.Origin
-import Shared.Lemmas.AcWrappingKeyShared
+import ProofReuse.KeyWrapping.Keys
 
 open DY Tamarin
 open Tamarin.Notation

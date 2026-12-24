@@ -1,4 +1,4 @@
-import Shared.Inputs.DenningSaccoProofInputs
+import ProofReuse.DenningSacco.Model
 import ProofReuse.Commands
 import TamarinDyLean.ProofFixture
 import TamarinDyLean.ProtocolProofs.ProofSetup

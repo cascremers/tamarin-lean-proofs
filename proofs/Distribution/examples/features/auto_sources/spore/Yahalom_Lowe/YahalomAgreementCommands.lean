@@ -1,4 +1,4 @@
-import Shared.Inputs.YahalomAgreementInputs
+import ProofReuse.Yahalom.Agreement
 import ProofReuse.Commands
 
 namespace YahalomAgreementCommands

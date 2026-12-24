@@ -1,7 +1,7 @@
 import Distribution.examples.csf26_ac.jcs19_xor_UD.LD07.BeyondACXorLD07
 import TamarinDyLean.ProtocolProofs.ACXorNormal
 import TamarinDyLean.ProtocolProofs.ACProofSetup
-import Shared.Lemmas.AcLD07Shared
+import ProofReuse.LD07.Authentication
 
 open DY Tamarin
 open Tamarin.Notation

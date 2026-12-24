@@ -1,4 +1,4 @@
-import Shared.Inputs.YahalomUniquenessInputs
+import ProofReuse.Yahalom.Uniqueness
 import ProofReuse.Commands
 import Distribution.examples.features.auto_sources.spore.Yahalom_Lowe.Theory
 import Distribution.examples.features.auto_sources.spore.Yahalom_Lowe.YahalomLoweInitiatorAgreementProofs

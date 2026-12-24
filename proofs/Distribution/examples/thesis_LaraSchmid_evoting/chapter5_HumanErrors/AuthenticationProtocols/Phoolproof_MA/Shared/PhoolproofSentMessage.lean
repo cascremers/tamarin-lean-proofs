@@ -1,4 +1,4 @@
-import Shared.Inputs.PhoolproofMessageInputs
+import ProofReuse.Phoolproof.Message
 import TamarinDyLean.ProofFixture
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.SemanticsIff

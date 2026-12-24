@@ -1,6 +1,6 @@
 import Distribution.examples.features.xor.OTYT06_attacks_manual.Theory
 import Distribution.Shared.RfidChallengeOrder
-import Shared.Lemmas.AcOTYT06Shared
+import ProofReuse.OTYT06.Authentication
 import TamarinDyLean.ProtocolProofs.XorNormal
 import ProofReuse.OTYT06.PrintedShared
 

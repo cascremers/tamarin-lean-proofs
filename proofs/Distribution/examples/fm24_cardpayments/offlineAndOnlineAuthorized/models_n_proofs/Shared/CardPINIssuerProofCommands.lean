@@ -1,4 +1,4 @@
-import Shared.Inputs.CardPINProofInputs
+import ProofReuse.CardPayments.PIN
 import Distribution.examples.fm24_cardpayments.Shared.CardOnlineIssuerProofCommands
 
 namespace CardPINIssuerProofCommands

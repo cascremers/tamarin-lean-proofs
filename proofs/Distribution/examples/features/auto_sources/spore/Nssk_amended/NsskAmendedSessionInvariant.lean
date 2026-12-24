@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.spore.Nssk_amended.Theory
-import Shared.Lemmas.NsskAmendedShared
+import ProofReuse.NSSK.Amended
 import TamarinDyLean.ProtocolProofs.ProofSetup
 
 open DY Tamarin

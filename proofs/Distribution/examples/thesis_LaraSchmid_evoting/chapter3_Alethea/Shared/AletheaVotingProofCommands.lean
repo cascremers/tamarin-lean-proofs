@@ -1,4 +1,4 @@
-import Shared.Inputs.AletheaVotingProofInputs
+import ProofReuse.Alethea.Voting
 import ProofReuse.Commands
 import TamarinDyLean.Replay.Semantics
 

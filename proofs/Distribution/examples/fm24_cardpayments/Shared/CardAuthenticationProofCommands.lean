@@ -1,5 +1,5 @@
 import ProofReuse.CardPayments.AuthenticationProofInputs
-import Shared.Inputs.CardIssuerProofInputs
+import ProofReuse.CardPayments.Issuer
 import ProofReuse.Commands
 import TamarinDyLean.ProtocolProofs.ExecutionInvariant
 import TamarinDyLean.ProtocolProofs.AllocationSeparation

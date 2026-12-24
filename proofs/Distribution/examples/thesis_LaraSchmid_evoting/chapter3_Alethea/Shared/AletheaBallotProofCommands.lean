@@ -1,4 +1,4 @@
-import Shared.Inputs.AletheaBallotInputs
+import ProofReuse.Alethea.Ballot
 import Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.Shared.AletheaEligibilityProofCommands
 
 namespace AletheaBallotProofCommands

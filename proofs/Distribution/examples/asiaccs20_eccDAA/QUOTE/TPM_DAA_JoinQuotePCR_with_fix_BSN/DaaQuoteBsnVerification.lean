@@ -1,6 +1,6 @@
 import Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN.DaaQuoteBsnDeductions
 import TamarinDyLean.ProtocolProofs.ActionArguments
-import Shared.Commands.DaaQuoteProofCommands
+import ProofReuse.DAA.Quote
 
 namespace TPM_DAA_JoinQuote_with_fix_BSN.QuoteSecurity
 open Tamarin.Semantics JoinAlgebra

@@ -1,7 +1,7 @@
 import Distribution.examples.csf26_ac.jcs19_xor_UD.OTYT06.BeyondACXorOTYT06
 import TamarinDyLean.ProtocolProofs.ACPadLabels
 import TamarinDyLean.ProtocolProofs.XorNormal
-import Shared.Lemmas.AcOTYT06Shared
+import ProofReuse.OTYT06.Authentication
 
 open DY Tamarin
 open Tamarin.Notation

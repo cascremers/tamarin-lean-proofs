@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.spore.Shared.YahalomProofCommands
-import Shared.Inputs.YahalomBanInputs
+import ProofReuse.Yahalom.BAN
 import ProofReuse.Commands
 import TamarinDyLean.ProofFixture
 import TamarinDyLean.SemanticsIff

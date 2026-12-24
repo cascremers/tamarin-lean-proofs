@@ -1,4 +1,4 @@
-import Shared.Inputs.WooLamPiInputs
+import ProofReuse.WooLamPi.Model
 import ProofReuse.Commands
 import TamarinDyLean.ProofFixture
 import TamarinDyLean.ProtocolProofs.ProofSetup

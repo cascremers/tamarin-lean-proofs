@@ -1,4 +1,4 @@
-import Shared.Inputs.IBSProofInputs
+import ProofReuse.IBS.SharedProofs
 import ProofReuse.Commands
 
 namespace IdBasedProofCommands

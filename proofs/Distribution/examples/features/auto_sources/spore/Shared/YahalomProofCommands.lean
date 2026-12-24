@@ -1,4 +1,4 @@
-import Shared.Inputs.YahalomProofInputs
+import ProofReuse.Yahalom.SessionKey
 import ProofReuse.Commands
 
 namespace YahalomProofCommands

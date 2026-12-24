@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.spore.SpliceAS_3.Theory
-import Shared.Lemmas.SpliceASResponderShared
+import ProofReuse.SpliceAS.Responder
 import TamarinDyLean.ProtocolProofs.ProofSetup
 
 open DY Tamarin

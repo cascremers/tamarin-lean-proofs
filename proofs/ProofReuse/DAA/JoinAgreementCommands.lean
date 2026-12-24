@@ -1,4 +1,4 @@
-import Shared.Commands.DaaIssuerPresenceCommands
+import ProofReuse.DAA.IssuerPresence
 
 namespace DaaJoinAgreementCommands
 open Lean Elab Command

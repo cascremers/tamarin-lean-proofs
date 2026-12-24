@@ -2,7 +2,7 @@ import Distribution.examples.csf26_ac.multiset_UD.YubiSecure_KS_STM12.Yubikey_an
 import Distribution.examples.csf26_ac.multiset_UD.YubiSecure_KS_STM12.Yubikey_and_YubiHSM_multiset.ACYubikeyHSMMultisetProofs
 import TamarinDyLean.ProtocolProofs.ACProofSetup
 import TamarinDyLean.ProtocolProofs.TraceInvU
-import Shared.Lemmas.AcYubiHsmShared
+import ProofReuse.YubiKey.HSM
 
 open DY Tamarin
 open Tamarin.Notation

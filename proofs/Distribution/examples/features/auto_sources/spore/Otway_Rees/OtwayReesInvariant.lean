@@ -1,4 +1,4 @@
-import Shared.Inputs.OtwayReesInputs
+import ProofReuse.OtwayRees.Model
 import TamarinDyLean.ProtocolProofs.TraceInvU
 import ProofReuse.Commands
 import TamarinDyLean.ProofFixture

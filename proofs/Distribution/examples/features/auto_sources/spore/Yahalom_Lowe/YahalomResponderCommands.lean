@@ -1,4 +1,4 @@
-import Shared.Inputs.YahalomResponderInputs
+import ProofReuse.Yahalom.Responder
 import ProofReuse.Commands
 
 namespace YahalomResponderCommands

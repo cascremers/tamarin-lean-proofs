@@ -1,4 +1,4 @@
-import Shared.Inputs.DenningSaccoLoweInputs
+import ProofReuse.DenningSacco.Lowe
 import ProofReuse.Commands
 
 namespace DenningSaccoProofCommands

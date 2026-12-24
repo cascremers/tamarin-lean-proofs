@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.spore.Wide_Mouthed_Frog_Lowe.Theory
-import Shared.Lemmas.WideMouthedFrogShared
+import ProofReuse.WideMouthedFrog.Invariant
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.ProtocolProofs.TraceInvP
 

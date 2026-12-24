@@ -97,9 +97,10 @@ Each replay imports its study’s `ReplayModel.lean`. For example, the [tutorial
 | [`External/`](External/) | Models and proofs for the [external case studies](../corpus/external/). |
 | [`Correspondence.lean`](Distribution/examples/Tutorial/Correspondence.lean) | Per-theory equivalences between the DyLean and trace formulations. |
 | [`SharedResults.lean`](Distribution/examples/ake/bilinear/RYY/SharedResults.lean) | Trace results used by other proofs or published for multiple theories. |
+| [`ProofReuse/`](ProofReuse/) | Source text and commands for rechecking proof fragments across models, grouped by protocol family. |
 | [`Tests/Correspondence`](Tests/Correspondence/) | Separate checks of the correspondence between the two formulations for [selected theories](Tests/Correspondence/Sample/modules.tsv). |
 
-The [`Tests/Inputs/`](Tests/Inputs/) directory contains small Tamarin inputs for regression tests, including theories that use `#include`. See also the [regression tests](Tests/Regression/). The test libraries use `Tests/` as their source root so the module names start with `Regression` or `Correspondence`. The [shared modules](Shared/) let related studies reuse declarations. The [Lake configuration](lakefile.toml) records the source files they depend on.
+The [`Tests/Inputs/`](Tests/Inputs/) directory contains small Tamarin inputs for regression tests, including theories that use `#include`. See also the [regression tests](Tests/Regression/). The test libraries use `Tests/` as their source root so the module names start with `Regression` or `Correspondence`.
 
 The default `TamarinProofs` target lists the `Theorems/` directories in [lakefile.toml](lakefile.toml). When adding or moving a theory, update the sorted list of globs and the index together. Run `python3 check.py` from the repository root to verify them.
 
@@ -107,7 +108,9 @@ Use `lake build Distribution Regression Correspondence` for the distribution and
 
 ### Embedded sources and incremental builds
 
-Some proof commands use `include_str` to read Lean declarations as text and check them in another theory. Lake needs explicit file dependencies for these reads. For modules under [`ProofReuse/`](ProofReuse/) and [`Shared/`](Shared/), [proof_inputs.py](../proof_inputs.py) derives each library’s `needs` from the paths in the module. After moving a helper or changing the files it reads, run `python3 proof_inputs.py --write` at the repository root and commit the updated Lake configurations. The offline checker verifies both generated sections. The [direct build](../direct-build/lakefile.toml) registers only the helpers its selected proofs use. Its [target scanner](../direct-build/Targets.lean) checks that those modules are available in that package.
+Some proof commands use `include_str` to read Lean declarations as text and check them in another theory. Lake needs explicit file dependencies for these reads. For modules under [`ProofReuse/`](ProofReuse/), [proof_inputs.py](../proof_inputs.py) derives each library’s `needs` from the paths in the module. For example, [Yahalom/SessionKey.lean](ProofReuse/Yahalom/SessionKey.lean) embeds the [session key proof](Distribution/examples/features/auto_sources/spore/Yahalom/YahalomSessionKeyProofs.lean). A change to that proof invalidates the helper and its [consumer](Distribution/examples/features/auto_sources/spore/Shared/YahalomProofCommands.lean).
+
+After moving a helper or changing the files it reads, run `python3 proof_inputs.py --write` at the repository root and commit the updated Lake configurations. The offline checker verifies both generated sections. The [direct build](../direct-build/lakefile.toml) registers only the helpers its selected proofs use. When a direct proof starts using a new helper, include its module and any imported helpers in `DIRECT` in [proof_inputs.py](../proof_inputs.py) before regenerating. The [target scanner](../direct-build/Targets.lean) checks that those modules are available in that package.
 
 Keep source readers outside the `Distribution.+` and `External.+` library globs so bulk builds also use their dedicated dependencies. For example, the [printed POIDC proof](Distribution/examples/asiaccs20_POIDC/proofs/PROOF_POIDC/AsiaCCS20POIDCPrintedExecutableProofs.lean) imports the [source of the steps](ProofReuse/POIDC/AsiaCCS/POIDCSteps.lean) and rechecks them in its own theory.
 

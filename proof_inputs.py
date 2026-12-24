@@ -14,9 +14,8 @@ DIRECT = {"ProofReuse.Commands", "ProofReuse.POIDC.PrivateEncryption", "ProofReu
 
 
 def modules():
-    for folder in ("ProofReuse", "Shared"):
-        for path in sorted((PROOFS / folder).rglob("*.lean")):
-            yield ".".join(path.relative_to(PROOFS).with_suffix("").parts), path
+    for path in sorted((PROOFS / "ProofReuse").rglob("*.lean")):
+        yield ".".join(path.relative_to(PROOFS).with_suffix("").parts), path
     for folder in ("Distribution", "External", "Tests"):
         for path in (PROOFS / folder).rglob("*.lean"):
             if b"include_str" in path.read_bytes():
@@ -63,7 +62,12 @@ def update_config(config, entries, write):
     text = config.read_text()
     if text.count(START) != 1 or text.count(END) != 1 or text.index(START) >= text.index(END):
         raise ValueError(f"invalid generated section in {config}")
-    expected = text.partition(START)[0] + START + "\n" + "\n\n".join(entries) + "\n" + END + text.partition(END)[2]
+    before, _, rest = text.partition(START)
+    after = rest.partition(END)[2]
+    if re.search(r'"ProofReuse(?:\.|")', before + after):
+        raise ValueError(f"{config}: ProofReuse libraries belong in the generated section")
+    block = "\n\n".join(entries)
+    expected = f"{before}{START}\n{block}\n{END}{after}"
     if text != expected:
         if not write:
             raise ValueError(f"stale inputs in {config}, run python3 proof_inputs.py --write")

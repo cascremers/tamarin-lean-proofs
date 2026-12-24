@@ -1,7 +1,7 @@
 import Distribution.examples.features.auto_sources.spore.AS_Modified_RPC.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import ProofReuse.Commands
-import Shared.Inputs.AndrewRpcProofInputs
+import ProofReuse.AndrewRPC.Secrecy
 
 open DY Tamarin
 open Tamarin.Notation

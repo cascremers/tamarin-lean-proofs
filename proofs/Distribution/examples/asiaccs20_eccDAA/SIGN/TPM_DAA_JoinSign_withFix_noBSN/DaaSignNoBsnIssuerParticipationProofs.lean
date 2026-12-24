@@ -1,5 +1,5 @@
 import Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.ReplayModel
-import Shared.Commands.DaaIssuerPresenceCommands
+import ProofReuse.DAA.IssuerPresence
 import TamarinDyLean.ProtocolProofs.RuleOccurrence
 import TamarinDyLean.Equations.ConfluenceCheck
 import TamarinDyLean.ProtocolProofs.EquationModel

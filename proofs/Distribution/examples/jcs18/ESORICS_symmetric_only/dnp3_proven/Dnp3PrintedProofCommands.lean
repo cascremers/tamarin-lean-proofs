@@ -1,4 +1,4 @@
-import Shared.Inputs.Dnp3PrintedInputs
+import ProofReuse.DNP3.Printed
 import ProofReuse.Commands
 
 namespace Dnp3PrintedProofCommands
