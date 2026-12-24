@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.Tls13Draft21.InjectiveAuthProofs
+import Generated.SemanticResults.External.tls13_draft21.proofs.injective_auth.Proofs
 
 theorem TamarinProofs.Large.tls13_draft21.proofs.injective_auth.consistent_nonces.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TLS_13_lemmas.deep _root_.TLS_13_lemmas.consistent_nonces.deep :=

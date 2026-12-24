@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.Marmot.released_delayed_input_requires_prior_delay
+import Generated.SemanticResults.External.marmot.distributed_convergence_v0.released_delayed_input_requires_prior_delay
 
 theorem TamarinProofs.Large.marmot.distributed_convergence_v0.released_delayed_input_requires_prior_delay.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.released_delayed_input_requires_prior_delay.deep :=

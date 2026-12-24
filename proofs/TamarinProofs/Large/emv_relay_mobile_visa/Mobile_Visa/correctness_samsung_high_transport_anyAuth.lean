@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.EmvRelayMobileVisa.correctness_samsung_high_transport_anyAuth
+import Generated.SemanticResults.External.emv_relay_mobile_visa.Mobile_Visa.correctness_samsung_high_transport_anyAuth
 
 theorem TamarinProofs.Large.emv_relay_mobile_visa.Mobile_Visa.correctness_samsung_high_transport_anyAuth.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Mobile_Visa_EMV_with_MagicBytes.deep _root_.Mobile_Visa_EMV_with_MagicBytes.correctness_samsung_high_transport_anyAuth.deep :=

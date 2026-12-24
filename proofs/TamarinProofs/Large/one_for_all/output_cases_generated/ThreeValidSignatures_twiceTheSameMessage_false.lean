@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.OneForAll.ThreeValidSignatures_twiceTheSameMessage_false
+import Generated.SemanticResults.External.one_for_all.output_cases_generated.ThreeValidSignatures_twiceTheSameMessage_false
 
 theorem TamarinProofs.Large.one_for_all.output_cases_generated.ThreeValidSignatures_twiceTheSameMessage_false.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.testcases.deep _root_.testcases.ThreeValidSignatures_twiceTheSameMessage_false.deep :=

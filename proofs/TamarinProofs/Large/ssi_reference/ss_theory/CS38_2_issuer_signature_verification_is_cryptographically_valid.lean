@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.SsiReference.CS38_2_issuer_signature_verification_is_cryptographically_valid
+import Generated.SemanticResults.External.ssi_reference.ss_theory.CS38_2_issuer_signature_verification_is_cryptographically_valid
 
 theorem TamarinProofs.Large.ssi_reference.ss_theory.CS38_2_issuer_signature_verification_is_cryptographically_valid.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.CS38_2_issuer_signature_verification_is_cryptographically_valid.deep :=

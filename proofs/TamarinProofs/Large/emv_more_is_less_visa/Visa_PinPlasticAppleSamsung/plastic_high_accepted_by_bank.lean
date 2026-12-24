@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.EmvMoreIsLessVisa.plastic_high_accepted_by_bank
+import Generated.SemanticResults.External.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.plastic_high_accepted_by_bank
 
 theorem TamarinProofs.Large.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.plastic_high_accepted_by_bank.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Visa_PinPlasticAppleSamsung.deep _root_.Visa_PinPlasticAppleSamsung.plastic_high_accepted_by_bank.deep :=

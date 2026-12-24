@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.OneForAll.NotHonestKeys_DEO_MultipleSignaturesWithHonestKey
+import Generated.SemanticResults.External.one_for_all.output_cases_generated.NotHonestKeys_DEO_MultipleSignaturesWithHonestKey
 
 theorem TamarinProofs.Large.one_for_all.output_cases_generated.NotHonestKeys_DEO_MultipleSignaturesWithHonestKey.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.testcases.deep _root_.testcases.NotHonestKeys_DEO_MultipleSignaturesWithHonestKey.deep :=

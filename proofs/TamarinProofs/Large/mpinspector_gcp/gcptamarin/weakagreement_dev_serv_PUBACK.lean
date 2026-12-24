@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.MpinspectorGcp.weakagreement_dev_serv_PUBACK
+import Generated.SemanticResults.External.mpinspector_gcp.gcptamarin.weakagreement_dev_serv_PUBACK
 
 theorem TamarinProofs.Large.mpinspector_gcp.gcptamarin.weakagreement_dev_serv_PUBACK.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.GCPIOT.deep _root_.GCPIOT.weakagreement_dev_serv_PUBACK.deep :=

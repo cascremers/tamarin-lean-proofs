@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.DoubleRatchetCloneDetection.non_zero_rcv_nr_must_have_been_received
+import Generated.SemanticResults.External.double_ratchet_clone_detection.double_ratchet.non_zero_rcv_nr_must_have_been_received
 
 theorem TamarinProofs.Large.double_ratchet_clone_detection.double_ratchet.non_zero_rcv_nr_must_have_been_received.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.double_ratchet.deep _root_.double_ratchet.non_zero_rcv_nr_must_have_been_received.deep :=

@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.Marmot.welcome_acceptance_requires_matching_commit_context
+import Generated.SemanticResults.External.marmot.distributed_convergence_v0.welcome_acceptance_requires_matching_commit_context
 
 theorem TamarinProofs.Large.marmot.distributed_convergence_v0.welcome_acceptance_requires_matching_commit_context.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.welcome_acceptance_requires_matching_commit_context.deep :=

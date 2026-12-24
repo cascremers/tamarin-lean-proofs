@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.Marmot.queued_outbound_requires_syncing
+import Generated.SemanticResults.External.marmot.distributed_convergence_v0.queued_outbound_requires_syncing
 
 theorem TamarinProofs.Large.marmot.distributed_convergence_v0.queued_outbound_requires_syncing.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.queued_outbound_requires_syncing.deep :=

@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.LbRcppa.P2_session_key_uniqueness
+import Generated.SemanticResults.External.lb_rcppa.lbrcppa02.P2_session_key_uniqueness
 
 theorem TamarinProofs.Large.lb_rcppa.lbrcppa02.P2_session_key_uniqueness.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.LB_RCPPA.deep _root_.LB_RCPPA.P2_session_key_uniqueness.deep :=

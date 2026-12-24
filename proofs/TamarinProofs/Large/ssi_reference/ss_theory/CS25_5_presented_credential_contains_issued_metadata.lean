@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.SsiReference.CS25_5_presented_credential_contains_issued_metadata
+import Generated.SemanticResults.External.ssi_reference.ss_theory.CS25_5_presented_credential_contains_issued_metadata
 
 theorem TamarinProofs.Large.ssi_reference.ss_theory.CS25_5_presented_credential_contains_issued_metadata.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.CS25_5_presented_credential_contains_issued_metadata.deep :=

@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.Ccs25SpdmCompositionFix.NoSwitch
+import Generated.SemanticResults.External.ccs25_spdm_composition_fix.spdm121_composition_fix.Variants.attestation_authentication_secrecy.NoSwitch
 
 theorem TamarinProofs.Large.ccs25_spdm_composition_fix.spdm121_composition_fix_attestation_authentication_secrecy.Attack_Session_Mode_Switch.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.composition_spdm_fix.deep _root_.composition_spdm_fix.Attack_Session_Mode_Switch.deep :=

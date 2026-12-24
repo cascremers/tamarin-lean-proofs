@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.SamlSso.sec_Client_Resource_Freshness
+import Generated.SemanticResults.External.saml_sso.SAML_signed_norelaystate_weakid_corpus.Variants.ClientSP.sec_Client_Resource_Freshness
 
 theorem TamarinProofs.Large.saml_sso.SAML_signed_norelaystate_weakid_corpus_ClientSP.sec_Client_Resource_Freshness.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SAML_signed_norelaystate_weakid_ClientSP.deep _root_.SAML_signed_norelaystate_weakid_ClientSP.sec_Client_Resource_Freshness.deep :=

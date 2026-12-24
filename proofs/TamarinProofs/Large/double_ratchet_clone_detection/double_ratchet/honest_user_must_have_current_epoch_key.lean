@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.DoubleRatchetCloneDetection.honest_user_must_have_current_epoch_key
+import Generated.SemanticResults.External.double_ratchet_clone_detection.double_ratchet.honest_user_must_have_current_epoch_key
 
 theorem TamarinProofs.Large.double_ratchet_clone_detection.double_ratchet.honest_user_must_have_current_epoch_key.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.double_ratchet.deep _root_.double_ratchet.honest_user_must_have_current_epoch_key.deep :=

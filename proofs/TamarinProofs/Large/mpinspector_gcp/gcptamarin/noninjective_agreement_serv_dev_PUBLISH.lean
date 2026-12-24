@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.MpinspectorGcp.noninjective_agreement_serv_dev_PUBLISH
+import Generated.SemanticResults.External.mpinspector_gcp.gcptamarin.noninjective_agreement_serv_dev_PUBLISH
 
 theorem TamarinProofs.Large.mpinspector_gcp.gcptamarin.noninjective_agreement_serv_dev_PUBLISH.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.GCPIOT.deep _root_.GCPIOT.noninjective_agreement_serv_dev_PUBLISH.deep :=

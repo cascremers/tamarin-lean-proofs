@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.Marmot.stale_rewind_is_derived_from_anchor_and_distance
+import Generated.SemanticResults.External.marmot.distributed_convergence_v0.stale_rewind_is_derived_from_anchor_and_distance
 
 theorem TamarinProofs.Large.marmot.distributed_convergence_v0.stale_rewind_is_derived_from_anchor_and_distance.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.stale_rewind_is_derived_from_anchor_and_distance.deep :=

@@ -45,7 +45,7 @@ Each replay imports its study’s `ReplayModel.lean`. For example, the [tutorial
 | [`Distribution/`](Distribution/) | Theories grouped by source path. Compare the [DH](Distribution/examples/ake/dh/NAXOS_eCK/Proofs.lean) and [CSF12](Distribution/examples/csf12/NAXOS_eCK/Proofs.lean) NAXOS proofs. Lake builds each module independently so both theories can retain their original namespace. |
 | [`External`](External/) | Models and proofs for the [external case studies](../corpus/external/). |
 | [`Generated/Correspondence`](Generated/Correspondence/) | Per-theory equivalences between the DyLean and trace formulations. |
-| [`Generated/SemanticResults`](Generated/SemanticResults/) | Generated statements of replay results in trace semantics. |
+| [`Generated/SemanticResults`](Generated/SemanticResults/) | Generated statements of replay and external study results in trace semantics. |
 | [`TamarinSemanticsHolds`](TamarinSemanticsHolds/) | Generated modules that express proof results in Tamarin’s trace semantics, as in the tutorial above. |
 | [`Tests/Correspondence`](Tests/Correspondence/) | Separate checks of the correspondence between the two formulations for [selected theories](Tests/Correspondence/Sample/modules.tsv). |
 

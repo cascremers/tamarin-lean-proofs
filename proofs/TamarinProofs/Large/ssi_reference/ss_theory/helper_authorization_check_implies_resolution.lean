@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.SsiReference.helper_authorization_check_implies_resolution
+import Generated.SemanticResults.External.ssi_reference.ss_theory.helper_authorization_check_implies_resolution
 
 theorem TamarinProofs.Large.ssi_reference.ss_theory.helper_authorization_check_implies_resolution.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.helper_authorization_check_implies_resolution.deep :=

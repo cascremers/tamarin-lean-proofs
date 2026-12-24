@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.EmvRelayMobileVisa.transportMode_onlyForZero_onApp_stops_ModeChange
+import Generated.SemanticResults.External.emv_relay_mobile_visa.Mobile_Visa.transportMode_onlyForZero_onApp_stops_ModeChange
 
 theorem TamarinProofs.Large.emv_relay_mobile_visa.Mobile_Visa.transportMode_onlyForZero_onApp_stops_ModeChange.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Mobile_Visa_EMV_with_MagicBytes.deep _root_.Mobile_Visa_EMV_with_MagicBytes.transportMode_onlyForZero_onApp_stops_ModeChange.deep :=

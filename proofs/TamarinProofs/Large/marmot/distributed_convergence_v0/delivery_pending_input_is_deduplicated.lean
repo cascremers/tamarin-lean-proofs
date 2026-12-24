@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.Marmot.delivery_pending_input_is_deduplicated
+import Generated.SemanticResults.External.marmot.distributed_convergence_v0.delivery_pending_input_is_deduplicated
 
 theorem TamarinProofs.Large.marmot.distributed_convergence_v0.delivery_pending_input_is_deduplicated.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.delivery_pending_input_is_deduplicated.deep :=

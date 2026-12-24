@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.Tls13Draft21.Lemmas2Proofs
+import Generated.SemanticResults.External.tls13_draft21.proofs.lemmas_2.Proofs
 
 theorem TamarinProofs.Large.tls13_draft21.proofs.lemmas_2.secret_session_keys.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TLS_13_lemmas.deep _root_.TLS_13_lemmas.secret_session_keys.deep :=

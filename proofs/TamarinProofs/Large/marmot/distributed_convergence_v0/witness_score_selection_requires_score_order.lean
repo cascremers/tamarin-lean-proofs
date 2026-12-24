@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.Marmot.witness_score_selection_requires_score_order
+import Generated.SemanticResults.External.marmot.distributed_convergence_v0.witness_score_selection_requires_score_order
 
 theorem TamarinProofs.Large.marmot.distributed_convergence_v0.witness_score_selection_requires_score_order.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.witness_score_selection_requires_score_order.deep :=

@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.SsiReference.CS39_4_acceptance_requires_complete_chain_with_consistent_key
+import Generated.SemanticResults.External.ssi_reference.ss_theory.CS39_4_acceptance_requires_complete_chain_with_consistent_key
 
 theorem TamarinProofs.Large.ssi_reference.ss_theory.CS39_4_acceptance_requires_complete_chain_with_consistent_key.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.CS39_4_acceptance_requires_complete_chain_with_consistent_key.deep :=

@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.Ccs25SpdmCompositionFix.InitiatorSecrets
+import Generated.SemanticResults.External.ccs25_spdm_composition_fix.spdm121_composition_fix.Variants.attestation_authentication_secrecy.InitiatorSecrets
 
 theorem TamarinProofs.Large.ccs25_spdm_composition_fix.spdm121_composition_fix_attestation_authentication_secrecy.secret_major_init_sidePK.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.composition_spdm_fix.deep _root_.composition_spdm_fix.secret_major_init_sidePK.deep :=

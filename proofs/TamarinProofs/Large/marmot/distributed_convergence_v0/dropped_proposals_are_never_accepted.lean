@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.Marmot.dropped_proposals_are_never_accepted
+import Generated.SemanticResults.External.marmot.distributed_convergence_v0.dropped_proposals_are_never_accepted
 
 theorem TamarinProofs.Large.marmot.distributed_convergence_v0.dropped_proposals_are_never_accepted.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.dropped_proposals_are_never_accepted.deep :=

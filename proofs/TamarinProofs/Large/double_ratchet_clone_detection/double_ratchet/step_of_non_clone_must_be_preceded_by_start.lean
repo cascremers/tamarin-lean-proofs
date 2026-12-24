@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.DoubleRatchetCloneDetection.step_of_non_clone_must_be_preceded_by_start
+import Generated.SemanticResults.External.double_ratchet_clone_detection.double_ratchet.step_of_non_clone_must_be_preceded_by_start
 
 theorem TamarinProofs.Large.double_ratchet_clone_detection.double_ratchet.step_of_non_clone_must_be_preceded_by_start.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.double_ratchet.deep _root_.double_ratchet.step_of_non_clone_must_be_preceded_by_start.deep :=

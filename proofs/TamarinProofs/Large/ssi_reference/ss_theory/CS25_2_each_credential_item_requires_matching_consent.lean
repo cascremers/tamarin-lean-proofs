@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.SsiReference.CS25_2_each_credential_item_requires_matching_consent
+import Generated.SemanticResults.External.ssi_reference.ss_theory.CS25_2_each_credential_item_requires_matching_consent
 
 theorem TamarinProofs.Large.ssi_reference.ss_theory.CS25_2_each_credential_item_requires_matching_consent.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.CS25_2_each_credential_item_requires_matching_consent.deep :=

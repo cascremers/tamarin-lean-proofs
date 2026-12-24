@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.Marmot.three_branch_selection_requires_dominance
+import Generated.SemanticResults.External.marmot.distributed_convergence_v0.three_branch_selection_requires_dominance
 
 theorem TamarinProofs.Large.marmot.distributed_convergence_v0.three_branch_selection_requires_dominance.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.three_branch_selection_requires_dominance.deep :=

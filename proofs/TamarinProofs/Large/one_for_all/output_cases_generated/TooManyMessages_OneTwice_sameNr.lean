@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.OneForAll.TooManyMessages_OneTwice_sameNr
+import Generated.SemanticResults.External.one_for_all.output_cases_generated.TooManyMessages_OneTwice_sameNr
 
 theorem TamarinProofs.Large.one_for_all.output_cases_generated.TooManyMessages_OneTwice_sameNr.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.testcases.deep _root_.testcases.TooManyMessages_OneTwice_sameNr.deep :=

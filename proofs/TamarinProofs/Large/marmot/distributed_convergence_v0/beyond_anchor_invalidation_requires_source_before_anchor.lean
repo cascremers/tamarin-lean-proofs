@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.Marmot.beyond_anchor_invalidation_requires_source_before_anchor
+import Generated.SemanticResults.External.marmot.distributed_convergence_v0.beyond_anchor_invalidation_requires_source_before_anchor
 
 theorem TamarinProofs.Large.marmot.distributed_convergence_v0.beyond_anchor_invalidation_requires_source_before_anchor.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.beyond_anchor_invalidation_requires_source_before_anchor.deep :=

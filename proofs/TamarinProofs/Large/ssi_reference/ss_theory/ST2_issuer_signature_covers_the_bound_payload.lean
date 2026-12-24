@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.CorpusLarge.SsiReference.ST2_issuer_signature_covers_the_bound_payload
+import Generated.SemanticResults.External.ssi_reference.ss_theory.ST2_issuer_signature_covers_the_bound_payload
 
 theorem TamarinProofs.Large.ssi_reference.ss_theory.ST2_issuer_signature_covers_the_bound_payload.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.ST2_issuer_signature_covers_the_bound_payload.deep :=
