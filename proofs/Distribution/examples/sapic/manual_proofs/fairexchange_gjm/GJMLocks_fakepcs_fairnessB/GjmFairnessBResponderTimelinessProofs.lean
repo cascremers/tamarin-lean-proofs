@@ -1,6 +1,6 @@
 import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_fairnessB.Theory
 import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_fairnessB.SapicGjmFairnessBProofs
-import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.Shared.GjmResponderTemplates
+import ProofReuse.GJM.ResponderTemplates
 
 open DY Tamarin Tamarin.SapicR
 open Tamarin.Notation

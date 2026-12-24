@@ -1,6 +1,6 @@
 import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.Shared.SapicGjmA2b2
 import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.Shared.GjmA2b2ResponderProgress
-import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.Shared.GjmResponderTemplates
+import ProofReuse.GJM.ResponderTemplates
 
 open DY Tamarin Tamarin.SapicR
 open Tamarin.Notation

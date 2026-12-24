@@ -1,5 +1,5 @@
 import Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_noBSN.DaaQuoteNoBsnHostInjectiveAgreementProofs
-import Distribution.examples.asiaccs20_eccDAA.Shared.DaaCredentialPrivacyCommands
+import ProofReuse.DAA.CredentialPrivacyCommands
 import TamarinDyLean.ProtocolProofs.AllocationSlots
 
 namespace TPM_DAA_JoinQuote_with_fix_noBSN.CredentialPrivacy

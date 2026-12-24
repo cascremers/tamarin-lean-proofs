@@ -3,7 +3,7 @@ import TamarinDyLean.ProtocolProofs.ExecutionInvariant
 import TamarinDyLean.ProtocolProofs.IndexedBudget
 import TamarinDyLean.ProtocolProofs.EquationModel
 import TamarinDyLean.ProtocolProofs.GroundBindings
-import Distribution.examples.sapic.manual_proofs.encWrapDecUnwrap.no_key_is_wrap_dec_complete.WrapDecCommon
+import ProofReuse.KeyWrapping.WrapDecCommon
 #wrap_dec_invariant
 
 namespace EncWrapDecUnwrap

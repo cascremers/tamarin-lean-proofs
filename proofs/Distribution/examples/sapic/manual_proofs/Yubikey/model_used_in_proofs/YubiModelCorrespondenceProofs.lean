@@ -1,9 +1,10 @@
+import ProofReuse.YubiKey.ModelCorrespondence
 import Distribution.examples.sapic.manual_proofs.Yubikey.model_used_in_proofs.Theory
 import Distribution.examples.sapic.manual_proofs.Yubikey.model_used_in_proofs.YubiModelProofs
 
-run_cmd SharedProofCommands.check "YubiOwner.lean" (include_str "../Shared/YubiOwner.lean")
-run_cmd SharedProofCommands.check "YubiMarks.lean" (include_str "../Shared/YubiMarks.lean")
-run_cmd SharedProofCommands.check "YubiPress.lean" (include_str "../Shared/YubiPress.lean")
+run_cmd SharedProofCommands.check "YubiOwner.lean" (ProofReuse.YubiKey.ModelCorrespondence.YubiOwner)
+run_cmd SharedProofCommands.check "YubiMarks.lean" (ProofReuse.YubiKey.ModelCorrespondence.YubiMarks)
+run_cmd SharedProofCommands.check "YubiPress.lean" (ProofReuse.YubiKey.ModelCorrespondence.YubiPress)
 
 
 namespace Yubikey.Counter

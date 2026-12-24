@@ -1,3 +1,4 @@
+import ProofReuse.POIDC.Thesis.PairwiseEncryptedASteps
 import Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_Pairwise_POIDC_enc_A.Theory
 import Distribution.Shared.ReplaySteps
 import TamarinDyLean.Replay.Semantics
@@ -9,7 +10,7 @@ namespace Pairwise_POIDC_enc_A.Replay
 open DY Tamarin
 
 -- Re-elaborate the original witness against the printed theory.
-run_cmd ReplaySteps.elaborate (include_str "../../Pairwise_POIDC_enc_A/Replay/executable.lean")
+run_cmd ReplaySteps.elaborate (ProofReuse.POIDC.Thesis.PairwiseEncryptedASteps.source)
 
 #tamarin_model_correspondence
 

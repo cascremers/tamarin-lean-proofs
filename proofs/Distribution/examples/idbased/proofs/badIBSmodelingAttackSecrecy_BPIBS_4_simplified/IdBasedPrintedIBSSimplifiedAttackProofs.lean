@@ -1,3 +1,4 @@
+import ProofReuse.IBS.PrintedSimplifiedAttack
 import Distribution.examples.idbased.proofs.badIBSmodelingAttackSecrecy_BPIBS_4_simplified.Theory
 import Distribution.Shared.ReplaySteps
 import TamarinDyLean.Replay.Semantics
@@ -9,7 +10,7 @@ namespace BP_IBS_BPIBS_4_simplified__BPIBS_v15_simplified_4002.ForgeAttack
 open DY Tamarin
 set_option maxRecDepth 8192
 
-run_cmd ReplaySteps.elaborate (include_str "../../badIBSmodeling_BPIBS_4_simplified/IdBasedIBSSimplifiedAttackProofs.lean")
+run_cmd ReplaySteps.elaborate (ProofReuse.IBS.PrintedSimplifiedAttack.source)
 
 #tamarin_model_correspondence
 

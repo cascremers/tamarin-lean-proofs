@@ -1,3 +1,4 @@
+import ProofReuse.POIDC.AsiaCCS.POIDCSteps
 import Distribution.examples.asiaccs20_POIDC.proofs.PROOF_POIDC.Theory
 import Distribution.Shared.ReplaySteps
 import TamarinDyLean.Replay.Semantics
@@ -9,7 +10,7 @@ namespace POIDC.Replay
 open DY Tamarin
 
 -- Re-elaborate the original witness against the printed theory.
-run_cmd ReplaySteps.elaborate (include_str "../../POIDC/Replay/executable.lean")
+run_cmd ReplaySteps.elaborate (ProofReuse.POIDC.AsiaCCS.POIDCSteps.source)
 
 #tamarin_model_correspondence
 

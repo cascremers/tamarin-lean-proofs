@@ -1,5 +1,5 @@
 import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs._5G_aka_attack_noninjectiveagreement_ue_hss_kseaf_noRev.ReplayModel
-import Distribution.examples.ccs18_5G.Shared.AkaTrace
+import ProofReuse.AKA.Trace
 
 namespace «5G_aka».Replay
 open DY Tamarin

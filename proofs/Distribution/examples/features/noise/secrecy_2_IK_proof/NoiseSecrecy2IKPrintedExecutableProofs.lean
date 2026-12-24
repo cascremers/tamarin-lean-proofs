@@ -1,3 +1,4 @@
+import ProofReuse.NoiseIK.Executable
 import Distribution.examples.features.noise.secrecy_2_IK_proof.Theory
 import Distribution.Shared.ReplaySteps
 import TamarinDyLean.Replay.Semantics
@@ -9,7 +10,7 @@ namespace secrecy_2_IK.Replay
 open DY Tamarin
 
 -- Re-elaborate the original witness against the printed theory.
-run_cmd ReplaySteps.elaborate (include_str "../secrecy_2_IK/Replay/executabilityPassiveAdv.lean")
+run_cmd ReplaySteps.elaborate (ProofReuse.NoiseIK.Executable.source)
 
 #tamarin_model_correspondence
 

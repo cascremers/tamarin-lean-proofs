@@ -1,3 +1,4 @@
+import ProofReuse.POIDC.AsiaCCS.OIDCCodeFlowNoClientSecretSteps
 import Distribution.examples.asiaccs20_POIDC.proofs.PROOF_OIDC_CodeFlow_no_ClientSecret.Theory
 import Distribution.Shared.ReplaySteps
 import TamarinDyLean.Replay.Semantics
@@ -9,7 +10,7 @@ namespace OIDC_CodeFlow_no_ClientSecret.Replay
 open DY Tamarin
 
 -- Re-elaborate the original witness against the printed theory.
-run_cmd ReplaySteps.elaborate (include_str "../../OIDC_CodeFlow_no_ClientSecret/Replay/executable.lean")
+run_cmd ReplaySteps.elaborate (ProofReuse.POIDC.AsiaCCS.OIDCCodeFlowNoClientSecretSteps.source)
 
 #tamarin_model_correspondence
 

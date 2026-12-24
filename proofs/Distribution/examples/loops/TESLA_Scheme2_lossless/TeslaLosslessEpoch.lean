@@ -1,5 +1,5 @@
 import Distribution.examples.loops.TESLA_Scheme2_lossless.ReplayModel
-import Distribution.examples.loops.TESLA_Scheme2_lossless.TeslaLosslessShared
+import ProofReuse.Tesla.LosslessShared
 
 run_cmd TeslaLosslessShared.model
 run_cmd TeslaLosslessShared.allocation

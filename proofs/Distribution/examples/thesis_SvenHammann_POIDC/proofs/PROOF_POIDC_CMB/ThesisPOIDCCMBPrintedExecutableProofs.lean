@@ -1,3 +1,4 @@
+import ProofReuse.POIDC.Thesis.POIDCCMBSteps
 import Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_POIDC_CMB.Theory
 import Distribution.Shared.ReplaySteps
 import TamarinDyLean.Replay.Semantics
@@ -9,7 +10,7 @@ namespace POIDC_CMB.Replay
 open DY Tamarin
 
 -- Re-elaborate the original witness against the printed theory.
-run_cmd ReplaySteps.elaborate (include_str "../../POIDC_CMB/Replay/executable.lean")
+run_cmd ReplaySteps.elaborate (ProofReuse.POIDC.Thesis.POIDCCMBSteps.source)
 
 #tamarin_model_correspondence
 

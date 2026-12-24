@@ -12,8 +12,13 @@ END = "# END embedded sources"
 
 
 def modules():
-    for path in sorted((PROOFS / "Shared").rglob("*.lean")):
-        yield ".".join(path.relative_to(PROOFS).with_suffix("").parts), path
+    for folder in ("ProofReuse", "Shared"):
+        for path in sorted((PROOFS / folder).rglob("*.lean")):
+            yield ".".join(path.relative_to(PROOFS).with_suffix("").parts), path
+    for folder in ("Distribution/examples", "Distribution/manual", "External", "Tests"):
+        for path in (PROOFS / folder).rglob("*.lean"):
+            if b"include_str" in path.read_bytes():
+                raise ValueError(f"{path}: move embedded sources to proofs/ProofReuse/")
 
 
 def sources(path):

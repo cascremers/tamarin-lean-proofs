@@ -1,5 +1,5 @@
 import Distribution.examples.csf26_ac.jcs19_xor_UD.LAK06_state.ACXorLAK06State
-import Distribution.examples.csf26_ac.jcs19_xor_UD.LAK06_state.AcStateLAK06Commands
+import ProofReuse.LAK06.StateAC
 import TamarinDyLean.ProtocolProofs.ACProofSetup
 import TamarinDyLean.ProtocolProofs.ACXorNormal
 import TamarinDyLean.ProtocolProofs.TraceInvP

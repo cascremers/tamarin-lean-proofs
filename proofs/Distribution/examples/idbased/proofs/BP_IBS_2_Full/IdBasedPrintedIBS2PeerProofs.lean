@@ -1,5 +1,5 @@
 import Distribution.examples.idbased.proofs.BP_IBS_2_Full.Theory
-import Distribution.examples.idbased.proofs.BP_IBS_2_Full.IdBasedIBS2PeerSteps
+import ProofReuse.IBS.Model2PeerSteps
 import TamarinDyLean.Replay.Semantics
 
 /- Replace A with C in the first message. B signs the two shares,

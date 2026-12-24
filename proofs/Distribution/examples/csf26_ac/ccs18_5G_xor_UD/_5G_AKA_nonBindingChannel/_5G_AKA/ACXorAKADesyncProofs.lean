@@ -1,5 +1,5 @@
 import Distribution.examples.csf26_ac.ccs18_5G_xor_UD._5G_AKA_nonBindingChannel._5G_AKA.Correspondence
-import Distribution.examples.ccs18_5G.Shared.AkaTrace
+import ProofReuse.AKA.Trace
 import Distribution.examples.ccs18_5G.Shared.AkaMultisetLength
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.ProtocolProofs.ACMultiset

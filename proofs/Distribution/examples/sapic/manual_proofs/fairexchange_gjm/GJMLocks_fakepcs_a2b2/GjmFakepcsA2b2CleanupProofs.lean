@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_a2b2.ReplayModel
-import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.Shared.GjmCleanupCommands
+import ProofReuse.GJM.CleanupCommands
 import TamarinDyLean.ProtocolProofs.EquationModel
 import TamarinDyLean.ProtocolProofs.AllocationSlots
 import TamarinDyLean.ProtocolProofs.ActionArguments

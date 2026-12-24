@@ -1,3 +1,4 @@
+import ProofReuse.POIDC.Thesis.EncryptedUSteps
 import Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_POIDC_enc_U.Theory
 import Distribution.Shared.ReplaySteps
 import TamarinDyLean.Replay.Semantics
@@ -9,7 +10,7 @@ namespace POIDC_enc_U.Replay
 open DY Tamarin
 
 -- Re-elaborate the original witness against the printed theory.
-run_cmd ReplaySteps.elaborate (include_str "../../POIDC_enc_U/Replay/executable.lean")
+run_cmd ReplaySteps.elaborate (ProofReuse.POIDC.Thesis.EncryptedUSteps.source)
 
 #tamarin_model_correspondence
 

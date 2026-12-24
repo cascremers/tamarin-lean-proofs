@@ -2,7 +2,7 @@ import Distribution.examples.features.xor.OTYT06_attacks_manual.Theory
 import Distribution.Shared.RfidChallengeOrder
 import Shared.Lemmas.AcOTYT06Shared
 import TamarinDyLean.ProtocolProofs.XorNormal
-import Distribution.examples.features.xor.OTYT06_attacks_manual.FeatureOTYT06PrintedShared
+import ProofReuse.OTYT06.PrintedShared
 
 open DY Tamarin
 open Tamarin.Notation

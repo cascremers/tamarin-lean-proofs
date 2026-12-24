@@ -1,6 +1,6 @@
 import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.Shared.SharedResults.GjmA2b2ResponderTimelinessProofs
 import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.Shared.SharedResults.SapicGjmA2b2Proofs
-import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.Shared.GjmCleanupCommands
+import ProofReuse.GJM.CleanupCommands
 import TamarinDyLean.ProtocolProofs.EquationModel
 import TamarinDyLean.ProtocolProofs.AllocationSlots
 import TamarinDyLean.ProtocolProofs.ActionArguments

@@ -1,7 +1,8 @@
+import ProofReuse.NoiseIK.InitiatorSecrecy
 import Distribution.examples.features.noise.secrecy_2_IK_proof.NoiseIKPrintedResponderSecrecy
 import TamarinDyLean.ProtocolProofs.ConstructorFields
 
 -- Both first-flight and second-flight origins use the handshake key depths.
-run_cmd NoiseIKPrintedProofCommands.check "NoiseIKKeyStages.lean" (include_str "../Shared/NoiseIKKeyStages.lean")
-run_cmd NoiseIKPrintedProofCommands.check "NoiseIKCiphertextOrigins.lean" (include_str "../Shared/NoiseIKCiphertextOrigins.lean")
-run_cmd NoiseIKPrintedProofCommands.check "NoiseIKInitiatorSecrecy.lean" (include_str "../Shared/NoiseIKInitiatorSecrecy.lean")
+run_cmd NoiseIKPrintedProofCommands.check "NoiseIKKeyStages.lean" (ProofReuse.NoiseIK.InitiatorSecrecy.NoiseIKKeyStages)
+run_cmd NoiseIKPrintedProofCommands.check "NoiseIKCiphertextOrigins.lean" (ProofReuse.NoiseIK.InitiatorSecrecy.NoiseIKCiphertextOrigins)
+run_cmd NoiseIKPrintedProofCommands.check "NoiseIKInitiatorSecrecy.lean" (ProofReuse.NoiseIK.InitiatorSecrecy.NoiseIKInitiatorSecrecy)

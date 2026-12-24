@@ -1,5 +1,5 @@
 import Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.DaaSignNoBsnHostInjectiveAgreementProofs
-import Distribution.examples.asiaccs20_eccDAA.Shared.DaaCredentialPrivacyCommands
+import ProofReuse.DAA.CredentialPrivacyCommands
 import TamarinDyLean.ProtocolProofs.AllocationSlots
 
 namespace TPM_DAA_JoinSign_withFix_NoBSN.CredentialPrivacy

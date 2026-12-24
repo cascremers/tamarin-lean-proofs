@@ -1,3 +1,4 @@
+import ProofReuse.YubiKey.Complete
 import Distribution.examples.sapic.manual_proofs.Yubikey.complete_proof.Theory
 import Distribution.Shared.SharedProofCommands
 import TamarinDyLean.ProtocolProofs.GroundBindings
@@ -11,14 +12,14 @@ import TamarinDyLean.Replay.Kernel
 
 
 /- Check the shared argument in this source theory's environment. -/
-run_cmd SharedProofCommands.check "YubiManualBase.lean" (include_str "../Shared/YubiManualBase.lean")
-run_cmd SharedProofCommands.check "YubiAlgebra.lean" (include_str "../Shared/YubiAlgebra.lean")
-run_cmd SharedProofCommands.check "YubiManualUnlock.lean" (include_str "../Shared/YubiManualUnlock.lean")
-run_cmd SharedProofCommands.check "YubiLinear.lean" (include_str "../Shared/YubiLinear.lean")
-run_cmd SharedProofCommands.check "YubiHistory.lean" (include_str "../Shared/YubiHistory.lean")
-run_cmd SharedProofCommands.check "YubiSnapshot.lean" (include_str "../Shared/YubiSnapshot.lean")
-run_cmd SharedProofCommands.check "YubiOrder.lean" (include_str "../Shared/YubiOrder.lean")
-run_cmd SharedProofCommands.check "YubiResults.lean" (include_str "../Shared/YubiResults.lean")
+run_cmd SharedProofCommands.check "YubiManualBase.lean" (ProofReuse.YubiKey.Complete.YubiManualBase)
+run_cmd SharedProofCommands.check "YubiAlgebra.lean" (ProofReuse.YubiKey.Complete.YubiAlgebra)
+run_cmd SharedProofCommands.check "YubiManualUnlock.lean" (ProofReuse.YubiKey.Complete.YubiManualUnlock)
+run_cmd SharedProofCommands.check "YubiLinear.lean" (ProofReuse.YubiKey.Complete.YubiLinear)
+run_cmd SharedProofCommands.check "YubiHistory.lean" (ProofReuse.YubiKey.Complete.YubiHistory)
+run_cmd SharedProofCommands.check "YubiSnapshot.lean" (ProofReuse.YubiKey.Complete.YubiSnapshot)
+run_cmd SharedProofCommands.check "YubiOrder.lean" (ProofReuse.YubiKey.Complete.YubiOrder)
+run_cmd SharedProofCommands.check "YubiResults.lean" (ProofReuse.YubiKey.Complete.YubiResults)
 
 namespace Yubikey
 open Tamarin.Semantics Counter

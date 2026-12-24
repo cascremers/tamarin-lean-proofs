@@ -1,6 +1,6 @@
 import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_fairnessB.Theory
 import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_fairnessB.SharedResults.SapicGjmFairnessBProofs
-import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.Shared.GjmFairnessCommands
+import ProofReuse.GJM.FairnessCommands
 import TamarinDyLean.ProtocolProofs.EquationModel
 import TamarinDyLean.ProtocolProofs.AllocationSlots
 import TamarinDyLean.ProtocolProofs.ActionArguments

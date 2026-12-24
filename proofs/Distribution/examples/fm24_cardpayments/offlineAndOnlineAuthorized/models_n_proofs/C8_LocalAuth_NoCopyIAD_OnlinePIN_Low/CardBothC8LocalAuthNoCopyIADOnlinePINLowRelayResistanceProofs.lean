@@ -1,5 +1,5 @@
 import Distribution.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_LocalAuth_NoCopyIAD_OnlinePIN_Low.ReplayModel
-import Distribution.examples.fm24_cardpayments.Shared.CardLocalRelayProofCommands
+import ProofReuse.CardPayments.LocalRelayCommands
 
 set_option linter.unusedSimpArgs false in
 run_cmd CardLocalProofCommands.check "C8_LocalAuth_NoCopyIAD_OnlinePIN_Low"

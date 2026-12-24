@@ -11,6 +11,778 @@ name = "tamarin-integration"
 path = "../.method/integration"
 
 # BEGIN embedded sources (python3 proof_inputs.py --write)
+[[input_file]]
+name = "ProofReuse_AKA_Trace_input1"
+path = "Distribution/examples/ccs18_5G/_5G_AKA_bindingChannel/_5G_AKA/AKABindDesyncProofs.lean"
+text = true
+
+[[input_file]]
+name = "ProofReuse_AKA_Trace_input2"
+path = "Distribution/examples/ccs18_5G/_5G_AKA_bindingChannel/_5G_AKA_fix/AKABindFixDesyncProofs.lean"
+text = true
+
+[[input_file]]
+name = "ProofReuse_AKA_Trace_input3"
+path = "Distribution/examples/ccs18_5G/_5G_AKA_bindingChannel/_5G_AKA_fix/Replay/executability_keyConf_honest.lean"
+text = true
+
+[[input_file]]
+name = "ProofReuse_AKA_Trace_input4"
+path = "Distribution/examples/ccs18_5G/_5G_AKA_bindingChannel/proofs/_5G_aka_attack_weakagreement_seaf_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev/Replay/weakagreement_seaf_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev.lean"
+text = true
+
+[[input_file]]
+name = "ProofReuse_AKA_Trace_input5"
+path = "Distribution/examples/ccs18_5G/_5G_AKA_bindingChannel/proofs/_5G_aka_attack_weakagreement_seaf_ue_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev/Replay/executability_keyConf_honest.lean"
+text = true
+
+[[input_file]]
+name = "ProofReuse_AKA_Trace_input6"
+path = "Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/_5G_AKA/AKADesyncProofs.lean"
+text = true
+
+[[input_file]]
+name = "ProofReuse_AKA_Trace_input7"
+path = "Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/_5G_AKA_fix/AKAFixDesyncProofs.lean"
+text = true
+
+[[input_file]]
+name = "ProofReuse_AKA_Trace_input8"
+path = "Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/_5G_AKA_fix/Replay/executability_keyConf_honest.lean"
+text = true
+
+[[input_file]]
+name = "ProofReuse_AKA_Trace_input9"
+path = "Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/proofs/_5G_aka_attack_secrecy_ue_kseaf_noChanRev_noSupiRev_noSqnRev_noAsyKeyRev/Replay/secrecy_ue_kseaf_noChanRev_noSupiRev_noSqnRev_noAsyKeyRev.lean"
+text = true
+
+[[input_file]]
+name = "ProofReuse_AKA_Trace_input10"
+path = "Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/proofs/_5G_aka_attack_weakagreement_hss_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev/Replay/weakagreement_hss_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev.lean"
+text = true
+
+[[input_file]]
+name = "ProofReuse_AKA_Trace_input11"
+path = "Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/proofs/_5G_aka_attack_weakagreement_seaf_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev/Replay/weakagreement_seaf_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev.lean"
+text = true
+
+[[input_dir]]
+name = "ProofReuse_AKA_Trace_input12"
+path = "Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/proofs/_5G_aka_attack_weakagreement_ue_seaf_noRev/Replay"
+text = true
+filter = { fileName = ["executability_keyConf_honest.lean", "weakagreement_seaf_hss_keyConf_noAsyKeyRev_noSupiRev_noSqnRev_noKeyRev.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_AKA_Trace"
+roots = ["ProofReuse.AKA.Trace"]
+needs = ["ProofReuse_AKA_Trace_input1", "ProofReuse_AKA_Trace_input2", "ProofReuse_AKA_Trace_input3", "ProofReuse_AKA_Trace_input4", "ProofReuse_AKA_Trace_input5", "ProofReuse_AKA_Trace_input6", "ProofReuse_AKA_Trace_input7", "ProofReuse_AKA_Trace_input8", "ProofReuse_AKA_Trace_input9", "ProofReuse_AKA_Trace_input10", "ProofReuse_AKA_Trace_input11", "ProofReuse_AKA_Trace_input12"]
+
+[[input_dir]]
+name = "ProofReuse_CardPayments_AuthenticationProofInputs_input1"
+path = "Distribution/examples/fm24_cardpayments/Shared"
+text = true
+filter = { fileName = ["CardAgreementOrigins.lean", "CardCryptogramMasterKey.lean", "CardCryptogramOrigins.lean", "CardCryptogramRegistration.lean", "CardCryptogramTransactions.lean", "CardIssuerAgreement.lean", "CardIssuerCommitOrigin.lean", "CardIssuerInjectivity.lean", "CardIssuerRequestHistory.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_CardPayments_AuthenticationProofInputs"
+roots = ["ProofReuse.CardPayments.AuthenticationProofInputs"]
+needs = ["ProofReuse_CardPayments_AuthenticationProofInputs_input1"]
+
+[[input_dir]]
+name = "ProofReuse_CardPayments_LocalAgreementCommands_input1"
+path = "Distribution/examples/fm24_cardpayments/Shared"
+text = true
+filter = { fileName = ["CardAgreementOrigins.lean", "CardLocalAgreement.lean", "CardLocalTerminalLinearity.lean", "CardLocalTerminalOrigin.lean", "CardTerminalResponseHistory.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_CardPayments_LocalAgreementCommands"
+roots = ["ProofReuse.CardPayments.LocalAgreementCommands"]
+needs = ["ProofReuse_CardPayments_LocalAgreementCommands_input1"]
+
+[[input_dir]]
+name = "ProofReuse_CardPayments_LocalCommands_input1"
+path = "Distribution/examples/fm24_cardpayments/Shared"
+text = true
+filter = { fileName = ["CardCertificateOrigins.lean", "CardLocalApproval.lean", "CardLocalCertificates.lean", "CardLocalCredentials.lean", "CardLocalKeyProtection.lean", "CardLocalPayment.lean", "CardLocalPointFlow.lean", "CardLocalPointModel.lean", "CardLocalReceipt.lean", "CardLocalResponseFields.lean", "CardLocalResponseOrigin.lean", "CardLocalSessionKey.lean", "CardLocalTerminalKey.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_CardPayments_LocalCommands"
+roots = ["ProofReuse.CardPayments.LocalCommands"]
+needs = ["ProofReuse_CardPayments_LocalCommands_input1"]
+
+[[input_dir]]
+name = "ProofReuse_CardPayments_LocalIssuerCommands_input1"
+path = "Distribution/examples/fm24_cardpayments/Shared"
+text = true
+filter = { fileName = ["CardIssuerInjectivity.lean", "CardLocalAuthorities.lean", "CardLocalIssuerAgreement.lean", "CardLocalIssuerHistory.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_CardPayments_LocalIssuerCommands"
+roots = ["ProofReuse.CardPayments.LocalIssuerCommands"]
+needs = ["ProofReuse_CardPayments_LocalIssuerCommands_input1"]
+
+[[input_dir]]
+name = "ProofReuse_CardPayments_LocalRelayCommands_input1"
+path = "Distribution/examples/fm24_cardpayments/Shared"
+text = true
+filter = { fileName = ["CardLocalRelay.lean", "CardRelayNonceOrder.lean", "CardRelayState.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_CardPayments_LocalRelayCommands"
+roots = ["ProofReuse.CardPayments.LocalRelayCommands"]
+needs = ["ProofReuse_CardPayments_LocalRelayCommands_input1"]
+
+[[input_dir]]
+name = "ProofReuse_CardPayments_RelayCommands_input1"
+path = "Distribution/examples/fm24_cardpayments/Shared"
+text = true
+filter = { fileName = ["CardRelayHistory.lean", "CardRelayNonceOrder.lean", "CardRelayPhases.lean", "CardRelayState.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_CardPayments_RelayCommands"
+roots = ["ProofReuse.CardPayments.RelayCommands"]
+needs = ["ProofReuse_CardPayments_RelayCommands_input1"]
+
+[[input_dir]]
+name = "ProofReuse_CardPayments_TerminalCommands_input1"
+path = "Distribution/examples/fm24_cardpayments/Shared"
+text = true
+filter = { fileName = ["CardOfflinePINRestriction.lean", "CardTerminalAgreement.lean", "CardTerminalCommitOrigin.lean", "CardTerminalInjectivity.lean", "CardTerminalResponseHistory.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_CardPayments_TerminalCommands"
+roots = ["ProofReuse.CardPayments.TerminalCommands"]
+needs = ["ProofReuse_CardPayments_TerminalCommands_input1"]
+
+[[input_dir]]
+name = "ProofReuse_DAA_CredentialPrivacyCommands_input1"
+path = "Distribution/examples/asiaccs20_eccDAA/Shared"
+text = true
+filter = { fileName = ["DaaCertifyCredentialAllocation.lean", "DaaCertifyCredentialPrivacy.lean", "DaaCertifyCredentialPrivacyInvariant.lean", "DaaCertifyCredentialTransport.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_DAA_CredentialPrivacyCommands"
+roots = ["ProofReuse.DAA.CredentialPrivacyCommands"]
+needs = ["ProofReuse_DAA_CredentialPrivacyCommands_input1"]
+
+[[input_dir]]
+name = "ProofReuse_DAA_JoinAgreementCommands_input1"
+path = "Distribution/examples/asiaccs20_eccDAA/Shared"
+text = true
+filter = { fileName = ["DaaCertifyChallengeOrigin.lean", "DaaCertifyChallengePreservation.lean", "DaaCertifyCommitUniqueness.lean", "DaaCertifyCredentialChecks.lean", "DaaCertifyCredentialFlow.lean", "DaaCertifyCredentialOrigins.lean", "DaaCertifyCredentialPreservation.lean", "DaaCertifyHostCommit.lean", "DaaCertifyIssuerAgreement.lean", "DaaCertifyNoBsnChannel.lean", "DaaCertifyNoBsnIdentity.lean", "DaaCertifyNoBsnSignatures.lean", "DaaCertifyNoBsnVerification.lean", "DaaCertifyPlatformKeys.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_DAA_JoinAgreementCommands"
+roots = ["ProofReuse.DAA.JoinAgreementCommands"]
+needs = ["ProofReuse_DAA_JoinAgreementCommands_input1"]
+
+[[input_file]]
+name = "ProofReuse_GJM_A1b1FullfairnessASteps_input1"
+path = "Distribution/examples/sapic/manual_proofs/fairexchange_gjm/GJMLocks_a1b1/GjmA1b1FullfairnessAProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_GJM_A1b1FullfairnessASteps"
+roots = ["ProofReuse.GJM.A1b1FullfairnessASteps"]
+needs = ["ProofReuse_GJM_A1b1FullfairnessASteps_input1"]
+
+[[input_file]]
+name = "ProofReuse_GJM_A1b1FullfairnessBSteps_input1"
+path = "Distribution/examples/sapic/manual_proofs/fairexchange_gjm/GJMLocks_a1b1/GjmA1b1FullfairnessBProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_GJM_A1b1FullfairnessBSteps"
+roots = ["ProofReuse.GJM.A1b1FullfairnessBSteps"]
+needs = ["ProofReuse_GJM_A1b1FullfairnessBSteps_input1"]
+
+[[input_file]]
+name = "ProofReuse_GJM_A1b1SanityA1B1Steps_input1"
+path = "Distribution/examples/sapic/manual_proofs/fairexchange_gjm/GJMLocks_a1b1/GjmA1b1SanityA1B1Proofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_GJM_A1b1SanityA1B1Steps"
+roots = ["ProofReuse.GJM.A1b1SanityA1B1Steps"]
+needs = ["ProofReuse_GJM_A1b1SanityA1B1Steps_input1"]
+
+[[input_file]]
+name = "ProofReuse_GJM_A1b1SanityA2B2Steps_input1"
+path = "Distribution/examples/sapic/manual_proofs/fairexchange_gjm/GJMLocks_a1b1/GjmA1b1SanityA2B2Proofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_GJM_A1b1SanityA2B2Steps"
+roots = ["ProofReuse.GJM.A1b1SanityA2B2Steps"]
+needs = ["ProofReuse_GJM_A1b1SanityA2B2Steps_input1"]
+
+[[input_file]]
+name = "ProofReuse_GJM_A1b1SanityA4B3Steps_input1"
+path = "Distribution/examples/sapic/manual_proofs/fairexchange_gjm/GJMLocks_a1b1/GjmA1b1SanityA4B3Proofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_GJM_A1b1SanityA4B3Steps"
+roots = ["ProofReuse.GJM.A1b1SanityA4B3Steps"]
+needs = ["ProofReuse_GJM_A1b1SanityA4B3Steps_input1"]
+
+[[input_file]]
+name = "ProofReuse_GJM_CleanupCommands_input1"
+path = "Distribution/examples/sapic/manual_proofs/fairexchange_gjm/GJMLocks_a3b3/GjmA3b3CleanupProofs.lean"
+text = true
+
+[[input_dir]]
+name = "ProofReuse_GJM_CleanupCommands_input2"
+path = "Distribution/examples/sapic/manual_proofs/fairexchange_gjm/Shared"
+text = true
+filter = { fileName = ["GjmReceiptBudgets.lean", "GjmReceiptOrigins.lean", "GjmSessionData.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_GJM_CleanupCommands"
+roots = ["ProofReuse.GJM.CleanupCommands"]
+needs = ["ProofReuse_GJM_CleanupCommands_input1", "ProofReuse_GJM_CleanupCommands_input2"]
+
+[[input_dir]]
+name = "ProofReuse_GJM_FairnessCommands_input1"
+path = "Distribution/examples/sapic/manual_proofs/fairexchange_gjm/Shared"
+text = true
+filter = { fileName = ["GjmA2b2InitiatorFairnessProofs.lean", "GjmFairnessEvidence.lean", "GjmFairnessMessages.lean", "GjmFairnessPreservation.lean", "GjmFairnessSessions.lean", "GjmReceiptBudgets.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_GJM_FairnessCommands"
+roots = ["ProofReuse.GJM.FairnessCommands"]
+needs = ["ProofReuse_GJM_FairnessCommands_input1"]
+
+[[input_file]]
+name = "ProofReuse_GJM_FakepcsA2b2SanityA1B1Steps_input1"
+path = "Distribution/examples/sapic/manual_proofs/fairexchange_gjm/GJMLocks_fakepcs_a2b2/GjmFakepcsA2b2SanityA1B1Proofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_GJM_FakepcsA2b2SanityA1B1Steps"
+roots = ["ProofReuse.GJM.FakepcsA2b2SanityA1B1Steps"]
+needs = ["ProofReuse_GJM_FakepcsA2b2SanityA1B1Steps_input1"]
+
+[[input_file]]
+name = "ProofReuse_GJM_FakepcsA2b2SanityA2B2Steps_input1"
+path = "Distribution/examples/sapic/manual_proofs/fairexchange_gjm/GJMLocks_fakepcs_a2b2/GjmFakepcsA2b2SanityA2B2Proofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_GJM_FakepcsA2b2SanityA2B2Steps"
+roots = ["ProofReuse.GJM.FakepcsA2b2SanityA2B2Steps"]
+needs = ["ProofReuse_GJM_FakepcsA2b2SanityA2B2Steps_input1"]
+
+[[input_file]]
+name = "ProofReuse_GJM_FakepcsA2b2SanityA3B3Steps_input1"
+path = "Distribution/examples/sapic/manual_proofs/fairexchange_gjm/GJMLocks_fakepcs_a2b2/GjmFakepcsA2b2SanityA3B3Proofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_GJM_FakepcsA2b2SanityA3B3Steps"
+roots = ["ProofReuse.GJM.FakepcsA2b2SanityA3B3Steps"]
+needs = ["ProofReuse_GJM_FakepcsA2b2SanityA3B3Steps_input1"]
+
+[[input_file]]
+name = "ProofReuse_GJM_FakepcsFullfairnessBSteps_input1"
+path = "Distribution/examples/sapic/manual_proofs/fairexchange_gjm/GJMLocks_fakepcs_a2b2/GjmFakepcsA2b2FullfairnessBProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_GJM_FakepcsFullfairnessBSteps"
+roots = ["ProofReuse.GJM.FakepcsFullfairnessBSteps"]
+needs = ["ProofReuse_GJM_FakepcsFullfairnessBSteps_input1"]
+
+[[input_file]]
+name = "ProofReuse_GJM_MarkedResponderFairnessCommands_input1"
+path = "Distribution/examples/sapic/manual_proofs/fairexchange_gjm/GJMLocks_fakepcs_fairnessB/GjmFairnessBResponderFairnessProofs.lean"
+text = true
+
+[[input_file]]
+name = "ProofReuse_GJM_MarkedResponderFairnessCommands_input2"
+path = "Distribution/examples/sapic/manual_proofs/fairexchange_gjm/Shared/GjmResponderFairnessEvidence.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_GJM_MarkedResponderFairnessCommands"
+roots = ["ProofReuse.GJM.MarkedResponderFairnessCommands"]
+needs = ["ProofReuse_GJM_MarkedResponderFairnessCommands_input1", "ProofReuse_GJM_MarkedResponderFairnessCommands_input2"]
+
+[[input_file]]
+name = "ProofReuse_GJM_ResponderFairnessCommands_input1"
+path = "Distribution/examples/sapic/manual_proofs/fairexchange_gjm/Shared/GjmFairnessPreservation.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_GJM_ResponderFairnessCommands"
+roots = ["ProofReuse.GJM.ResponderFairnessCommands"]
+needs = ["ProofReuse_GJM_ResponderFairnessCommands_input1"]
+
+[[input_file]]
+name = "ProofReuse_GJM_ResponderTemplates_input1"
+path = "Distribution/examples/sapic/manual_proofs/fairexchange_gjm/GJMLocks_fakepcs_timelinessB/GjmResponderTimelinessProofs.lean"
+text = true
+
+[[input_file]]
+name = "ProofReuse_GJM_ResponderTemplates_input2"
+path = "Distribution/examples/sapic/manual_proofs/fairexchange_gjm/Shared/GjmA2b2ResponderProgress.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_GJM_ResponderTemplates"
+roots = ["ProofReuse.GJM.ResponderTemplates"]
+needs = ["ProofReuse_GJM_ResponderTemplates_input1", "ProofReuse_GJM_ResponderTemplates_input2"]
+
+[[input_file]]
+name = "ProofReuse_IBS_Model0Steps_input1"
+path = "Distribution/examples/idbased/BP_IBS_0/IdBasedIBS0ExecutableProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_IBS_Model0Steps"
+roots = ["ProofReuse.IBS.Model0Steps"]
+needs = ["ProofReuse_IBS_Model0Steps_input1"]
+
+[[input_file]]
+name = "ProofReuse_IBS_Model1InitiatorSteps_input1"
+path = "Distribution/examples/idbased/BP_IBS_0/IdBasedIBS0InitiatorProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_IBS_Model1InitiatorSteps"
+roots = ["ProofReuse.IBS.Model1InitiatorSteps"]
+needs = ["ProofReuse_IBS_Model1InitiatorSteps_input1"]
+
+[[input_file]]
+name = "ProofReuse_IBS_Model2PeerSteps_input1"
+path = "Distribution/examples/idbased/BP_IBS_2/IdBasedIBS2PeerProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_IBS_Model2PeerSteps"
+roots = ["ProofReuse.IBS.Model2PeerSteps"]
+needs = ["ProofReuse_IBS_Model2PeerSteps_input1"]
+
+[[input_file]]
+name = "ProofReuse_IBS_Printed0Steps_input1"
+path = "Distribution/examples/idbased/proofs/BP_IBS_0_full_without_secrecy/IdBasedPrintedIBS0ExecutableProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_IBS_Printed0Steps"
+roots = ["ProofReuse.IBS.Printed0Steps"]
+needs = ["ProofReuse_IBS_Printed0Steps_input1"]
+
+[[input_file]]
+name = "ProofReuse_IBS_PrintedSimplifiedAliveAttack_input1"
+path = "Distribution/examples/idbased/badIBSmodeling_BPIBS_4_simplified/IdBasedIBSSimplifiedAliveAttackProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_IBS_PrintedSimplifiedAliveAttack"
+roots = ["ProofReuse.IBS.PrintedSimplifiedAliveAttack"]
+needs = ["ProofReuse_IBS_PrintedSimplifiedAliveAttack_input1"]
+
+[[input_file]]
+name = "ProofReuse_IBS_PrintedSimplifiedAttack_input1"
+path = "Distribution/examples/idbased/badIBSmodeling_BPIBS_4_simplified/IdBasedIBSSimplifiedAttackProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_IBS_PrintedSimplifiedAttack"
+roots = ["ProofReuse.IBS.PrintedSimplifiedAttack"]
+needs = ["ProofReuse_IBS_PrintedSimplifiedAttack_input1"]
+
+[[input_file]]
+name = "ProofReuse_IBS_RedirectSteps_input1"
+path = "Distribution/examples/idbased/BP_IBS_3/IdBasedIBS3RedirectProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_IBS_RedirectSteps"
+roots = ["ProofReuse.IBS.RedirectSteps"]
+needs = ["ProofReuse_IBS_RedirectSteps_input1"]
+
+[[input_file]]
+name = "ProofReuse_IBS_SimplifiedSteps_input1"
+path = "Distribution/examples/idbased/badIBSmodeling_BPIBS_4_simplified/IdBasedIBSSimplifiedExecutableProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_IBS_SimplifiedSteps"
+roots = ["ProofReuse.IBS.SimplifiedSteps"]
+needs = ["ProofReuse_IBS_SimplifiedSteps_input1"]
+
+[[input_dir]]
+name = "ProofReuse_KeyWrapping_WrapDecCommon_input1"
+path = "Distribution/examples/sapic/manual_proofs/encWrapDecUnwrap/Shared"
+text = true
+filter = { fileName = ["WrapDecAlgebra.lean", "WrapDecFlow.lean", "WrapDecInvariant.lean", "WrapDecSteps.lean", "WrapDecStore.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_KeyWrapping_WrapDecCommon"
+roots = ["ProofReuse.KeyWrapping.WrapDecCommon"]
+needs = ["ProofReuse_KeyWrapping_WrapDecCommon_input1"]
+
+[[input_dir]]
+name = "ProofReuse_KeyWrapping_WrapDecHandleCommon_input1"
+path = "Distribution/examples/sapic/manual_proofs/encWrapDecUnwrap/Shared"
+text = true
+filter = { fileName = ["WrapDecAlgebra.lean", "WrapDecFlow.lean", "WrapDecInvariant.lean", "WrapDecSteps.lean", "WrapDecStore.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_KeyWrapping_WrapDecHandleCommon"
+roots = ["ProofReuse.KeyWrapping.WrapDecHandleCommon"]
+needs = ["ProofReuse_KeyWrapping_WrapDecHandleCommon_input1"]
+
+[[input_dir]]
+name = "ProofReuse_LAK06_AC_input1"
+path = "Distribution/Shared"
+text = true
+filter = { fileName = ["FeatureLAK06AgreementAlgebra.lean", "FeatureLAK06AgreementInvariant.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_LAK06_AC"
+roots = ["ProofReuse.LAK06.AC"]
+needs = ["ProofReuse_LAK06_AC_input1"]
+
+[[input_dir]]
+name = "ProofReuse_LAK06_StateAC_input1"
+path = "Distribution/Shared"
+text = true
+filter = { fileName = ["StateLAK06AgreementAlgebra.lean", "StateLAK06AgreementInvariant.lean"] }
+
+[[input_file]]
+name = "ProofReuse_LAK06_StateAC_input2"
+path = "Distribution/examples/csf18_xor/LAK06_state_proof_executability/PrintedStateLAK06TagAgreementProofs.lean"
+text = true
+
+[[input_file]]
+name = "ProofReuse_LAK06_StateAC_input3"
+path = "Distribution/examples/csf26_ac/jcs19_xor_UD/Shared/AcLAK06Agreement.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_LAK06_StateAC"
+roots = ["ProofReuse.LAK06.StateAC"]
+needs = ["ProofReuse_LAK06_StateAC_input1", "ProofReuse_LAK06_StateAC_input2", "ProofReuse_LAK06_StateAC_input3"]
+
+[[input_file]]
+name = "ProofReuse_LD07_AttackSteps_input1"
+path = "Distribution/examples/jcs19_xor/LD07/Jcs19LD07AttackProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_LD07_AttackSteps"
+roots = ["ProofReuse.LD07.AttackSteps"]
+needs = ["ProofReuse_LD07_AttackSteps_input1"]
+
+[[input_file]]
+name = "ProofReuse_LD07_Steps_input1"
+path = "Distribution/examples/jcs19_xor/LD07/Jcs19LD07ExecutableProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_LD07_Steps"
+roots = ["ProofReuse.LD07.Steps"]
+needs = ["ProofReuse_LD07_Steps_input1"]
+
+[[input_file]]
+name = "ProofReuse_NoiseIK_Executable_input1"
+path = "Distribution/examples/features/noise/secrecy_2_IK/Replay/executabilityPassiveAdv.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_NoiseIK_Executable"
+roots = ["ProofReuse.NoiseIK.Executable"]
+needs = ["ProofReuse_NoiseIK_Executable_input1"]
+
+[[input_dir]]
+name = "ProofReuse_NoiseIK_InitiatorForwardSecrecy_input1"
+path = "Distribution/examples/features/noise/Shared"
+text = true
+filter = { fileName = ["NoiseIKInitiatorForwardSecrecy.lean", "NoiseIKRevealPrefix.lean", "NoiseIKTranscriptKeys.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_NoiseIK_InitiatorForwardSecrecy"
+roots = ["ProofReuse.NoiseIK.InitiatorForwardSecrecy"]
+needs = ["ProofReuse_NoiseIK_InitiatorForwardSecrecy_input1"]
+
+[[input_dir]]
+name = "ProofReuse_NoiseIK_InitiatorSecrecy_input1"
+path = "Distribution/examples/features/noise/Shared"
+text = true
+filter = { fileName = ["NoiseIKCiphertextOrigins.lean", "NoiseIKInitiatorSecrecy.lean", "NoiseIKKeyStages.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_NoiseIK_InitiatorSecrecy"
+roots = ["ProofReuse.NoiseIK.InitiatorSecrecy"]
+needs = ["ProofReuse_NoiseIK_InitiatorSecrecy_input1"]
+
+[[input_file]]
+name = "ProofReuse_NoiseIK_ResponderDishonestRe_input1"
+path = "Distribution/examples/features/noise/secrecy_2_IK/NoiseIKResponderDishonestReProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_NoiseIK_ResponderDishonestRe"
+roots = ["ProofReuse.NoiseIK.ResponderDishonestRe"]
+needs = ["ProofReuse_NoiseIK_ResponderDishonestRe_input1"]
+
+[[input_file]]
+name = "ProofReuse_NoiseIK_ResponderDishonestRs_input1"
+path = "Distribution/examples/features/noise/secrecy_2_IK/NoiseIKResponderDishonestRsProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_NoiseIK_ResponderDishonestRs"
+roots = ["ProofReuse.NoiseIK.ResponderDishonestRs"]
+needs = ["ProofReuse_NoiseIK_ResponderDishonestRs_input1"]
+
+[[input_dir]]
+name = "ProofReuse_NoiseIK_ResponderForwardSecrecy_input1"
+path = "Distribution/examples/features/noise/Shared"
+text = true
+filter = { fileName = ["NoiseIKPrefixWeights.lean", "NoiseIKResponderForwardSecrecy.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_NoiseIK_ResponderForwardSecrecy"
+roots = ["ProofReuse.NoiseIK.ResponderForwardSecrecy"]
+needs = ["ProofReuse_NoiseIK_ResponderForwardSecrecy_input1"]
+
+[[input_dir]]
+name = "ProofReuse_NoiseIK_ResponderSecrecy_input1"
+path = "Distribution/examples/features/noise/Shared"
+text = true
+filter = { fileName = ["NoiseIKHandshakeKeys.lean", "NoiseIKKeyRegistration.lean", "NoiseIKNetworkKeys.lean", "NoiseIKPayloadFlow.lean", "NoiseIKProtectedPayload.lean", "NoiseIKResponderSecrecy.lean", "NoiseIKSecurityModel.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_NoiseIK_ResponderSecrecy"
+roots = ["ProofReuse.NoiseIK.ResponderSecrecy"]
+needs = ["ProofReuse_NoiseIK_ResponderSecrecy_input1"]
+
+[[input_file]]
+name = "ProofReuse_OTYT06_PrintedShared_input1"
+path = "Distribution/examples/features/xor/OTYT06/FeatureOTYT06RecentTagProofs.lean"
+text = true
+
+[[input_file]]
+name = "ProofReuse_OTYT06_PrintedShared_input2"
+path = "Distribution/examples/jcs19_xor/OTYT06/XorOTYT06Jcs19AliveProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_OTYT06_PrintedShared"
+roots = ["ProofReuse.OTYT06.PrintedShared"]
+needs = ["ProofReuse_OTYT06_PrintedShared_input1", "ProofReuse_OTYT06_PrintedShared_input2"]
+
+[[input_file]]
+name = "ProofReuse_POIDC_AsiaCCS_OIDCCodeFlowNoClientSecretSteps_input1"
+path = "Distribution/examples/asiaccs20_POIDC/OIDC_CodeFlow_no_ClientSecret/Replay/executable.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_POIDC_AsiaCCS_OIDCCodeFlowNoClientSecretSteps"
+roots = ["ProofReuse.POIDC.AsiaCCS.OIDCCodeFlowNoClientSecretSteps"]
+needs = ["ProofReuse_POIDC_AsiaCCS_OIDCCodeFlowNoClientSecretSteps_input1"]
+
+[[input_file]]
+name = "ProofReuse_POIDC_AsiaCCS_OIDCCodeFlowWithClientSecretSteps_input1"
+path = "Distribution/examples/asiaccs20_POIDC/OIDC_CodeFlow_with_ClientSecret/Replay/executable.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_POIDC_AsiaCCS_OIDCCodeFlowWithClientSecretSteps"
+roots = ["ProofReuse.POIDC.AsiaCCS.OIDCCodeFlowWithClientSecretSteps"]
+needs = ["ProofReuse_POIDC_AsiaCCS_OIDCCodeFlowWithClientSecretSteps_input1"]
+
+[[input_file]]
+name = "ProofReuse_POIDC_AsiaCCS_POIDCSteps_input1"
+path = "Distribution/examples/asiaccs20_POIDC/POIDC/Replay/executable.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_POIDC_AsiaCCS_POIDCSteps"
+roots = ["ProofReuse.POIDC.AsiaCCS.POIDCSteps"]
+needs = ["ProofReuse_POIDC_AsiaCCS_POIDCSteps_input1"]
+
+[[input_file]]
+name = "ProofReuse_POIDC_AsiaCCS_PairwiseSteps_input1"
+path = "Distribution/examples/asiaccs20_POIDC/POIDC_pairwise/Replay/executable.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_POIDC_AsiaCCS_PairwiseSteps"
+roots = ["ProofReuse.POIDC.AsiaCCS.PairwiseSteps"]
+needs = ["ProofReuse_POIDC_AsiaCCS_PairwiseSteps_input1"]
+
+[[input_file]]
+name = "ProofReuse_POIDC_Thesis_EncryptedASteps_input1"
+path = "Distribution/examples/thesis_SvenHammann_POIDC/POIDC_enc_A/Replay/executable.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_POIDC_Thesis_EncryptedASteps"
+roots = ["ProofReuse.POIDC.Thesis.EncryptedASteps"]
+needs = ["ProofReuse_POIDC_Thesis_EncryptedASteps_input1"]
+
+[[input_file]]
+name = "ProofReuse_POIDC_Thesis_EncryptedUSteps_input1"
+path = "Distribution/examples/thesis_SvenHammann_POIDC/POIDC_enc_U/Replay/executable.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_POIDC_Thesis_EncryptedUSteps"
+roots = ["ProofReuse.POIDC.Thesis.EncryptedUSteps"]
+needs = ["ProofReuse_POIDC_Thesis_EncryptedUSteps_input1"]
+
+[[input_file]]
+name = "ProofReuse_POIDC_Thesis_OIDCCodeFlowNoClientSecretSteps_input1"
+path = "Distribution/examples/thesis_SvenHammann_POIDC/OIDC_CodeFlow_no_ClientSecret/Replay/executable.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_POIDC_Thesis_OIDCCodeFlowNoClientSecretSteps"
+roots = ["ProofReuse.POIDC.Thesis.OIDCCodeFlowNoClientSecretSteps"]
+needs = ["ProofReuse_POIDC_Thesis_OIDCCodeFlowNoClientSecretSteps_input1"]
+
+[[input_file]]
+name = "ProofReuse_POIDC_Thesis_OIDCCodeFlowWithClientSecretSteps_input1"
+path = "Distribution/examples/thesis_SvenHammann_POIDC/OIDC_CodeFlow_with_ClientSecret/Replay/executable.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_POIDC_Thesis_OIDCCodeFlowWithClientSecretSteps"
+roots = ["ProofReuse.POIDC.Thesis.OIDCCodeFlowWithClientSecretSteps"]
+needs = ["ProofReuse_POIDC_Thesis_OIDCCodeFlowWithClientSecretSteps_input1"]
+
+[[input_file]]
+name = "ProofReuse_POIDC_Thesis_POIDCCMBSteps_input1"
+path = "Distribution/examples/thesis_SvenHammann_POIDC/POIDC_CMB/Replay/executable.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_POIDC_Thesis_POIDCCMBSteps"
+roots = ["ProofReuse.POIDC.Thesis.POIDCCMBSteps"]
+needs = ["ProofReuse_POIDC_Thesis_POIDCCMBSteps_input1"]
+
+[[input_file]]
+name = "ProofReuse_POIDC_Thesis_POIDCHSteps_input1"
+path = "Distribution/examples/thesis_SvenHammann_POIDC/POIDC_H/Replay/executable.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_POIDC_Thesis_POIDCHSteps"
+roots = ["ProofReuse.POIDC.Thesis.POIDCHSteps"]
+needs = ["ProofReuse_POIDC_Thesis_POIDCHSteps_input1"]
+
+[[input_file]]
+name = "ProofReuse_POIDC_Thesis_PairwiseEncryptedASteps_input1"
+path = "Distribution/examples/thesis_SvenHammann_POIDC/Pairwise_POIDC_enc_A/Replay/executable.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_POIDC_Thesis_PairwiseEncryptedASteps"
+roots = ["ProofReuse.POIDC.Thesis.PairwiseEncryptedASteps"]
+needs = ["ProofReuse_POIDC_Thesis_PairwiseEncryptedASteps_input1"]
+
+[[input_file]]
+name = "ProofReuse_POIDC_Thesis_PairwisePOIDCHSteps_input1"
+path = "Distribution/examples/thesis_SvenHammann_POIDC/Pairwise_POIDC_H/Replay/executable.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_POIDC_Thesis_PairwisePOIDCHSteps"
+roots = ["ProofReuse.POIDC.Thesis.PairwisePOIDCHSteps"]
+needs = ["ProofReuse_POIDC_Thesis_PairwisePOIDCHSteps_input1"]
+
+[[input_dir]]
+name = "ProofReuse_SSH_ForwardingCommon_input1"
+path = "Distribution/examples/sapic/export/SSH/Shared"
+text = true
+filter = { fileName = ["SshBoundedAlgebra.lean", "SshBoundedChannelHistory.lean", "SshBoundedChannelKeys.lean", "SshBoundedKeys.lean", "SshBoundedPackets.lean", "SshBoundedVerification.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_SSH_ForwardingCommon"
+roots = ["ProofReuse.SSH.ForwardingCommon"]
+needs = ["ProofReuse_SSH_ForwardingCommon_input1"]
+
+[[input_dir]]
+name = "ProofReuse_StatVerif_Device_input1"
+path = "Distribution/examples/features/auto_sources/tamarin_repo/sapic/statVerifLeftRight/Shared"
+text = true
+filter = { fileName = ["StatDeviceAlgebra.lean", "StatDeviceBase.lean", "StatDeviceFinal.lean", "StatDeviceFlow.lean", "StatDeviceKnowledge.lean", "StatDeviceLocks.lean", "StatDeviceOrigins.lean", "StatDeviceRead.lean", "StatDeviceWrites.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_StatVerif_Device"
+roots = ["ProofReuse.StatVerif.Device"]
+needs = ["ProofReuse_StatVerif_Device_input1"]
+
+[[input_file]]
+name = "ProofReuse_Tesla_LosslessHistory_input1"
+path = "Distribution/examples/loops/Shared/TeslaChainHistory.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_Tesla_LosslessHistory"
+roots = ["ProofReuse.Tesla.LosslessHistory"]
+needs = ["ProofReuse_Tesla_LosslessHistory_input1"]
+
+[[input_dir]]
+name = "ProofReuse_Tesla_LosslessShared_input1"
+path = "Distribution/examples/loops/Shared"
+text = true
+filter = { fileName = ["TeslaChainEpoch.lean", "TeslaChainModel.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_Tesla_LosslessShared"
+roots = ["ProofReuse.Tesla.LosslessShared"]
+needs = ["ProofReuse_Tesla_LosslessShared_input1"]
+
+[[input_dir]]
+name = "ProofReuse_YubiKey_Complete_input1"
+path = "Distribution/examples/sapic/manual_proofs/Yubikey/Shared"
+text = true
+filter = { fileName = ["YubiAlgebra.lean", "YubiHistory.lean", "YubiLinear.lean", "YubiManualBase.lean", "YubiManualUnlock.lean", "YubiOrder.lean", "YubiResults.lean", "YubiSnapshot.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_YubiKey_Complete"
+roots = ["ProofReuse.YubiKey.Complete"]
+needs = ["ProofReuse_YubiKey_Complete_input1"]
+
+[[input_dir]]
+name = "ProofReuse_YubiKey_CompleteCorrespondence_input1"
+path = "Distribution/examples/sapic/manual_proofs/Yubikey/Shared"
+text = true
+filter = { fileName = ["YubiMarks.lean", "YubiNetwork.lean", "YubiOwner.lean", "YubiPress.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_YubiKey_CompleteCorrespondence"
+roots = ["ProofReuse.YubiKey.CompleteCorrespondence"]
+needs = ["ProofReuse_YubiKey_CompleteCorrespondence_input1"]
+
+[[input_dir]]
+name = "ProofReuse_YubiKey_Model_input1"
+path = "Distribution/examples/sapic/manual_proofs/Yubikey/Shared"
+text = true
+filter = { fileName = ["YubiAlgebra.lean", "YubiHistory.lean", "YubiLinear.lean", "YubiOrder.lean", "YubiResults.lean", "YubiSnapshot.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_YubiKey_Model"
+roots = ["ProofReuse.YubiKey.Model"]
+needs = ["ProofReuse_YubiKey_Model_input1"]
+
+[[input_dir]]
+name = "ProofReuse_YubiKey_ModelCorrespondence_input1"
+path = "Distribution/examples/sapic/manual_proofs/Yubikey/Shared"
+text = true
+filter = { fileName = ["YubiMarks.lean", "YubiOwner.lean", "YubiPress.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_YubiKey_ModelCorrespondence"
+roots = ["ProofReuse.YubiKey.ModelCorrespondence"]
+needs = ["ProofReuse_YubiKey_ModelCorrespondence_input1"]
+
 [[input_dir]]
 name = "Shared_Commands_DaaIssuerPresenceCommands_input1"
 path = "Distribution/examples/asiaccs20_eccDAA/CERTIFY/TPM_DAA_JoinCertify_with_fix_noBSN"

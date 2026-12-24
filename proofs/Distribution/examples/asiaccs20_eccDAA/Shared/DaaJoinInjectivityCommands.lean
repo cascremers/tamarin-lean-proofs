@@ -1,4 +1,4 @@
-import Distribution.examples.asiaccs20_eccDAA.Shared.DaaJoinAgreementCommands
+import ProofReuse.DAA.JoinAgreementCommands
 
 namespace DaaJoinAgreementCommands
 open Lean Elab Command

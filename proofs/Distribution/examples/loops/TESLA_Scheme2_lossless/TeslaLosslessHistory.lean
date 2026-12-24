@@ -1,7 +1,8 @@
+import ProofReuse.Tesla.LosslessHistory
 import Distribution.examples.loops.TESLA_Scheme2_lossless.TeslaLosslessEvidence
 
 run_cmd do
-  let [source,_] := (include_str "../Shared/TeslaChainHistory.lean").splitOn "def history" | throwError "expected history invariant"
+  let [source,_] := (ProofReuse.Tesla.LosslessHistory.source).splitOn "def history" | throwError "expected history invariant"
   SharedProofCommands.check "TESLA prefix induction" (source.replace "TESLA_Scheme2.Auth" "TESLA_Scheme2_lossless.Auth" ++ "end TESLA_Scheme2_lossless.Auth")
 
 namespace TESLA_Scheme2_lossless.Auth

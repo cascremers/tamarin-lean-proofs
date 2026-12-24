@@ -1,10 +1,11 @@
+import ProofReuse.YubiKey.CompleteCorrespondence
 import Distribution.examples.sapic.manual_proofs.Yubikey.complete_proof.Theory
 import Distribution.examples.sapic.manual_proofs.Yubikey.complete_proof.YubiCompleteProofs
 
-run_cmd SharedProofCommands.check "YubiOwner.lean" (include_str "../Shared/YubiOwner.lean")
-run_cmd SharedProofCommands.check "YubiMarks.lean" (include_str "../Shared/YubiMarks.lean")
-run_cmd SharedProofCommands.check "YubiPress.lean" (include_str "../Shared/YubiPress.lean")
-run_cmd SharedProofCommands.check "YubiNetwork.lean" (include_str "../Shared/YubiNetwork.lean")
+run_cmd SharedProofCommands.check "YubiOwner.lean" (ProofReuse.YubiKey.CompleteCorrespondence.YubiOwner)
+run_cmd SharedProofCommands.check "YubiMarks.lean" (ProofReuse.YubiKey.CompleteCorrespondence.YubiMarks)
+run_cmd SharedProofCommands.check "YubiPress.lean" (ProofReuse.YubiKey.CompleteCorrespondence.YubiPress)
+run_cmd SharedProofCommands.check "YubiNetwork.lean" (ProofReuse.YubiKey.CompleteCorrespondence.YubiNetwork)
 
 namespace Yubikey
 open Tamarin.Semantics Counter

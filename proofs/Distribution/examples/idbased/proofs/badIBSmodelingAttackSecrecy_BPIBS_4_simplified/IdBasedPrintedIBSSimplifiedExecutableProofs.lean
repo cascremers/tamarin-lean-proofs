@@ -1,6 +1,6 @@
 import Distribution.examples.idbased.proofs.badIBSmodelingAttackSecrecy_BPIBS_4_simplified.Theory
 import TamarinDyLean.Replay.Semantics
-import Distribution.examples.idbased.proofs.badIBSmodelingAttackSecrecy_BPIBS_4_simplified.IdBasedIBSSimplifiedSteps
+import ProofReuse.IBS.SimplifiedSteps
 
 set_option tamarin.corpusLemmas true
 

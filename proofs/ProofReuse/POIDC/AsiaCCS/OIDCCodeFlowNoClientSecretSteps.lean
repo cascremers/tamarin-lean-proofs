@@ -1,0 +1,5 @@
+namespace ProofReuse.POIDC.AsiaCCS.OIDCCodeFlowNoClientSecretSteps
+
+def source : String := include_str "../../../Distribution/examples/asiaccs20_POIDC/OIDC_CodeFlow_no_ClientSecret/Replay/executable.lean"
+
+end ProofReuse.POIDC.AsiaCCS.OIDCCodeFlowNoClientSecretSteps

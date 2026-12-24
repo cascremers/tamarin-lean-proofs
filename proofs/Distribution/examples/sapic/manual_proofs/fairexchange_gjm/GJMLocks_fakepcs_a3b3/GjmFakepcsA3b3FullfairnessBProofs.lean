@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_a3b3.ReplayModel
-import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.Shared.GjmFakepcsFullfairnessBSteps
+import ProofReuse.GJM.FakepcsFullfairnessBSteps
 
 set_option tamarin.corpusLemmas true
 

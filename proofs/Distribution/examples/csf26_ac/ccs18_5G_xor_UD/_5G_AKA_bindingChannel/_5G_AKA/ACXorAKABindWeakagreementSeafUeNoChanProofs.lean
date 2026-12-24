@@ -1,6 +1,6 @@
 import Distribution.examples.csf26_ac.ccs18_5G_xor_UD._5G_AKA_bindingChannel._5G_AKA.Correspondence
 import TamarinDyLean.Replay.Semantics
-import Distribution.examples.ccs18_5G.Shared.AkaTrace
+import ProofReuse.AKA.Trace
 
 #tamarin_dylean «5G_aka».deep as «5G_aka».Replay
 namespace «5G_aka».Replay

@@ -1,3 +1,4 @@
+import ProofReuse.NoiseIK.ResponderDishonestRs
 import Distribution.examples.features.noise.secrecy_2_IK_proof.Theory
 import Distribution.examples.features.noise.secrecy_2_IK_proof.NoiseSecrecy2IKPrintedExecutableProofs
 import Distribution.Shared.ReplaySteps
@@ -11,7 +12,7 @@ open DY Tamarin
 
 namespace DishonestRs
 
-run_cmd ReplaySteps.elaborate (include_str "../secrecy_2_IK/NoiseIKResponderDishonestRsProofs.lean")
+run_cmd ReplaySteps.elaborate (ProofReuse.NoiseIK.ResponderDishonestRs.source)
 
 theorem reachable : s16.Reachable transition := r16
 theorem linear : Linear TamarinDyLean.DFact s16 := linear_of_nodup s16 (by native_decide)

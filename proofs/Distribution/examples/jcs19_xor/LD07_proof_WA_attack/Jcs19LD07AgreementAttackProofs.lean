@@ -1,6 +1,6 @@
 import Distribution.examples.jcs19_xor.LD07_proof_WA_attack.Jcs19LD07Agreement
 import TamarinDyLean.Replay.Semantics
-import Distribution.examples.jcs19_xor.Shared.Jcs19LD07AttackSteps
+import ProofReuse.LD07.AttackSteps
 
 set_option tamarin.corpusLemmas true
 

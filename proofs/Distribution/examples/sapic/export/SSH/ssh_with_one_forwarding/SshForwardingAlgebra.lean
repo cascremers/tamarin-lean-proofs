@@ -6,7 +6,7 @@ import TamarinDyLean.ProtocolProofs.ColumnInvariant
 import TamarinDyLean.ProtocolProofs.TupleTags
 import TamarinDyLean.ProtocolProofs.StateProvenance
 import TamarinDyLean.ProtocolProofs.DHObservation
-import Distribution.examples.sapic.export.SSH.ssh_with_one_forwarding.SshForwardingCommon
+import ProofReuse.SSH.ForwardingCommon
 
 namespace SSH.Forwarding
 abbrev Fact := Tamarin.Semantics.Fact

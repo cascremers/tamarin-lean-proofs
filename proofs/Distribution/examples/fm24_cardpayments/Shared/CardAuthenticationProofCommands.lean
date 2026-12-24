@@ -1,4 +1,4 @@
-import Distribution.examples.fm24_cardpayments.Shared.CardAuthenticationProofInputs
+import ProofReuse.CardPayments.AuthenticationProofInputs
 import Shared.Inputs.CardIssuerProofInputs
 import Distribution.Shared.SharedProofCommands
 import TamarinDyLean.ProtocolProofs.ExecutionInvariant

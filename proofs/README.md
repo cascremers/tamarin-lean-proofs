@@ -107,4 +107,6 @@ Use `lake build Distribution Regression Correspondence` for the distribution and
 
 ### Embedded sources and incremental builds
 
-Some proof commands use `include_str` to read Lean declarations as text and check them in another theory. Lake needs explicit file dependencies for these reads. For modules under [`Shared/`](Shared/), [proof_inputs.py](../proof_inputs.py) derives each library’s `needs` from the paths in the module. After moving a helper or changing the files it reads, run `python3 proof_inputs.py --write` at the repository root and commit the updated Lake configuration. The offline checker verifies the generated section.
+Some proof commands use `include_str` to read Lean declarations as text and check them in another theory. Lake needs explicit file dependencies for these reads. For modules under [`ProofReuse/`](ProofReuse/) and [`Shared/`](Shared/), [proof_inputs.py](../proof_inputs.py) derives each library’s `needs` from the paths in the module. After moving a helper or changing the files it reads, run `python3 proof_inputs.py --write` at the repository root and commit the updated Lake configuration. The offline checker verifies the generated section.
+
+Keep source readers outside the `Distribution.+` and `External.+` library globs so bulk builds also use their dedicated dependencies. For example, the [printed POIDC proof](Distribution/examples/asiaccs20_POIDC/proofs/PROOF_POIDC/AsiaCCS20POIDCPrintedExecutableProofs.lean) imports the [source of the steps](ProofReuse/POIDC/AsiaCCS/POIDCSteps.lean) and rechecks them in its own theory.

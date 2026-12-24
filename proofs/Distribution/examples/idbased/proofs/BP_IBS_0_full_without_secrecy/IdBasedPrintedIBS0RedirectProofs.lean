@@ -1,6 +1,6 @@
 import Distribution.examples.idbased.proofs.BP_IBS_0_full_without_secrecy.Theory
 import TamarinDyLean.Replay.Semantics
-import Distribution.examples.idbased.Shared.IdBasedIBSRedirectSteps
+import ProofReuse.IBS.RedirectSteps
 
 /- Only C's signing key is revealed. A accepts a response signed as C
 carrying B's share. In versions 0–3 the signature returned by A also

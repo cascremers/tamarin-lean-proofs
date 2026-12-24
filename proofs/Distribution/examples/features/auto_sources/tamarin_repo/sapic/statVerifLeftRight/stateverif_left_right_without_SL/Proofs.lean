@@ -1,3 +1,4 @@
+import ProofReuse.StatVerif.Device
 import TamarinDyLean.ProtocolProofs.GroundBindings
 import Distribution.examples.features.auto_sources.tamarin_repo.sapic.statVerifLeftRight.stateverif_left_right_without_SL.ReplayModel
 import TamarinDyLean.ProtocolProofs.StateProvenance
@@ -10,15 +11,15 @@ import Distribution.Shared.SharedProofCommands
 
 /- Both source variants declare the same namespace. Replay the declarations
 under this theory's import so every rule and restriction is checked again. -/
-run_cmd SharedProofCommands.check "StatDeviceBase.lean" (include_str "../Shared/StatDeviceBase.lean")
-run_cmd SharedProofCommands.check "StatDeviceWrites.lean" (include_str "../Shared/StatDeviceWrites.lean")
-run_cmd SharedProofCommands.check "StatDeviceLocks.lean" (include_str "../Shared/StatDeviceLocks.lean")
-run_cmd SharedProofCommands.check "StatDeviceAlgebra.lean" (include_str "../Shared/StatDeviceAlgebra.lean")
-run_cmd SharedProofCommands.check "StatDeviceOrigins.lean" (include_str "../Shared/StatDeviceOrigins.lean")
-run_cmd SharedProofCommands.check "StatDeviceRead.lean" (include_str "../Shared/StatDeviceRead.lean")
-run_cmd SharedProofCommands.check "StatDeviceFlow.lean" (include_str "../Shared/StatDeviceFlow.lean")
-run_cmd SharedProofCommands.check "StatDeviceKnowledge.lean" (include_str "../Shared/StatDeviceKnowledge.lean")
-run_cmd SharedProofCommands.check "StatDeviceFinal.lean" (include_str "../Shared/StatDeviceFinal.lean")
+run_cmd SharedProofCommands.check "StatDeviceBase.lean" (ProofReuse.StatVerif.Device.StatDeviceBase)
+run_cmd SharedProofCommands.check "StatDeviceWrites.lean" (ProofReuse.StatVerif.Device.StatDeviceWrites)
+run_cmd SharedProofCommands.check "StatDeviceLocks.lean" (ProofReuse.StatVerif.Device.StatDeviceLocks)
+run_cmd SharedProofCommands.check "StatDeviceAlgebra.lean" (ProofReuse.StatVerif.Device.StatDeviceAlgebra)
+run_cmd SharedProofCommands.check "StatDeviceOrigins.lean" (ProofReuse.StatVerif.Device.StatDeviceOrigins)
+run_cmd SharedProofCommands.check "StatDeviceRead.lean" (ProofReuse.StatVerif.Device.StatDeviceRead)
+run_cmd SharedProofCommands.check "StatDeviceFlow.lean" (ProofReuse.StatVerif.Device.StatDeviceFlow)
+run_cmd SharedProofCommands.check "StatDeviceKnowledge.lean" (ProofReuse.StatVerif.Device.StatDeviceKnowledge)
+run_cmd SharedProofCommands.check "StatDeviceFinal.lean" (ProofReuse.StatVerif.Device.StatDeviceFinal)
 
 namespace StatVerif_Security_Device
 

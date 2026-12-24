@@ -1,6 +1,6 @@
 import Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_NoLocalAuth_CopyIAD_ODCVM_Low.ReplayModel
 import Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_NoLocalAuth_CopyIAD_ODCVM_Low.CardOnlineC8NoLocalAuthCopyIADODCVMLowAuthToIssuerProofs
-import Distribution.examples.fm24_cardpayments.Shared.CardTerminalProofCommands
+import ProofReuse.CardPayments.TerminalCommands
 
 set_option linter.unusedSimpArgs false in
 run_cmd CardTerminalProofCommands.check "C8_NoLocalAuth_CopyIAD_ODCVM_Low"

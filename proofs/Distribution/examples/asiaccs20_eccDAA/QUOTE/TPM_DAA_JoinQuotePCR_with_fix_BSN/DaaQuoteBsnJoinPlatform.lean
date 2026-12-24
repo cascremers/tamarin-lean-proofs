@@ -1,5 +1,5 @@
 import Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN.ReplayModel
-import Distribution.examples.asiaccs20_eccDAA.Shared.DaaJoinAgreementCommands
+import ProofReuse.DAA.JoinAgreementCommands
 import TamarinDyLean.Equations.ConfluenceCheck
 import TamarinDyLean.ProtocolProofs.EquationModel
 import TamarinDyLean.ProtocolProofs.ActionArguments

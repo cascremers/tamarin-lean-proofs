@@ -1,6 +1,6 @@
 import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_fairnessB.GjmFairnessBInitiatorFairnessProofs
 import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_fairnessB.SharedResults.GjmFairnessBResponderTimelinessProofs
-import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.Shared.GjmResponderFairnessCommands
+import ProofReuse.GJM.ResponderFairnessCommands
 
 run_cmd GjmResponderFairnessCommands.preservation
 

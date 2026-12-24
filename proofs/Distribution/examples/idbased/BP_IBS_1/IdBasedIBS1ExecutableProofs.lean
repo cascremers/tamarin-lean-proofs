@@ -1,6 +1,6 @@
 import Distribution.examples.idbased.BP_IBS_1.Theory
 import TamarinDyLean.Replay.Semantics
-import Distribution.examples.idbased.BP_IBS_1.IdBasedIBS0Steps
+import ProofReuse.IBS.Model0Steps
 
 set_option tamarin.corpusLemmas true
 

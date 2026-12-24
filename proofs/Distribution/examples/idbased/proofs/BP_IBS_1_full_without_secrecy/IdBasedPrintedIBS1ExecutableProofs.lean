@@ -1,6 +1,6 @@
 import Distribution.examples.idbased.proofs.BP_IBS_1_full_without_secrecy.Theory
 import TamarinDyLean.Replay.Semantics
-import Distribution.examples.idbased.proofs.BP_IBS_1_full_without_secrecy.IdBasedPrintedIBS0Steps
+import ProofReuse.IBS.Printed0Steps
 
 set_option tamarin.corpusLemmas true
 
