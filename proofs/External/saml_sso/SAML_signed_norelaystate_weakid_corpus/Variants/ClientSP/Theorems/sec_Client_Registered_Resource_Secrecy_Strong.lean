@@ -1,0 +1,10 @@
+import External.saml_sso.SAML_signed_norelaystate_weakid_corpus.Variants.ClientSP.sec_Client_Registered_Resource_Secrecy_Strong
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `SAML_signed_norelaystate_weakid_ClientSP.sec_Client_Registered_Resource_Secrecy_Strong` of `corpus-large/saml-sso/SAML_signed_norelaystate_weakid_corpus+ClientSP.spthy` does not hold in Tamarin's trace semantics. -/
+theorem TamarinProofs.Large.saml_sso.SAML_signed_norelaystate_weakid_corpus_ClientSP.sec_Client_Registered_Resource_Secrecy_Strong.fails :
+    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SAML_signed_norelaystate_weakid_ClientSP.deep _root_.SAML_signed_norelaystate_weakid_ClientSP.sec_Client_Registered_Resource_Secrecy_Strong.deep :=
+  SAML_signed_norelaystate_weakid_ClientSP.sec_Client_Registered_Resource_Secrecy_Strong.refutation
+#semantics_holds_axioms TamarinProofs.Large.saml_sso.SAML_signed_norelaystate_weakid_corpus_ClientSP.sec_Client_Registered_Resource_Secrecy_Strong.fails via SAML_signed_norelaystate_weakid_ClientSP.sec_Client_Registered_Resource_Secrecy_Strong.refutation

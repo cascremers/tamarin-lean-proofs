@@ -1,8 +1,0 @@
-import Distribution.examples.jcs19_xor.LAK06_state.Replay.noninjectiveagreementREADER
-import TamarinDyLean.SemanticsHolds
-
-/-- `LAK06_state.noninjectiveagreementREADER` of `examples/jcs19-xor/LAK06_state.spthy` does not hold in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.jcs19_xor.LAK06_state.noninjectiveagreementREADER.fails :
-    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.LAK06_state.deep _root_.LAK06_state.noninjectiveagreementREADER.deep :=
-  LAK06_state.Replay.refutation
-#semantics_holds_axioms TamarinProofs.Distribution.examples.jcs19_xor.LAK06_state.noninjectiveagreementREADER.fails via LAK06_state.Replay.refutation

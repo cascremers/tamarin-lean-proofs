@@ -1,8 +1,0 @@
-import Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA_linkability.Replay.functional_correctness
-import TamarinDyLean.SemanticsHolds
-
-/-- `ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.functional_correctness` of `examples/eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.linkability.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA_linkability.functional_correctness.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.deep _root_.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.functional_correctness.deep :=
-  ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.Replay.proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA_linkability.functional_correctness.holds via ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.Replay.proof

@@ -1,8 +1,0 @@
-import Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.DaaSignNoBsnCorrectnessNoVerifyProofs
-import TamarinDyLean.SemanticsHolds
-
-/-- `TPM_DAA_JoinSign_withFix_NoBSN.oracle_correctness_no_verify` of `examples/asiaccs20-eccDAA/SIGN/TPM_DAA_JoinSign_withFix_noBSN.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.oracle_correctness_no_verify.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinSign_withFix_NoBSN.deep _root_.TPM_DAA_JoinSign_withFix_NoBSN.oracle_correctness_no_verify.deep :=
-  TPM_DAA_JoinSign_withFix_NoBSN.Replay.Signing.oracle_correctness_no_verify_proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.oracle_correctness_no_verify.holds via TPM_DAA_JoinSign_withFix_NoBSN.Replay.Signing.oracle_correctness_no_verify_proof

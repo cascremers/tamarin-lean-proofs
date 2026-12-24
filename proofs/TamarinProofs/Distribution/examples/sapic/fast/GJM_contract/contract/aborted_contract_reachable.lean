@@ -1,8 +1,0 @@
-import Distribution.examples.sapic.fast.GJM_contract.contract.Replay.aborted_contract_reachable
-import TamarinDyLean.SemanticsHolds
-
-/-- `Contract.aborted_contract_reachable` of `examples/sapic/fast/GJM-contract/contract.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.sapic.fast.GJM_contract.contract.aborted_contract_reachable.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Contract.deep _root_.Contract.aborted_contract_reachable.deep :=
-  Contract.Replay.proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.sapic.fast.GJM_contract.contract.aborted_contract_reachable.holds via Contract.Replay.proof

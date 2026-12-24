@@ -1,0 +1,7 @@
+import Distribution.examples.csf18_xor.LAK06_state_attack_nonInjectiveAgreementReader.SharedResults.XorLAK06StateAttackNiagreeReaderProofs
+
+set_option autoImplicit false
+
+theorem TamarinProofs.Distribution.examples.csf18_xor.LAK06_state_attack_nonInjectiveAgreementReader.helpingStackHash.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.LAK06_state_attack_niagree_Reader.deep _root_.LAK06_state_attack_niagree_Reader.helpingStackHash.deep :=
+  _root_.LAK06_state_attack_niagree_Reader.helpingStackHash.holds

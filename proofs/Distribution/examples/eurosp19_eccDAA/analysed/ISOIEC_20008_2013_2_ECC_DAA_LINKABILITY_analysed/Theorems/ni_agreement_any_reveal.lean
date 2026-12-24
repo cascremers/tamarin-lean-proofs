@@ -1,0 +1,11 @@
+import Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY_analysed.Daa2EccLinkPrintedProofs
+import Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY_analysed.Correspondence
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.ni_agreement_any_reveal` of `examples/eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.analysed.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY_analysed.ni_agreement_any_reveal.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.deep _root_.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.ni_agreement_any_reveal.deep :=
+  ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.ni_agreement_any_reveal.semantics_iff.2 ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.Auth.ni_agreement_any_reveal_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY_analysed.ni_agreement_any_reveal.holds via ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.Auth.ni_agreement_any_reveal_proof

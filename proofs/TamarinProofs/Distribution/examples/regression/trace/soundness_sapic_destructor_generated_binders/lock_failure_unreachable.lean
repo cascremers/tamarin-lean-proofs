@@ -1,9 +1,0 @@
-import Distribution.examples.regression.trace.soundness_sapic_destructor_generated_binders.Proofs
-import Distribution.examples.regression.trace.soundness_sapic_destructor_generated_binders.Correspondence
-import TamarinDyLean.SemanticsHolds
-
-/-- `SoundnessSapicDestructorGeneratedBinders.lock_failure_unreachable` of `examples/regression/trace/soundness-sapic-destructor-generated-binders.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_destructor_generated_binders.lock_failure_unreachable.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessSapicDestructorGeneratedBinders.deep _root_.SoundnessSapicDestructorGeneratedBinders.lock_failure_unreachable.deep :=
-  SoundnessSapicDestructorGeneratedBinders.lock_failure_unreachable.semantics_iff.2 SoundnessSapicDestructorGeneratedBinders.lock_failure_unreachable_proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_destructor_generated_binders.lock_failure_unreachable.holds via SoundnessSapicDestructorGeneratedBinders.lock_failure_unreachable_proof

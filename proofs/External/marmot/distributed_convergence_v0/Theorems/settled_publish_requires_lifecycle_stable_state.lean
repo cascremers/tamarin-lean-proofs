@@ -1,0 +1,10 @@
+import External.marmot.distributed_convergence_v0.settled_publish_requires_lifecycle_stable_state
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `distributed_convergence_v0.settled_publish_requires_lifecycle_stable_state` of `corpus-large/marmot/distributed_convergence_v0.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Large.marmot.distributed_convergence_v0.settled_publish_requires_lifecycle_stable_state.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.settled_publish_requires_lifecycle_stable_state.deep :=
+  distributed_convergence_v0.settled_publish_requires_lifecycle_stable_state.proof
+#semantics_holds_axioms TamarinProofs.Large.marmot.distributed_convergence_v0.settled_publish_requires_lifecycle_stable_state.holds via distributed_convergence_v0.settled_publish_requires_lifecycle_stable_state.proof

@@ -1,9 +1,0 @@
-import Distribution.examples.csf20_disputeResolution.PR4_ShHh.Proofs
-import Distribution.examples.csf20_disputeResolution.PR4_ShHh.Correspondence
-import TamarinDyLean.SemanticsHolds
-
-/-- `PR4_ShHh.onlyonce1` of `examples/csf20-disputeResolution/PR4_ShHh.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.csf20_disputeResolution.PR4_ShHh.onlyonce1.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.PR4_ShHh.deep _root_.PR4_ShHh.onlyonce1.deep :=
-  PR4_ShHh.onlyonce1.semantics_iff.2 PR4_ShHh.onlyonce1_proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.csf20_disputeResolution.PR4_ShHh.onlyonce1.holds via PR4_ShHh.onlyonce1_proof

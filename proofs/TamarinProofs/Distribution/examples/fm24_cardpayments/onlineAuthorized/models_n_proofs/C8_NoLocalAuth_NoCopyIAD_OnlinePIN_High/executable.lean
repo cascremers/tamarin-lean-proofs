@@ -1,8 +1,0 @@
-import Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_NoLocalAuth_NoCopyIAD_OnlinePIN_High.CardOnlineC8NoLocalAuthNoCopyIADOnlinePINHighExecutableProofs
-import TamarinDyLean.SemanticsHolds
-
-/-- `C8_NoLocalAuth_NoCopyIAD_OnlinePIN_High.executable` of `examples/fm24-cardpayments/onlineAuthorized/models-n-proofs/C8_NoLocalAuth_NoCopyIAD_OnlinePIN_High.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_NoLocalAuth_NoCopyIAD_OnlinePIN_High.executable.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.C8_NoLocalAuth_NoCopyIAD_OnlinePIN_High.deep _root_.C8_NoLocalAuth_NoCopyIAD_OnlinePIN_High.executable.deep :=
-  C8_NoLocalAuth_NoCopyIAD_OnlinePIN_High.Replay.executable_proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_NoLocalAuth_NoCopyIAD_OnlinePIN_High.executable.holds via C8_NoLocalAuth_NoCopyIAD_OnlinePIN_High.Replay.executable_proof

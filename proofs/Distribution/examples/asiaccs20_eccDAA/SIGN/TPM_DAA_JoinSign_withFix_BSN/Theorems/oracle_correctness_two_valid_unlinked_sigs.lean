@@ -1,0 +1,10 @@
+import Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_BSN.DaaSignBsnTwoValidUnlinkedProofs
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `TPM_DAA_JoinSign_withFix_BSN.oracle_correctness_two_valid_unlinked_sigs` of `examples/asiaccs20-eccDAA/SIGN/TPM_DAA_JoinSign_withFix_BSN.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_BSN.oracle_correctness_two_valid_unlinked_sigs.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinSign_withFix_BSN.deep _root_.TPM_DAA_JoinSign_withFix_BSN.oracle_correctness_two_valid_unlinked_sigs.deep :=
+  TPM_DAA_JoinSign_withFix_BSN.Replay.Signing.SameCredentialsDifferentBasename.Verification.oracle_correctness_two_valid_unlinked_sigs_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_BSN.oracle_correctness_two_valid_unlinked_sigs.holds via TPM_DAA_JoinSign_withFix_BSN.Replay.Signing.SameCredentialsDifferentBasename.Verification.oracle_correctness_two_valid_unlinked_sigs_proof

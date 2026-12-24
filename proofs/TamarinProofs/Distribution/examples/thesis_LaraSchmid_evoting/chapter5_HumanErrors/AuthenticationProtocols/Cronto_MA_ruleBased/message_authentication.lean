@@ -1,8 +1,0 @@
-import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Cronto_MA.Variants.ruleBased.Proofs
-import TamarinDyLean.SemanticsHolds
-
-/-- `Cronto_MA_ruleBased.message_authentication` of `examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Cronto_MA+ruleBased.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Cronto_MA_ruleBased.message_authentication.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Cronto_MA_ruleBased.deep _root_.Cronto_MA_ruleBased.message_authentication.deep :=
-  Cronto_MA_ruleBased.message_authentication_proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Cronto_MA_ruleBased.message_authentication.holds via Cronto_MA_ruleBased.message_authentication_proof

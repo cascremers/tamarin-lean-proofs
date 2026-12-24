@@ -1,8 +1,0 @@
-import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs._5G_aka_attack_secrecy_seaf_supi_noChanRevAtAll_noSupiRev_noKeyRev_noSqnRev.Replay.executability_honest
-import TamarinDyLean.SemanticsHolds
-
-/-- `5G_aka.executability_honest` of `examples/ccs18-5G/5G-AKA-nonBindingChannel/proofs/5G_aka_attack_secrecy_seaf_supi_noChanRevAtAll_noSupiRev_noKeyRev_noSqnRev.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs._5G_aka_attack_secrecy_seaf_supi_noChanRevAtAll_noSupiRev_noKeyRev_noSqnRev.executability_honest.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.«5G_aka».deep _root_.«5G_aka».executability_honest.deep :=
-  «5G_aka».Replay.proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs._5G_aka_attack_secrecy_seaf_supi_noChanRevAtAll_noSupiRev_noKeyRev_noSqnRev.executability_honest.holds via «5G_aka».Replay.proof

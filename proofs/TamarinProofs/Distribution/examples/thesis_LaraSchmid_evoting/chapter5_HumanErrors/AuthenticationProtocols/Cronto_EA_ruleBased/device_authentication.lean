@@ -1,8 +1,0 @@
-import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Cronto_EA.Variants.ruleBased.Proofs
-import TamarinDyLean.SemanticsHolds
-
-/-- `Cronto_EA_ruleBased.device_authentication` of `examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Cronto_EA+ruleBased.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Cronto_EA_ruleBased.device_authentication.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Cronto_EA_ruleBased.deep _root_.Cronto_EA_ruleBased.device_authentication.deep :=
-  Cronto_EA_ruleBased.device_authentication_of_file
-#semantics_holds_axioms TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Cronto_EA_ruleBased.device_authentication.holds via Cronto_EA_ruleBased.device_authentication_of_file

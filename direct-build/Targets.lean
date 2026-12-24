@@ -7,8 +7,7 @@ open Lean System
 
 private def fileFor (moduleName : Name) : Option FilePath := do
   let base ← match moduleName.getRoot.toString with
-    | "TamarinProofs" | "Distribution" | "External" =>
-      some "../proofs"
+    | "Distribution" | "External" => some "../proofs"
     | "TamarinDyLean" => some "../.method/tamarindylean"
     | _ => none
   let path := moduleName.toString.replace "«" "" |>.replace "»" "" |>.replace "." "/"

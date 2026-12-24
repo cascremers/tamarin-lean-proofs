@@ -1,9 +1,0 @@
-import Distribution.examples.csf26_ac.jcs19_xor_UD.OTYT06.BeyondACXorOTYT06Proofs
-import Distribution.examples.csf26_ac.jcs19_xor_UD.OTYT06.Correspondence
-import TamarinDyLean.SemanticsHolds
-
-/-- `OTYT06.helping_reader_start` of `examples/csf26-ac/jcs19-xor-UD/OTYT06.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.csf26_ac.jcs19_xor_UD.OTYT06.helping_reader_start.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.OTYT06.deep _root_.OTYT06.helping_reader_start.deep :=
-  OTYT06.helping_reader_start.semantics_iff.2 OTYT06.helping_reader_start_proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.csf26_ac.jcs19_xor_UD.OTYT06.helping_reader_start.holds via OTYT06.helping_reader_start_proof

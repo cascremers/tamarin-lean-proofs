@@ -1,8 +1,0 @@
-import Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA.Replay.i_agreement
-import TamarinDyLean.SemanticsHolds
-
-/-- `ISOIEC_20008_2013_2_ECC_DAA.i_agreement` of `examples/eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.spthy` does not hold in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA.i_agreement.fails :
-    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ISOIEC_20008_2013_2_ECC_DAA.deep _root_.ISOIEC_20008_2013_2_ECC_DAA.i_agreement.deep :=
-  ISOIEC_20008_2013_2_ECC_DAA.Replay.refutation
-#semantics_holds_axioms TamarinProofs.Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA.i_agreement.fails via ISOIEC_20008_2013_2_ECC_DAA.Replay.refutation

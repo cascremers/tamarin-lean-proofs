@@ -1,8 +1,0 @@
-import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_a4b3.GjmA4b3SanityA4B3Proofs
-import TamarinDyLean.SemanticsHolds
-
-/-- `GJMLocks.sanity_a4b3` of `examples/sapic/manual-proofs/fairexchange-gjm/GJMLocks_a4b3.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_a4b3.sanity_a4b3.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.GJMLocks.deep _root_.GJMLocks.sanity_a4b3.deep :=
-  GJMLocks.Replay.sanity_a4b3_proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_a4b3.sanity_a4b3.holds via GJMLocks.Replay.sanity_a4b3_proof

@@ -1,0 +1,10 @@
+import Distribution.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_NoLocalAuth_CopyIAD_OnlinePIN_Low.CardBothC8NoLocalAuthCopyIADOnlinePINLowOfflineProofs
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `C8_NoLocalAuth_CopyIAD_OnlinePIN_Low.offlineAuth_executable` of `examples/fm24-cardpayments/offlineAndOnlineAuthorized/models-n-proofs/C8_NoLocalAuth_CopyIAD_OnlinePIN_Low.spthy` does not hold in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_NoLocalAuth_CopyIAD_OnlinePIN_Low.offlineAuth_executable.fails :
+    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.C8_NoLocalAuth_CopyIAD_OnlinePIN_Low.deep _root_.C8_NoLocalAuth_CopyIAD_OnlinePIN_Low.offlineAuth_executable.deep :=
+  C8_NoLocalAuth_CopyIAD_OnlinePIN_Low.Replay.offlineAuth_executable_refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_NoLocalAuth_CopyIAD_OnlinePIN_Low.offlineAuth_executable.fails via C8_NoLocalAuth_CopyIAD_OnlinePIN_Low.Replay.offlineAuth_executable_refutation

@@ -1,8 +1,0 @@
-import External.marmot.distributed_convergence_v0.commit_after_welcome_requires_prior_welcome
-import TamarinDyLean.SemanticsHolds
-
-/-- `distributed_convergence_v0.commit_after_welcome_requires_prior_welcome` of `corpus-large/marmot/distributed_convergence_v0.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Large.marmot.distributed_convergence_v0.commit_after_welcome_requires_prior_welcome.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.commit_after_welcome_requires_prior_welcome.deep :=
-  distributed_convergence_v0.commit_after_welcome_requires_prior_welcome.proof
-#semantics_holds_axioms TamarinProofs.Large.marmot.distributed_convergence_v0.commit_after_welcome_requires_prior_welcome.holds via distributed_convergence_v0.commit_after_welcome_requires_prior_welcome.proof

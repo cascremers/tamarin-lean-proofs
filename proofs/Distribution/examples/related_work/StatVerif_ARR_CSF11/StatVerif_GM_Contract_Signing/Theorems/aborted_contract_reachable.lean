@@ -1,0 +1,10 @@
+import Distribution.examples.related_work.StatVerif_ARR_CSF11.StatVerif_GM_Contract_Signing.Replay.aborted_contract_reachable
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `StatVerif_GM_Contract_Signing.aborted_contract_reachable` of `examples/related_work/StatVerif_ARR_CSF11/StatVerif_GM_Contract_Signing.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.related_work.StatVerif_ARR_CSF11.StatVerif_GM_Contract_Signing.aborted_contract_reachable.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.StatVerif_GM_Contract_Signing.deep _root_.StatVerif_GM_Contract_Signing.aborted_contract_reachable.deep :=
+  StatVerif_GM_Contract_Signing.Replay.proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.related_work.StatVerif_ARR_CSF11.StatVerif_GM_Contract_Signing.aborted_contract_reachable.holds via StatVerif_GM_Contract_Signing.Replay.proof

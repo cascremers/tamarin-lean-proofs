@@ -1,8 +1,0 @@
-import External.matter_case_accurate_clock.case.attack_sk_R_IPK_rEph
-import TamarinDyLean.SemanticsHolds
-
-/-- `MatterCASE.attack_sk_R_IPK_rEph` of `corpus-large/matter-case-accurate-clock/case.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Large.matter_case_accurate_clock.case.attack_sk_R_IPK_rEph.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.MatterCASE.deep _root_.MatterCASE.attack_sk_R_IPK_rEph.deep :=
-  MatterCASE.attack_sk_R_IPK_rEph.proof
-#semantics_holds_axioms TamarinProofs.Large.matter_case_accurate_clock.case.attack_sk_R_IPK_rEph.holds via MatterCASE.attack_sk_R_IPK_rEph.proof

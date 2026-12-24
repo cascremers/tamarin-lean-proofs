@@ -1,5 +1,0 @@
-import Distribution.examples.csf26_ac.Shared.SharedResults.ACJouxProofs
-
-theorem TamarinProofs.Distribution.examples.csf26_ac.fast.Joux.Session_Key_Secrecy_PFS.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Joux.deep _root_.Joux.Session_Key_Secrecy_PFS.deep :=
-  _root_.Joux.Session_Key_Secrecy_PFS.holds

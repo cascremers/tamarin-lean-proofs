@@ -1,8 +1,0 @@
-import External.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.Replay.Can_Finish_CDCVM
-import TamarinDyLean.SemanticsHolds
-
-/-- `Visa_PinPlasticAppleSamsung.Can_Finish_CDCVM` of `corpus-large/emv-more-is-less-visa/Visa_PinPlasticAppleSamsung.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Large.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.Can_Finish_CDCVM.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Visa_PinPlasticAppleSamsung.deep _root_.Visa_PinPlasticAppleSamsung.Can_Finish_CDCVM.deep :=
-  Visa_PinPlasticAppleSamsung.Replay.proof
-#semantics_holds_axioms TamarinProofs.Large.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.Can_Finish_CDCVM.holds via Visa_PinPlasticAppleSamsung.Replay.proof

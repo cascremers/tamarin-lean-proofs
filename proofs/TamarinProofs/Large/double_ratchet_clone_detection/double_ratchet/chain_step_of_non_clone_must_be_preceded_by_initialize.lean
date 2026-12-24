@@ -1,8 +1,0 @@
-import External.double_ratchet_clone_detection.double_ratchet.chain_step_of_non_clone_must_be_preceded_by_initialize
-import TamarinDyLean.SemanticsHolds
-
-/-- `double_ratchet.chain_step_of_non_clone_must_be_preceded_by_initialize` of `corpus-large/double-ratchet-clone-detection/double_ratchet.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Large.double_ratchet_clone_detection.double_ratchet.chain_step_of_non_clone_must_be_preceded_by_initialize.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.double_ratchet.deep _root_.double_ratchet.chain_step_of_non_clone_must_be_preceded_by_initialize.deep :=
-  double_ratchet.chain_step_of_non_clone_must_be_preceded_by_initialize.proof
-#semantics_holds_axioms TamarinProofs.Large.double_ratchet_clone_detection.double_ratchet.chain_step_of_non_clone_must_be_preceded_by_initialize.holds via double_ratchet.chain_step_of_non_clone_must_be_preceded_by_initialize.proof

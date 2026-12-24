@@ -1,9 +1,0 @@
-import Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_and_YubiHSM.YubikeyHSMDYProofs
-import Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_and_YubiHSM.Correspondence
-import TamarinDyLean.SemanticsHolds
-
-/-- `YubikeyHSM.otp_decode_does_not_help_adv_use_induction` of `examples/related_work/YubiSecure_KS_STM12/Yubikey_and_YubiHSM.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_and_YubiHSM.otp_decode_does_not_help_adv_use_induction.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.YubikeyHSM.deep _root_.YubikeyHSM.otp_decode_does_not_help_adv_use_induction.deep :=
-  YubikeyHSM.otp_decode_does_not_help_adv_use_induction.semantics_iff.2 YubikeyHSM.otp_decode_does_not_help_adv_use_induction_proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_and_YubiHSM.otp_decode_does_not_help_adv_use_induction.holds via YubikeyHSM.otp_decode_does_not_help_adv_use_induction_proof

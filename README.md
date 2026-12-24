@@ -6,13 +6,15 @@ The upstream sources for 19 case studies specify no licence, so this repository 
 
 The [proof index](proofs/index.tsv) records one theorem per lemma and configuration. Paths in the index start in this directory. [How the proofs are organised](proofs/README.md#how-the-proofs-are-organised) shows how to find the implementation behind each theorem. The [corpus guide](corpus/README.md) explains how to identify variants. [The summary](results/summary.tsv) groups current results by validation, trust and conclusion.
 
-For example, the Diffie–Hellman version of NAXOS has three entry points.
+For the Diffie–Hellman version of NAXOS, start with the source model or open the [NAXOS proof directory](proofs/Distribution/examples/ake/dh/NAXOS_eCK/).
 
 | Purpose | File |
 |---|---|
 | Read the protocol and its security property | [Tamarin model](corpus/distribution/examples/ake/dh/NAXOS_eCK.spthy) |
+| Check how the model is represented in Lean | [Theory](proofs/Distribution/examples/ake/dh/NAXOS_eCK/Theory.lean) |
 | Follow the Lean argument | [Proof implementation](proofs/Distribution/examples/ake/dh/NAXOS_eCK/Proofs.lean) |
-| Recheck the individual result | [Public theorem](proofs/TamarinProofs/Distribution/examples/ake/dh/NAXOS_eCK/eCK_key_secrecy.lean) |
+| Relate the proof to trace semantics | [Correspondence](proofs/Distribution/examples/ake/dh/NAXOS_eCK/Correspondence.lean) |
+| Recheck the individual result | [Public theorem](proofs/Distribution/examples/ake/dh/NAXOS_eCK/Theorems/eCK_key_secrecy.lean) |
 
 ## Citing the paper
 
@@ -36,7 +38,7 @@ If you have the archive, unpack it and enter `tamarin-lean-proofs/` instead. Run
 
 ## Verify the archived files offline
 
-Run `python3 check.py` with Python 3.10 or later. It checks paths and statement hashes in the index against the frozen [statement manifest](results/statements.tsv), compares the summary with current results, follows each public theorem to its implementation and checks the named axiom guard, verifies the [replay digests](results/replay.tsv), and hashes the [archived fixtures](results/proof-fixtures.tsv) and [input files](results/fixture-sources.tsv).
+Run `python3 check.py` with Python 3.10 or later. It checks the paths and frozen [statement hashes](results/statements.tsv) in the index, compares the default Lake targets with the index and verifies the [summary counts](results/summary.tsv). It also follows each public theorem to its implementation and checks the names used in the axiom check. Finally it verifies the [replay digests](results/replay.tsv) and hashes the [archived fixtures](results/proof-fixtures.tsv) and [input files](results/fixture-sources.tsv).
 
 This offline check uses the standard library and runs before setup. It checks every external file present and reports missing files. For an absent replay input it uses the recorded model hash. To verify the model itself, fetch it as described below. To check a proof in Lean, follow [Recheck a result](#recheck-a-result).
 
@@ -64,7 +66,7 @@ For example, to check the `Client_auth` lemma of the tutorial theory, run
 ```sh
 ./setup.sh
 cd proofs
-lake build TamarinProofs/Distribution/examples/Tutorial/Client_auth.lean
+lake build Distribution/examples/Tutorial/Theorems/Client_auth.lean
 ```
 
 [Check the exact theorem and axioms](proofs/README.md) before relying on a result. A bare `lake build` in `proofs/` requests the entire collection. Several 5G proofs need tens of GB of RAM and can take over an hour each.

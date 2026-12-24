@@ -1,5 +1,0 @@
-import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs.Shared.SharedResults.AKAPrintedSourcesProofs
-
-theorem TamarinProofs.Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs._5G_aka_attack_noninjectiveagreement_ue_hss_kseaf_noRev.sqn_hss_src.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.«5G_aka».deep _root_.«5G_aka».sqn_hss_src.deep :=
-  _root_.«5G_aka».sqn_hss_src.holds

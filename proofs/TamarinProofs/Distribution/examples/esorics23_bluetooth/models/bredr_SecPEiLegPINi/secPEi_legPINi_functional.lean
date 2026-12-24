@@ -1,8 +1,0 @@
-import Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEiLegPINi.BluetoothBredrSecPEiLegPINiFunctionalProofs
-import TamarinDyLean.SemanticsHolds
-
-/-- `BluetoothClassicPairing_SecPEiLegPINi.secPEi_legPINi_functional` of `examples/esorics23-bluetooth/models/bredr+SecPEiLegPINi.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_SecPEiLegPINi.secPEi_legPINi_functional.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothClassicPairing_SecPEiLegPINi.deep _root_.BluetoothClassicPairing_SecPEiLegPINi.secPEi_legPINi_functional.deep :=
-  BluetoothClassicPairing_SecPEiLegPINi.secPEi_legPINi_functional_proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_SecPEiLegPINi.secPEi_legPINi_functional.holds via BluetoothClassicPairing_SecPEiLegPINi.secPEi_legPINi_functional_proof

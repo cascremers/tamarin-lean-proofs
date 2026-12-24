@@ -1,8 +1,0 @@
-import External.saml_sso.SAML_signed_norelaystate_weakid_corpus.Variants.ClientSP.helper_Either_Honest_or_Compromised_IdP
-import TamarinDyLean.SemanticsHolds
-
-/-- `SAML_signed_norelaystate_weakid_ClientSP.helper_Either_Honest_or_Compromised_IdP` of `corpus-large/saml-sso/SAML_signed_norelaystate_weakid_corpus+ClientSP.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Large.saml_sso.SAML_signed_norelaystate_weakid_corpus_ClientSP.helper_Either_Honest_or_Compromised_IdP.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SAML_signed_norelaystate_weakid_ClientSP.deep _root_.SAML_signed_norelaystate_weakid_ClientSP.helper_Either_Honest_or_Compromised_IdP.deep :=
-  SAML_signed_norelaystate_weakid_ClientSP.helper_Either_Honest_or_Compromised_IdP.proof
-#semantics_holds_axioms TamarinProofs.Large.saml_sso.SAML_signed_norelaystate_weakid_corpus_ClientSP.helper_Either_Honest_or_Compromised_IdP.holds via SAML_signed_norelaystate_weakid_ClientSP.helper_Either_Honest_or_Compromised_IdP.proof

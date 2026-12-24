@@ -1,9 +1,0 @@
-import Distribution.examples.regression.trace.soundness_sapic_state_equivalent_key.Proofs
-import Distribution.examples.regression.trace.soundness_sapic_state_equivalent_key.Correspondence
-import TamarinDyLean.SemanticsHolds
-
-/-- `SoundnessSapicStateEquivalentKey.deleted_unreachable` of `examples/regression/trace/soundness-sapic-state-equivalent-key.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_state_equivalent_key.deleted_unreachable.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessSapicStateEquivalentKey.deep _root_.SoundnessSapicStateEquivalentKey.deleted_unreachable.deep :=
-  SoundnessSapicStateEquivalentKey.deleted_unreachable.semantics_iff.2 SoundnessSapicStateEquivalentKey.deleted_unreachable_proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_state_equivalent_key.deleted_unreachable.holds via SoundnessSapicStateEquivalentKey.deleted_unreachable_proof

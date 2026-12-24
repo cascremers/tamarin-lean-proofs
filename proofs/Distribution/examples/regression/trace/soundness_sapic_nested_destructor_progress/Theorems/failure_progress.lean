@@ -1,0 +1,11 @@
+import Distribution.examples.regression.trace.soundness_sapic_nested_destructor_progress.Proofs
+import Distribution.examples.regression.trace.soundness_sapic_nested_destructor_progress.Correspondence
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `SoundnessSapicNestedDestructorProgress.failure_progress` of `examples/regression/trace/soundness-sapic-nested-destructor-progress.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_nested_destructor_progress.failure_progress.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessSapicNestedDestructorProgress.deep _root_.SoundnessSapicNestedDestructorProgress.failure_progress.deep :=
+  SoundnessSapicNestedDestructorProgress.failure_progress.semantics_iff.2 SoundnessSapicNestedDestructorProgress.failure_progress_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_nested_destructor_progress.failure_progress.holds via SoundnessSapicNestedDestructorProgress.failure_progress_proof

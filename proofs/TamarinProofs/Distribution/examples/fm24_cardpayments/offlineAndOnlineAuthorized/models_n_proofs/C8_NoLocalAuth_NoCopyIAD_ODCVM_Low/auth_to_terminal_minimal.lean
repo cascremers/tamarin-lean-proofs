@@ -1,8 +1,0 @@
-import Distribution.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_NoLocalAuth_NoCopyIAD_ODCVM_Low.CardBothC8NoLocalAuthNoCopyIADODCVMLowAttackProofs
-import TamarinDyLean.SemanticsHolds
-
-/-- `C8_NoLocalAuth_NoCopyIAD_ODCVM_Low.auth_to_terminal_minimal` of `examples/fm24-cardpayments/offlineAndOnlineAuthorized/models-n-proofs/C8_NoLocalAuth_NoCopyIAD_ODCVM_Low.spthy` does not hold in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_NoLocalAuth_NoCopyIAD_ODCVM_Low.auth_to_terminal_minimal.fails :
-    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.C8_NoLocalAuth_NoCopyIAD_ODCVM_Low.deep _root_.C8_NoLocalAuth_NoCopyIAD_ODCVM_Low.auth_to_terminal_minimal.deep :=
-  C8_NoLocalAuth_NoCopyIAD_ODCVM_Low.Replay.auth_to_terminal_minimal_refutation
-#semantics_holds_axioms TamarinProofs.Distribution.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_NoLocalAuth_NoCopyIAD_ODCVM_Low.auth_to_terminal_minimal.fails via C8_NoLocalAuth_NoCopyIAD_ODCVM_Low.Replay.auth_to_terminal_minimal_refutation

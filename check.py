@@ -51,7 +51,8 @@ def check_study_imports(index):
     for row in index.values():
         path = ROOT / row["proof"]
         text = path.read_text()
-        declaration = re.search(r"^theorem (\S+) :", text, re.MULTILINE)
+        require("set_option autoImplicit false" in text.splitlines(), f"implicit parameters in {path}")
+        declaration = re.search(r"^theorem (TamarinProofs\.\S+) :", text, re.MULTILINE)
         require(declaration, f"missing theorem in {path}")
         name = declaration[1]
         require(name.endswith("." + row["conclusion"]), f"wrong conclusion in {path}")
@@ -109,8 +110,15 @@ def check_index(missing):
                 paths.extend(row["other_coverage_files"].split(","))
             for path in paths:
                 require(path in missing or (ROOT / path).is_file(), f"missing {path} for {key}")
-    actual = {f.relative_to(ROOT).as_posix() for f in (ROOT / "proofs/TamarinProofs").rglob("*.lean")}
+    actual = {p.relative_to(ROOT).as_posix() for group in ("Distribution", "External")
+              for p in (PROOFS / group).glob("**/Theorems/*.lean")}
     require(theorems and actual == theorems, "theorem tree differs from the index")
+    # The default Lake target lists theorem directories, one glob per configuration.
+    globs = {".".join((ROOT / path).parent.relative_to(PROOFS).parts) + ".+" for path in theorems}
+    library = (PROOFS / "lakefile.toml").read_text().partition('name = "TamarinProofs"')[2]
+    targets = re.search(r"globs\s*=\s*\[([^]]*)\]", library)
+    require(targets and re.findall(r'"([^"]+)"', targets[1]) == sorted(globs),
+            "TamarinProofs build targets differ from the index")
     pending = set(index)
     for theory, lemma, expected, _ in records("statements.tsv"):
         key = theory, lemma

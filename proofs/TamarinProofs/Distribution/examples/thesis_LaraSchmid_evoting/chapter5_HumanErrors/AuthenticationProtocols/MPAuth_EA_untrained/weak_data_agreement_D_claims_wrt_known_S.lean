@@ -1,8 +1,0 @@
-import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.MPAuth_EA.Variants.untrained.Proofs
-import TamarinDyLean.SemanticsHolds
-
-/-- `MPAuth_EA_untrained.weak_data_agreement_D_claims_wrt_known_S` of `examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/MPAuth_EA+untrained.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.MPAuth_EA_untrained.weak_data_agreement_D_claims_wrt_known_S.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.MPAuth_EA_untrained.deep _root_.MPAuth_EA_untrained.weak_data_agreement_D_claims_wrt_known_S.deep :=
-  MPAuth_EA_untrained.weak_data_agreement_D_claims_wrt_known_S_of_file
-#semantics_holds_axioms TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.MPAuth_EA_untrained.weak_data_agreement_D_claims_wrt_known_S.holds via MPAuth_EA_untrained.weak_data_agreement_D_claims_wrt_known_S_of_file

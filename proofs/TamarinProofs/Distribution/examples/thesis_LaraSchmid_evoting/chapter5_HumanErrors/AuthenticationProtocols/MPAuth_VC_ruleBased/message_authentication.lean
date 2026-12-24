@@ -1,8 +1,0 @@
-import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.MPAuth_VC.Variants.ruleBased.Proofs
-import TamarinDyLean.SemanticsHolds
-
-/-- `MPAuth_VC_ruleBased.message_authentication` of `examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/MPAuth_VC+ruleBased.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.MPAuth_VC_ruleBased.message_authentication.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.MPAuth_VC_ruleBased.deep _root_.MPAuth_VC_ruleBased.message_authentication.deep :=
-  MPAuth_VC_ruleBased.message_authentication_proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.MPAuth_VC_ruleBased.message_authentication.holds via MPAuth_VC_ruleBased.message_authentication_proof

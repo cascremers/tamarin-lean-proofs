@@ -1,8 +1,0 @@
-import External._5g_prose_up_aka_fix._5G_ProSe_UP_AKA_fix.executability_resync
-import TamarinDyLean.SemanticsHolds
-
-/-- `UP_5G_Prose_authentication_protocol.executability_resync` of `corpus-large/5g-prose-up-aka-fix/5G_ProSe_UP_AKA_fix.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Large._5g_prose_up_aka_fix._5G_ProSe_UP_AKA_fix.executability_resync.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.UP_5G_Prose_authentication_protocol.deep _root_.UP_5G_Prose_authentication_protocol.executability_resync.deep :=
-  UP_5G_Prose_authentication_protocol.executability_resync.proof
-#semantics_holds_axioms TamarinProofs.Large._5g_prose_up_aka_fix._5G_ProSe_UP_AKA_fix.executability_resync.holds via UP_5G_Prose_authentication_protocol.executability_resync.proof

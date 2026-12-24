@@ -1,8 +1,0 @@
-import External._5g_prose_up_aka_fix._5G_ProSe_UP_AKA_fix.Dummy
-import TamarinDyLean.SemanticsHolds
-
-/-- `UP_5G_Prose_authentication_protocol.dummy` of `corpus-large/5g-prose-up-aka-fix/5G_ProSe_UP_AKA_fix.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Large._5g_prose_up_aka_fix._5G_ProSe_UP_AKA_fix.dummy.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.UP_5G_Prose_authentication_protocol.deep _root_.UP_5G_Prose_authentication_protocol.dummy.deep :=
-  UP_5G_Prose_authentication_protocol.dummy.proof
-#semantics_holds_axioms TamarinProofs.Large._5g_prose_up_aka_fix._5G_ProSe_UP_AKA_fix.dummy.holds via UP_5G_Prose_authentication_protocol.dummy.proof

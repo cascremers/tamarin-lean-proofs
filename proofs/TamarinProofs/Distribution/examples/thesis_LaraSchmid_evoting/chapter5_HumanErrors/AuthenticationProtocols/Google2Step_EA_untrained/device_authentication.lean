@@ -1,8 +1,0 @@
-import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Google2Step_EA.Variants.untrained.Proofs
-import TamarinDyLean.SemanticsHolds
-
-/-- `Google2Step_EA_untrained.device_authentication` of `examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Google2Step_EA+untrained.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Google2Step_EA_untrained.device_authentication.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Google2Step_EA_untrained.deep _root_.Google2Step_EA_untrained.device_authentication.deep :=
-  Google2Step_EA_untrained.device_authentication_of_file
-#semantics_holds_axioms TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Google2Step_EA_untrained.device_authentication.holds via Google2Step_EA_untrained.device_authentication_of_file

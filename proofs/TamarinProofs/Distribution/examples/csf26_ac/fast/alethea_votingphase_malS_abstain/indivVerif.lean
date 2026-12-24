@@ -1,5 +1,0 @@
-import Distribution.examples.csf26_ac.Shared.SharedResults.ACAletheaVotMalSAbstainProofs
-
-theorem TamarinProofs.Distribution.examples.csf26_ac.fast.alethea_votingphase_malS_abstain.indivVerif.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.alethea_votingphase_malS_abstain.deep _root_.alethea_votingphase_malS_abstain.indivVerif.deep :=
-  _root_.alethea_votingphase_malS_abstain.indivVerif.holds

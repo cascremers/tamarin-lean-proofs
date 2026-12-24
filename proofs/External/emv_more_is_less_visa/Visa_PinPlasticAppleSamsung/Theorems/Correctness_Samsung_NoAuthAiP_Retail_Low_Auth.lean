@@ -1,0 +1,10 @@
+import External.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.Replay.Correctness_Samsung_NoAuthAiP_Retail_Low_Auth
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `Visa_PinPlasticAppleSamsung.Correctness_Samsung_NoAuthAiP_Retail_Low_Auth` of `corpus-large/emv-more-is-less-visa/Visa_PinPlasticAppleSamsung.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Large.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.Correctness_Samsung_NoAuthAiP_Retail_Low_Auth.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Visa_PinPlasticAppleSamsung.deep _root_.Visa_PinPlasticAppleSamsung.Correctness_Samsung_NoAuthAiP_Retail_Low_Auth.deep :=
+  Visa_PinPlasticAppleSamsung.Replay.proof
+#semantics_holds_axioms TamarinProofs.Large.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.Correctness_Samsung_NoAuthAiP_Retail_Low_Auth.holds via Visa_PinPlasticAppleSamsung.Replay.proof

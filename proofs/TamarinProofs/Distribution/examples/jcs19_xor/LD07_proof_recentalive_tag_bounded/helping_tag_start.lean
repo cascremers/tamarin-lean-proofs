@@ -1,9 +1,0 @@
-import Distribution.examples.jcs19_xor.LD07_proof_recentalive_tag_bounded.XorLD07RecentaliveTagBoundedProofs
-import Distribution.examples.jcs19_xor.LD07_proof_recentalive_tag_bounded.Correspondence
-import TamarinDyLean.SemanticsHolds
-
-/-- `LD07_proof_recentalive_tag_bounded.helping_tag_start` of `examples/jcs19-xor/LD07_proof-recentalive-tag-bounded.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.jcs19_xor.LD07_proof_recentalive_tag_bounded.helping_tag_start.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.LD07_proof_recentalive_tag_bounded.deep _root_.LD07_proof_recentalive_tag_bounded.helping_tag_start.deep :=
-  LD07_proof_recentalive_tag_bounded.helping_tag_start.semantics_iff.2 LD07_proof_recentalive_tag_bounded.helping_tag_start_proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.jcs19_xor.LD07_proof_recentalive_tag_bounded.helping_tag_start.holds via LD07_proof_recentalive_tag_bounded.helping_tag_start_proof

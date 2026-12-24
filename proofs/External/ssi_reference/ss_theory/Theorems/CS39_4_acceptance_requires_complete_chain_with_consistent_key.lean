@@ -1,0 +1,10 @@
+import External.ssi_reference.ss_theory.CS39_4_acceptance_requires_complete_chain_with_consistent_key
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `Reference_SSI.CS39_4_acceptance_requires_complete_chain_with_consistent_key` of `corpus-large/ssi-reference/ss_theory.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Large.ssi_reference.ss_theory.CS39_4_acceptance_requires_complete_chain_with_consistent_key.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.CS39_4_acceptance_requires_complete_chain_with_consistent_key.deep :=
+  Reference_SSI.CS39_4_acceptance_requires_complete_chain_with_consistent_key.proof
+#semantics_holds_axioms TamarinProofs.Large.ssi_reference.ss_theory.CS39_4_acceptance_requires_complete_chain_with_consistent_key.holds via Reference_SSI.CS39_4_acceptance_requires_complete_chain_with_consistent_key.proof

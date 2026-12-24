@@ -1,0 +1,10 @@
+import External.ssi_reference.ss_theory.CS38_1_signature_key_is_registered_for_credential_type
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `Reference_SSI.CS38_1_signature_key_is_registered_for_credential_type` of `corpus-large/ssi-reference/ss_theory.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Large.ssi_reference.ss_theory.CS38_1_signature_key_is_registered_for_credential_type.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.CS38_1_signature_key_is_registered_for_credential_type.deep :=
+  Reference_SSI.CS38_1_signature_key_is_registered_for_credential_type.proof
+#semantics_holds_axioms TamarinProofs.Large.ssi_reference.ss_theory.CS38_1_signature_key_is_registered_for_credential_type.holds via Reference_SSI.CS38_1_signature_key_is_registered_for_credential_type.proof

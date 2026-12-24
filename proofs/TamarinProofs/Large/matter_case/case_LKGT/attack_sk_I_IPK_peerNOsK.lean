@@ -1,8 +1,0 @@
-import External.matter_case.case.Variants.LKGT.attack_sk_I_IPK_peerNOsK
-import TamarinDyLean.SemanticsHolds
-
-/-- `MatterCASE.attack_sk_I_IPK_peerNOsK` of `corpus-large/matter-case/case+LKGT.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Large.matter_case.case_LKGT.attack_sk_I_IPK_peerNOsK.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.MatterCASE.deep _root_.MatterCASE.attack_sk_I_IPK_peerNOsK.deep :=
-  MatterCASE.attack_sk_I_IPK_peerNOsK.proof
-#semantics_holds_axioms TamarinProofs.Large.matter_case.case_LKGT.attack_sk_I_IPK_peerNOsK.holds via MatterCASE.attack_sk_I_IPK_peerNOsK.proof

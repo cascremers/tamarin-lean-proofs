@@ -1,9 +1,0 @@
-import Distribution.examples.jcs19_xor.LD07_proof_recentalive_tag_bounded.BeyondXorLD07RecentaliveTagBoundedProofs
-import Distribution.examples.jcs19_xor.LD07_proof_recentalive_tag_bounded.Correspondence
-import TamarinDyLean.SemanticsHolds
-
-/-- `LD07_proof_recentalive_tag_bounded.helping_keys_disjoint_OutX` of `examples/jcs19-xor/LD07_proof-recentalive-tag-bounded.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.jcs19_xor.LD07_proof_recentalive_tag_bounded.helping_keys_disjoint_OutX.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.LD07_proof_recentalive_tag_bounded.deep _root_.LD07_proof_recentalive_tag_bounded.helping_keys_disjoint_OutX.deep :=
-  LD07_proof_recentalive_tag_bounded.helping_keys_disjoint_OutX.semantics_iff.2 LD07_proof_recentalive_tag_bounded.helping_keys_disjoint_OutX_proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.jcs19_xor.LD07_proof_recentalive_tag_bounded.helping_keys_disjoint_OutX.holds via LD07_proof_recentalive_tag_bounded.helping_keys_disjoint_OutX_proof

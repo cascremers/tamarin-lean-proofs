@@ -1,8 +1,0 @@
-import External.tls13_draft21.proofs.injective_auth.Proofs
-import TamarinDyLean.SemanticsHolds
-
-/-- `TLS_13_lemmas.mutual_entity_authentication` of `corpus-large/tls13-draft21/proofs/injective_auth.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Large.tls13_draft21.proofs.injective_auth.mutual_entity_authentication.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TLS_13_lemmas.deep _root_.TLS_13_lemmas.mutual_entity_authentication.deep :=
-  TLS_13_lemmas.mutual_entity_authentication.proof
-#semantics_holds_axioms TamarinProofs.Large.tls13_draft21.proofs.injective_auth.mutual_entity_authentication.holds via TLS_13_lemmas.mutual_entity_authentication.proof

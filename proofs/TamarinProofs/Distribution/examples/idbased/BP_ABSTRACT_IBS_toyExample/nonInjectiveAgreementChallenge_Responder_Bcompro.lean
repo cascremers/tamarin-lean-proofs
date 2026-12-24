@@ -1,9 +1,0 @@
-import Distribution.examples.idbased.BP_ABSTRACT_IBS_toyExample.Proofs
-import Distribution.examples.idbased.BP_ABSTRACT_IBS_toyExample.Correspondence
-import TamarinDyLean.SemanticsHolds
-
-/-- `BP_ABSTRACT_IBS_toyExample.nonInjectiveAgreementChallenge_Responder_Bcompro` of `examples/idbased/BP_ABSTRACT_IBS_toyExample.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.idbased.BP_ABSTRACT_IBS_toyExample.nonInjectiveAgreementChallenge_Responder_Bcompro.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BP_ABSTRACT_IBS_toyExample.deep _root_.BP_ABSTRACT_IBS_toyExample.nonInjectiveAgreementChallenge_Responder_Bcompro.deep :=
-  BP_ABSTRACT_IBS_toyExample.nonInjectiveAgreementChallenge_Responder_Bcompro.semantics_iff.2 BP_ABSTRACT_IBS_toyExample.nonInjectiveAgreementChallenge_Responder_Bcompro_proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.idbased.BP_ABSTRACT_IBS_toyExample.nonInjectiveAgreementChallenge_Responder_Bcompro.holds via BP_ABSTRACT_IBS_toyExample.nonInjectiveAgreementChallenge_Responder_Bcompro_proof

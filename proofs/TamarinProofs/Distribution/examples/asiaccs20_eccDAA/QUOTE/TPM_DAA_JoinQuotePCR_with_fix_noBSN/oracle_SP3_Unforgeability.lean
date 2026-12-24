@@ -1,8 +1,0 @@
-import Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_noBSN.DaaQuoteNoBsnUnforgeableProofs
-import TamarinDyLean.SemanticsHolds
-
-/-- `TPM_DAA_JoinQuote_with_fix_noBSN.oracle_SP3_Unforgeability` of `examples/asiaccs20-eccDAA/QUOTE/TPM_DAA_JoinQuotePCR_with_fix_noBSN.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_noBSN.oracle_SP3_Unforgeability.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinQuote_with_fix_noBSN.deep _root_.TPM_DAA_JoinQuote_with_fix_noBSN.oracle_SP3_Unforgeability.deep :=
-  TPM_DAA_JoinQuote_with_fix_noBSN.oracle_SP3_Unforgeability_proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_noBSN.oracle_SP3_Unforgeability.holds via TPM_DAA_JoinQuote_with_fix_noBSN.oracle_SP3_Unforgeability_proof

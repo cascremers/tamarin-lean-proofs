@@ -1,0 +1,11 @@
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_vot_SmHh_functional.ThAletheaDVotSmHhFFromBBProofs
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_vot_SmHh_functional.Correspondence
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `aletheaD_vot_SmHh_functional.vsFromBB` of `examples/thesis-LaraSchmid-evoting/chapter3_Alethea/aletheaD_vot_SmHh_functional.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_vot_SmHh_functional.vsFromBB.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.aletheaD_vot_SmHh_functional.deep _root_.aletheaD_vot_SmHh_functional.vsFromBB.deep :=
+  aletheaD_vot_SmHh_functional.vsFromBB.semantics_iff.2 aletheaD_vot_SmHh_functional.vsFromBB_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_vot_SmHh_functional.vsFromBB.holds via aletheaD_vot_SmHh_functional.vsFromBB_proof

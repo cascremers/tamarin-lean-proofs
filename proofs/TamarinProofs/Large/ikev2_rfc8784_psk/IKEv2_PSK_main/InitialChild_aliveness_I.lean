@@ -1,8 +1,0 @@
-import External.ikev2_rfc8784_psk.IKEv2_PSK_main.InitialChild_aliveness_I
-import TamarinDyLean.SemanticsHolds
-
-/-- `IKEv2PSK_main.InitialChild_aliveness_I` of `corpus-large/ikev2-rfc8784-psk/IKEv2-PSK_main.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Large.ikev2_rfc8784_psk.IKEv2_PSK_main.InitialChild_aliveness_I.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.IKEv2PSK_main.deep _root_.IKEv2PSK_main.InitialChild_aliveness_I.deep :=
-  IKEv2PSK_main.InitialChild_aliveness_I.proof
-#semantics_holds_axioms TamarinProofs.Large.ikev2_rfc8784_psk.IKEv2_PSK_main.InitialChild_aliveness_I.holds via IKEv2PSK_main.InitialChild_aliveness_I.proof

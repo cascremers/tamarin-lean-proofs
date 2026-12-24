@@ -1,8 +1,0 @@
-import External.usenix23_spdm_preshared_pk_auth.preshared_pk_auth.Variants.Auth_Sanity.Replay.can_reach_ke_resp
-import TamarinDyLean.SemanticsHolds
-
-/-- `spdm_pk_auth.can_reach_ke_resp` of `corpus-large/usenix23-spdm-preshared-pk-auth/preshared_pk_auth+Auth+Sanity.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Large.usenix23_spdm_preshared_pk_auth.preshared_pk_auth_Auth_Sanity.can_reach_ke_resp.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.spdm_pk_auth.deep _root_.spdm_pk_auth.can_reach_ke_resp.deep :=
-  spdm_pk_auth.Replay.proof
-#semantics_holds_axioms TamarinProofs.Large.usenix23_spdm_preshared_pk_auth.preshared_pk_auth_Auth_Sanity.can_reach_ke_resp.holds via spdm_pk_auth.Replay.proof

@@ -1,8 +1,0 @@
-import External.marmot.distributed_convergence_v0.delivery_pending_input_requires_delivery_observation
-import TamarinDyLean.SemanticsHolds
-
-/-- `distributed_convergence_v0.delivery_pending_input_requires_delivery_observation` of `corpus-large/marmot/distributed_convergence_v0.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Large.marmot.distributed_convergence_v0.delivery_pending_input_requires_delivery_observation.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.delivery_pending_input_requires_delivery_observation.deep :=
-  distributed_convergence_v0.delivery_pending_input_requires_delivery_observation.proof
-#semantics_holds_axioms TamarinProofs.Large.marmot.distributed_convergence_v0.delivery_pending_input_requires_delivery_observation.holds via distributed_convergence_v0.delivery_pending_input_requires_delivery_observation.proof

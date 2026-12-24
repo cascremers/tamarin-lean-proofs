@@ -1,0 +1,11 @@
+import Distribution.examples.regression.trace.export_refactoring_regressions.Proofs
+import Distribution.examples.regression.trace.export_refactoring_regressions.Correspondence
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `export_refactoring_regressions.generated_query_id_avoids_source_variable` of `examples/regression/trace/export-refactoring-regressions.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.regression.trace.export_refactoring_regressions.generated_query_id_avoids_source_variable.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.export_refactoring_regressions.deep _root_.export_refactoring_regressions.generated_query_id_avoids_source_variable.deep :=
+  export_refactoring_regressions.generated_query_id_avoids_source_variable.semantics_iff.2 export_refactoring_regressions.generated_query_id_avoids_source_variable_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.regression.trace.export_refactoring_regressions.generated_query_id_avoids_source_variable.holds via export_refactoring_regressions.generated_query_id_avoids_source_variable_proof

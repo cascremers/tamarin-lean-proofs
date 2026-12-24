@@ -1,0 +1,11 @@
+import Distribution.examples.regression.trace.export_refactoring_regressions.Proofs
+import Distribution.examples.regression.trace.export_refactoring_regressions.Correspondence
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `export_refactoring_regressions.internal_completion_avoids_user_event` of `examples/regression/trace/export-refactoring-regressions.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.regression.trace.export_refactoring_regressions.internal_completion_avoids_user_event.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.export_refactoring_regressions.deep _root_.export_refactoring_regressions.internal_completion_avoids_user_event.deep :=
+  export_refactoring_regressions.internal_completion_avoids_user_event.semantics_iff.2 export_refactoring_regressions.internal_completion_avoids_user_event_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.regression.trace.export_refactoring_regressions.internal_completion_avoids_user_event.holds via export_refactoring_regressions.internal_completion_avoids_user_event_proof

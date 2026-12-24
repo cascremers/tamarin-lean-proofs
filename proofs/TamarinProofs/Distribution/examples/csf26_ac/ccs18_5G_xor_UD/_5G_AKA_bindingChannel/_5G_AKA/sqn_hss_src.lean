@@ -1,9 +1,0 @@
-import Distribution.examples.csf26_ac.ccs18_5G_xor_UD._5G_AKA_bindingChannel._5G_AKA.ACXorAKABindSqnHssSrcProofs
-import Distribution.examples.csf26_ac.ccs18_5G_xor_UD._5G_AKA_bindingChannel._5G_AKA.Correspondence
-import TamarinDyLean.SemanticsHolds
-
-/-- `5G_aka.sqn_hss_src` of `examples/csf26-ac/ccs18-5G-xor-UD/5G-AKA-bindingChannel/5G_AKA.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.csf26_ac.ccs18_5G_xor_UD._5G_AKA_bindingChannel._5G_AKA.sqn_hss_src.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.«5G_aka».deep _root_.«5G_aka».sqn_hss_src.deep :=
-  «5G_aka».sqn_hss_src.semantics_iff.2 «5G_aka».sqn_hss_src_proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.csf26_ac.ccs18_5G_xor_UD._5G_AKA_bindingChannel._5G_AKA.sqn_hss_src.holds via «5G_aka».sqn_hss_src_proof

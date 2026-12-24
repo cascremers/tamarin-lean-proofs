@@ -1,0 +1,10 @@
+import Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEiLegPINio.BluetoothBredrSecPEiLegPINioAttackProofs
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `BluetoothClassicPairing_SecPEiLegPINio.secPEi_legPINio_weaksecret_init` of `examples/esorics23-bluetooth/models/bredr+SecPEiLegPINio.spthy` does not hold in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_SecPEiLegPINio.secPEi_legPINio_weaksecret_init.fails :
+    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothClassicPairing_SecPEiLegPINio.deep _root_.BluetoothClassicPairing_SecPEiLegPINio.secPEi_legPINio_weaksecret_init.deep :=
+  BluetoothClassicPairing_SecPEiLegPINio.secPEi_legPINio_weaksecret_init_refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_SecPEiLegPINio.secPEi_legPINio_weaksecret_init.fails via BluetoothClassicPairing_SecPEiLegPINio.secPEi_legPINio_weaksecret_init_refutation

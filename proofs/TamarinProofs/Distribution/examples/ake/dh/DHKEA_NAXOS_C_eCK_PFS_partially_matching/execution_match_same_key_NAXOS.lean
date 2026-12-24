@@ -1,8 +1,0 @@
-import Distribution.examples.ake.dh.DHKEA_NAXOS_C_eCK_PFS_partially_matching.Replay.execution_match_same_key_NAXOS
-import TamarinDyLean.SemanticsHolds
-
-/-- `DHKEA_NAXOS_C_eCK_PFS_partially_matching.execution_match_same_key_NAXOS` of `examples/ake/dh/DHKEA_NAXOS_C_eCK_PFS_partially_matching.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.ake.dh.DHKEA_NAXOS_C_eCK_PFS_partially_matching.execution_match_same_key_NAXOS.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.DHKEA_NAXOS_C_eCK_PFS_partially_matching.deep _root_.DHKEA_NAXOS_C_eCK_PFS_partially_matching.execution_match_same_key_NAXOS.deep :=
-  DHKEA_NAXOS_C_eCK_PFS_partially_matching.Replay.proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.ake.dh.DHKEA_NAXOS_C_eCK_PFS_partially_matching.execution_match_same_key_NAXOS.holds via DHKEA_NAXOS_C_eCK_PFS_partially_matching.Replay.proof

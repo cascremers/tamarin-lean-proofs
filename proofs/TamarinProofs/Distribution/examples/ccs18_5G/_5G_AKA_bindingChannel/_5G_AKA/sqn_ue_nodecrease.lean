@@ -1,8 +1,0 @@
-import Distribution.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA.BC_5G_AKA_CounterProofs
-import TamarinDyLean.SemanticsHolds
-
-/-- `5G_aka.sqn_ue_nodecrease` of `examples/ccs18-5G/5G-AKA-bindingChannel/5G_AKA.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA.sqn_ue_nodecrease.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.«5G_aka».deep _root_.«5G_aka».sqn_ue_nodecrease.deep :=
-  «5G_aka».sqn_ue_nodecrease_proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA.sqn_ue_nodecrease.holds via «5G_aka».sqn_ue_nodecrease_proof

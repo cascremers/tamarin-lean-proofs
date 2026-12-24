@@ -1,8 +1,0 @@
-import Distribution.examples.csf12.KEA_plus_eCK.Replay.eCK_responder_key
-import TamarinDyLean.SemanticsHolds
-
-/-- `KEA_plus_eCK.eCK_responder_key` of `examples/csf12/KEA_plus_eCK.spthy` does not hold in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.csf12.KEA_plus_eCK.eCK_responder_key.fails :
-    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.KEA_plus_eCK.deep _root_.KEA_plus_eCK.eCK_responder_key.deep :=
-  KEA_plus_eCK.Replay.refutation
-#semantics_holds_axioms TamarinProofs.Distribution.examples.csf12.KEA_plus_eCK.eCK_responder_key.fails via KEA_plus_eCK.Replay.refutation

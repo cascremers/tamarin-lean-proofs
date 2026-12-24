@@ -1,8 +1,0 @@
-import External.tls13_draft21.proofs.uniqueness.Proofs
-import TamarinDyLean.SemanticsHolds
-
-/-- `TLS13_uniqueness.S3_vs_S3_cert` of `corpus-large/tls13-draft21/proofs/uniqueness.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Large.tls13_draft21.proofs.uniqueness.S3_vs_S3_cert.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TLS13_uniqueness.deep _root_.TLS13_uniqueness.S3_vs_S3_cert.deep :=
-  TLS13_uniqueness.S3_vs_S3_cert.proof
-#semantics_holds_axioms TamarinProofs.Large.tls13_draft21.proofs.uniqueness.S3_vs_S3_cert.holds via TLS13_uniqueness.S3_vs_S3_cert.proof

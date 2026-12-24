@@ -1,8 +1,0 @@
-import External.marmot.distributed_convergence_v0.welcome_replayed_commit_does_not_select_branch
-import TamarinDyLean.SemanticsHolds
-
-/-- `distributed_convergence_v0.welcome_replayed_commit_does_not_select_branch` of `corpus-large/marmot/distributed_convergence_v0.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Large.marmot.distributed_convergence_v0.welcome_replayed_commit_does_not_select_branch.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.welcome_replayed_commit_does_not_select_branch.deep :=
-  distributed_convergence_v0.welcome_replayed_commit_does_not_select_branch.proof
-#semantics_holds_axioms TamarinProofs.Large.marmot.distributed_convergence_v0.welcome_replayed_commit_does_not_select_branch.holds via distributed_convergence_v0.welcome_replayed_commit_does_not_select_branch.proof

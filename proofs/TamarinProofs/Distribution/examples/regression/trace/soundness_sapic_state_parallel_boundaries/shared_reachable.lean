@@ -1,8 +1,0 @@
-import Distribution.examples.regression.trace.soundness_sapic_state_parallel_boundaries.Replay.shared_reachable
-import TamarinDyLean.SemanticsHolds
-
-/-- `SoundnessSapicStateParallelBoundaries.shared_reachable` of `examples/regression/trace/soundness-sapic-state-parallel-boundaries.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_state_parallel_boundaries.shared_reachable.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessSapicStateParallelBoundaries.deep _root_.SoundnessSapicStateParallelBoundaries.shared_reachable.deep :=
-  SoundnessSapicStateParallelBoundaries.Replay.proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_state_parallel_boundaries.shared_reachable.holds via SoundnessSapicStateParallelBoundaries.Replay.proof

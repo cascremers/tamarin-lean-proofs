@@ -1,8 +1,0 @@
-import Distribution.examples.asiaccs20_eccDAA.CERTIFY.TPM_DAA_JoinCertify_with_fix_noBSN.DaaCertifyCredentialSecrecyProofs
-import TamarinDyLean.SemanticsHolds
-
-/-- `TPM_DAA_JoinCertify_with_fix_noBSN.oracle_auth_secrecy_cre` of `examples/asiaccs20-eccDAA/CERTIFY/TPM_DAA_JoinCertify_with_fix_noBSN.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.CERTIFY.TPM_DAA_JoinCertify_with_fix_noBSN.oracle_auth_secrecy_cre.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinCertify_with_fix_noBSN.deep _root_.TPM_DAA_JoinCertify_with_fix_noBSN.oracle_auth_secrecy_cre.deep :=
-  TPM_DAA_JoinCertify_with_fix_noBSN.oracle_auth_secrecy_cre_proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.asiaccs20_eccDAA.CERTIFY.TPM_DAA_JoinCertify_with_fix_noBSN.oracle_auth_secrecy_cre.holds via TPM_DAA_JoinCertify_with_fix_noBSN.oracle_auth_secrecy_cre_proof

@@ -1,0 +1,11 @@
+import Distribution.examples.ake.dh.DHKEA_NAXOS_C_eCK_PFS_partially_matching.Proofs
+import Distribution.examples.ake.dh.DHKEA_NAXOS_C_eCK_PFS_partially_matching.Correspondence
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `DHKEA_NAXOS_C_eCK_PFS_partially_matching.eCK_key_secrecy` of `examples/ake/dh/DHKEA_NAXOS_C_eCK_PFS_partially_matching.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.ake.dh.DHKEA_NAXOS_C_eCK_PFS_partially_matching.eCK_key_secrecy.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.DHKEA_NAXOS_C_eCK_PFS_partially_matching.deep _root_.DHKEA_NAXOS_C_eCK_PFS_partially_matching.eCK_key_secrecy.deep :=
+  DHKEA_NAXOS_C_eCK_PFS_partially_matching.eCK_key_secrecy.semantics_iff.2 DHKEA_NAXOS_C_eCK_PFS_partially_matching.eCK_key_secrecy_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.ake.dh.DHKEA_NAXOS_C_eCK_PFS_partially_matching.eCK_key_secrecy.holds via DHKEA_NAXOS_C_eCK_PFS_partially_matching.eCK_key_secrecy_proof

@@ -1,8 +1,0 @@
-import Distribution.examples.csf26_ac.multiset_UD.dh.UM_three_pass.Replay.key_agreement_reachable
-import TamarinDyLean.SemanticsHolds
-
-/-- `UM_three_pass.key_agreement_reachable` of `examples/csf26-ac/multiset-UD/dh/UM_three_pass.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.csf26_ac.multiset_UD.dh.UM_three_pass.key_agreement_reachable.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.UM_three_pass.deep _root_.UM_three_pass.key_agreement_reachable.deep :=
-  UM_three_pass.Replay.proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.csf26_ac.multiset_UD.dh.UM_three_pass.key_agreement_reachable.holds via UM_three_pass.Replay.proof

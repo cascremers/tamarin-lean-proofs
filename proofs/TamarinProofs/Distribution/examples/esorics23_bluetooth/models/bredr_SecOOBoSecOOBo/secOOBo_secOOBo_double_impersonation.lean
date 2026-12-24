@@ -1,8 +1,0 @@
-import Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBoSecOOBo.BluetoothBredrSecOOBoSecOOBoInitChannelSafetyProofs
-import TamarinDyLean.SemanticsHolds
-
-/-- `BluetoothClassicPairing_SecOOBoSecOOBo.secOOBo_secOOBo_double_impersonation` of `examples/esorics23-bluetooth/models/bredr+SecOOBoSecOOBo.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_SecOOBoSecOOBo.secOOBo_secOOBo_double_impersonation.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothClassicPairing_SecOOBoSecOOBo.deep _root_.BluetoothClassicPairing_SecOOBoSecOOBo.secOOBo_secOOBo_double_impersonation.deep :=
-  BluetoothClassicPairing_SecOOBoSecOOBo.secOOBo_secOOBo_double_impersonation_proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_SecOOBoSecOOBo.secOOBo_secOOBo_double_impersonation.holds via BluetoothClassicPairing_SecOOBoSecOOBo.secOOBo_secOOBo_double_impersonation_proof

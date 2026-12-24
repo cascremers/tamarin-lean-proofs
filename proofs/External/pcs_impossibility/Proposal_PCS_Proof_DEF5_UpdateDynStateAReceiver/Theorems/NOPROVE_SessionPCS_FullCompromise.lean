@@ -1,0 +1,10 @@
+import External.pcs_impossibility.Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.NOPROVE_SessionPCS_FullCompromise
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `Proposal.NOPROVE_SessionPCS_FullCompromise` of `corpus-large/pcs-impossibility/Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Large.pcs_impossibility.Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.NOPROVE_SessionPCS_FullCompromise.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Proposal.deep _root_.Proposal.NOPROVE_SessionPCS_FullCompromise.deep :=
+  Proposal.NOPROVE_SessionPCS_FullCompromise.proof
+#semantics_holds_axioms TamarinProofs.Large.pcs_impossibility.Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.NOPROVE_SessionPCS_FullCompromise.holds via Proposal.NOPROVE_SessionPCS_FullCompromise.proof

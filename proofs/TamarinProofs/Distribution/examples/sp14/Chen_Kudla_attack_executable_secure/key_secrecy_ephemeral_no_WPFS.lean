@@ -1,8 +1,0 @@
-import Distribution.examples.sp14.Chen_Kudla.Variants.attack_executable_secure.Proofs
-import TamarinDyLean.SemanticsHolds
-
-/-- `Chen_Kudla_attack_executable_secure.key_secrecy_ephemeral_no_WPFS` of `examples/sp14/Chen_Kudla+attack+executable+secure.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.sp14.Chen_Kudla_attack_executable_secure.key_secrecy_ephemeral_no_WPFS.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Chen_Kudla_attack_executable_secure.deep _root_.Chen_Kudla_attack_executable_secure.key_secrecy_ephemeral_no_WPFS.deep :=
-  Chen_Kudla_attack_executable_secure.key_secrecy_ephemeral_no_WPFS_of_instances
-#semantics_holds_axioms TamarinProofs.Distribution.examples.sp14.Chen_Kudla_attack_executable_secure.key_secrecy_ephemeral_no_WPFS.holds via Chen_Kudla_attack_executable_secure.key_secrecy_ephemeral_no_WPFS_of_instances

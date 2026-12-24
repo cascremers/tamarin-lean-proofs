@@ -17,20 +17,14 @@ leanOptions = { autoImplicit = false }
 name = "SemanticStudies"
 srcDir = "../proofs"
 roots = ["Distribution", "External"]
+globs = ["Distribution.+", "External.+"]
 
-[[lean_lib]]
-name = "TamarinProofs"
-srcDir = "../proofs"
-leanOptions = { autoImplicit = false }
-globs = ["TamarinProofs.+"]
-
+# Only the four examples build by default. Targets.lean selects the full subset.
 [[lean_lib]]
 name = "DirectExamples"
 srcDir = "../proofs"
-roots = ["TamarinProofs"]
-leanOptions = { autoImplicit = false }
 globs = [
-  "TamarinProofs.Distribution.examples.regression.trace.issue326.+",
-  "TamarinProofs.Large.looping_signal.Signal.Auto_OuterLoopStep",
-  "TamarinProofs.Large.looping_signal_revealing.SignalRevealing.Auto_OuterLoopStep",
+  "Distribution.examples.regression.trace.issue326.Theorems.+",
+  "External.looping_signal.Signal.Theorems.Auto_OuterLoopStep",
+  "External.looping_signal_revealing.SignalRevealing.Theorems.Auto_OuterLoopStep",
 ]

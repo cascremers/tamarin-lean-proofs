@@ -1,8 +1,0 @@
-import External.lb_rcppa.lbrcppa02.sl_VRSS
-import TamarinDyLean.SemanticsHolds
-
-/-- `LB_RCPPA.sl_VRSS` of `corpus-large/lb-rcppa/lbrcppa02.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Large.lb_rcppa.lbrcppa02.sl_VRSS.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.LB_RCPPA.deep _root_.LB_RCPPA.sl_VRSS.deep :=
-  LB_RCPPA.sl_VRSS.proof
-#semantics_holds_axioms TamarinProofs.Large.lb_rcppa.lbrcppa02.sl_VRSS.holds via LB_RCPPA.sl_VRSS.proof

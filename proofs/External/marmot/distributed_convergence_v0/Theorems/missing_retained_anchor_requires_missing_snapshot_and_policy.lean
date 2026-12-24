@@ -1,0 +1,10 @@
+import External.marmot.distributed_convergence_v0.missing_retained_anchor_requires_missing_snapshot_and_policy
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `distributed_convergence_v0.missing_retained_anchor_requires_missing_snapshot_and_policy` of `corpus-large/marmot/distributed_convergence_v0.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Large.marmot.distributed_convergence_v0.missing_retained_anchor_requires_missing_snapshot_and_policy.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.missing_retained_anchor_requires_missing_snapshot_and_policy.deep :=
+  distributed_convergence_v0.missing_retained_anchor_requires_missing_snapshot_and_policy.proof
+#semantics_holds_axioms TamarinProofs.Large.marmot.distributed_convergence_v0.missing_retained_anchor_requires_missing_snapshot_and_policy.holds via distributed_convergence_v0.missing_retained_anchor_requires_missing_snapshot_and_policy.proof

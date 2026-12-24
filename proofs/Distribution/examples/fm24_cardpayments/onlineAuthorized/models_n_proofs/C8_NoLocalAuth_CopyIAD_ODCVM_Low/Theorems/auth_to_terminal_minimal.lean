@@ -1,0 +1,10 @@
+import Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_NoLocalAuth_CopyIAD_ODCVM_Low.CardOnlineC8NoLocalAuthCopyIADODCVMLowAuthToTerminalMinimalProofs
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `C8_NoLocalAuth_CopyIAD_ODCVM_Low.auth_to_terminal_minimal` of `examples/fm24-cardpayments/onlineAuthorized/models-n-proofs/C8_NoLocalAuth_CopyIAD_ODCVM_Low.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_NoLocalAuth_CopyIAD_ODCVM_Low.auth_to_terminal_minimal.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.C8_NoLocalAuth_CopyIAD_ODCVM_Low.deep _root_.C8_NoLocalAuth_CopyIAD_ODCVM_Low.auth_to_terminal_minimal.deep :=
+  C8_NoLocalAuth_CopyIAD_ODCVM_Low.auth_to_terminal_minimal_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_NoLocalAuth_CopyIAD_ODCVM_Low.auth_to_terminal_minimal.holds via C8_NoLocalAuth_CopyIAD_ODCVM_Low.auth_to_terminal_minimal_proof

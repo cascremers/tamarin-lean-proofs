@@ -1,0 +1,10 @@
+import Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_analysed.Replay.secrecy_cre
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `ISOIEC_20008_2013_2_ECC_DAA.secrecy_cre` of `examples/eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA.analysed.spthy` does not hold in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_analysed.secrecy_cre.fails :
+    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ISOIEC_20008_2013_2_ECC_DAA.deep _root_.ISOIEC_20008_2013_2_ECC_DAA.secrecy_cre.deep :=
+  ISOIEC_20008_2013_2_ECC_DAA.Replay.refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_analysed.secrecy_cre.fails via ISOIEC_20008_2013_2_ECC_DAA.Replay.refutation

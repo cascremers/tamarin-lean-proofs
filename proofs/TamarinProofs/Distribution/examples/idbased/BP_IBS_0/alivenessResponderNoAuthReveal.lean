@@ -1,8 +1,0 @@
-import Distribution.examples.idbased.BP_IBS_0.IdBasedIBS0RedirectProofs
-import TamarinDyLean.SemanticsHolds
-
-/-- `BP_IBS_0.alivenessResponderNoAuthReveal` of `examples/idbased/BP_IBS_0.spthy` does not hold in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.idbased.BP_IBS_0.alivenessResponderNoAuthReveal.fails :
-    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BP_IBS_0.deep _root_.BP_IBS_0.alivenessResponderNoAuthReveal.deep :=
-  BP_IBS_0.Redirect.alivenessResponderNoAuthReveal_refutation
-#semantics_holds_axioms TamarinProofs.Distribution.examples.idbased.BP_IBS_0.alivenessResponderNoAuthReveal.fails via BP_IBS_0.Redirect.alivenessResponderNoAuthReveal_refutation

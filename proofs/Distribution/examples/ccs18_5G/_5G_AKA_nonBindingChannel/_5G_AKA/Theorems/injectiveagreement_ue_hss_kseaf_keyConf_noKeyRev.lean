@@ -1,0 +1,11 @@
+import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA.AKAUeHssConfInjProofs
+import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA.Correspondence
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `5G_aka.injectiveagreement_ue_hss_kseaf_keyConf_noKeyRev` of `examples/ccs18-5G/5G-AKA-nonBindingChannel/5G_AKA.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA.injectiveagreement_ue_hss_kseaf_keyConf_noKeyRev.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.«5G_aka».deep _root_.«5G_aka».injectiveagreement_ue_hss_kseaf_keyConf_noKeyRev.deep :=
+  «5G_aka».injectiveagreement_ue_hss_kseaf_keyConf_noKeyRev.semantics_iff.2 «5G_aka».injectiveagreement_ue_hss_kseaf_keyConf_noKeyRev_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA.injectiveagreement_ue_hss_kseaf_keyConf_noKeyRev.holds via «5G_aka».injectiveagreement_ue_hss_kseaf_keyConf_noKeyRev_proof

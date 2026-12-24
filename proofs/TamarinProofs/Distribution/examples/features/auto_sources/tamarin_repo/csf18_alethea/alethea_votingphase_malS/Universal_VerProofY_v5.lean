@@ -1,9 +1,0 @@
-import Distribution.examples.features.auto_sources.tamarin_repo.csf18_alethea.alethea_votingphase_malS.AletheaVotMalSProofs
-import Distribution.examples.features.auto_sources.tamarin_repo.csf18_alethea.alethea_votingphase_malS.Correspondence.AletheaVotMalS
-import TamarinDyLean.SemanticsHolds
-
-/-- `alethea_votingphase_malS.Universal_VerProofY_v5` of `examples/features/auto-sources/tamarin-repo/csf18-alethea/alethea_votingphase_malS.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.features.auto_sources.tamarin_repo.csf18_alethea.alethea_votingphase_malS.Universal_VerProofY_v5.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.alethea_votingphase_malS.deep _root_.alethea_votingphase_malS.Universal_VerProofY_v5.deep :=
-  alethea_votingphase_malS.Universal_VerProofY_v5.semantics_iff.2 alethea_votingphase_malS.Universal_VerProofY_v5_proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.features.auto_sources.tamarin_repo.csf18_alethea.alethea_votingphase_malS.Universal_VerProofY_v5.holds via alethea_votingphase_malS.Universal_VerProofY_v5_proof

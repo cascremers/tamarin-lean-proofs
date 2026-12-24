@@ -1,8 +1,0 @@
-import Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecJWSecJW.Replay.secJW_secJW_functional
-import TamarinDyLean.SemanticsHolds
-
-/-- `BluetoothLowEnergyPairing_SecJWSecJW.secJW_secJW_functional` of `examples/esorics23-bluetooth/models/ble+SecJWSecJW.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.ble_SecJWSecJW.secJW_secJW_functional.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothLowEnergyPairing_SecJWSecJW.deep _root_.BluetoothLowEnergyPairing_SecJWSecJW.secJW_secJW_functional.deep :=
-  BluetoothLowEnergyPairing_SecJWSecJW.Replay.proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.esorics23_bluetooth.models.ble_SecJWSecJW.secJW_secJW_functional.holds via BluetoothLowEnergyPairing_SecJWSecJW.Replay.proof

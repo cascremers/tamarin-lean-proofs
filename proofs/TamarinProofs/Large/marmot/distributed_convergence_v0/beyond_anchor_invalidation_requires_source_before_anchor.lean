@@ -1,8 +1,0 @@
-import External.marmot.distributed_convergence_v0.beyond_anchor_invalidation_requires_source_before_anchor
-import TamarinDyLean.SemanticsHolds
-
-/-- `distributed_convergence_v0.beyond_anchor_invalidation_requires_source_before_anchor` of `corpus-large/marmot/distributed_convergence_v0.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Large.marmot.distributed_convergence_v0.beyond_anchor_invalidation_requires_source_before_anchor.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.beyond_anchor_invalidation_requires_source_before_anchor.deep :=
-  distributed_convergence_v0.beyond_anchor_invalidation_requires_source_before_anchor.proof
-#semantics_holds_axioms TamarinProofs.Large.marmot.distributed_convergence_v0.beyond_anchor_invalidation_requires_source_before_anchor.holds via distributed_convergence_v0.beyond_anchor_invalidation_requires_source_before_anchor.proof

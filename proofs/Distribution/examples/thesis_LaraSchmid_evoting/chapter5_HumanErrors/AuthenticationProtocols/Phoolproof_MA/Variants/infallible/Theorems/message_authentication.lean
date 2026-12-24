@@ -1,0 +1,10 @@
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Phoolproof_MA.Variants.infallible.Proofs
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `Phoolproof_MA_infallible.message_authentication` of `examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Phoolproof_MA+infallible.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Phoolproof_MA_infallible.message_authentication.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Phoolproof_MA_infallible.deep _root_.Phoolproof_MA_infallible.message_authentication.deep :=
+  Phoolproof_MA_infallible.message_authentication_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Phoolproof_MA_infallible.message_authentication.holds via Phoolproof_MA_infallible.message_authentication_proof

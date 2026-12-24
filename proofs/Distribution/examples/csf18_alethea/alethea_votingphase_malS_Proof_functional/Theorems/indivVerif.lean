@@ -1,0 +1,11 @@
+import Distribution.examples.csf18_alethea.alethea_votingphase_malS_Proof_functional.AletheaVotMalSPFProofs
+import Distribution.examples.csf18_alethea.alethea_votingphase_malS_Proof_functional.Correspondence
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `alethea_votingphase_malS_Proof_functional.indivVerif` of `examples/csf18-alethea/alethea_votingphase_malS_Proof_functional.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.csf18_alethea.alethea_votingphase_malS_Proof_functional.indivVerif.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.alethea_votingphase_malS_Proof_functional.deep _root_.alethea_votingphase_malS_Proof_functional.indivVerif.deep :=
+  alethea_votingphase_malS_Proof_functional.indivVerif.semantics_iff.2 alethea_votingphase_malS_Proof_functional.indivVerif_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.csf18_alethea.alethea_votingphase_malS_Proof_functional.indivVerif.holds via alethea_votingphase_malS_Proof_functional.indivVerif_proof

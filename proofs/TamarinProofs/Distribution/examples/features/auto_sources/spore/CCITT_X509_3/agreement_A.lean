@@ -1,8 +1,0 @@
-import Distribution.examples.features.auto_sources.spore.CCITT_X509_3.Replay.agreement_A
-import TamarinDyLean.SemanticsHolds
-
-/-- `CcittX509_3.agreement_A` of `examples/features/auto-sources/spore/CCITT_X509_3.spthy` does not hold in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.features.auto_sources.spore.CCITT_X509_3.agreement_A.fails :
-    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.CcittX509_3.deep _root_.CcittX509_3.agreement_A.deep :=
-  CcittX509_3.Replay.refutation
-#semantics_holds_axioms TamarinProofs.Distribution.examples.features.auto_sources.spore.CCITT_X509_3.agreement_A.fails via CcittX509_3.Replay.refutation

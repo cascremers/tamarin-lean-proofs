@@ -1,9 +1,0 @@
-import Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_vot_ShHh_functional.BeyondThAletheaDVotShHhFTallProofs
-import Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_vot_ShHh_functional.Correspondence
-import TamarinDyLean.SemanticsHolds
-
-/-- `aletheaD_vot_ShHh_functional.Tall_As_Rec_D_4` of `examples/thesis-LaraSchmid-evoting/chapter3_Alethea/aletheaD_vot_ShHh_functional.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_vot_ShHh_functional.Tall_As_Rec_D_4.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.aletheaD_vot_ShHh_functional.deep _root_.aletheaD_vot_ShHh_functional.Tall_As_Rec_D_4.deep :=
-  aletheaD_vot_ShHh_functional.Tall_As_Rec_D_4.semantics_iff.2 aletheaD_vot_ShHh_functional.Tall_As_Rec_D_4_proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_vot_ShHh_functional.Tall_As_Rec_D_4.holds via aletheaD_vot_ShHh_functional.Tall_As_Rec_D_4_proof

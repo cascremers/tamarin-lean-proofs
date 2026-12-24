@@ -1,0 +1,10 @@
+import Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN.DaaQuoteBsnHostAliveProofs
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `TPM_DAA_JoinQuote_with_fix_BSN.oracle_auth_aliveness_host_very_weak` of `examples/asiaccs20-eccDAA/QUOTE/TPM_DAA_JoinQuotePCR_with_fix_BSN.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN.oracle_auth_aliveness_host_very_weak.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinQuote_with_fix_BSN.deep _root_.TPM_DAA_JoinQuote_with_fix_BSN.oracle_auth_aliveness_host_very_weak.deep :=
+  TPM_DAA_JoinQuote_with_fix_BSN.oracle_auth_aliveness_host_very_weak_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN.oracle_auth_aliveness_host_very_weak.holds via TPM_DAA_JoinQuote_with_fix_BSN.oracle_auth_aliveness_host_very_weak_proof

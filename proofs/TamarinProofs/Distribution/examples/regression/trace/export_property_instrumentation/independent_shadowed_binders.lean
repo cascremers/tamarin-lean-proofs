@@ -1,9 +1,0 @@
-import Distribution.examples.regression.trace.export_property_instrumentation.Proofs
-import Distribution.examples.regression.trace.export_property_instrumentation.Correspondence
-import TamarinDyLean.SemanticsHolds
-
-/-- `export_property_instrumentation.independent_shadowed_binders` of `examples/regression/trace/export-property-instrumentation.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.regression.trace.export_property_instrumentation.independent_shadowed_binders.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.export_property_instrumentation.deep _root_.export_property_instrumentation.independent_shadowed_binders.deep :=
-  export_property_instrumentation.independent_shadowed_binders.semantics_iff.2 export_property_instrumentation.independent_shadowed_binders_proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.regression.trace.export_property_instrumentation.independent_shadowed_binders.holds via export_property_instrumentation.independent_shadowed_binders_proof

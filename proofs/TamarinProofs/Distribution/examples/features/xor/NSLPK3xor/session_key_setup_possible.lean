@@ -1,8 +1,0 @@
-import Distribution.examples.features.xor.NSLPK3xor.Replay.session_key_setup_possible
-import TamarinDyLean.SemanticsHolds
-
-/-- `NSLPK3XOR.session_key_setup_possible` of `examples/features/xor/NSLPK3xor.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.features.xor.NSLPK3xor.session_key_setup_possible.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.NSLPK3XOR.deep _root_.NSLPK3XOR.session_key_setup_possible.deep :=
-  NSLPK3XOR.Replay.proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.features.xor.NSLPK3xor.session_key_setup_possible.holds via NSLPK3XOR.Replay.proof

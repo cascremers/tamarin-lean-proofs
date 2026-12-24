@@ -1,0 +1,7 @@
+import Distribution.examples.jcs18.trace_existence.SharedResults.Dnp3TraceAsduAgreementImpliesModeAgreementProofs
+
+set_option autoImplicit false
+
+theorem TamarinProofs.Distribution.examples.jcs18.trace_existence.asdu_agreement_implies_mode_agreement.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.DNP3AsymmTraceExists.deep _root_.DNP3AsymmTraceExists.asdu_agreement_implies_mode_agreement.deep :=
+  _root_.DNP3AsymmTraceExists.asdu_agreement_implies_mode_agreement.holds

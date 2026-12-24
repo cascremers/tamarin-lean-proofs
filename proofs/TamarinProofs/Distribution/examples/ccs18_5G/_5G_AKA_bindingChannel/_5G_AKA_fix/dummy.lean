@@ -1,9 +1,0 @@
-import Distribution.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA_fix.AKABindFixSourcesProofs
-import Distribution.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA_fix.Correspondence
-import TamarinDyLean.SemanticsHolds
-
-/-- `5G_aka_fix.dummy` of `examples/ccs18-5G/5G-AKA-bindingChannel/5G_AKA_fix.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA_fix.dummy.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.«5G_aka_fix».deep _root_.«5G_aka_fix».dummy.deep :=
-  «5G_aka_fix».dummy.semantics_iff.2 «5G_aka_fix».dummy_proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA_fix.dummy.holds via «5G_aka_fix».dummy_proof

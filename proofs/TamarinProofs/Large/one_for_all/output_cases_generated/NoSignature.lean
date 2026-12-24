@@ -1,8 +1,0 @@
-import External.one_for_all.output_cases_generated.NoSignature
-import TamarinDyLean.SemanticsHolds
-
-/-- `testcases.NoSignature` of `corpus-large/one-for-all/output_cases_generated.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Large.one_for_all.output_cases_generated.NoSignature.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.testcases.deep _root_.testcases.NoSignature.deep :=
-  testcases.NoSignature.proof
-#semantics_holds_axioms TamarinProofs.Large.one_for_all.output_cases_generated.NoSignature.holds via testcases.NoSignature.proof

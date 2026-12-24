@@ -9,7 +9,7 @@ From the [study project root](../README.md), run the following commands. Setup f
 ```sh
 ./setup.sh
 cd proofs
-lake build TamarinProofs/Distribution/examples/Tutorial/Client_auth.lean
+lake build Distribution/examples/Tutorial/Theorems/Client_auth.lean
 ```
 
 To recheck any other result, find its theory, flags and lemma in [index.tsv](index.tsv). Pass the path from the `proof` column to `lake build`. Omit the leading `proofs/` because you are already in that directory. Lean checks the theorem and its imports. The `implementation` column points to the file containing the proof.
@@ -17,7 +17,7 @@ To recheck any other result, find its theory, flags and lemma in [index.tsv](ind
 To check which axioms the result uses, copy the file you passed to `lake build` (the `proof` column) to `Copy.lean` in the `proofs` directory. Append `#print axioms` followed by the full name that appears after `theorem` in that file. For the example above, run
 
 ```sh
-cp TamarinProofs/Distribution/examples/Tutorial/Client_auth.lean Copy.lean
+cp Distribution/examples/Tutorial/Theorems/Client_auth.lean Copy.lean
 echo '#print axioms TamarinProofs.Distribution.examples.Tutorial.Client_auth.holds' >> Copy.lean
 lake env lean Copy.lean
 ```
@@ -40,7 +40,7 @@ If memory is limited, build one proof at a time. Parallel checks can use more me
 
 ## How the proofs are organised
 
-The [Lean package](lakefile.toml) exposes one theorem for each indexed lemma and configuration. It includes the Lean models, proof implementations and shared supporting lemmas. A single implementation file can establish several results.
+The [Lean package](lakefile.toml) exposes one theorem for each indexed lemma and configuration. A single implementation file can establish several results. Each indexed configuration has its own `Theorems/` directory with one entry point per lemma. For configurations with flags, look under `Variants/<name>/Theorems/`.
 
 ### Find a proof
 
@@ -51,6 +51,18 @@ In the [proof index](index.tsv), match the `source` path, the `flags` passed to 
 
 If a model or its Lean representation is missing, [fetch the external model](../README.md#fetch-external-models) first. The retrieval script uses the `.lean.in` templates in this directory to reconstruct the corresponding Lean files.
 
+### Import a theorem
+
+To get the module name from the `proof` column, remove `proofs/` and `.lean` and replace each slash with a dot. For example, you can import the tutorial result as follows.
+
+```lean
+import Distribution.examples.Tutorial.Theorems.Client_auth
+
+#check TamarinProofs.Distribution.examples.Tutorial.Client_auth.holds
+```
+
+When migrating old imports, look up the new path in the index. The public declaration names still start with `TamarinProofs.`, including `TamarinProofs.Large.` for external studies. The previous intermediate declarations are available only for shared results.
+
 ### Client authentication in the tutorial
 
 Consider [`Client_auth` in the tutorial](../corpus/distribution/examples/Tutorial.spthy#L321), with no flags. The lemma states that on every trace, if a client sets up a session key with a server, then the server answered the request or its long-term key was revealed before the client set up the key.
@@ -58,7 +70,7 @@ Consider [`Client_auth` in the tutorial](../corpus/distribution/examples/Tutoria
 1. [`Distribution/examples/Tutorial/Theory.lean`](Distribution/examples/Tutorial/Theory.lean) embeds the Tamarin theory in Lean.
 2. [`Distribution/examples/Tutorial/Proofs.lean`](Distribution/examples/Tutorial/Proofs.lean#L291) proves `Tutorial.client_auth` using DyLean. The proof applies an invariant for the client’s `SessKeyC` action to obtain the two cases above.
 3. [`Distribution/examples/Tutorial/Correspondence.lean`](Distribution/examples/Tutorial/Correspondence.lean) establishes the correspondence between the DyLean formulation and Tamarin’s trace semantics.
-4. The [public theorem](TamarinProofs/Distribution/examples/Tutorial/Client_auth.lean) applies this equivalence to `Tutorial.client_auth`. The command `#semantics_holds_axioms` checks that the result uses only axioms already used by the implementation or Lean’s standard `propext`, `Classical.choice` and `Quot.sound`.
+4. The [public theorem](Distribution/examples/Tutorial/Theorems/Client_auth.lean) applies this equivalence to `Tutorial.client_auth`. The command `#semantics_holds_axioms` checks that the result uses only axioms already used by the implementation or Lean’s standard `propext`, `Classical.choice` and `Quot.sound`.
 
 Other proofs establish the trace property directly or replay a trace found by Tamarin. The public theorem states the result in the same trace semantics in each case.
 
@@ -66,7 +78,7 @@ Other proofs establish the trace property directly or replay a trace found by Ta
 
 Start under `Distribution/` for the Tamarin examples and manual, or `External/` for an external case study. Directory names follow the corresponding [corpus](../corpus/) paths, with punctuation converted to underscores and a leading underscore for names that begin with a digit. For example, `corpus/external/tls13-draft21/proofs/uniqueness.spthy` maps to [External/tls13_draft21/proofs/uniqueness/](External/tls13_draft21/proofs/uniqueness/).
 
-Each study imports its Lean modules directly. A small study typically contains `Theory.lean` and `Proofs.lean`. Larger studies can have several models or proof files. Most public theorems apply the implementation and check its axiom dependencies in the same file. When other proofs import the result or several theories publish it, [shared results](Distribution/examples/jcs18/trace_existence/SharedResults/Dnp3TraceAsduAlivenessProofs.lean) perform that step once. Public theorems retain their published names, including the `Large` prefix for external studies. The current [proof index](index.tsv) gives the paths in this collection.
+Each study imports its Lean modules directly. A small study typically contains `Theory.lean` and `Proofs.lean`. Larger studies can have several models or proof files. Most public theorems apply the implementation and check its axiom dependencies in the same file. When other proofs import the result or several theories publish it, [shared results](Distribution/examples/jcs18/trace_existence/SharedResults/Dnp3TraceAsduAlivenessProofs.lean) perform that step once.
 
 The [HPagree study](Distribution/examples/thesis_LaraSchmid_evoting/chapter5_HumanErrors/HPagree/) illustrates how `Variants/<name>/` groups the different sets of `-D` flags for one theory. The [case descriptors](../corpus/README.md#case-descriptors) specify the flags. Some proofs apply to several copies or configurations. The index lists the implementing file for each result.
 
@@ -81,11 +93,14 @@ Each replay imports its study’s `ReplayModel.lean`. For example, the [tutorial
 | Modules | Purpose |
 | --- | --- |
 | [`Distribution/`](Distribution/) | Theories grouped by source path. Compare the [DH](Distribution/examples/ake/dh/NAXOS_eCK/Proofs.lean) and [CSF12](Distribution/examples/csf12/NAXOS_eCK/Proofs.lean) NAXOS proofs. Lake builds each module independently so both theories can retain their original namespace. |
-| [`External`](External/) | Models and proofs for the [external case studies](../corpus/external/). |
+| [`Theorems/`](Distribution/examples/Tutorial/Theorems/) | Public trace statements and their proofs or refutations, individually buildable. |
+| [`External/`](External/) | Models and proofs for the [external case studies](../corpus/external/). |
 | [`Correspondence.lean`](Distribution/examples/Tutorial/Correspondence.lean) | Per-theory equivalences between the DyLean and trace formulations. |
 | [`SharedResults.lean`](Distribution/examples/ake/bilinear/RYY/SharedResults.lean) | Trace results used by other proofs or published for multiple theories. |
 | [`Tests/Correspondence`](Tests/Correspondence/) | Separate checks of the correspondence between the two formulations for [selected theories](Tests/Correspondence/Sample/modules.tsv). |
 
 The [`Tests/Inputs/`](Tests/Inputs/) directory contains small Tamarin inputs for regression tests, including theories that use `#include`. See also the [regression tests](Tests/Regression/). The test libraries use `Tests/` as their source root so the module names start with `Regression` or `Correspondence`. The [shared modules](Shared/) let related studies reuse declarations. The [Lake configuration](lakefile.toml) records the source files they depend on.
+
+The default `TamarinProofs` target lists the `Theorems/` directories in [lakefile.toml](lakefile.toml). When adding or moving a theory, update the sorted list of globs and the index together. Run `python3 check.py` from the repository root to verify them.
 
 Use `lake build Distribution Regression Correspondence` for the distribution and focused tests. Use `lake build CorrespondenceSample` for the separate sample after fetching the external models. See [the full build precautions](#large-5g-eap-tls-certificates) before checking the entire index.

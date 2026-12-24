@@ -1,8 +1,0 @@
-import Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEoSecJW.BluetoothBleLegPEoSecJWSafetyProofs
-import TamarinDyLean.SemanticsHolds
-
-/-- `BluetoothLowEnergyPairing_LegPEoSecJW.legPEo_secJW_double_impersonation` of `examples/esorics23-bluetooth/models/ble+LegPEoSecJW.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.ble_LegPEoSecJW.legPEo_secJW_double_impersonation.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothLowEnergyPairing_LegPEoSecJW.deep _root_.BluetoothLowEnergyPairing_LegPEoSecJW.legPEo_secJW_double_impersonation.deep :=
-  BluetoothLowEnergyPairing_LegPEoSecJW.legPEo_secJW_double_impersonation_proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.esorics23_bluetooth.models.ble_LegPEoSecJW.legPEo_secJW_double_impersonation.holds via BluetoothLowEnergyPairing_LegPEoSecJW.legPEo_secJW_double_impersonation_proof

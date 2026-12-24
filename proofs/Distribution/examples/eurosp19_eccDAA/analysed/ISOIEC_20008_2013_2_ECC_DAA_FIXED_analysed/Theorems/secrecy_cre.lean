@@ -1,0 +1,11 @@
+import Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_FIXED_analysed.Daa3EccFixedPrintedProofs
+import Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_FIXED_analysed.Correspondence
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `ISOIEC_20008_2013_2_ECC_DAA_FIXED.secrecy_cre` of `examples/eurosp19-eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_FIXED.analysed.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_FIXED_analysed.secrecy_cre.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ISOIEC_20008_2013_2_ECC_DAA_FIXED.deep _root_.ISOIEC_20008_2013_2_ECC_DAA_FIXED.secrecy_cre.deep :=
+  ISOIEC_20008_2013_2_ECC_DAA_FIXED.secrecy_cre.semantics_iff.2 ISOIEC_20008_2013_2_ECC_DAA_FIXED.Auth3.secrecy_cre_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_FIXED_analysed.secrecy_cre.holds via ISOIEC_20008_2013_2_ECC_DAA_FIXED.Auth3.secrecy_cre_proof

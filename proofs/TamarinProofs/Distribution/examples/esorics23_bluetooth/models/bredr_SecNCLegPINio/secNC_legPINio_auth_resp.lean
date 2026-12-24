@@ -1,8 +1,0 @@
-import Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecNCLegPINio.BluetoothBredrSecNCLegPINioAttackProofs
-import TamarinDyLean.SemanticsHolds
-
-/-- `BluetoothClassicPairing_SecNCLegPINio.secNC_legPINio_auth_resp` of `examples/esorics23-bluetooth/models/bredr+SecNCLegPINio.spthy` does not hold in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_SecNCLegPINio.secNC_legPINio_auth_resp.fails :
-    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothClassicPairing_SecNCLegPINio.deep _root_.BluetoothClassicPairing_SecNCLegPINio.secNC_legPINio_auth_resp.deep :=
-  BluetoothClassicPairing_SecNCLegPINio.secNC_legPINio_auth_resp_refutation
-#semantics_holds_axioms TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_SecNCLegPINio.secNC_legPINio_auth_resp.fails via BluetoothClassicPairing_SecNCLegPINio.secNC_legPINio_auth_resp_refutation

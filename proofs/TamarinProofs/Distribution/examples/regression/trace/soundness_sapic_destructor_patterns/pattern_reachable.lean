@@ -1,8 +1,0 @@
-import Distribution.examples.regression.trace.soundness_sapic_destructor_patterns.Replay.pattern_reachable
-import TamarinDyLean.SemanticsHolds
-
-/-- `SoundnessSapicDestructorPatterns.pattern_reachable` of `examples/regression/trace/soundness-sapic-destructor-patterns.spthy` holds in Tamarin's trace semantics. -/
-theorem TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_destructor_patterns.pattern_reachable.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessSapicDestructorPatterns.deep _root_.SoundnessSapicDestructorPatterns.pattern_reachable.deep :=
-  SoundnessSapicDestructorPatterns.Replay.proof
-#semantics_holds_axioms TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_destructor_patterns.pattern_reachable.holds via SoundnessSapicDestructorPatterns.Replay.proof

@@ -1,0 +1,11 @@
+import Distribution.examples.regression.trace.export_refactoring_regressions.Proofs
+import Distribution.examples.regression.trace.export_refactoring_regressions.Correspondence
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `export_refactoring_regressions.identity_axiom_instruments_shared_timepoint` of `examples/regression/trace/export-refactoring-regressions.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.regression.trace.export_refactoring_regressions.identity_axiom_instruments_shared_timepoint.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.export_refactoring_regressions.deep _root_.export_refactoring_regressions.identity_axiom_instruments_shared_timepoint.deep :=
+  export_refactoring_regressions.identity_axiom_instruments_shared_timepoint.semantics_iff.2 export_refactoring_regressions.identity_axiom_instruments_shared_timepoint_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.regression.trace.export_refactoring_regressions.identity_axiom_instruments_shared_timepoint.holds via export_refactoring_regressions.identity_axiom_instruments_shared_timepoint_proof
