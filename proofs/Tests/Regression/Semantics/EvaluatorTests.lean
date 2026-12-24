@@ -1,6 +1,6 @@
 /-
   Tests of the Boolean checks of formulas (`formBool`, which the replay uses) on concrete
-  traces: the examples of the critical review of 27 November 2026 (design document §14).
+  traces.
   Each check must agree with the truth of the generated proposition on the trace.
 -/
 import TamarinDyLean.ProofFixture

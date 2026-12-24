@@ -1,5 +1,5 @@
 /-
-  Linearity test on the DSL-generated `Token` theory (design document §4.1).
+  Linearity test on the DSL-generated `Token` theory.
 
   The trace below fires `Init` once and `Use` twice on the *same* `Token` fact. With the
   persistent encoding it is reachable, but it violates `Linear`. Hence:

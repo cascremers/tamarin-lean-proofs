@@ -1,4 +1,4 @@
-/- The spthy file from `C8_LocalAuth_NoCopyIAD_OnlinePIN_High.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `C8_LocalAuth_NoCopyIAD_OnlinePIN_High.spthy`, verbatim. -/
 import TamarinDyLean.DyLeanProof
 
 open Tamarin.DSL

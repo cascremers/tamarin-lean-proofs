@@ -1,5 +1,5 @@
 /-
-  Tests: a theory's rules are derived from their data (D229, D240–D243). Each rule `R` is
+  Tests: a theory's rules are derived from their data. Each rule `R` is
   `R.derive ()`, the derivation `Tamarin.Semantics.Rule.exec` of `R.deep`; the kernel checks that it is
   the rule as written (`R.eq_1`) and that its facts are the model's (`R.agrees`), and proofs see
   the rule as written (`simp only [R]`, unification).

@@ -1,5 +1,5 @@
 /-
-  The twin of `SapicClashInit` (`SapicClashInit.spthy`, scan 2, SAPIC track):
+  The twin of `SapicClashInit` (`SapicClashInit.spthy`):
   the process `!(in(x); event Init(); event Got(x))` with the event `Init()` renamed `Start()`.
 
   Tamarin's SAPIC translation logs the action `Init()` in its own `Init` rule and restricts traces to one
@@ -10,7 +10,7 @@
   process are reachable; with `Start()` Tamarin verifies both lemmas, and Lean proves both on the
   translation below (the replay of Tamarin's trace for `two_got`, which has two `Got` events).
 
-  A translation issue (D99 trusts the translation), not a conflict between Tamarin and Lean.
+  A translation issue, not a conflict between Tamarin and Lean.
 -/
 import Regression.SAPIC.SapicClashInitRenamed
 
@@ -60,8 +60,7 @@ theorem reachable : s12.Reachable transition := r12
 
 theorem linear : Linear Action s12 := linear_of_nodup s12 (by native_decide)
 
-/- The lemma, or its negation, proven on the replayed trace (design document
-   §11, item 10): the restrictions and the formula by `TamarinDyLean.ev`. -/
+/- The lemma, or its negation, proven on the replayed trace: the restrictions and the formula by `TamarinDyLean.ev`. -/
 theorem restrictions_hold : Restrictions s12 := Restrictions.of_eval s12 (by native_decide)
 /-- Tamarin: `two_got (exists-trace): verified`. -/
 theorem two_got : SapicClashInitRenamed.two_got := ⟨s12, reachable, linear, restrictions_hold, (SapicClashInitRenamed.two_got.deep_iff s12).2 (TamarinDyLean.ev_true (actAt_iff s12) (by native_decide))⟩

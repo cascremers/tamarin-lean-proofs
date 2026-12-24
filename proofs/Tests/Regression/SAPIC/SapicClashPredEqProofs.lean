@@ -1,6 +1,6 @@
 /-
   Tamarin's SAPIC translation reads a user event named `Pred_Eq` as the condition of an `if`
-  (`SapicClashPredEq.spthy`, scan 2, SAPIC track).
+  (`SapicClashPredEq.spthy`).
 
   The process `(in(<x, y>); event Pred_Eq(x, y); event Got(x, y)) | (in(z); if z = 'a' then event A())`
   receives arbitrary `x` and `y`, so in the process semantics `got_eq` is false. The translation of the `if`
@@ -8,8 +8,7 @@
   applies to the user's event: Tamarin (default options, no well-formedness warning) verifies `got_eq` and
   falsifies `got_neq`, and Lean proves both on the translation (below). With the event renamed `PE`
   (`SapicClashPredEqRenamed`) Tamarin falsifies `got_eq` and verifies `got_neq`, and Lean proves both
-  (`SapicClashPredEqRenamedProofs`). A translation that differs from the process semantics (D99 trusts
-  it), not a conflict between Tamarin and Lean.
+  (`SapicClashPredEqRenamedProofs`). A translation that differs from the process semantics, not a conflict between Tamarin and Lean.
 
   `Got(x, y)` is logged by `eventGotxy_0_111`, which consumed `State_111(x, y)`, stored by the step of the
   user's event `eventPredEqxy_0_11`, which logged `Pred_Eq(x, y)`; `predicate_eq` gives `x = y`.

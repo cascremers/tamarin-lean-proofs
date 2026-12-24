@@ -1,4 +1,4 @@
-/- The spthy file from `aletheaDR_ShHm.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `aletheaDR_ShHm.spthy`, verbatim. -/
 import TamarinDyLean.DyLeanProof
 
 open Tamarin.DSL

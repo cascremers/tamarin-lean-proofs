@@ -6,7 +6,7 @@
   `openGoals`, Tamarin PR #883), although `kk` is private. The replay finds no derivation of
   `kk('?x', '?y')` (`mismatch`). Lean proves the opposite verdicts, without hypotheses: no rule sends
   anything, the attacker cannot apply the private `kk`, so it never knows a value with a `kk` node
-  (DyLean's least fixpoint of the attacker's knowledge, unfolded, as for D148); but `Recv` needs
+  (DyLean's least fixpoint of the attacker's knowledge, unfolded); but `Recv` needs
   `In(kk(x, y))`, and for normal `x`, `y` the sum `kk(x, y)` is a `kk` node.
 -/
 import Regression.VerdictComparisons.TraceProperties.ContraPrivAC

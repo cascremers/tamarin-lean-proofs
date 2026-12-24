@@ -1,5 +1,5 @@
 /-
-  The `K` bridge (D8, D31), instantiated for a generated theory. It assumes that DyLean's
+  The `K` bridge, instantiated for a generated theory. It assumes that DyLean's
   trace parts are disjoint (`EntriesDisjoint`); see `TamarinDyLean/Traces/Bridges.lean`.
 -/
 import Regression.LanguageExamples.ToySecrecyAuthentication

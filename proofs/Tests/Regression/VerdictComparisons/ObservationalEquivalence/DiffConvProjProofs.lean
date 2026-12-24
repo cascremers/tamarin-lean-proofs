@@ -1,6 +1,6 @@
 /-
-  Scan 2, diff track: `Tests/Regression/VerdictComparisons/ObservationalEquivalence/DiffConvProj.spthy` (diff mode), `DiffEqProj` with
-  the equation declared `[convergent]` (D143). Tamarin (`--diff --prove`, default options)
+  `Tests/Regression/VerdictComparisons/ObservationalEquivalence/DiffConvProj.spthy` (diff mode), `DiffEqProj` with
+  the equation declared `[convergent]`. Tamarin (`--diff --prove`, default options)
   reports `Observational_equivalence : verified (37 steps)`; Lean refutes the generated statement
   with the same test as for `DiffEqProj`: on the left, `f(out 0, out 0) = f(g(~x), g(~x))`
   rewrites to `out 0`; on the right, `f(~x, ~x)` is a normal form. Cause (Tamarin): as for

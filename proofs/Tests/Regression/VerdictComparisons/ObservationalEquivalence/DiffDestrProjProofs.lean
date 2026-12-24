@@ -1,6 +1,6 @@
 /-
-  Scan 2, diff track: `Tests/Regression/VerdictComparisons/ObservationalEquivalence/DiffDestrProj.spthy` (diff mode, a destructor),
-  minimised from a candidate of the equation fuzzer (`efuzz.py` with `DESTR=1`: 21 of 200 theories
+  `Tests/Regression/VerdictComparisons/ObservationalEquivalence/DiffDestrProj.spthy` (diff mode, a destructor),
+  minimised from a candidate of the equation fuzzer (destructor tests: 21 of 200 theories
   Tamarin verifies although the frames are not statically equivalent, 19 accepted). Tamarin
   (`--diff --prove`, default options) reports `Observational_equivalence : verified (37 steps)`;
   Lean refutes the generated statement.
@@ -8,7 +8,7 @@
   The rule `out` outputs `diff(~x, g(~x))`; `f` is a destructor with `f(y, g(x)) = y`. On the
   right, the environment's deconstruction `f(out 0, out 0) = f(g(~x), g(~x))` applies and yields
   `g(~x)`, i.e. `out 0`; on the left, `f(~x, ~x)` does not apply (`Recipe.destr` evaluates to
-  nothing, D105). The right side runs `out` (silent), receives its output and tests `f(out 0, out
+  nothing). The right side runs `out` (silent), receives its output and tests `f(out 0, out
   0) = out 0`; on the left, the received output is the fresh value of some `out` step (fresh
   values are indistinguishable: `not_test_fresh`), and the deconstruction does not apply.
 

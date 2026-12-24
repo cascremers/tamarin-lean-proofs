@@ -1,19 +1,19 @@
 /-
-  The review of 1 December 2026, finding 2b (`Tests/Regression/VerdictComparisons/ObservationalEquivalence/DiffOrder.spthy`, diff mode): Tamarin
+  Regression test (`Tests/Regression/VerdictComparisons/ObservationalEquivalence/DiffOrder.spthy`, diff mode): Tamarin
   reports an attack on diff-equivalence (found trace, 7 steps), but the two sides *are*
-  observationally equivalent; Lean proves it (fixed by D292).
+  observationally equivalent; Lean proves it.
 
   The bi-rule `[ ] --> [ Out(diff('A', 'B')), Out(diff('B', 'A')) ]` has the left projection
   `[ ] --> [ Out('A'), Out('B') ]` and the right projection `[ ] --> [ Out('B'), Out('A') ]`: the
-  same multiset rewriting rule, whose conclusions are a multiset. Before D292 the environment's
+  same multiset rewriting rule, whose conclusions are a multiset. Previously the environment's
   `out n` named the network messages in the order a step writes them, so Lean refuted the
-  equivalence (`DiffOrder.evidence.lean, historical review file`). Now a step's outputs wait on the network
-  and the environment receives one of them with `recv`, chosen by the side (BDS15's `OUT`), so
+  equivalence. Now a step's outputs wait on the network
+  and the environment receives one of them with `recv`, chosen by the side (the `OUT` rule of Basin, Dreier and Sasse), so
   it does not see that order. Tamarin's diff-equivalence requires the *mirror* of each
   dependency graph (the same instance of the bi-rule), which outputs `'B'` where the left
   outputs `'A'`, hence its "attack".
 
-  The proof: lockstep equivalence (notion (c)), every step matched by the same step. The two
+  The proof: lockstep equivalence, every step matched by the same step. The two
   traces have the same entries except that each `Emit` step's two outputs are swapped. A map
   `π` of network positions (an involution that swaps the two outputs of each `Emit` step)
   relates them: the right's message at `π i` is the left's at `i`, the right's view takes
@@ -296,7 +296,7 @@ theorem not_mem_left {esL esR : List Ent} {vsL vsR : List Seen} {π : Nat → Na
 
 /-! ### Lockstep equivalence, hence observational equivalence -/
 
-/-- **Lockstep equivalence** (notion (c)): each step is matched by the same step; `recv i` by
+/-- **Lockstep equivalence**: each step is matched by the same step; `recv i` by
     `recv (π i)`. -/
 theorem lockstep :
     Tamarin.Diff.LockstepEquivalence sig left.rules left.Restrictions right.rules right.Restrictions := by
@@ -355,7 +355,7 @@ theorem lockstep :
       | n + 1, hj, _, _ => exact absurd hj (by simp [right.rules])
 
 /-- **Observational equivalence of `DiffOrder`**, although Tamarin reports an attack on
-    diff-equivalence: the environment does not see the order of a step's outputs (D292). -/
+    diff-equivalence: the environment does not see the order of a step's outputs. -/
 theorem Observational_equivalence_proof : Observational_equivalence :=
   lockstep.observational
 

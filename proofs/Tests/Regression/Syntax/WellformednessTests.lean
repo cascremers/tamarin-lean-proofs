@@ -1,24 +1,23 @@
 /-
-  Tamarin's well-formedness checks and parser decisions against the `theory` command
-  (`docs/tamarin-wellformedness.md` has the table; D336–D341). A theory written in a Lean file
+  Tamarin's well-formedness checks and parser decisions against the `theory` command. A theory written in a Lean file
   does not pass Tamarin, so the `theory` command itself must read it as Tamarin does, or reject
   it. This file has, as checks of `lake build`:
 
   * theories that the command accepts with a reading that is easy to get wrong, and `example`s
     that state the generated definitions (`WfNames`, `WfSorts`);
   * theories that the command rejects, each under `#guard_msgs` with its error: the cases in
-    which it used to accept a theory with another meaning than Tamarin's (D336, D338, D339),
+    which it used to accept a theory with another meaning than Tamarin's,
     and theories that Tamarin rejects or reports as well, or that only the command rejects;
-  * rules with unbound variables, which the command accepts with a warning (D340).
+  * rules with unbound variables, which the command accepts with a warning.
 
   Each theory in Tamarin's spelling was also run through Tamarin 1.13.0 (`tamarin-prover
   --prove`); the comments give Tamarin's outcome. `Tests/Regression/GuideExamples/GuideSugar.lean` has the
-  earlier cases (D322, D324, D332, D333).
+  earlier cases.
 -/
 import TamarinDyLean.ProofFixture
 #tamarin_proof_fixture
 
-/-! ## Names that are constants wherever they occur (D332, D337)
+/-! ## Names that are constants wherever they occur
 
   Tamarin's parser reads a bare name as a nullary function symbol or a macro without parameters
   if one is declared, before it tries a variable. So such a name is never a variable, also where
@@ -121,9 +120,9 @@ end WfSorts
 
 /-! # Theories that the command rejects, or accepts with a warning -/
 
-/-! ## A constant is declared before its first use (D336) -/
+/-! ## A constant is declared before its first use -/
 
-/- Tamarin reads a theory in order: the rule's `c` is a variable (probe a01: the lemma
+/- Tamarin reads a theory in order: the rule's `c` is a variable (the lemma
     `exists-trace "Ex #i. A('x') @ i"` is verified, without a warning). -/
 /--
 error: `c` is declared here as a constant, but it is used above this declaration. Tamarin reads a theory in order: above the declaration `c` is a variable, and only below it a constant. Declare `c` before its first use, or rename the variable
@@ -135,7 +134,7 @@ functions: c/0
 lemma var_reading: exists-trace "Ex #i. A('x') @ i"
 end
 
-/- The same for a macro without parameters (probe a02). -/
+/- The same for a macro without parameters. -/
 /--
 error: `m` is declared here as a macro without parameters, but it is used above this declaration. Tamarin reads a theory in order: above the declaration `m` is a variable, and only below it a macro without parameters. Declare `m` before its first use, or rename the variable
 -/
@@ -146,7 +145,7 @@ macros: m() = 'k'
 lemma var_reading: exists-trace "Ex #i. A('x') @ i"
 end
 
-/- The same for a builtin's constant (probe h09: `true` of `signing`). -/
+/- The same for a builtin's constant (`true` of `signing`). -/
 /--
 error: `true` is declared here as a constant of the builtin `signing`, but it is used above this declaration. Tamarin reads a theory in order: above the declaration `true` is a variable, and only below it a constant of the builtin `signing`. Declare `true` before its first use, or rename the variable
 -/
@@ -158,7 +157,7 @@ lemma var_reading: exists-trace "Ex #i. A('x') @ i"
 end
 
 /- `DH_neutral` is a reserved word of Tamarin's parser: the constant also above the builtin's
-    declaration, so the error of D336 does not apply to it. -/
+    declaration, so the declaration-order error does not apply to it. -/
 theory WfDHNeutralAboveBuiltin begin
 rule A: [ ] --[ A(DH_neutral) ]-> [ ]
 builtins: diffie-hellman
@@ -169,8 +168,8 @@ example (σ : WfDHNeutralAboveBuiltin.A.Vars) (fr : Vector DY.Bytes 0) :
       [WfDHNeutralAboveBuiltin.Action.A (Tamarin.app WfDHNeutralAboveBuiltin.sig "DH_neutral" [])] := by
   simp [WfDHNeutralAboveBuiltin.A]
 
-/- A public name in an equation (probe f01): a parse error in Tamarin; the command used to read
-    the name as the equation's first variable, that is `f(x) = x` (D342). -/
+/- A public name in an equation: a parse error in Tamarin; the command used to read
+    the name as the equation's first variable, that is `f(x) = x`. -/
 /--
 error: an equation is built from variables and function symbols only: a public name such as `'a'` cannot occur in it (a parse error in Tamarin)
 -/
@@ -181,9 +180,9 @@ equations: f('a') = 'b'
 rule A: [ ] --[ A(f('a')) ]-> [ ]
 end
 
-/-! ## Every variable of a formula is bound, with its sort (D338) -/
+/-! ## Every variable of a formula is bound, with its sort -/
 
-/- `x` and `~x` are two variables (probe b01): the formula's `x` is free. -/
+/- `x` and `~x` are two variables: the formula's `x` is free. -/
 /--
 error: the variable `x` of the formula is not bound by a quantifier (it binds `~x`, which is another variable). For Tamarin it is a free variable, which its well-formedness check reports ("Formula terms")
 -/
@@ -193,8 +192,8 @@ rule A: [ Fr(~x) ] --[ A(~x) ]-> [ ]
 lemma l: exists-trace "Ex ~x #i. A(x) @ i"
 end
 
-/- Tamarin reads `i = j` without `#` as an equality of two free message variables (probe b03:
-    "Formula terms", and the lemma is falsified). -/
+/- Tamarin reads `i = j` without `#` as an equality of two free message variables.
+    It reports "Formula terms" and falsifies the lemma. -/
 /--
 error: the variable `i` of the formula is not bound by a quantifier (it binds the timepoint `#i`: write `#i`, Tamarin reads `i = j` without `#` as an equality of messages). For Tamarin it is a free variable, which its well-formedness check reports ("Formula terms")
 -/
@@ -204,7 +203,7 @@ rule A: [ ] --[ A() ]-> [ ]
 lemma l: all-traces "All #i #j. A() @ i & A() @ j ==> i = j"
 end
 
-/- A free message variable (probe b15). -/
+/- A free message variable. -/
 /--
 error: the variable `y` of the formula is not bound by a quantifier. For Tamarin it is a free variable, which its well-formedness check reports ("Formula terms")
 -/
@@ -214,7 +213,7 @@ rule A: [ ] --[ A('a') ]-> [ ]
 lemma l: exists-trace "Ex #i. A(y) @ i"
 end
 
-/- A free timepoint (probe b11). -/
+/- A free timepoint. -/
 /--
 error: unbound timepoint `#j`
 -/
@@ -224,7 +223,7 @@ rule A: [ ] --[ A('a') ]-> [ ]
 lemma l: all-traces "All #i. A('a') @ i ==> i < j"
 end
 
-/- A message variable used as a timepoint (probe b12). -/
+/- A message variable used as a timepoint. -/
 /--
 error: unbound timepoint `#x` (the formula binds `x`, which is not a timepoint)
 -/
@@ -234,7 +233,7 @@ rule A: [ ] --[ A('a') ]-> [ ]
 lemma l: exists-trace "Ex x #i. A(x) @ i & i < x"
 end
 
-/- A binder without `#` is a message variable (probe b13; an error before D338 too). -/
+/- A binder without `#` is a message variable. -/
 /--
 error: unbound timepoint `#i`
 -/
@@ -244,8 +243,7 @@ rule A: [ ] --[ A('a') ]-> [ ]
 lemma l: all-traces "All i. A('a') @ i ==> F"
 end
 
-/- A free variable of a predicate's formula would be captured where the predicate is used (probe
-    b16: for Tamarin `Ex y. P(y)` is `Ex y. Ex #i. A(y, y')` with `y'` free, and verified). -/
+/- A free variable of a predicate's formula would be captured where the predicate is used (for Tamarin `Ex y. P(y)` is `Ex y. Ex #i. A(y, y')` with `y'` free, and verified). -/
 /--
 error: predicate `P`: the variable `y` of its formula is neither a parameter nor bound in it. In a lemma or a restriction it is a free variable, which Tamarin's well-formedness check reports ("Formula terms")
 -/
@@ -266,9 +264,9 @@ rule A: [ ] --[ A('a') ]-> [ ]
 restriction r: "All #i. A(x) @ i ==> F"
 end
 
-/-! ## No reducible function symbol in a formula (D339) -/
+/-! ## No reducible function symbol in a formula -/
 
-/- Probe d02: Tamarin reports "Formula terms" and falsifies the lemma (no action equals the
+/- Tamarin reports "Formula terms" and falsifies the lemma (no action equals the
     term `g(f(x))` as written); in the model `g(f(x))` is `x` and the lemma would hold. -/
 /--
 error: lemma `red`: the formula applies the reducible function symbol `g` (in `g(f(x))`). Tamarin's well-formedness check reports it ("Formula terms") and compares the formula's terms without rewriting them, whereas here a term stands for its normal form; write the term in normal form, or let a rule log it in an action
@@ -281,7 +279,7 @@ rule A: [ Fr(~x) ] --[ A(~x) ]-> [ ]
 lemma red: exists-trace "Ex x #i. A(g(f(x))) @ i"
 end
 
-/- A restriction (probe h11). -/
+/- A restriction. -/
 /--
 error: restriction `red`: the formula applies the reducible function symbol `g` (in `g(x)`). Tamarin's well-formedness check reports it ("Formula terms") and compares the formula's terms without rewriting them, whereas here a term stands for its normal form; write the term in normal form, or let a rule log it in an action
 -/
@@ -313,14 +311,14 @@ rule A: [ In(x) ] --[ A('g'^x) ]-> [ ]
 lemma l: exists-trace "Ex x #i. A('g'^x) @ i"
 end
 
-/-! ## Unbound variables of a rule: a warning, in Tamarin's spelling (D340)
+/-! ## Unbound variables of a rule: a warning, in Tamarin's spelling
 
   The command accepts these theories with the literal reading and warns, as Tamarin does
   ("Unbound variables"). It cannot reject them: the rules of a SAPIC `lookup` have unbound
   variables by design. The converter's output, in the DSL's spelling, has passed Tamarin's check
   and gets no warning (`WfUnboundDsl` below). -/
 
-/- Probe h07: Tamarin's lemma `early` (the attacker knows `~k` before rule `B` generates it) is
+/- Tamarin's lemma `early` (the attacker knows `~k` before rule `B` generates it) is
     falsified, whereas read literally rule `A` may output any message, also a fresh value that is
     generated later. -/
 /--
@@ -333,7 +331,7 @@ rule B: [ Fr(~k) ] --[ B(~k) ]-> [ ]
 lemma early: exists-trace "Ex k #i #j. B(k) @ i & K(k) @ j & j < i"
 end
 
-/- `x` and `~x` are two variables (probe e03). -/
+/- `x` and `~x` are two variables. -/
 /--
 warning: rule `A`: the variable `~x` occurs in an action or a conclusion but in no premise. Tamarin reports this ("Unbound variables") unless a SAPIC `lookup` binds the variable, and its verdicts can then differ from the rule as it is read here: `~x` stands for any fresh value, also for a fresh value that is generated later
 -/
@@ -359,7 +357,7 @@ end
 
 /-! ## Symbols with one arity -/
 
-/- For Tamarin `A/1` and `A/2` are two actions (probe c02, "Fact arity issues"); `Action` has one
+/- For Tamarin `A/1` and `A/2` are two actions ("Fact arity issues"); `Action` has one
     constructor per name. -/
 /--
 error: action `A` is used with arities 1 and 2, here in rule `A`. Tamarin treats them as two different facts and reports the theory as ill-formed ("Fact arity issues"); use two names
@@ -369,7 +367,7 @@ theory WfActionArities begin
 rule A: [ ] --[ A('x'), A('x', 'y') ]-> [ ]
 end
 
-/- Probe c03. -/
+/- An action has different arities in a rule and a lemma. -/
 /--
 error: action `A` is used with arities 1 and 2, here in lemma `l`. Tamarin treats them as two different facts and reports the theory as ill-formed ("Fact arity issues"); use two names
 -/
@@ -379,7 +377,7 @@ rule A: [ ] --[ A('x') ]-> [ ]
 lemma l: exists-trace "Ex x y #i. A(x, y) @ i"
 end
 
-/- Probe c04 ("Fact arity issues"). -/
+/- A fact occurs with two arities. -/
 /--
 error: fact `S` is used with arities 1 and 2
 -/
@@ -389,7 +387,7 @@ rule A: [ ] --> [ S('a') ]
 rule B: [ S(x, y) ] --[ B() ]-> [ ]
 end
 
-/- Probe a12: for Tamarin a parse error. -/
+/- For Tamarin a parse error. -/
 /--
 error: function symbol f/2 (public, constructor) is already declared as f/1 (public, constructor), by a builtin or an earlier declaration (for Tamarin a parse error: conflicting arities/options)
 -/
@@ -399,7 +397,7 @@ functions: f/1, f/2
 rule A: [ ] --[ A(f('a'), f('a', 'b')) ]-> [ ]
 end
 
-/- Probe a14: a builtin's symbol with another arity. -/
+/- A builtin's symbol with another arity. -/
 /--
 error: function symbol h/2 (public, constructor) is already declared as h/1 (public, constructor), by a builtin or an earlier declaration (for Tamarin a parse error: conflicting arities/options)
 -/
@@ -410,7 +408,7 @@ functions: h/2
 rule A: [ ] --[ A(h('a', 'b')) ]-> [ ]
 end
 
-/- Probe i06. -/
+/- A unary use of a binary symbol. -/
 /--
 error: unknown function symbol `f/1`
 -/
@@ -439,7 +437,7 @@ theory WfInConclusion begin
 rule A: [ Fr(~x) ] --[ A(~x) ]-> [ In(~x) ]
 end
 
-/- A timepoint in a rule's term (probe b07): for Tamarin a parse error. -/
+/- A timepoint in a rule's term: for Tamarin a parse error. -/
 /--
 error: the timepoint `#i` cannot occur in a term: only a predicate takes a timepoint as an argument (for Tamarin this is a parse error)
 -/
@@ -448,7 +446,7 @@ theory WfTimeInRule begin
 rule A: [ In(#i) ] --[ A(#i) ]-> [ ]
 end
 
-/- Probe d04: for Tamarin "duplicate predicate". -/
+/- For Tamarin "duplicate predicate". -/
 /--
 error: predicate `P` is declared twice (for Tamarin an error: duplicate predicate)
 -/
@@ -460,7 +458,7 @@ predicates: P(x) <=> F
 lemma l: exists-trace "P('a')"
 end
 
-/- Probe d05: for Tamarin "undefined predicate P/2". -/
+/- For Tamarin "undefined predicate P/2". -/
 /--
 error: predicate `P` expects 1 arguments
 -/
@@ -471,7 +469,7 @@ predicates: P(x) <=> Ex #i. A(x) @ i
 lemma l: exists-trace "P('a', 'b')"
 end
 
-/- Probe a08: Tamarin reads `1` as `one` without the builtin, and then fails in Maude. -/
+/- Tamarin reads `1` as `one` without the builtin, and then fails in Maude. -/
 /--
 error: `1` (the unit of Diffie-Hellman exponents) needs `builtins: diffie-hellman`
 -/
@@ -480,7 +478,7 @@ theory WfOneWithoutDH begin
 rule A: [ ] --[ A(1) ]-> [ ]
 end
 
-/- Probe a09: for Tamarin `2` is a variable (a name may start with a digit); not supported here. -/
+/- For Tamarin `2` is a variable (a name may start with a digit); not supported here. -/
 /--
 error: the only number in a term is `1`, the unit of Diffie-Hellman exponents
 -/
@@ -489,7 +487,7 @@ theory WfNumber begin
 rule A: [ In(2) ] --[ A(2) ]-> [ ]
 end
 
-/- Probe d09: Tamarin reports the fresh constant `~'n'` in a formula ("Formula terms"), and in a rule ("Fresh
+/- Tamarin reports the fresh constant `~'n'` in a formula ("Formula terms"), and in a rule ("Fresh
     public constants"). -/
 /--
 error: fresh constants `~'n'` are not supported in v1
@@ -500,7 +498,7 @@ rule A: [ Fr(~x) ] --[ A(~x) ]-> [ ]
 lemma l: exists-trace "Ex x #i. A(x) @ i & x = ~'c'"
 end
 
-/- Probe h15: `c` is the constant (D332), and `Fr` of a constant is ill-formed for Tamarin too. -/
+/- `c` is the constant, and `Fr` of a constant is ill-formed for Tamarin too. -/
 /--
 error: rule `A`: `Fr` must have a single variable argument
 -/
@@ -510,7 +508,7 @@ functions: c/0
 rule A: let c = 'a' in [ Fr(c) ] --[ A(c) ]-> [ ]
 end
 
-/- Probe f02: Tamarin accepts sorted variables in equations (the equation then applies to public
+/- Tamarin accepts sorted variables in equations (the equation then applies to public
     names only); not supported here. -/
 /--
 error: equations with public or fresh variables (`$x`, `~x`) are not supported: their matching depends on the sort (planned for v3, design decision D14)
@@ -521,7 +519,7 @@ functions: f/1, ok/0
 equations: f($x) = ok
 end
 
-/- Probe f03: for Tamarin "Not a correct equation". -/
+/- For Tamarin "Not a correct equation". -/
 /--
 error: the right-hand side of an equation may only use variables of the left-hand side
 -/

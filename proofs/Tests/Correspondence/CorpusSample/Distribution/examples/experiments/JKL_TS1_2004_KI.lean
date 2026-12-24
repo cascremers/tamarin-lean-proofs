@@ -1,4 +1,4 @@
-/- The spthy file from `JKL_TS1_2004-KI.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `JKL_TS1_2004-KI.spthy`, verbatim. -/
 import TamarinDyLean.DyLeanProof
 
 open Tamarin.DSL

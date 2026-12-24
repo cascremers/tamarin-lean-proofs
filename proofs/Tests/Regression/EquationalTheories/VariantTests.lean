@@ -1,5 +1,5 @@
 /-
-  Tests of explicit rule variants (design document §14, item 35).
+  Tests of explicit rule variants.
 
   Tamarin's solver uses a rule's explicit variants in place of the rule, each as a rule modulo
   AC whose instances are in normal form. The DSL makes each variant a rule of the theory, with
@@ -26,7 +26,7 @@ builtins: diffie-hellman, xor, multiset, hashing
 rule R: [ In(x) ] -[ A(x) ]-> [ Out(x) ]
 end
 
--- User-defined AC symbols (D293): an exclusive or `xorr` (with its unit `zeroo`) and a free AC
+-- User-defined AC symbols: an exclusive or `xorr` (with its unit `zeroo`) and a free AC
 -- symbol `madd`; their applications are normal modulo AC as written, in any order of arguments.
 theory VariantUserAC begin
 functions: xorr/2 [AC], zeroo/0, madd/2 [AC], h/1
@@ -34,7 +34,7 @@ equations: xorr(xorr(x, y), x) = y, xorr(x, x) = zeroo, xorr(x, zeroo) = x
 rule R: [ In(x), In(k) ] -[ A(xorr(x, k)) ]-> [ ]
 end
 
--- Bilinear pairing without `diffie-hellman` among the builtins (D293): it brings Diffie-Hellman,
+-- Bilinear pairing without `diffie-hellman` among the builtins: it brings Diffie-Hellman,
 -- so `inv`, `exp` and `mult` are guarded, and so are `pmult` and `em`.
 theory VariantBPOnly begin
 builtins: bilinear-pairing
@@ -122,8 +122,8 @@ def a : Bytes := pub "a"
 def b : Bytes := pub "b"
 def c : Bytes := pub "c"
 
--- A user exclusive or (D293): normal in either order of its arguments (Tamarin's `xorr('b', 'a')`
--- is `xorr('a', 'b')` modulo AC, review finding 3a); not normal with a repeated element or the unit.
+-- A user exclusive or: normal in either order of its arguments (Tamarin's `xorr('b', 'a')`
+-- is `xorr('a', 'b')` modulo AC); not normal with a repeated element or the unit.
 #guard sig.rootNormal "xorr" [a, b]
 #guard sig.rootNormal "xorr" [b, a]
 #guard sig.rootNormal "xorr" [Tamarin.app sig "xorr" [c, a], b]
@@ -149,7 +149,7 @@ def p : Bytes := pub "P"
 def q : Bytes := pub "Q"
 
 -- The variant's guard lists `inv`, `pmult`, `em` and `exp` (`bilinear-pairing` brings
--- Diffie-Hellman; review finding 3b).
+-- Diffie-Hellman).
 #guard ruleInfo = [("E___VARIANT_1", true)]
 #guard E___VARIANT_1.normal.length = 4
 -- Diffie-Hellman with `bilinear-pairing` only.

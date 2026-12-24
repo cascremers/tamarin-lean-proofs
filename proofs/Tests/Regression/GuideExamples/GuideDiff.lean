@@ -1,6 +1,5 @@
 /-
-  The diff-mode example of the reader's guide (`docs/checking-the-embedding.md`, §8): a small
-  bi-system, and what the `theory` command generates for it, stated as examples that
+  A small bi-system and what the `theory` command generates for it, stated as examples that
   `lake build` checks. The two sides differ in which of two fresh values is encrypted and
   logged. (The file only shows the statement; it does not prove the equivalence.)
 -/

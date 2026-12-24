@@ -35,8 +35,7 @@ theorem reachable : s4.Reachable transition := r4
 
 theorem linear : Linear Action s4 := linear_of_nodup s4 (by native_decide)
 
-/- The lemma, or its negation, proven on the replayed trace (design document
-   §11, item 10): the restrictions and the formula by `TamarinDyLean.ev`. -/
+/- The lemma, or its negation, proven on the replayed trace: the restrictions and the formula by `TamarinDyLean.ev`. -/
 theorem restrictions_hold : Restrictions s4 := Restrictions.of_eval s4 (by native_decide)
 theorem refutation : ¬ ContraSources.typing := fun h => TamarinDyLean.ev_false (actAt_iff s4) (by native_decide) ((ContraSources.typing.deep_iff s4).1 (h s4 reachable linear restrictions_hold))
 

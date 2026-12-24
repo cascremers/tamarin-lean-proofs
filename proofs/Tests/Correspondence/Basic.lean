@@ -1,7 +1,6 @@
 /-
-  Tests of `#tamarin_semantics_iff` and of the kernel-evaluated checks it uses (improvements items 5,
-  6 and 7, decisions D247–D251, D264–D266). The corpus's theories of the semantics fragment are
-  sampled by the library `CorrespondenceSample` (`scripts/gen_semantics_iff.py`); this file checks one theory
+  Tests of `#tamarin_semantics_iff` and of the kernel-evaluated checks it uses. The corpus's theories of the semantics fragment are
+  sampled by the library `CorrespondenceSample`; this file checks one theory
   in the default build (with `RulesCorr` and `L.semantics_iff`), one whose rules are kept as written
   (no `L.semantics_iff`), and the confluence check on equations that overlap.
 -/
@@ -21,14 +20,14 @@ example : Tamarin.Semantics.Holds (FreshValue := Tamarin.Semantics.FV) (PublicCo
   FirstExample.Client_auth.semantics_iff_dsl
 
 /-- The generated lemma itself, if the generated rules agree with the data for all instantiations
-    (`SemanticsIff.RulesCorr`, improvements item 5). -/
+    (`SemanticsIff.RulesCorr`). -/
 example (h : FirstExample.SemanticsIff.RulesCorr) :
     Tamarin.Semantics.Holds (FreshValue := Tamarin.Semantics.FV) (PublicConstant := Tamarin.Semantics.PV) FirstExample.deep
       FirstExample.Client_auth.deep ↔ FirstExample.Client_auth :=
   FirstExample.Client_auth.semantics_iff_of_rules h
 
-/-- The rules are derived from their data (D229), so the command proves `SemanticsIff.RulesCorr`
-    (`SemanticsIff.rules_corr`, D264), rule by rule (`SemanticsIff.R.corr`)… -/
+/-- The rules are derived from their data, so the command proves `SemanticsIff.RulesCorr`
+    (`SemanticsIff.rules_corr`), rule by rule (`SemanticsIff.R.corr`)… -/
 example : FirstExample.SemanticsIff.RulesCorr := FirstExample.SemanticsIff.rules_corr
 
 example : TamarinDyLean.RuleCorr FirstExample.Fact.toSemantics FirstExample.Action.toSemantics FirstExample.Register_pk
@@ -41,7 +40,7 @@ example : Tamarin.Semantics.Holds (FreshValue := Tamarin.Semantics.FV) (PublicCo
       FirstExample.Client_auth.deep ↔ FirstExample.Client_auth :=
   FirstExample.Client_auth.semantics_iff
 
-/-! ## Rules as written (D243): no `RulesCorr`, no `L.semantics_iff`
+/-! ## Rules as written: no `RulesCorr`, no `L.semantics_iff`
 
   With `set_option tamarin.deriveRules false`, the rules are not derived from their data: the
   command still proves `L.semantics_iff_dsl` and `L.semantics_iff_of_rules`, says why `RulesCorr` is not

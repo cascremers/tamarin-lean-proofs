@@ -1,9 +1,8 @@
 /-
-  A conflicting verdict (`Tests/Regression/VerdictComparisons/TraceProperties/MiscPrivConv.spthy`; scan 2, track misc).
+  A conflicting verdict (`Tests/Regression/VerdictComparisons/TraceProperties/MiscPrivConv.spthy`).
 
   Tamarin (`--prove`, default options): `got_reach (exists-trace): falsified - no trace found`,
-  `got_never (all-traces): verified`. The `[convergent]` equation `d(c(x)) = g(x)` (design
-  document §14 item 37) has a private symbol on its right-hand side; the attacker builds `c(z)`
+  `got_never (all-traces): verified`. The `[convergent]` equation `d(c(x)) = g(x)` has a private symbol on its right-hand side; the attacker builds `c(z)`
   and applies the public `d`, so it knows `g(z)`. Same root cause as `MiscPrivGroundProofs`:
   Tamarin's proof of `got_reach` is `solve( !KU( g(z) ) @ #vk )` with no case, as no intruder rule
   derives a term with the private `g` from an equation unless it is a private constant

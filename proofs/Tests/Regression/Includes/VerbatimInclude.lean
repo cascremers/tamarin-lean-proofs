@@ -7,7 +7,7 @@ set_option tamarin.flags "A"
 set_option tamarin.includeDir "."
 
 /*
- * `#include` as Tamarin reads it (D83), checked with `-D A` (`CheckTests`). As in TLS 1.3 with
+ * `#include` as Tamarin reads it, checked with `-D A`. As in TLS 1.3 with
  * extended key update, `rules.splib` is included under two exclusive conditions and has an
  * `#ifdef` of its own: Tamarin skips a false branch without nesting, so inlining the fragment
  * there would end that branch at the fragment's `#endif` and add a second copy of `Done`.

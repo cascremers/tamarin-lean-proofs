@@ -1,7 +1,6 @@
 /-
-  The example of the reader's guide (`docs/checking-the-embedding.md`, §2): a small theory, and
-  the Lean definitions that the `theory` command generates for it, stated here so that
-  `lake build` checks what the guide shows.
+  A small theory and the Lean definitions that the `theory` command generates for it, stated here so that
+  `lake build` checks the expansion.
 -/
 import TamarinDyLean.ProofFixture
 #tamarin_proof_fixture

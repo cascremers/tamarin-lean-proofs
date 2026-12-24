@@ -1,4 +1,4 @@
-/- The spthy file from `manual-variant-action-alignment.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `manual-variant-action-alignment.spthy`, verbatim. -/
 import TamarinDyLean.DyLeanProof
 
 open Tamarin.DSL

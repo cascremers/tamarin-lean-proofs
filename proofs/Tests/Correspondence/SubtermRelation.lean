@@ -1,6 +1,5 @@
 /-
-  Tests of `#tamarin_semantics_iff` for theories with the subterm relation `<<` (design document
-  §15): a formula with an atom `s << t` is in the fragment if the signature is one on which the
+  Tests of `#tamarin_semantics_iff` for theories with the subterm relation `<<`: a formula with an atom `s << t` is in the fragment if the signature is one on which the
   DSL's subterm relation is the book's (`TamarinDyLean.subtermInFragment`), and the command then
   proves `L.semantics_iff` for the lemma, without hypotheses and with Lean's standard axioms only.
 

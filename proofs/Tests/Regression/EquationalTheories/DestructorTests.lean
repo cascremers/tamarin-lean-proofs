@@ -1,5 +1,5 @@
 /-
-  Tests of destructors (design document §14, item 34): the attribute `[destructor]` and the
+  Tests of destructors: the attribute `[destructor]` and the
   builtins `dest-pairing`, `dest-symmetric-encryption`, `dest-asymmetric-encryption` and
   `dest-signing`.
 
@@ -32,7 +32,7 @@ rule R: [ In(⟨x, y⟩) ] -[ A(fst(⟨x, y⟩)) ]-> [ ]
 end
 
 /- A destructor whose equation takes apart a reducible symbol (`c`, the root of the second
-   equation) is outside the semantics fragment (D239). -/
+   equation) is outside the semantics fragment. -/
 theory DestructorOverReducible begin
 functions: d/1 [destructor], c/1, g/1
 equations: d(c(x)) = x, c(g(y)) = y
@@ -56,14 +56,13 @@ def k' : Bytes := freshValue 4
 #guard (sig.spthy.splitOn "senc/2," |>.length) == 2
 #guard DestructorPairsIgnored.sig.destructors = []
 
--- The theory is in the fragment of the proof against the semantics (design document §15.1,
--- D239): the equations of its destructors take apart constructors.
+-- The theory is in the fragment of the proof against the semantics: the equations of its destructors take apart constructors.
 #guard semanticsFragment = "in (0 of 0 lemmas)"
 -- A destructor over a reducible symbol is not.
 #guard DestructorOverReducible.semanticsFragment =
   "out: destructors over reducible symbols or with undeclared symbols in equations"
 
--- The book's attacker (D238): no construction rule for a destructor, but the deconstruction
+-- The book's attacker: no construction rule for a destructor, but the deconstruction
 -- rule `[ !K(p1), …, !K(pn) ]-->[ !K(r) ]` of each equation `f(p1, …, pn) = r` of a public
 -- destructor `f`; none for the private `e`, nor for `absent`, which has no equation.
 #guard ((Tamarin.Semantics.messageDeductionRules sig).map (·.name)).filter (·.startsWith "App_") =

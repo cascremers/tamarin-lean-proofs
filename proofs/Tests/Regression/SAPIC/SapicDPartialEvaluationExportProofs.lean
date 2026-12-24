@@ -1,18 +1,18 @@
 /-
-  Design document §14 items 32, 34 and 35, §16 (D70): all ten lemmas of
+  All ten lemmas of
   `examples/regression/trace/partial-evaluation-export.spthy` (natural numbers, an explicit
   variant with a destructor application, an embedded restriction), without hypotheses.
   * The three that Tamarin falsifies (no trace) are refuted (`¬ L`):
     - `unreduced_secret`: `Secret(m)` logs a fresh value; `Unreduced(m)` is logged only by the
-      variant `Dec___VARIANT_1`, with `m = sdec(x, k)`, and that variant's guard (D138) says
+      variant `Dec___VARIANT_1`, with `m = sdec(x, k)`, and that variant's guard says
       that `sdec(x, k)` does not reduce, so `m` is the application itself, not a fresh value;
     - `pruned_family_unreachable`: `Pruned()` needs `State('unseeded')`, and only
       `State('a')` and `State('b')` are ever stored (`origin_State`);
     - `embedded_restriction_second`: `NaturalUsed(%1 %+ %1)` comes with
       `Restr_NaturalUse_1(%1 %+ %1)`, whose restriction asks `2 << 2`.
   * The seven witnesses are the replay's traces (copied from `.corpus`). The replay cannot prove
-    them: theories with numbers have no data for the model of §15 (D128), so, as in
-    `NatSubtermSortsProofs.lean`, the restriction is proven here directly
+    them: theories with numbers have no data for the DyLean model, so, as in
+    `Distribution/examples/regression/trace/nat_subterm_sorts/Proofs.lean`, the restriction is proven here directly
     (`restrictions_of_check`) and the actions by `actionAt_iff` on the concrete trace.
 -/
 import Regression.SAPIC.SapicDPartialEvaluationExport
@@ -30,7 +30,7 @@ namespace PartialEvaluationExport
 open DY Tamarin in
 set_option linter.unusedSimpArgs false in
 set_option linter.unusedVariables false in
-/-- **Where a stored `State` comes from** (D82): the step of a rule that concludes it. The text of
+/-- **Where a stored `State` comes from**: the step of a rule that concludes it. The text of
     the theory's origin kit (`originKit`); `#tamarin_origin_kit` itself fails on this theory, in
     its lemma for `NaturalState`, whose numbers it spells `app sig "%1" []`. -/
 theorem origin_State {es : List (Tamarin.Entry Fact Action)} (hes : Tamarin.ReachableE rules es) {u : Nat} {a0 : DY.Bytes}
@@ -68,7 +68,7 @@ theorem natOf?_node (f : String) (xs : List Bytes) : natOf? (node f xs) = none :
   simp [natOf?, bytes_disjoint.lit_node]
 
 /-- **Below a number there are only smaller numbers** (Tamarin's `S_nat` and `S_invalid`; as in
-    `NatSubtermSortsProofs.lean`). -/
+    `Distribution/examples/regression/trace/nat_subterm_sorts/Proofs.lean`). -/
 theorem lt_of_strictSubtermN {x y : Bytes} (h : StrictSubtermN x y) :
     isNat y = true → ∃ m n, natOf? x = some m ∧ natOf? y = some n ∧ m < n := by
   induction h with

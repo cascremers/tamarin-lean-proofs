@@ -1,7 +1,7 @@
 /-
-  A conflicting verdict (`Tests/Regression/VerdictComparisons/TraceProperties/MiscPrivDest.spthy`; scan 2, track misc).
+  A conflicting verdict (`Tests/Regression/VerdictComparisons/TraceProperties/MiscPrivDest.spthy`).
 
-  `MiscPrivGround` with `d/1 [destructor]` (design document §14 item 34). Tamarin (`--prove`,
+  `MiscPrivGround` with `d/1 [destructor]`. Tamarin (`--prove`,
   default options): `got_reach (exists-trace): falsified - no trace found`, `got_never
   (all-traces): verified`. In Lean the attacker applies the destructor `d` to `c(z)`, which it
   built itself, since `d(c(x)) = g(z)` rewrites there (`Signature.canApply`), and learns `g(z)`.

@@ -1,8 +1,8 @@
 /-
   Tests of the environment's recipes in diff mode (`TamarinDyLean/Diff/Recipe.lean`) for the
-  symbols that `main` added: destructors (D135; the environment has no construction rule for
-  them, D105), a user-defined exclusive or and a user-defined AC symbol with an element
-  destructor (D154, D155; their deconstructions, D106). The theory is a bi-system with these
+  symbols that `main` added: destructors (the environment has no construction rule for
+  them), a user-defined exclusive or and a user-defined AC symbol with an element
+  destructor. The theory is a bi-system with these
   symbols, so it also tests that the DSL generates such a theory's two sides.
 -/
 import TamarinDyLean.ProofFixture
@@ -35,7 +35,7 @@ def ev (ρ : Recipe) : Option Bytes := ρ.eval sig fr
 #guard left.rules.length = 1 ∧ right.rules.length = 1
 #guard sig.ac = [⟨"xorr", some "zeroo", none⟩, ⟨"add", none, some "unionUD"⟩]
 
--- A destructor (D135, D105): no construction; its deconstruction applies where the equation
+-- A destructor: no construction; its deconstruction applies where the equation
 -- rewrites at the root.
 #guard ev (.app "sdec" [.out 2, .out 3]) = none
 #guard ev (.destr "sdec" [.out 2, .out 3]) = some a
@@ -44,7 +44,7 @@ def ev (ρ : Recipe) : Option Bytes := ρ.eval sig fr
 
 -- The element destructor of `add`: neither a construction nor an equation's deconstruction;
 -- the environment takes an element of an `add`-sum by its step `elem ρ`, which joins the element
--- that the side chooses to its view (D155, D106, D291): `elems` are the candidates.
+-- that the side chooses to its view: `elems` are the candidates.
 #guard ev (.app "unionUD" [.out 1]) = none
 #guard ev (.destr "unionUD" [.out 1]) = none
 #guard (elems sig add(a, b)).length = 2 ∧ a ∈ elems sig add(a, b) ∧ b ∈ elems sig add(a, b)
@@ -54,7 +54,7 @@ def ev (ρ : Recipe) : Option Bytes := ρ.eval sig fr
 
 -- The user-defined exclusive or: a construction always applies (and cancels); its
 -- deconstruction applies iff the first argument is a sum that shares an element with the
--- second (as `d_xor`, D106).
+-- second (as `d_xor`).
 #guard ev (.app "xorr" [.out 0, .out 3]) = some a
 #guard ev (.app "xorr" [.out 0, .out 4]) = some xorr(xorr(a, b), c)
 #guard ev (.destr "xorr" [.out 0, .out 3]) = some a

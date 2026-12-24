@@ -1,4 +1,4 @@
-/- The spthy file from `NAXOS_eCK_PFS.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `NAXOS_eCK_PFS.spthy`, verbatim. -/
 import TamarinDyLean.DyLeanProof
 
 open Tamarin.DSL

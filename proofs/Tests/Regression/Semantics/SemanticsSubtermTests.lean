@@ -14,7 +14,7 @@
     `%1 << %1 %+ %1`, no number is below itself, and `%1 %+ %1` is not below `%1`. A number is
     also below a message that has a larger number as a subterm: `%1 << h(%1 %+ %1)`.
   * The signatures on which `<<` is in the fragment (`subtermInFragment`), and the theorem
-    that the DSL's relation on values is the book's, for the signatures of `builtins: multiset`
+    that the DSL's relation on values agrees with the trace semantics, for the signatures of `builtins: multiset`
     and of `builtins: natural-numbers, hashing`.
   * With `builtins: xor` the two relations agree: both the semantics and the DSL have
     `a XOR b << (a XOR b) XOR c` (`xor_agree`) and `a << a XOR b` (`xor_elem_agree`) for
@@ -126,10 +126,8 @@ example (m : M) : ¬ Subterm msig m m := by
 /-! ## Numbers: the less-than relation
 
   With `builtins: natural-numbers` the equations of `%+` are associativity and commutativity,
-  and they are in the part `AC` of the equations. The book introduces `<<` as "a less-than
-  relation" on numbers (§"Numbers and counters"), and the paper says that "n ⊏ m can be
-  rewritten to the equation ∃x. n + x = m" (§3.2). The relation `Subterm` is this relation on
-  numbers. -/
+  and they belong to the `AC` part of the signature. For positive natural numbers,
+  `n << m` holds exactly when some positive `x` satisfies `n + x = m`. -/
 
 /-- The signature of a theory with `builtins: natural-numbers, hashing`. -/
 def nsig : Signature := Signature.naturalNumbers.merge Signature.hashing
@@ -204,7 +202,7 @@ example : ¬ Subterm nsig (hash one) (hash one) ∧
 
 /-! ## The signatures on which `<<` is in the fragment
 
-  The DSL's subterm relation is the book's for every signature whose derived rules add no new
+  The DSL's subterm relation agrees with the trace semantics for every signature whose derived rules add no new
   normal-form redexes (`Signature.derivedRedexOfStated`): with `+`, `XOR`, Diffie-Hellman,
   bilinear pairing, numbers, user-defined AC symbols (with or without a neutral element), free
   `union` of any arity, and derived rules whose left-hand side contains a stated redex. It is
@@ -237,7 +235,7 @@ variable [Bytes.Def] [Bytes.Has AppF]
 variable [Bytes.Has Literal.BytesPart.Functor] [Bytes.Has Random.BytesPart.Functor]
 
 /-- With `builtins: multiset`, the DSL's subterm relation between the values of two messages
-    built from the signature is the book's relation `<<` between the messages. The hypothesis
+    built from the signature is the trace semantics’ relation `<<` between the messages. The hypothesis
     is that DyLean's public names, fresh names and function applications are distinct
     values. -/
 example (hd : BytesDisjoint) {a b : TamarinDyLean.M} (ha : a.Built msig) (hb : b.Built msig) :
@@ -250,7 +248,7 @@ example (hd : BytesDisjoint) {a b : TamarinDyLean.M} (ha : a.Built msig) (hb : b
   rwa [vl_id, vl_id] at h
 
 /-- With `builtins: natural-numbers, hashing`, the DSL's subterm relation, which orders the
-    numbers, is the book's relation `<<`, under the same hypothesis (`subterm_nat`). -/
+    numbers, is the trace semantics’ relation `<<`, under the same hypothesis (`subterm_nat`). -/
 example (hd : BytesDisjoint) {a b : TamarinDyLean.M} (ha : a.Built nsig) (hb : b.Built nsig) :
     subtermOf nsig (mval nsig a) (mval nsig b) ↔ Subterm nsig a b := by
   have hf : SigFragment nsig.noNat :=
@@ -266,7 +264,7 @@ end Agreement
 /-! ## Exclusive-or: agreement between the semantics and the DSL
 
   With `builtins: xor`, `subtermACNames` includes `"xor"`, so `StrictSubtermAC` treats proper
-  sub-sums of `xor` as subterms, matching the book's subterm relation modulo AC. For three
+  sub-sums of `xor` as subterms, matching the trace semantics’ subterm relation modulo AC. For three
   distinct public constants `a`, `b` and `c`, both the semantics and the DSL have
   `a XOR b << (a XOR b) XOR c` (`xor_agree`), as well as `a << a XOR b` (`xor_elem_agree`).
 

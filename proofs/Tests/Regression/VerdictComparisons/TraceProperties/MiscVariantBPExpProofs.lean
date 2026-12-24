@@ -1,17 +1,17 @@
 /-
-  A conflicting verdict of scan 2 (`Tests/Regression/VerdictComparisons/TraceProperties/MiscVariantBPExp.spthy`; track misc),
-  fixed in the translation (D293); Lean now agrees with Tamarin.
+  A conflicting verdict (`Tests/Regression/VerdictComparisons/TraceProperties/MiscVariantBPExp.spthy`),
+  fixed in the translation; Lean now agrees with Tamarin.
 
   Tamarin (`--prove`, default options): `generic_witness (exists-trace): verified`,
   `generic_never_one (all-traces): verified`, `generic_one (exists-trace): falsified - no trace
   found`. Tamarin discards every instance of an explicit variant that is not in normal form, and
   `'g'^1` is not (`'g'^1 = 'g'`).
 
-  Before D293 the DSL's list of symbols that may rewrite (`rewriting` in `TamarinDyLean/DSL.lean`)
+  Previously the DSL's list of symbols that may rewrite (`rewriting` in `TamarinDyLean/DSL.lean`)
   had `exp`, `mult` and `inv` only when the theory declared `diffie-hellman`; here only
-  `bilinear-pairing` is declared, which brings Diffie-Hellman (design document §14 item 33). So
+  `bilinear-pairing` is declared, which brings Diffie-Hellman. So
   `R___VARIANT_1` had no guard and fired with `x = 1`; Lean proved `generic_one` and
-  `¬ generic_never_one` (review of 2026-12-01, finding 3b). Now the list comes from the builtins'
+  `¬ generic_never_one`. Now the list comes from the builtins'
   signatures (`dh`, `bp`), and the guard of `R___VARIANT_1` is `'g'^x` in normal form, which is
   false for `x = 1`.
 

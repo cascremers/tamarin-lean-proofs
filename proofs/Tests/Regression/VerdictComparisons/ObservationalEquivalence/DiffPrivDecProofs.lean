@@ -1,5 +1,5 @@
 /-
-  Scan 2, diff track: `Tests/Regression/VerdictComparisons/ObservationalEquivalence/DiffPrivDec.spthy` (diff mode; the theory of Tamarin
+  `Tests/Regression/VerdictComparisons/ObservationalEquivalence/DiffPrivDec.spthy` (diff mode; the theory of Tamarin
   issue #337, "Private functions in equivalence mode", open since 2019, unchanged but for its
   name). Tamarin (`--diff --prove`, default options) reports
   `Observational_equivalence : verified (103 steps)`; Lean refutes the generated statement.
