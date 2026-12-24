@@ -1,4 +1,4 @@
-import External.Shared.Prose.TrafficPolicy
+import External.Shared.ProSeAKA.TrafficPolicy
 
 namespace CorpusLarge.Prose
 open Tamarin.Semantics TupleTags Derivation AgreementEvents

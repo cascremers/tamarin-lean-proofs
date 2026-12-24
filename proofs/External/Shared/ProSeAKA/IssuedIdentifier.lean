@@ -1,4 +1,4 @@
-import External.Shared.Prose.ChosenIdentifier
+import External.Shared.ProSeAKA.ChosenIdentifier
 
 namespace CorpusLarge.Prose.PrivateIdentifiers
 open Tamarin.Semantics Derivation SealedExposure ConstructorOccurrence Exposure

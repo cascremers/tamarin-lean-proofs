@@ -1,4 +1,4 @@
-import External.Shared.Prose.CompletionSignals
+import External.Shared.ProSeAKA.CompletionSignals
 import External._5g_prose_up_aka_fix._5G_ProSe_UP_AKA_fix.RelaySession
 
 namespace UP_5G_Prose_authentication_protocol.AccessSuccess

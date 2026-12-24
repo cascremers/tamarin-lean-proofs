@@ -1,4 +1,4 @@
-import External.Shared.Prose.WeakPeerAgreement
+import External.Shared.ProSeAKA.WeakPeerAgreement
 
 namespace CP_5G_Prose_authentication_protocol.weakagreement_remote_relay_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev
 open Tamarin.Semantics CorpusLarge.Prose

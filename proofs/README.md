@@ -135,6 +135,8 @@ Start in the study directory for the indexed result. A local `Shared/` directory
 | RFID | [Challenge ordering](Distribution/Shared/RFID/ChallengeOrder.lean) | Studies import the lemma directly. |
 | SAPIC | [Feature tests](Distribution/Shared/SAPIC/FeatureTests.lean) and [trace lemmas](Distribution/Shared/SAPIC/TraceLemmas.lean) | Studies import the declarations for reasoning about translated processes. |
 
+The [ProSe AKA helpers](External/Shared/ProSeAKA/) serve both the [control plane](External/_5g_prose_cp_aka_fix2/) and [user plane](External/_5g_prose_up_aka_fix/) studies. The Lean declarations retain the `CorpusLarge.Prose` namespace.
+
 For [TLS 1.3 draft 21](External/tls13_draft21/), start with [model checks](External/tls13_draft21/Shared/ModelChecks/) or follow the imports for the [handshake](External/tls13_draft21/Shared/Handshake/), [key schedule](External/tls13_draft21/Shared/KeySchedule/), [authentication](External/tls13_draft21/Shared/Authentication/), [secrecy](External/tls13_draft21/Shared/Secrecy/) and [resumption](External/tls13_draft21/Shared/Resumption/). These folders group related proofs. Dependencies can cross folders.
 
 ### Embedded sources and incremental builds

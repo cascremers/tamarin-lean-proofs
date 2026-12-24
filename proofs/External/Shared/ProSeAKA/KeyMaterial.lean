@@ -1,4 +1,4 @@
-import External.Shared.Prose.RegisteredDerivations
+import External.Shared.ProSeAKA.RegisteredDerivations
 
 namespace CorpusLarge.Prose.Derivation
 open Tamarin.Semantics

@@ -1,4 +1,4 @@
-import External.Shared.Prose.PeerAgreement
+import External.Shared.ProSeAKA.PeerAgreement
 
 namespace CorpusLarge.Prose.PeerAgreement
 open Tamarin.Semantics Derivation

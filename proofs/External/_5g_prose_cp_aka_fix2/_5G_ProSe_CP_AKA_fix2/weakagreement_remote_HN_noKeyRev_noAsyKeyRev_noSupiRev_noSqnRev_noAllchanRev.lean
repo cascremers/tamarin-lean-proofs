@@ -1,4 +1,4 @@
-import External.Shared.Prose.WeakHomeAgreement
+import External.Shared.ProSeAKA.WeakHomeAgreement
 
 namespace CP_5G_Prose_authentication_protocol.weakagreement_remote_HN_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev
 open Tamarin.Semantics CorpusLarge.Prose

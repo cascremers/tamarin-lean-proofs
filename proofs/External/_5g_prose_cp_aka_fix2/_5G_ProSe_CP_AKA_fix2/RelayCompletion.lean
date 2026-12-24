@@ -1,5 +1,5 @@
 import External._5g_prose_cp_aka_fix2._5G_ProSe_CP_AKA_fix2.NetworkKeySchedule
-import External.Shared.Prose.TrafficOrigins
+import External.Shared.ProSeAKA.TrafficOrigins
 import TamarinDyLean.ProtocolProofs.LinearStages
 import TamarinDyLean.ProtocolProofs.AllocationSlots
 

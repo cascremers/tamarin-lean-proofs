@@ -1,4 +1,4 @@
-import External.Shared.Prose.TrafficPolicy
+import External.Shared.ProSeAKA.TrafficPolicy
 
 namespace CP_5G_Prose_authentication_protocol.RelaySession
 open Tamarin.Semantics CorpusLarge.Prose CorpusLarge.Prose.Derivation

@@ -1,4 +1,4 @@
-import External.Shared.Prose.PeerAgreement
+import External.Shared.ProSeAKA.PeerAgreement
 import External._5g_prose_cp_aka_fix2._5G_ProSe_CP_AKA_fix2.RelayResponseUniqueness
 import External._5g_prose_up_aka_fix._5G_ProSe_UP_AKA_fix.RelayResponseUniqueness
 

@@ -1,4 +1,4 @@
-import External.Shared.Prose.AuthenticatorFields
+import External.Shared.ProSeAKA.AuthenticatorFields
 import TamarinDyLean.ProtocolProofs.PacketLayers
 import TamarinDyLean.ProtocolProofs.LabeledDerivation
 

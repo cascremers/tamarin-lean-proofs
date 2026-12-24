@@ -1,4 +1,4 @@
-import External.Shared.Prose.CompletionKeys
+import External.Shared.ProSeAKA.CompletionKeys
 
 namespace CorpusLarge.Prose.PeerAgreement
 open Tamarin.Semantics Derivation

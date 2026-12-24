@@ -1,5 +1,5 @@
-import External.Shared.Prose.AgreementEvents
-import External.Shared.Prose.AuthenticationChallenge
+import External.Shared.ProSeAKA.AgreementEvents
+import External.Shared.ProSeAKA.AuthenticationChallenge
 
 namespace UP_5G_Prose_authentication_protocol.SubscriberAgreement
 open Tamarin.Semantics CorpusLarge.Prose CorpusLarge.Prose.AgreementEvents

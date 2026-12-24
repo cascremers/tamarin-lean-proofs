@@ -1,4 +1,4 @@
-import External.Shared.Prose.Registration
+import External.Shared.ProSeAKA.Registration
 
 namespace CorpusLarge.Prose.AuthenticationChallenge
 open Tamarin.Semantics ConstructorOccurrence Exposure

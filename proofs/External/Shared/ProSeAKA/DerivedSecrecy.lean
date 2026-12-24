@@ -1,5 +1,5 @@
-import External.Shared.Prose.Derivation
-import External.Shared.Prose.AgreementEvents
+import External.Shared.ProSeAKA.Derivation
+import External.Shared.ProSeAKA.AgreementEvents
 
 namespace CorpusLarge.Prose.Derivation
 open Tamarin.Semantics ConstructorOccurrence Exposure TupleTags

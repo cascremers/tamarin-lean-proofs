@@ -1,4 +1,4 @@
-import External.Shared.Prose.HomeAgreement
+import External.Shared.ProSeAKA.HomeAgreement
 
 namespace CorpusLarge.Prose.HomeAgreement
 open Tamarin.Semantics Derivation

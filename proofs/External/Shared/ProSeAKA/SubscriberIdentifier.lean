@@ -1,4 +1,4 @@
-import External.Shared.Prose.SubscriberRecipient
+import External.Shared.ProSeAKA.SubscriberRecipient
 
 namespace CorpusLarge.Prose.PrivateIdentifiers
 open Tamarin.Semantics Derivation SealedExposure ConstructorOccurrence Exposure

@@ -1,4 +1,4 @@
-import External.Shared.Prose.Registration
+import External.Shared.ProSeAKA.Registration
 import TamarinDyLean.ProtocolProofs.ConstructorSchedule
 
 namespace CorpusLarge.Prose.Derivation

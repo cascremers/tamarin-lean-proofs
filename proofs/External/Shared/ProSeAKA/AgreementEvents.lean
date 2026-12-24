@@ -1,4 +1,4 @@
-import External.Shared.Prose.Registration
+import External.Shared.ProSeAKA.Registration
 
 namespace CorpusLarge.Prose.AgreementEvents
 open Tamarin.Semantics TupleTags

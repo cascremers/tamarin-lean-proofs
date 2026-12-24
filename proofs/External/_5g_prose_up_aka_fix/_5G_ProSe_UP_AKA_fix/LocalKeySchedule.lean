@@ -1,4 +1,4 @@
-import External.Shared.Prose.KeyMaterial
+import External.Shared.ProSeAKA.KeyMaterial
 
 namespace UP_5G_Prose_authentication_protocol.LocalKeySchedule
 open Tamarin.Semantics CorpusLarge.Prose CorpusLarge.Prose.Derivation

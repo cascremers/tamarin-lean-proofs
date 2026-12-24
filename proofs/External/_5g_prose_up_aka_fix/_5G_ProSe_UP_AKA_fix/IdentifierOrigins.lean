@@ -1,5 +1,5 @@
-import External.Shared.Prose.IssuedIdentifier
-import External.Shared.Prose.TrafficOrigins
+import External.Shared.ProSeAKA.IssuedIdentifier
+import External.Shared.ProSeAKA.TrafficOrigins
 import External._5g_prose_up_aka_fix._5G_ProSe_UP_AKA_fix.IdentifierAuthentication
 import External._5g_prose_up_aka_fix._5G_ProSe_UP_AKA_fix.RelaySession
 

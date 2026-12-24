@@ -1,4 +1,4 @@
-import External.Shared.Prose.TrafficPolicy
+import External.Shared.ProSeAKA.TrafficPolicy
 import TamarinDyLean.ProtocolProofs.SealedFlow
 
 namespace CorpusLarge.Prose.PrivateIdentifiers

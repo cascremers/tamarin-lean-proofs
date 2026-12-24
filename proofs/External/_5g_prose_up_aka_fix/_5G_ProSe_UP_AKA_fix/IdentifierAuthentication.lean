@@ -1,4 +1,4 @@
-import External.Shared.Prose.AuthenticatorFields
+import External.Shared.ProSeAKA.AuthenticatorFields
 
 namespace UP_5G_Prose_authentication_protocol.IdentifierAuthentication
 open Tamarin.Semantics CorpusLarge.Prose CorpusLarge.Prose.Derivation ConstructorOccurrence Exposure

@@ -1,4 +1,4 @@
-import External.Shared.Prose.PrivateIdentifiers
+import External.Shared.ProSeAKA.PrivateIdentifiers
 
 namespace CorpusLarge.Prose.PrivateIdentifiers
 open Tamarin.Semantics SealedExposure Derivation Exposure

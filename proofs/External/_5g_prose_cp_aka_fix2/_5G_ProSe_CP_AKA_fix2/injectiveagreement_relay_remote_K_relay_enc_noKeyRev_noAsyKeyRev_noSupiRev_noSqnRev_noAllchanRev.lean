@@ -1,4 +1,4 @@
-import External.Shared.Prose.InjectivePeerAgreement
+import External.Shared.ProSeAKA.InjectivePeerAgreement
 
 namespace CP_5G_Prose_authentication_protocol.injectiveagreement_relay_remote_K_relay_enc_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev
 open Tamarin.Semantics CorpusLarge.Prose

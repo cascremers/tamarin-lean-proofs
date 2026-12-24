@@ -1,4 +1,4 @@
-import External.Shared.Prose.KeyMaterial
+import External.Shared.ProSeAKA.KeyMaterial
 
 namespace CorpusLarge.Prose.Derivation
 open Tamarin.Semantics ConstructorOccurrence Exposure

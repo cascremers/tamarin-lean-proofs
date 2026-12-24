@@ -1,4 +1,4 @@
-import External.Shared.Prose.DerivedSecrecy
+import External.Shared.ProSeAKA.DerivedSecrecy
 
 namespace UP_5G_Prose_authentication_protocol.SubscriberSecrecy
 open Tamarin.Semantics CorpusLarge.Prose CorpusLarge.Prose.Derivation CorpusLarge.Prose.AgreementEvents

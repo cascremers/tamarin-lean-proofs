@@ -1,4 +1,4 @@
-import External.Shared.Prose.AuthenticatorFields
+import External.Shared.ProSeAKA.AuthenticatorFields
 import External._5g_prose_cp_aka_fix2._5G_ProSe_CP_AKA_fix2.AuthenticationResponse
 
 namespace CP_5G_Prose_authentication_protocol.EapAuthenticators

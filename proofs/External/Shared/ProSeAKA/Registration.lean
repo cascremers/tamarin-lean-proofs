@@ -1,4 +1,4 @@
-import External.Shared.Prose.CryptoFields
+import External.Shared.ProSeAKA.CryptoFields
 
 namespace CorpusLarge.Prose
 open Tamarin.Semantics

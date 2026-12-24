@@ -1,4 +1,4 @@
-import External.Shared.Prose.DerivedSecrecy
+import External.Shared.ProSeAKA.DerivedSecrecy
 import TamarinDyLean.ProtocolProofs.ScheduledOrigins
 
 namespace CorpusLarge.Prose

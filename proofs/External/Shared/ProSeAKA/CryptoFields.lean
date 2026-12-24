@@ -1,4 +1,4 @@
-import External.Shared.Prose.SubscriberKeys
+import External.Shared.ProSeAKA.SubscriberKeys
 import TamarinDyLean.ProtocolProofs.ConstructorFields
 
 namespace CorpusLarge.Prose

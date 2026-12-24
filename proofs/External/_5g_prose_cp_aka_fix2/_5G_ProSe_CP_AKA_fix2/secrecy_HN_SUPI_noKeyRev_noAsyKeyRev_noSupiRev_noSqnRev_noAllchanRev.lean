@@ -1,4 +1,4 @@
-import External.Shared.Prose.SubscriberIdentifier
+import External.Shared.ProSeAKA.SubscriberIdentifier
 
 namespace CP_5G_Prose_authentication_protocol.secrecy_HN_SUPI_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev
 open Tamarin.Semantics CorpusLarge.Prose Derivation PrivateIdentifiers

@@ -1,4 +1,4 @@
-import External.Shared.Prose.CompletionSignals
+import External.Shared.ProSeAKA.CompletionSignals
 import TamarinDyLean.ProtocolProofs.LinearStages
 
 namespace CorpusLarge.Prose.SinglePacket

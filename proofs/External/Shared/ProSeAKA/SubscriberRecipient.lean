@@ -1,4 +1,4 @@
-import External.Shared.Prose.HomeDecryptionKey
+import External.Shared.ProSeAKA.HomeDecryptionKey
 
 namespace CorpusLarge.Prose.PrivateIdentifiers
 open Tamarin.Semantics ConstructorOccurrence Derivation

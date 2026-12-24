@@ -1,5 +1,5 @@
-import External.Shared.Prose.TrafficKeys
-import External.Shared.Prose.SubscriberDisclosure
+import External.Shared.ProSeAKA.TrafficKeys
+import External.Shared.ProSeAKA.SubscriberDisclosure
 
 namespace CorpusLarge.Prose.Derivation
 open Tamarin.Semantics ConstructorOccurrence

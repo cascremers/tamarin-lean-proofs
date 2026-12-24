@@ -1,4 +1,4 @@
-import External.Shared.Prose.HomeAgreement
+import External.Shared.ProSeAKA.HomeAgreement
 
 namespace CP_5G_Prose_authentication_protocol.noninjectiveagreement_HN_remote_RSC_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev
 open Tamarin.Semantics CorpusLarge.Prose

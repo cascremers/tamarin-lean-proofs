@@ -1,4 +1,4 @@
-import External.Shared.Prose.Registration
+import External.Shared.ProSeAKA.Registration
 
 namespace CP_5G_Prose_authentication_protocol.AuthenticationResponse
 open Tamarin.Semantics ConstructorOccurrence Exposure
