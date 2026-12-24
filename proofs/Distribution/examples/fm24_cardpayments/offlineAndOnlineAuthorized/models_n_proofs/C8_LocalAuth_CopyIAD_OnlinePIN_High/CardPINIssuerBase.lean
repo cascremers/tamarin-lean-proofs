@@ -1,4 +1,4 @@
 import Distribution.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_LocalAuth_CopyIAD_OnlinePIN_High.ReplayModel
-import Distribution.examples.fm24_cardpayments.Shared.CardOnlineIssuerProofCommands
+import Distribution.examples.fm24_cardpayments.Shared.Issuer.CardOnlineIssuerProofCommands
 
 run_cmd CardOnlineIssuerProofCommands.check "C8_LocalAuth_CopyIAD_OnlinePIN_High"

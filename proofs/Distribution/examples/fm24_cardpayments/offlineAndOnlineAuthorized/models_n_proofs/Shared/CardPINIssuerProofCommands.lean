@@ -1,5 +1,5 @@
 import ProofReuse.CardPayments.PIN
-import Distribution.examples.fm24_cardpayments.Shared.CardOnlineIssuerProofCommands
+import Distribution.examples.fm24_cardpayments.Shared.Issuer.CardOnlineIssuerProofCommands
 
 namespace CardPINIssuerProofCommands
 open Lean Elab Command

@@ -1,5 +1,5 @@
 import Distribution.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_NoLocalAuth_CopyIAD_NoCVM_Low.ReplayModel
-import Distribution.examples.fm24_cardpayments.Shared.CardAttack
+import Distribution.examples.fm24_cardpayments.Shared.Transactions.CardAttack
 
 set_option tamarin.corpusLemmas true
 set_option maxRecDepth 8192

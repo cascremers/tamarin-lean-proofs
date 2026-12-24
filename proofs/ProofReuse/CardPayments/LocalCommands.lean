@@ -1,4 +1,4 @@
-import Distribution.examples.fm24_cardpayments.Shared.CardAuthenticationProofCommands
+import Distribution.examples.fm24_cardpayments.Shared.Authentication.CardAuthenticationProofCommands
 import TamarinDyLean.ProtocolProofs.VerifiedSignature
 import TamarinDyLean.ProtocolProofs.SignatureExecution
 import TamarinDyLean.ProtocolProofs.AllocationConclusion
@@ -7,19 +7,19 @@ namespace CardLocalProofCommands
 open Lean Elab Command
 
 private def modules : List (String × String) := [
-  ("CardLocalCredentials.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/CardLocalCredentials.lean"),
-  ("CardCertificateOrigins.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/CardCertificateOrigins.lean"),
-  ("CardLocalCertificates.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/CardLocalCertificates.lean"),
-  ("CardLocalPointModel.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/CardLocalPointModel.lean"),
-  ("CardLocalPointFlow.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/CardLocalPointFlow.lean"),
-  ("CardLocalKeyProtection.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/CardLocalKeyProtection.lean"),
-  ("CardLocalSessionKey.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/CardLocalSessionKey.lean"),
-  ("CardLocalTerminalKey.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/CardLocalTerminalKey.lean"),
-  ("CardLocalResponseFields.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/CardLocalResponseFields.lean"),
-  ("CardLocalResponseOrigin.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/CardLocalResponseOrigin.lean"),
-  ("CardLocalReceipt.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/CardLocalReceipt.lean"),
-  ("CardLocalPayment.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/CardLocalPayment.lean"),
-  ("CardLocalApproval.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/CardLocalApproval.lean")]
+  ("CardLocalCredentials.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/Authentication/CardLocalCredentials.lean"),
+  ("CardCertificateOrigins.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/Authentication/CardCertificateOrigins.lean"),
+  ("CardLocalCertificates.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/Authentication/CardLocalCertificates.lean"),
+  ("CardLocalPointModel.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/KeyProtection/CardLocalPointModel.lean"),
+  ("CardLocalPointFlow.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/KeyProtection/CardLocalPointFlow.lean"),
+  ("CardLocalKeyProtection.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/KeyProtection/CardLocalKeyProtection.lean"),
+  ("CardLocalSessionKey.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/KeyProtection/CardLocalSessionKey.lean"),
+  ("CardLocalTerminalKey.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/Terminal/CardLocalTerminalKey.lean"),
+  ("CardLocalResponseFields.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/Terminal/CardLocalResponseFields.lean"),
+  ("CardLocalResponseOrigin.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/Terminal/CardLocalResponseOrigin.lean"),
+  ("CardLocalReceipt.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/Transactions/CardLocalReceipt.lean"),
+  ("CardLocalPayment.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/Transactions/CardLocalPayment.lean"),
+  ("CardLocalApproval.lean",include_str "../../Distribution/examples/fm24_cardpayments/Shared/Transactions/CardLocalApproval.lean")]
 
 /-- Independently check the local authentication argument against this source
 theory's actual rules, equational theory, and online or offline acceptance rule. -/

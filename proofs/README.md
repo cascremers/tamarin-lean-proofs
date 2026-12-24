@@ -129,6 +129,7 @@ Start in the study directory for the indexed result. A local `Shared/` directory
 | Family | Shared mathematical material | How other studies use it |
 | --- | --- | --- |
 | Chaum | [Minting model](Distribution/Shared/Chaum/Minting.lean) | [Commands](ProofReuse/Chaum/Commands.lean) read the [model and proof](ProofReuse/Chaum/Minting.lean). |
+| Card payments | [Issuer](Distribution/examples/fm24_cardpayments/Shared/Issuer/), [terminal](Distribution/examples/fm24_cardpayments/Shared/Terminal/), [authentication](Distribution/examples/fm24_cardpayments/Shared/Authentication/), [key protection](Distribution/examples/fm24_cardpayments/Shared/KeyProtection/), [cryptograms](Distribution/examples/fm24_cardpayments/Shared/Cryptograms/), [transactions](Distribution/examples/fm24_cardpayments/Shared/Transactions/) and [relay](Distribution/examples/fm24_cardpayments/Shared/Relay/) | [Proof commands](ProofReuse/CardPayments/) read the sources needed for each configuration. |
 | LAK06 | [Agreement proofs](Distribution/Shared/LAK06/) | [Reuse helpers](ProofReuse/LAK06/) select declarations for the stateful and printed variants. |
 | POIDC | [Code flow](Distribution/Shared/POIDC/CodeFlow/), [pairwise login](Distribution/Shared/POIDC/PairwiseLogin/) and [private login](Distribution/Shared/POIDC/PrivateLogin/) | [Login helpers](ProofReuse/POIDC/) adapt the shared proofs to different presentations of the protocol. |
 | RFID | [Challenge ordering](Distribution/Shared/RFID/ChallengeOrder.lean) | Studies import the lemma directly. |

@@ -1,5 +1,5 @@
 import Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_LocalAuth_CopyIAD_NoCVM_Low.ReplayModel
-import Distribution.examples.fm24_cardpayments.Shared.CardOnlineIssuerFlow
+import Distribution.examples.fm24_cardpayments.Shared.Issuer.CardOnlineIssuerFlow
 
 namespace C8_LocalAuth_CopyIAD_NoCVM_Low
 open Tamarin.Semantics

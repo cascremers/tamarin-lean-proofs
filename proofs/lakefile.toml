@@ -132,20 +132,31 @@ name = "ProofReuse_AndrewRPC_Secrecy"
 roots = ["ProofReuse.AndrewRPC.Secrecy"]
 needs = ["ProofReuse_AndrewRPC_Secrecy_input1"]
 
-[[input_dir]]
+[[input_file]]
 name = "ProofReuse_CardPayments_AuthenticationProofInputs_input1"
-path = "Distribution/examples/fm24_cardpayments/Shared"
+path = "Distribution/examples/fm24_cardpayments/Shared/Authentication/CardAgreementOrigins.lean"
 text = true
-filter = { fileName = ["CardAgreementOrigins.lean", "CardCryptogramMasterKey.lean", "CardCryptogramOrigins.lean", "CardCryptogramRegistration.lean", "CardCryptogramTransactions.lean", "CardIssuerAgreement.lean", "CardIssuerCommitOrigin.lean", "CardIssuerInjectivity.lean", "CardIssuerRequestHistory.lean"] }
+
+[[input_dir]]
+name = "ProofReuse_CardPayments_AuthenticationProofInputs_input2"
+path = "Distribution/examples/fm24_cardpayments/Shared/Cryptograms"
+text = true
+filter = { fileName = ["CardCryptogramMasterKey.lean", "CardCryptogramOrigins.lean", "CardCryptogramRegistration.lean", "CardCryptogramTransactions.lean"] }
+
+[[input_dir]]
+name = "ProofReuse_CardPayments_AuthenticationProofInputs_input3"
+path = "Distribution/examples/fm24_cardpayments/Shared/Issuer"
+text = true
+filter = { fileName = ["CardIssuerAgreement.lean", "CardIssuerCommitOrigin.lean", "CardIssuerInjectivity.lean", "CardIssuerRequestHistory.lean"] }
 
 [[lean_lib]]
 name = "ProofReuse_CardPayments_AuthenticationProofInputs"
 roots = ["ProofReuse.CardPayments.AuthenticationProofInputs"]
-needs = ["ProofReuse_CardPayments_AuthenticationProofInputs_input1"]
+needs = ["ProofReuse_CardPayments_AuthenticationProofInputs_input1", "ProofReuse_CardPayments_AuthenticationProofInputs_input2", "ProofReuse_CardPayments_AuthenticationProofInputs_input3"]
 
 [[input_dir]]
 name = "ProofReuse_CardPayments_Issuer_input1"
-path = "Distribution/examples/fm24_cardpayments/Shared"
+path = "Distribution/examples/fm24_cardpayments/Shared/Issuer"
 text = true
 filter = { fileName = ["CardOnlineIssuerAuthorization.lean", "CardOnlineIssuerFlow.lean", "CardOnlineIssuerTerms.lean"] }
 
@@ -156,40 +167,69 @@ needs = ["ProofReuse_CardPayments_Issuer_input1"]
 
 [[input_dir]]
 name = "ProofReuse_CardPayments_LocalAgreementCommands_input1"
-path = "Distribution/examples/fm24_cardpayments/Shared"
+path = "Distribution/examples/fm24_cardpayments/Shared/Authentication"
 text = true
-filter = { fileName = ["CardAgreementOrigins.lean", "CardLocalAgreement.lean", "CardLocalTerminalLinearity.lean", "CardLocalTerminalOrigin.lean", "CardTerminalResponseHistory.lean"] }
+filter = { fileName = ["CardAgreementOrigins.lean", "CardLocalAgreement.lean"] }
+
+[[input_dir]]
+name = "ProofReuse_CardPayments_LocalAgreementCommands_input2"
+path = "Distribution/examples/fm24_cardpayments/Shared/Terminal"
+text = true
+filter = { fileName = ["CardLocalTerminalLinearity.lean", "CardLocalTerminalOrigin.lean", "CardTerminalResponseHistory.lean"] }
 
 [[lean_lib]]
 name = "ProofReuse_CardPayments_LocalAgreementCommands"
 roots = ["ProofReuse.CardPayments.LocalAgreementCommands"]
-needs = ["ProofReuse_CardPayments_LocalAgreementCommands_input1"]
+needs = ["ProofReuse_CardPayments_LocalAgreementCommands_input1", "ProofReuse_CardPayments_LocalAgreementCommands_input2"]
 
 [[input_dir]]
 name = "ProofReuse_CardPayments_LocalCommands_input1"
-path = "Distribution/examples/fm24_cardpayments/Shared"
+path = "Distribution/examples/fm24_cardpayments/Shared/Authentication"
 text = true
-filter = { fileName = ["CardCertificateOrigins.lean", "CardLocalApproval.lean", "CardLocalCertificates.lean", "CardLocalCredentials.lean", "CardLocalKeyProtection.lean", "CardLocalPayment.lean", "CardLocalPointFlow.lean", "CardLocalPointModel.lean", "CardLocalReceipt.lean", "CardLocalResponseFields.lean", "CardLocalResponseOrigin.lean", "CardLocalSessionKey.lean", "CardLocalTerminalKey.lean"] }
+filter = { fileName = ["CardCertificateOrigins.lean", "CardLocalCertificates.lean", "CardLocalCredentials.lean"] }
+
+[[input_dir]]
+name = "ProofReuse_CardPayments_LocalCommands_input2"
+path = "Distribution/examples/fm24_cardpayments/Shared/KeyProtection"
+text = true
+filter = { fileName = ["CardLocalKeyProtection.lean", "CardLocalPointFlow.lean", "CardLocalPointModel.lean", "CardLocalSessionKey.lean"] }
+
+[[input_dir]]
+name = "ProofReuse_CardPayments_LocalCommands_input3"
+path = "Distribution/examples/fm24_cardpayments/Shared/Terminal"
+text = true
+filter = { fileName = ["CardLocalResponseFields.lean", "CardLocalResponseOrigin.lean", "CardLocalTerminalKey.lean"] }
+
+[[input_dir]]
+name = "ProofReuse_CardPayments_LocalCommands_input4"
+path = "Distribution/examples/fm24_cardpayments/Shared/Transactions"
+text = true
+filter = { fileName = ["CardLocalApproval.lean", "CardLocalPayment.lean", "CardLocalReceipt.lean"] }
 
 [[lean_lib]]
 name = "ProofReuse_CardPayments_LocalCommands"
 roots = ["ProofReuse.CardPayments.LocalCommands"]
-needs = ["ProofReuse_CardPayments_LocalCommands_input1"]
+needs = ["ProofReuse_CardPayments_LocalCommands_input1", "ProofReuse_CardPayments_LocalCommands_input2", "ProofReuse_CardPayments_LocalCommands_input3", "ProofReuse_CardPayments_LocalCommands_input4"]
+
+[[input_file]]
+name = "ProofReuse_CardPayments_LocalIssuerCommands_input1"
+path = "Distribution/examples/fm24_cardpayments/Shared/Authentication/CardLocalAuthorities.lean"
+text = true
 
 [[input_dir]]
-name = "ProofReuse_CardPayments_LocalIssuerCommands_input1"
-path = "Distribution/examples/fm24_cardpayments/Shared"
+name = "ProofReuse_CardPayments_LocalIssuerCommands_input2"
+path = "Distribution/examples/fm24_cardpayments/Shared/Issuer"
 text = true
-filter = { fileName = ["CardIssuerInjectivity.lean", "CardLocalAuthorities.lean", "CardLocalIssuerAgreement.lean", "CardLocalIssuerHistory.lean"] }
+filter = { fileName = ["CardIssuerInjectivity.lean", "CardLocalIssuerAgreement.lean", "CardLocalIssuerHistory.lean"] }
 
 [[lean_lib]]
 name = "ProofReuse_CardPayments_LocalIssuerCommands"
 roots = ["ProofReuse.CardPayments.LocalIssuerCommands"]
-needs = ["ProofReuse_CardPayments_LocalIssuerCommands_input1"]
+needs = ["ProofReuse_CardPayments_LocalIssuerCommands_input1", "ProofReuse_CardPayments_LocalIssuerCommands_input2"]
 
 [[input_dir]]
 name = "ProofReuse_CardPayments_LocalRelayCommands_input1"
-path = "Distribution/examples/fm24_cardpayments/Shared"
+path = "Distribution/examples/fm24_cardpayments/Shared/Relay"
 text = true
 filter = { fileName = ["CardLocalRelay.lean", "CardRelayNonceOrder.lean", "CardRelayState.lean"] }
 
@@ -210,7 +250,7 @@ needs = ["ProofReuse_CardPayments_PIN_input1"]
 
 [[input_dir]]
 name = "ProofReuse_CardPayments_RelayCommands_input1"
-path = "Distribution/examples/fm24_cardpayments/Shared"
+path = "Distribution/examples/fm24_cardpayments/Shared/Relay"
 text = true
 filter = { fileName = ["CardRelayHistory.lean", "CardRelayNonceOrder.lean", "CardRelayPhases.lean", "CardRelayState.lean"] }
 
@@ -219,16 +259,21 @@ name = "ProofReuse_CardPayments_RelayCommands"
 roots = ["ProofReuse.CardPayments.RelayCommands"]
 needs = ["ProofReuse_CardPayments_RelayCommands_input1"]
 
-[[input_dir]]
+[[input_file]]
 name = "ProofReuse_CardPayments_TerminalCommands_input1"
-path = "Distribution/examples/fm24_cardpayments/Shared"
+path = "Distribution/examples/fm24_cardpayments/Shared/Authentication/CardOfflinePINRestriction.lean"
 text = true
-filter = { fileName = ["CardOfflinePINRestriction.lean", "CardTerminalAgreement.lean", "CardTerminalCommitOrigin.lean", "CardTerminalInjectivity.lean", "CardTerminalResponseHistory.lean"] }
+
+[[input_dir]]
+name = "ProofReuse_CardPayments_TerminalCommands_input2"
+path = "Distribution/examples/fm24_cardpayments/Shared/Terminal"
+text = true
+filter = { fileName = ["CardTerminalAgreement.lean", "CardTerminalCommitOrigin.lean", "CardTerminalInjectivity.lean", "CardTerminalResponseHistory.lean"] }
 
 [[lean_lib]]
 name = "ProofReuse_CardPayments_TerminalCommands"
 roots = ["ProofReuse.CardPayments.TerminalCommands"]
-needs = ["ProofReuse_CardPayments_TerminalCommands_input1"]
+needs = ["ProofReuse_CardPayments_TerminalCommands_input1", "ProofReuse_CardPayments_TerminalCommands_input2"]
 
 [[lean_lib]]
 name = "ProofReuse_Chaum_Commands"

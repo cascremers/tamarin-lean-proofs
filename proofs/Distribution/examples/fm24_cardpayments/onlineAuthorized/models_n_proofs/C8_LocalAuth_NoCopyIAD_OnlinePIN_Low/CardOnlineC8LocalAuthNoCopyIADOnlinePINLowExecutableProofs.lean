@@ -1,5 +1,5 @@
 import Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_LocalAuth_NoCopyIAD_OnlinePIN_Low.ReplayModel
-import Distribution.examples.fm24_cardpayments.Shared.CardTransaction
+import Distribution.examples.fm24_cardpayments.Shared.Transactions.CardTransaction
 
 set_option tamarin.corpusLemmas true
 

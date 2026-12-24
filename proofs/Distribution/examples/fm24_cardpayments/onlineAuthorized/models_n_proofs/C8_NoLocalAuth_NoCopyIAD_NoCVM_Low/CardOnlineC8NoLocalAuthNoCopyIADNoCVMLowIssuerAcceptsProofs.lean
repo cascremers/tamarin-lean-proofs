@@ -1,5 +1,5 @@
 import Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_NoLocalAuth_NoCopyIAD_NoCVM_Low.ReplayModel
-import Distribution.examples.fm24_cardpayments.Shared.CardOnlineIssuerProofCommands
+import Distribution.examples.fm24_cardpayments.Shared.Issuer.CardOnlineIssuerProofCommands
 
 run_cmd CardOnlineIssuerProofCommands.check "C8_NoLocalAuth_NoCopyIAD_NoCVM_Low"
 

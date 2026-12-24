@@ -1,5 +1,5 @@
 import Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_LocalAuth_CopyIAD_ODCVM_High.ReplayModel
-import Distribution.examples.fm24_cardpayments.Shared.CardAuthenticationProofCommands
+import Distribution.examples.fm24_cardpayments.Shared.Authentication.CardAuthenticationProofCommands
 
 set_option linter.unusedSimpArgs false in
 run_cmd CardAuthenticationProofCommands.check "C8_LocalAuth_CopyIAD_ODCVM_High"
