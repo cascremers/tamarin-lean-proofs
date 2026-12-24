@@ -1,6 +1,5 @@
--- The theory of `corpus-large/usenix23-spdm-preshared-psk-auth/preshared_psk_auth+Auth+Sanity+Secrecy.spthy` for the modules of its replayed lemmas in `Replay/`
--- (spthy2lean replay, D398). Regenerate instead of editing.
-/- The spthy file from `preshared_psk_auth.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+-- The theory of `corpus-large/usenix23-spdm-preshared-psk-auth/preshared_psk_auth+Auth+Sanity+Secrecy.spthy` for the modules of its replayed lemmas in `Replay/`.
+/- The spthy file from `preshared_psk_auth.spthy`, verbatim. -/
 import TamarinDyLean.Replay.Semantics
 
 open Tamarin.DSL

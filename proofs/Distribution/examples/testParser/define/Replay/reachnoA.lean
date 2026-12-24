@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `reachnoA` of `examples/testParser/define.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.testParser.define.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `reachnoA` of `examples/testParser/define.spthy`.
+-- The trace and its checks use `Distribution.examples.testParser.define.ReplayModel`.
 import Distribution.examples.testParser.define.ReplayModel
 
 set_option tamarin.corpusLemmas true

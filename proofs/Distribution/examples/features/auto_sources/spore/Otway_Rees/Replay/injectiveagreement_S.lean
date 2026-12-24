@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `injectiveagreement_S` of `examples/features/auto-sources/spore/Otway-Rees.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.features.auto_sources.spore.Otway_Rees.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `injectiveagreement_S` of `examples/features/auto-sources/spore/Otway-Rees.spthy`.
+-- The trace and its checks use `Distribution.examples.features.auto_sources.spore.Otway_Rees.ReplayModel`.
 import Distribution.examples.features.auto_sources.spore.Otway_Rees.ReplayModel
 
 set_option tamarin.corpusLemmas true

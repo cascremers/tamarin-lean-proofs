@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `resolved1_contract_reachable` of `examples/related_work/StatVerif_ARR_CSF11/StatVerif_GM_Contract_Signing.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.related_work.StatVerif_ARR_CSF11.StatVerif_GM_Contract_Signing.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `resolved1_contract_reachable` of `examples/related_work/StatVerif_ARR_CSF11/StatVerif_GM_Contract_Signing.spthy`.
+-- The trace and its checks use `Distribution.examples.related_work.StatVerif_ARR_CSF11.StatVerif_GM_Contract_Signing.ReplayModel`.
 import Distribution.examples.related_work.StatVerif_ARR_CSF11.StatVerif_GM_Contract_Signing.ReplayModel
 
 set_option tamarin.corpusLemmas true

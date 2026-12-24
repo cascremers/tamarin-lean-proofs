@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `no_commit_after_peer_expiry_R` of `corpus-large/matter-case/case+LKGT.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `External.matter_case.case.Variants.LKGT.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `no_commit_after_peer_expiry_R` of `corpus-large/matter-case/case+LKGT.spthy`.
+-- The trace and its checks use `External.matter_case.case.Variants.LKGT.ReplayModel`.
 import External.matter_case.case.Variants.LKGT.ReplayModel
 
 set_option tamarin.corpusLemmas true

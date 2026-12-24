@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `resolved2_contract_reachable` of `examples/sapic/fast/GJM-contract/contract.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sapic.fast.GJM_contract.contract.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `resolved2_contract_reachable` of `examples/sapic/fast/GJM-contract/contract.spthy`.
+-- The trace and its checks use `Distribution.examples.sapic.fast.GJM_contract.contract.ReplayModel`.
 import Distribution.examples.sapic.fast.GJM_contract.contract.ReplayModel
 
 set_option tamarin.corpusLemmas true

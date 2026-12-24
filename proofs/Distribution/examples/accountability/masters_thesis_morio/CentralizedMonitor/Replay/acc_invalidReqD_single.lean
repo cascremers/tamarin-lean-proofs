@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `acc_invalidReqD_single` of `examples/accountability/masters-thesis-morio/CentralizedMonitor.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.accountability.masters_thesis_morio.CentralizedMonitor.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `acc_invalidReqD_single` of `examples/accountability/masters-thesis-morio/CentralizedMonitor.spthy`.
+-- The trace and its checks use `Distribution.examples.accountability.masters_thesis_morio.CentralizedMonitor.ReplayModel`.
 import Distribution.examples.accountability.masters_thesis_morio.CentralizedMonitor.ReplayModel
 
 set_option tamarin.corpusLemmas true

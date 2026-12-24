@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `functional_env2` of `examples/csf18-alethea/alethea_selectionphase_malS.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.csf18_alethea.alethea_selectionphase_malS.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `functional_env2` of `examples/csf18-alethea/alethea_selectionphase_malS.spthy`.
+-- The trace and its checks use `Distribution.examples.csf18_alethea.alethea_selectionphase_malS.ReplayModel`.
 import Distribution.examples.csf18_alethea.alethea_selectionphase_malS.ReplayModel
 
 set_option tamarin.corpusLemmas true

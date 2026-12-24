@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `create_2_participants` of `examples/sp14/group_joux+executable+generationtest.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sp14.group_joux.Variants.executable_generationtest.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `create_2_participants` of `examples/sp14/group_joux+executable+generationtest.spthy`.
+-- The trace and its checks use `Distribution.examples.sp14.group_joux.Variants.executable_generationtest.ReplayModel`.
 import Distribution.examples.sp14.group_joux.Variants.executable_generationtest.ReplayModel
 
 set_option tamarin.corpusLemmas true

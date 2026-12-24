@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `annotated_variant_reachable` of `examples/regression/trace/soundness-manual-variants-complete.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.regression.trace.soundness_manual_variants_complete.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `annotated_variant_reachable` of `examples/regression/trace/soundness-manual-variants-complete.spthy`.
+-- The trace and its checks use `Distribution.examples.regression.trace.soundness_manual_variants_complete.ReplayModel`.
 import Distribution.examples.regression.trace.soundness_manual_variants_complete.ReplayModel
 
 set_option tamarin.corpusLemmas true

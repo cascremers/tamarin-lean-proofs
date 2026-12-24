@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `Honest_Revoked_Known_Reachable` of `examples/sapic/manual-proofs/MoedersheimWebService/set-abstr-lookup-sanity.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sapic.manual_proofs.MoedersheimWebService.set_abstr_lookup_sanity.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `Honest_Revoked_Known_Reachable` of `examples/sapic/manual-proofs/MoedersheimWebService/set-abstr-lookup-sanity.spthy`.
+-- The trace and its checks use `Distribution.examples.sapic.manual_proofs.MoedersheimWebService.set_abstr_lookup_sanity.ReplayModel`.
 import Distribution.examples.sapic.manual_proofs.MoedersheimWebService.set_abstr_lookup_sanity.ReplayModel
 
 set_option tamarin.corpusLemmas true

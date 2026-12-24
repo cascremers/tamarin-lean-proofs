@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `key_secrecy_PFS` of `examples/ake/bilinear/RYY_PFS.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.ake.bilinear.RYY_PFS.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `key_secrecy_PFS` of `examples/ake/bilinear/RYY_PFS.spthy`.
+-- The trace and its checks use `Distribution.examples.ake.bilinear.RYY_PFS.ReplayModel`.
 import Distribution.examples.ake.bilinear.RYY_PFS.ReplayModel
 
 set_option tamarin.corpusLemmas true

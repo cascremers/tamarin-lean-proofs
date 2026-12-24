@@ -1,6 +1,5 @@
--- The theory of `examples/ccs18-5G/5G-AKA-nonBindingChannel/proofs/5G_aka_attack_injectiveagreement_seaf_hss_kseaf_keyConf_noChanRev_noSqnRev_noSupiRev_noAsyKeyRev.spthy` for the modules of its replayed lemmas in `Replay/`
--- (spthy2lean replay, D398). Regenerate instead of editing.
-/- The spthy file from `5G_aka_attack_injectiveagreement_seaf_hss_kseaf_keyConf_noChanRev_noSqnRev_noSupiRev_noAsyKeyRev.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+-- The theory of `examples/ccs18-5G/5G-AKA-nonBindingChannel/proofs/5G_aka_attack_injectiveagreement_seaf_hss_kseaf_keyConf_noChanRev_noSqnRev_noSupiRev_noAsyKeyRev.spthy` for the modules of its replayed lemmas in `Replay/`.
+/- The spthy file from `5G_aka_attack_injectiveagreement_seaf_hss_kseaf_keyConf_noChanRev_noSqnRev_noSupiRev_noAsyKeyRev.spthy`, verbatim. -/
 import TamarinDyLean.Replay.Semantics
 
 open Tamarin.DSL

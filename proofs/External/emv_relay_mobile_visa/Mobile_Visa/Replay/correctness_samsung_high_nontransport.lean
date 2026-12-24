@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `correctness_samsung_high_nontransport` of `corpus-large/emv-relay-mobile-visa/Mobile_Visa.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `External.emv_relay_mobile_visa.Mobile_Visa.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `correctness_samsung_high_nontransport` of `corpus-large/emv-relay-mobile-visa/Mobile_Visa.spthy`.
+-- The trace and its checks use `External.emv_relay_mobile_visa.Mobile_Visa.ReplayModel`.
 import External.emv_relay_mobile_visa.Mobile_Visa.ReplayModel
 
 set_option tamarin.corpusLemmas true

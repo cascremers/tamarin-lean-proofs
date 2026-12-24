@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `power_neutral_exists` of `examples/regression/trace/dh-products-in-exponents.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.regression.trace.dh_products_in_exponents.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `power_neutral_exists` of `examples/regression/trace/dh-products-in-exponents.spthy`.
+-- The trace and its checks use `Distribution.examples.regression.trace.dh_products_in_exponents.ReplayModel`.
 import Distribution.examples.regression.trace.dh_products_in_exponents.ReplayModel
 
 set_option tamarin.corpusLemmas true

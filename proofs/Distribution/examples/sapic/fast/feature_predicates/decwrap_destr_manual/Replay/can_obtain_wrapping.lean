@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `can_obtain_wrapping` of `examples/sapic/fast/feature-predicates/decwrap-destr-manual.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sapic.fast.feature_predicates.decwrap_destr_manual.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `can_obtain_wrapping` of `examples/sapic/fast/feature-predicates/decwrap-destr-manual.spthy`.
+-- The trace and its checks use `Distribution.examples.sapic.fast.feature_predicates.decwrap_destr_manual.ReplayModel`.
 import Distribution.examples.sapic.fast.feature_predicates.decwrap_destr_manual.ReplayModel
 
 set_option tamarin.corpusLemmas true

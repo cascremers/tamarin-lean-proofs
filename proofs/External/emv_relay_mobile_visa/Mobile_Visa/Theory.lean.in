@@ -1,4 +1,4 @@
-/- The spthy file from `Mobile_Visa.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `Mobile_Visa.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

@@ -1,6 +1,5 @@
--- The theory of `examples/fm24-cardpayments/onlineAuthorized/models-n-proofs/C8_LocalAuth_NoCopyIAD_OnlinePIN_Low.spthy` for the modules of its replayed lemmas in `Replay/`
--- (spthy2lean replay, D398). Regenerate instead of editing.
-/- The spthy file from `C8_LocalAuth_NoCopyIAD_OnlinePIN_Low.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+-- The theory of `examples/fm24-cardpayments/onlineAuthorized/models-n-proofs/C8_LocalAuth_NoCopyIAD_OnlinePIN_Low.spthy` for the modules of its replayed lemmas in `Replay/`.
+/- The spthy file from `C8_LocalAuth_NoCopyIAD_OnlinePIN_Low.spthy`, verbatim. -/
 import TamarinDyLean.Replay.Semantics
 
 open Tamarin.DSL

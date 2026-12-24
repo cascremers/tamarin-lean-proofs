@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `sanity2` of `examples/sapic/slow/NSL/nsl-no_as-untagged.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sapic.slow.NSL.nsl_no_as_untagged.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `sanity2` of `examples/sapic/slow/NSL/nsl-no_as-untagged.spthy`.
+-- The trace and its checks use `Distribution.examples.sapic.slow.NSL.nsl_no_as_untagged.ReplayModel`.
 import Distribution.examples.sapic.slow.NSL.nsl_no_as_untagged.ReplayModel
 
 set_option tamarin.corpusLemmas true

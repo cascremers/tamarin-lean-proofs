@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `executable` of `manual/code/auth-signing-simple.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.manual.code.auth_signing_simple.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `executable` of `manual/code/auth-signing-simple.spthy`.
+-- The trace and its checks use `Distribution.manual.code.auth_signing_simple.ReplayModel`.
 import Distribution.manual.code.auth_signing_simple.ReplayModel
 
 set_option tamarin.corpusLemmas true

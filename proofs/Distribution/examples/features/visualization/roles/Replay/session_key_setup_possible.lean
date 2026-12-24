@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `session_key_setup_possible` of `examples/features/visualization/roles.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.features.visualization.roles.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `session_key_setup_possible` of `examples/features/visualization/roles.spthy`.
+-- The trace and its checks use `Distribution.examples.features.visualization.roles.ReplayModel`.
 import Distribution.examples.features.visualization.roles.ReplayModel
 
 set_option tamarin.corpusLemmas true

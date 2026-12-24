@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `message_authentication` of `manual/code/ChannelExample_conf.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.manual.code.ChannelExample_conf.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `message_authentication` of `manual/code/ChannelExample_conf.spthy`.
+-- The trace and its checks use `Distribution.manual.code.ChannelExample_conf.ReplayModel`.
 import Distribution.manual.code.ChannelExample_conf.ReplayModel
 
 set_option tamarin.corpusLemmas true

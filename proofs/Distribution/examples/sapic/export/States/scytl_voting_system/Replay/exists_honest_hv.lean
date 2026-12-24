@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `exists_honest_hv` of `examples/sapic/export/States/scytl-voting-system.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sapic.export.States.scytl_voting_system.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `exists_honest_hv` of `examples/sapic/export/States/scytl-voting-system.spthy`.
+-- The trace and its checks use `Distribution.examples.sapic.export.States.scytl_voting_system.ReplayModel`.
 import Distribution.examples.sapic.export.States.scytl_voting_system.ReplayModel
 
 set_option tamarin.corpusLemmas true

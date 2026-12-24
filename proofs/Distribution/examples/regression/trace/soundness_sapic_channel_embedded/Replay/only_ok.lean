@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `only_ok` of `examples/regression/trace/soundness-sapic-channel-embedded.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.regression.trace.soundness_sapic_channel_embedded.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `only_ok` of `examples/regression/trace/soundness-sapic-channel-embedded.spthy`.
+-- The trace and its checks use `Distribution.examples.regression.trace.soundness_sapic_channel_embedded.ReplayModel`.
 import Distribution.examples.regression.trace.soundness_sapic_channel_embedded.ReplayModel
 
 set_option tamarin.corpusLemmas true

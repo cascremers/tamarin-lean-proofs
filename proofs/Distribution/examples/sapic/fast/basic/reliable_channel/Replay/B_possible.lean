@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `B_possible` of `examples/sapic/fast/basic/reliable-channel.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sapic.fast.basic.reliable_channel.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `B_possible` of `examples/sapic/fast/basic/reliable-channel.spthy`.
+-- The trace and its checks use `Distribution.examples.sapic.fast.basic.reliable_channel.ReplayModel`.
 import Distribution.examples.sapic.fast.basic.reliable_channel.ReplayModel
 
 set_option tamarin.corpusLemmas true

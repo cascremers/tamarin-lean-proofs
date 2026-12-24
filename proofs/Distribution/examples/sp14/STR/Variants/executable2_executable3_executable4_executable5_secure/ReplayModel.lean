@@ -1,6 +1,5 @@
--- The theory of `examples/sp14/STR+executable2+executable3+executable4+executable5+secure.spthy` for the modules of its replayed lemmas in `Replay/`
--- (spthy2lean replay, D398). Regenerate instead of editing.
-/- The spthy file from `STR.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+-- The theory of `examples/sp14/STR+executable2+executable3+executable4+executable5+secure.spthy` for the modules of its replayed lemmas in `Replay/`.
+/- The spthy file from `STR.spthy`, verbatim. -/
 import TamarinDyLean.Replay.Semantics
 
 open Tamarin.DSL

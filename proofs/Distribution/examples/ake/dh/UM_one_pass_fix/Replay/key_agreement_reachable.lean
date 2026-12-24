@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `key_agreement_reachable` of `examples/ake/dh/UM_one_pass_fix.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.ake.dh.UM_one_pass_fix.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `key_agreement_reachable` of `examples/ake/dh/UM_one_pass_fix.spthy`.
+-- The trace and its checks use `Distribution.examples.ake.dh.UM_one_pass_fix.ReplayModel`.
 import Distribution.examples.ake.dh.UM_one_pass_fix.ReplayModel
 
 set_option tamarin.corpusLemmas true

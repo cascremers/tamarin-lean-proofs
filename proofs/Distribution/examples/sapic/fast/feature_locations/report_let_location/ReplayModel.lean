@@ -1,6 +1,5 @@
--- The theory of `examples/sapic/fast/feature-locations/report_let_location.spthy` for the modules of its replayed lemmas in `Replay/`
--- (spthy2lean replay, D398). Regenerate instead of editing.
-/- The spthy file from `report_let_location.msr.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+-- The theory of `examples/sapic/fast/feature-locations/report_let_location.spthy` for the modules of its replayed lemmas in `Replay/`.
+/- The spthy file from `report_let_location.msr.spthy`, verbatim. -/
 import TamarinDyLean.Replay.Semantics
 
 open Tamarin.DSL

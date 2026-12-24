@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `Client_session_key_honest_setup` of `examples/features/macros/MacroExample.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.features.macros.MacroExample.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `Client_session_key_honest_setup` of `examples/features/macros/MacroExample.spthy`.
+-- The trace and its checks use `Distribution.examples.features.macros.MacroExample.ReplayModel`.
 import Distribution.examples.features.macros.MacroExample.ReplayModel
 
 set_option tamarin.corpusLemmas true

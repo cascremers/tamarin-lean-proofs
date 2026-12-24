@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `session_key_setup_possible` of `examples/features/auto-sources/tamarin-repo/classic/NSPK3.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.features.auto_sources.tamarin_repo.classic.NSPK3.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `session_key_setup_possible` of `examples/features/auto-sources/tamarin-repo/classic/NSPK3.spthy`.
+-- The trace and its checks use `Distribution.examples.features.auto_sources.tamarin_repo.classic.NSPK3.ReplayModel`.
 import Distribution.examples.features.auto_sources.tamarin_repo.classic.NSPK3.ReplayModel
 
 set_option tamarin.corpusLemmas true

@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `B_possible` of `examples/sapic/fast/feature-progress/mini9.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sapic.fast.feature_progress.mini9.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `B_possible` of `examples/sapic/fast/feature-progress/mini9.spthy`.
+-- The trace and its checks use `Distribution.examples.sapic.fast.feature_progress.mini9.ReplayModel`.
 import Distribution.examples.sapic.fast.feature_progress.mini9.ReplayModel
 
 set_option tamarin.corpusLemmas true

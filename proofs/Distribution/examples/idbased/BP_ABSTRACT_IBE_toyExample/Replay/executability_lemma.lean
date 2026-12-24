@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `executability_lemma` of `examples/idbased/BP_ABSTRACT_IBE_toyExample.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.idbased.BP_ABSTRACT_IBE_toyExample.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `executability_lemma` of `examples/idbased/BP_ABSTRACT_IBE_toyExample.spthy`.
+-- The trace and its checks use `Distribution.examples.idbased.BP_ABSTRACT_IBE_toyExample.ReplayModel`.
 import Distribution.examples.idbased.BP_ABSTRACT_IBE_toyExample.ReplayModel
 
 set_option tamarin.corpusLemmas true

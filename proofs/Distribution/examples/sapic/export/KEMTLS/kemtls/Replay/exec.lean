@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `exec` of `examples/sapic/export/KEMTLS/kemtls.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sapic.export.KEMTLS.kemtls.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `exec` of `examples/sapic/export/KEMTLS/kemtls.spthy`.
+-- The trace and its checks use `Distribution.examples.sapic.export.KEMTLS.kemtls.ReplayModel`.
 import Distribution.examples.sapic.export.KEMTLS.kemtls.ReplayModel
 
 set_option tamarin.corpusLemmas true

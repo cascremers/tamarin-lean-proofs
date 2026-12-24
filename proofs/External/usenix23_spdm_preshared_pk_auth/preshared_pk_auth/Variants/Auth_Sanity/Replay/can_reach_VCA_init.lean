@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `can_reach_VCA_init` of `corpus-large/usenix23-spdm-preshared-pk-auth/preshared_pk_auth+Auth+Sanity.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `External.usenix23_spdm_preshared_pk_auth.preshared_pk_auth.Variants.Auth_Sanity.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `can_reach_VCA_init` of `corpus-large/usenix23-spdm-preshared-pk-auth/preshared_pk_auth+Auth+Sanity.spthy`.
+-- The trace and its checks use `External.usenix23_spdm_preshared_pk_auth.preshared_pk_auth.Variants.Auth_Sanity.ReplayModel`.
 import External.usenix23_spdm_preshared_pk_auth.preshared_pk_auth.Variants.Auth_Sanity.ReplayModel
 
 set_option tamarin.corpusLemmas true

@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `Secrecy_wrt_sesskRev_and_ltk_rev_Initiator` of `examples/experiments/MTI_C0.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.experiments.MTI_C0.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `Secrecy_wrt_sesskRev_and_ltk_rev_Initiator` of `examples/experiments/MTI_C0.spthy`.
+-- The trace and its checks use `Distribution.examples.experiments.MTI_C0.ReplayModel`.
 import Distribution.examples.experiments.MTI_C0.ReplayModel
 
 set_option tamarin.corpusLemmas true

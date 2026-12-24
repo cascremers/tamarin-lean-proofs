@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `collapsed_disjunction_reachable` of `examples/regression/trace/guarded-connectives.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.regression.trace.guarded_connectives.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `collapsed_disjunction_reachable` of `examples/regression/trace/guarded-connectives.spthy`.
+-- The trace and its checks use `Distribution.examples.regression.trace.guarded_connectives.ReplayModel`.
 import Distribution.examples.regression.trace.guarded_connectives.ReplayModel
 
 set_option tamarin.corpusLemmas true

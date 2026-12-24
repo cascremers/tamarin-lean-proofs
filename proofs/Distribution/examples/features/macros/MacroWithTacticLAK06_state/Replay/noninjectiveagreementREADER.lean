@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `noninjectiveagreementREADER` of `examples/features/macros/MacroWithTacticLAK06_state.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.features.macros.MacroWithTacticLAK06_state.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `noninjectiveagreementREADER` of `examples/features/macros/MacroWithTacticLAK06_state.spthy`.
+-- The trace and its checks use `Distribution.examples.features.macros.MacroWithTacticLAK06_state.ReplayModel`.
 import Distribution.examples.features.macros.MacroWithTacticLAK06_state.ReplayModel
 
 set_option tamarin.corpusLemmas true

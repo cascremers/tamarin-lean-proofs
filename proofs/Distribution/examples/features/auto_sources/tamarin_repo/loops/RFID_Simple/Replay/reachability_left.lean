@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `reachability_left` of `examples/features/auto-sources/tamarin-repo/loops/RFID_Simple.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.features.auto_sources.tamarin_repo.loops.RFID_Simple.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `reachability_left` of `examples/features/auto-sources/tamarin-repo/loops/RFID_Simple.spthy`.
+-- The trace and its checks use `Distribution.examples.features.auto_sources.tamarin_repo.loops.RFID_Simple.ReplayModel`.
 import Distribution.examples.features.auto_sources.tamarin_repo.loops.RFID_Simple.ReplayModel
 
 set_option tamarin.corpusLemmas true

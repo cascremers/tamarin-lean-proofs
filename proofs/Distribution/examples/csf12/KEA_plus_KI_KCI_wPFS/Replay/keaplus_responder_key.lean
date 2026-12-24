@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `keaplus_responder_key` of `examples/csf12/KEA_plus_KI_KCI_wPFS.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.csf12.KEA_plus_KI_KCI_wPFS.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `keaplus_responder_key` of `examples/csf12/KEA_plus_KI_KCI_wPFS.spthy`.
+-- The trace and its checks use `Distribution.examples.csf12.KEA_plus_KI_KCI_wPFS.ReplayModel`.
 import Distribution.examples.csf12.KEA_plus_KI_KCI_wPFS.ReplayModel
 
 set_option tamarin.corpusLemmas true

@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `indivVerif_HE2` of `examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/aletheaD_vot_HE_SmHh.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `indivVerif_HE2` of `examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/aletheaD_vot_HE_SmHh.spthy`.
+-- The trace and its checks use `Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh.ReplayModel`.
 import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh.ReplayModel
 
 set_option tamarin.corpusLemmas true

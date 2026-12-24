@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `secrecybroken` of `examples/features/xor/basicfunctionality/xor-basic.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.features.xor.basicfunctionality.xor_basic.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `secrecybroken` of `examples/features/xor/basicfunctionality/xor-basic.spthy`.
+-- The trace and its checks use `Distribution.examples.features.xor.basicfunctionality.xor_basic.ReplayModel`.
 import Distribution.examples.features.xor.basicfunctionality.xor_basic.ReplayModel
 
 set_option tamarin.corpusLemmas true

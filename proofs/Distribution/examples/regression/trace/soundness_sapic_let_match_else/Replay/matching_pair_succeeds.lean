@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `matching_pair_succeeds` of `examples/regression/trace/soundness-sapic-let-match-else.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.regression.trace.soundness_sapic_let_match_else.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `matching_pair_succeeds` of `examples/regression/trace/soundness-sapic-let-match-else.spthy`.
+-- The trace and its checks use `Distribution.examples.regression.trace.soundness_sapic_let_match_else.ReplayModel`.
 import Distribution.examples.regression.trace.soundness_sapic_let_match_else.ReplayModel
 
 set_option tamarin.corpusLemmas true

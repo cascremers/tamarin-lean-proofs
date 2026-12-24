@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `legPINio_legPINo_functional` of `examples/esorics23-bluetooth/models/bredr+LegPINioLegPINo.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINioLegPINo.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `legPINio_legPINo_functional` of `examples/esorics23-bluetooth/models/bredr+LegPINioLegPINo.spthy`.
+-- The trace and its checks use `Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINioLegPINo.ReplayModel`.
 import Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINioLegPINo.ReplayModel
 
 set_option tamarin.corpusLemmas true

@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `wellformedness_test` of `examples/fm24-cardpayments/onlineAuthorized/C8.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.fm24_cardpayments.onlineAuthorized.C8.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `wellformedness_test` of `examples/fm24-cardpayments/onlineAuthorized/C8.spthy`.
+-- The trace and its checks use `Distribution.examples.fm24_cardpayments.onlineAuthorized.C8.ReplayModel`.
 import Distribution.examples.fm24_cardpayments.onlineAuthorized.C8.ReplayModel
 
 set_option tamarin.corpusLemmas true

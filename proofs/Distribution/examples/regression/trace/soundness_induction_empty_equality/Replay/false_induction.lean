@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `false_induction` of `examples/regression/trace/soundness-induction-empty-equality.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.regression.trace.soundness_induction_empty_equality.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `false_induction` of `examples/regression/trace/soundness-induction-empty-equality.spthy`.
+-- The trace and its checks use `Distribution.examples.regression.trace.soundness_induction_empty_equality.ReplayModel`.
 import Distribution.examples.regression.trace.soundness_induction_empty_equality.ReplayModel
 
 set_option tamarin.corpusLemmas true

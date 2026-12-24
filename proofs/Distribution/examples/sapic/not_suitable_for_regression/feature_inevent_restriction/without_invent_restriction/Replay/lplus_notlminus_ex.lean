@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `lplus_notlminus_ex` of `examples/sapic/not-suitable-for-regression/feature-inevent-restriction/without-invent-restriction.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sapic.not_suitable_for_regression.feature_inevent_restriction.without_invent_restriction.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `lplus_notlminus_ex` of `examples/sapic/not-suitable-for-regression/feature-inevent-restriction/without-invent-restriction.spthy`.
+-- The trace and its checks use `Distribution.examples.sapic.not_suitable_for_regression.feature_inevent_restriction.without_invent_restriction.ReplayModel`.
 import Distribution.examples.sapic.not_suitable_for_regression.feature_inevent_restriction.without_invent_restriction.ReplayModel
 
 set_option tamarin.corpusLemmas true

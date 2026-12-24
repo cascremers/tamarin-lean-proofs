@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `acceptQ` of `examples/sapic/fast/basic/match_new.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sapic.fast.basic.match_new.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `acceptQ` of `examples/sapic/fast/basic/match_new.spthy`.
+-- The trace and its checks use `Distribution.examples.sapic.fast.basic.match_new.ReplayModel`.
 import Distribution.examples.sapic.fast.basic.match_new.ReplayModel
 
 set_option tamarin.corpusLemmas true

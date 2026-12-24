@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `JKL2008_1_initiator_key` of `examples/experiments/JKL_TS1_2004-KI.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.experiments.JKL_TS1_2004_KI.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `JKL2008_1_initiator_key` of `examples/experiments/JKL_TS1_2004-KI.spthy`.
+-- The trace and its checks use `Distribution.examples.experiments.JKL_TS1_2004_KI.ReplayModel`.
 import Distribution.examples.experiments.JKL_TS1_2004_KI.ReplayModel
 
 set_option tamarin.corpusLemmas true

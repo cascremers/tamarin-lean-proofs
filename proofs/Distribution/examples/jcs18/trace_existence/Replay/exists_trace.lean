@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `exists_trace` of `examples/jcs18/trace-existence.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.jcs18.trace_existence.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `exists_trace` of `examples/jcs18/trace-existence.spthy`.
+-- The trace and its checks use `Distribution.examples.jcs18.trace_existence.ReplayModel`.
 import Distribution.examples.jcs18.trace_existence.ReplayModel
 
 set_option tamarin.corpusLemmas true

@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `Characterize_Fin` of `examples/csf12/Artificial.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.csf12.Artificial.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `Characterize_Fin` of `examples/csf12/Artificial.spthy`.
+-- The trace and its checks use `Distribution.examples.csf12.Artificial.ReplayModel`.
 import Distribution.examples.csf12.Artificial.ReplayModel
 
 set_option tamarin.corpusLemmas true

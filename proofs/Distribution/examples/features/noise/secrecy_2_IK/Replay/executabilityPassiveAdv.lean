@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `executabilityPassiveAdv` of `examples/features/noise/secrecy_2_IK.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.features.noise.secrecy_2_IK.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `executabilityPassiveAdv` of `examples/features/noise/secrecy_2_IK.spthy`.
+-- The trace and its checks use `Distribution.examples.features.noise.secrecy_2_IK.ReplayModel`.
 import Distribution.examples.features.noise.secrecy_2_IK.ReplayModel
 
 set_option tamarin.corpusLemmas true

@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `executability_keyConf_honest` of `examples/ccs18-5G/5G-AKA-nonBindingChannel/5G_AKA_fix.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA_fix.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `executability_keyConf_honest` of `examples/ccs18-5G/5G-AKA-nonBindingChannel/5G_AKA_fix.spthy`.
+-- The trace and its checks use `Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA_fix.ReplayModel`.
 import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA_fix.ReplayModel
 
 set_option tamarin.corpusLemmas true

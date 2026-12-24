@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `session_key_establish` of `examples/sp14/Joux_EphkRev+executable.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sp14.Joux_EphkRev.Variants.executable.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `session_key_establish` of `examples/sp14/Joux_EphkRev+executable.spthy`.
+-- The trace and its checks use `Distribution.examples.sp14.Joux_EphkRev.Variants.executable.ReplayModel`.
 import Distribution.examples.sp14.Joux_EphkRev.Variants.executable.ReplayModel
 
 set_option tamarin.corpusLemmas true

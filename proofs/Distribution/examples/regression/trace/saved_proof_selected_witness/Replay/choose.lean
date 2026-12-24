@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `choose` of `examples/regression/trace/saved-proof-selected-witness.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.regression.trace.saved_proof_selected_witness.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `choose` of `examples/regression/trace/saved-proof-selected-witness.spthy`.
+-- The trace and its checks use `Distribution.examples.regression.trace.saved_proof_selected_witness.ReplayModel`.
 import Distribution.examples.regression.trace.saved_proof_selected_witness.ReplayModel
 
 set_option tamarin.corpusLemmas true

@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `can_create_key` of `examples/sapic/manual-proofs/encWrapDecUnwrap/no_key_is_wrap_dec_manual_part.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sapic.manual_proofs.encWrapDecUnwrap.no_key_is_wrap_dec_manual_part.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `can_create_key` of `examples/sapic/manual-proofs/encWrapDecUnwrap/no_key_is_wrap_dec_manual_part.spthy`.
+-- The trace and its checks use `Distribution.examples.sapic.manual_proofs.encWrapDecUnwrap.no_key_is_wrap_dec_manual_part.ReplayModel`.
 import Distribution.examples.sapic.manual_proofs.encWrapDecUnwrap.no_key_is_wrap_dec_manual_part.ReplayModel
 
 set_option tamarin.corpusLemmas true

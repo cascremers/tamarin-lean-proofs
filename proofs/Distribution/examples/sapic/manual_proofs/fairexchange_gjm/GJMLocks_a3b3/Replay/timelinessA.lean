@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `timelinessA` of `examples/sapic/manual-proofs/fairexchange-gjm/GJMLocks_a3b3.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_a3b3.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `timelinessA` of `examples/sapic/manual-proofs/fairexchange-gjm/GJMLocks_a3b3.spthy`.
+-- The trace and its checks use `Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_a3b3.ReplayModel`.
 import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_a3b3.ReplayModel
 
 set_option tamarin.corpusLemmas true

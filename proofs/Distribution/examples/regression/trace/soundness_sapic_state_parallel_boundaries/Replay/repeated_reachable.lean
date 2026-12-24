@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `repeated_reachable` of `examples/regression/trace/soundness-sapic-state-parallel-boundaries.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.regression.trace.soundness_sapic_state_parallel_boundaries.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `repeated_reachable` of `examples/regression/trace/soundness-sapic-state-parallel-boundaries.spthy`.
+-- The trace and its checks use `Distribution.examples.regression.trace.soundness_sapic_state_parallel_boundaries.ReplayModel`.
 import Distribution.examples.regression.trace.soundness_sapic_state_parallel_boundaries.ReplayModel
 
 set_option tamarin.corpusLemmas true

@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `nonce_secrecy` of `examples/features/macros/MacroGlobalVarNSPK3.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.features.macros.MacroGlobalVarNSPK3.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `nonce_secrecy` of `examples/features/macros/MacroGlobalVarNSPK3.spthy`.
+-- The trace and its checks use `Distribution.examples.features.macros.MacroGlobalVarNSPK3.ReplayModel`.
 import Distribution.examples.features.macros.MacroGlobalVarNSPK3.ReplayModel
 
 set_option tamarin.corpusLemmas true

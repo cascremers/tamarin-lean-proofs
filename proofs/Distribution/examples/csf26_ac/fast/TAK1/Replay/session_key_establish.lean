@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `session_key_establish` of `examples/csf26-ac/fast/TAK1.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.csf26_ac.fast.TAK1.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `session_key_establish` of `examples/csf26-ac/fast/TAK1.spthy`.
+-- The trace and its checks use `Distribution.examples.csf26_ac.fast.TAK1.ReplayModel`.
 import Distribution.examples.csf26_ac.fast.TAK1.ReplayModel
 
 set_option tamarin.corpusLemmas true

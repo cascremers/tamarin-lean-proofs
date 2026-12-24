@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `exec` of `examples/jcs19-xor/chaum_offline_anonymity.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.jcs19_xor.chaum_offline_anonymity.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `exec` of `examples/jcs19-xor/chaum_offline_anonymity.spthy`.
+-- The trace and its checks use `Distribution.examples.jcs19_xor.chaum_offline_anonymity.ReplayModel`.
 import Distribution.examples.jcs19_xor.chaum_offline_anonymity.ReplayModel
 
 set_option tamarin.corpusLemmas true

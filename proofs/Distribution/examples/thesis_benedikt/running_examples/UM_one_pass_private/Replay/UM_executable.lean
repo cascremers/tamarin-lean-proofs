@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `UM_executable` of `examples/thesis-benedikt/running-examples/UM_one_pass_private.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.thesis_benedikt.running_examples.UM_one_pass_private.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `UM_executable` of `examples/thesis-benedikt/running-examples/UM_one_pass_private.spthy`.
+-- The trace and its checks use `Distribution.examples.thesis_benedikt.running_examples.UM_one_pass_private.ReplayModel`.
 import Distribution.examples.thesis_benedikt.running_examples.UM_one_pass_private.ReplayModel
 
 set_option tamarin.corpusLemmas true

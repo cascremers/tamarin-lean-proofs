@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `Reachable` of `examples/features/multiset/minimal_multiset.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.features.multiset.minimal_multiset.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `Reachable` of `examples/features/multiset/minimal_multiset.spthy`.
+-- The trace and its checks use `Distribution.examples.features.multiset.minimal_multiset.ReplayModel`.
 import Distribution.examples.features.multiset.minimal_multiset.ReplayModel
 
 set_option tamarin.corpusLemmas true

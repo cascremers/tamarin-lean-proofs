@@ -1,4 +1,4 @@
-/- The spthy file from `secret_helpers.misc.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+/- The spthy file from `secret_helpers.misc.spthy`, verbatim. -/
 import Tamarin.DSL
 
 open Tamarin.DSL

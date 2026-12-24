@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `nonce_secrecy` of `examples/sapic/not-suitable-for-regression/feature-xor/NSLPK3xor.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sapic.not_suitable_for_regression.feature_xor.NSLPK3xor.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `nonce_secrecy` of `examples/sapic/not-suitable-for-regression/feature-xor/NSLPK3xor.spthy`.
+-- The trace and its checks use `Distribution.examples.sapic.not_suitable_for_regression.feature_xor.NSLPK3xor.ReplayModel`.
 import Distribution.examples.sapic.not_suitable_for_regression.feature_xor.NSLPK3xor.ReplayModel
 
 set_option tamarin.corpusLemmas true

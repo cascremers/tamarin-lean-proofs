@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `other_normal` of `examples/regression/trace/manual-variant-export-name-collision.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.regression.trace.manual_variant_export_name_collision.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `other_normal` of `examples/regression/trace/manual-variant-export-name-collision.spthy`.
+-- The trace and its checks use `Distribution.examples.regression.trace.manual_variant_export_name_collision.ReplayModel`.
 import Distribution.examples.regression.trace.manual_variant_export_name_collision.ReplayModel
 
 set_option tamarin.corpusLemmas true

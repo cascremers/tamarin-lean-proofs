@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `onlyOneSecret` of `examples/sapic/fast/basic/replication.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sapic.fast.basic.replication.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `onlyOneSecret` of `examples/sapic/fast/basic/replication.spthy`.
+-- The trace and its checks use `Distribution.examples.sapic.fast.basic.replication.ReplayModel`.
 import Distribution.examples.sapic.fast.basic.replication.ReplayModel
 
 set_option tamarin.corpusLemmas true

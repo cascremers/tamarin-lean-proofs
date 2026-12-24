@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `recentalive_tag` of `examples/csf26-ac/fast/CRxor.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.csf26_ac.fast.CRxor.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `recentalive_tag` of `examples/csf26-ac/fast/CRxor.spthy`.
+-- The trace and its checks use `Distribution.examples.csf26_ac.fast.CRxor.ReplayModel`.
 import Distribution.examples.csf26_ac.fast.CRxor.ReplayModel
 
 set_option tamarin.corpusLemmas true

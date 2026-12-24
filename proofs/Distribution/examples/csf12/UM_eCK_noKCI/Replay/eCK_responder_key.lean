@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `eCK_responder_key` of `examples/csf12/UM_eCK_noKCI.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.csf12.UM_eCK_noKCI.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `eCK_responder_key` of `examples/csf12/UM_eCK_noKCI.spthy`.
+-- The trace and its checks use `Distribution.examples.csf12.UM_eCK_noKCI.ReplayModel`.
 import Distribution.examples.csf12.UM_eCK_noKCI.ReplayModel
 
 set_option tamarin.corpusLemmas true

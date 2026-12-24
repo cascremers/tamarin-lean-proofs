@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `oracle2` of `examples/features/heuristic/OracleRanking.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.features.heuristic.OracleRanking.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `oracle2` of `examples/features/heuristic/OracleRanking.spthy`.
+-- The trace and its checks use `Distribution.examples.features.heuristic.OracleRanking.ReplayModel`.
 import Distribution.examples.features.heuristic.OracleRanking.ReplayModel
 
 set_option tamarin.corpusLemmas true

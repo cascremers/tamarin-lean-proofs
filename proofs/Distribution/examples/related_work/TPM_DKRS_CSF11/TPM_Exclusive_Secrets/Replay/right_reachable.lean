@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `right_reachable` of `examples/related_work/TPM_DKRS_CSF11/TPM_Exclusive_Secrets.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.related_work.TPM_DKRS_CSF11.TPM_Exclusive_Secrets.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `right_reachable` of `examples/related_work/TPM_DKRS_CSF11/TPM_Exclusive_Secrets.spthy`.
+-- The trace and its checks use `Distribution.examples.related_work.TPM_DKRS_CSF11.TPM_Exclusive_Secrets.ReplayModel`.
 import Distribution.examples.related_work.TPM_DKRS_CSF11.TPM_Exclusive_Secrets.ReplayModel
 
 set_option tamarin.corpusLemmas true

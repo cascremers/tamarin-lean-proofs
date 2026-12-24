@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `functional` of `manual/code/FirstTimeUser.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.manual.code.FirstTimeUser.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `functional` of `manual/code/FirstTimeUser.spthy`.
+-- The trace and its checks use `Distribution.manual.code.FirstTimeUser.ReplayModel`.
 import Distribution.manual.code.FirstTimeUser.ReplayModel
 
 set_option tamarin.corpusLemmas true

@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `otherlemma2` of `manual/code/TimingExample+nottimed+timethis.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.manual.code.TimingExample.Variants.nottimed_timethis.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `otherlemma2` of `manual/code/TimingExample+nottimed+timethis.spthy`.
+-- The trace and its checks use `Distribution.manual.code.TimingExample.Variants.nottimed_timethis.ReplayModel`.
 import Distribution.manual.code.TimingExample.Variants.nottimed_timethis.ReplayModel
 
 set_option tamarin.corpusLemmas true

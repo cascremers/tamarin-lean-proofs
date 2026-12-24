@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `nonce_secrecy` of `examples/features/xor/NSLPK3xor.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.features.xor.NSLPK3xor.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `nonce_secrecy` of `examples/features/xor/NSLPK3xor.spthy`.
+-- The trace and its checks use `Distribution.examples.features.xor.NSLPK3xor.ReplayModel`.
 import Distribution.examples.features.xor.NSLPK3xor.ReplayModel
 
 set_option tamarin.corpusLemmas true

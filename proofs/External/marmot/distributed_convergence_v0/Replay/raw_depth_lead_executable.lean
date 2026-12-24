@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `raw_depth_lead_executable` of `corpus-large/marmot/distributed_convergence_v0.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `External.marmot.distributed_convergence_v0.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `raw_depth_lead_executable` of `corpus-large/marmot/distributed_convergence_v0.spthy`.
+-- The trace and its checks use `External.marmot.distributed_convergence_v0.ReplayModel`.
 import External.marmot.distributed_convergence_v0.ReplayModel
 
 set_option tamarin.corpusLemmas true

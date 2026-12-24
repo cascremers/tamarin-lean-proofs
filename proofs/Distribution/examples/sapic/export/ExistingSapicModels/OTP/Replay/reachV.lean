@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `reachV` of `examples/sapic/export/ExistingSapicModels/OTP.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sapic.export.ExistingSapicModels.OTP.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `reachV` of `examples/sapic/export/ExistingSapicModels/OTP.spthy`.
+-- The trace and its checks use `Distribution.examples.sapic.export.ExistingSapicModels.OTP.ReplayModel`.
 import Distribution.examples.sapic.export.ExistingSapicModels.OTP.ReplayModel
 
 set_option tamarin.corpusLemmas true

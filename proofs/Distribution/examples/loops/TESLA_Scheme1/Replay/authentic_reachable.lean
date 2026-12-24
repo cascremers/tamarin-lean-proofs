@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `authentic_reachable` of `examples/loops/TESLA_Scheme1.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.loops.TESLA_Scheme1.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `authentic_reachable` of `examples/loops/TESLA_Scheme1.spthy`.
+-- The trace and its checks use `Distribution.examples.loops.TESLA_Scheme1.ReplayModel`.
 import Distribution.examples.loops.TESLA_Scheme1.ReplayModel
 
 set_option tamarin.corpusLemmas true

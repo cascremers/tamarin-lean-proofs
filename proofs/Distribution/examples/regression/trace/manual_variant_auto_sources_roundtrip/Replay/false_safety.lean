@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `false_safety` of `examples/regression/trace/manual-variant-auto-sources-roundtrip.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.regression.trace.manual_variant_auto_sources_roundtrip.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `false_safety` of `examples/regression/trace/manual-variant-auto-sources-roundtrip.spthy`.
+-- The trace and its checks use `Distribution.examples.regression.trace.manual_variant_auto_sources_roundtrip.ReplayModel`.
 import Distribution.examples.regression.trace.manual_variant_auto_sources_roundtrip.ReplayModel
 
 set_option tamarin.corpusLemmas true

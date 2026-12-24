@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `can_create_key` of `examples/sapic/fast/feature-predicates/decwrap-destr-restrict.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sapic.fast.feature_predicates.decwrap_destr_restrict.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `can_create_key` of `examples/sapic/fast/feature-predicates/decwrap-destr-restrict.spthy`.
+-- The trace and its checks use `Distribution.examples.sapic.fast.feature_predicates.decwrap_destr_restrict.ReplayModel`.
 import Distribution.examples.sapic.fast.feature_predicates.decwrap_destr_restrict.ReplayModel
 
 set_option tamarin.corpusLemmas true

@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `KI_Perfect_Forward_Secrecy_R` of `examples/csf12/STS_MAC.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.csf12.STS_MAC.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `KI_Perfect_Forward_Secrecy_R` of `examples/csf12/STS_MAC.spthy`.
+-- The trace and its checks use `Distribution.examples.csf12.STS_MAC.ReplayModel`.
 import Distribution.examples.csf12.STS_MAC.ReplayModel
 
 set_option tamarin.corpusLemmas true

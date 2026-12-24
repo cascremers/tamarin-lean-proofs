@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `exists_negated_equivalence` of `examples/regression/trace/negated-equivalence.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.regression.trace.negated_equivalence.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `exists_negated_equivalence` of `examples/regression/trace/negated-equivalence.spthy`.
+-- The trace and its checks use `Distribution.examples.regression.trace.negated_equivalence.ReplayModel`.
 import Distribution.examples.regression.trace.negated_equivalence.ReplayModel
 
 set_option tamarin.corpusLemmas true

@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `executable` of `corpus-large/emverify-visa-dda/Visa_DDA_Low_Fix.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `External.emverify_visa_dda.Visa_DDA_Low_Fix.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `executable` of `corpus-large/emverify-visa-dda/Visa_DDA_Low_Fix.spthy`.
+-- The trace and its checks use `External.emverify_visa_dda.Visa_DDA_Low_Fix.ReplayModel`.
 import External.emverify_visa_dda.Visa_DDA_Low_Fix.ReplayModel
 
 set_option tamarin.corpusLemmas true

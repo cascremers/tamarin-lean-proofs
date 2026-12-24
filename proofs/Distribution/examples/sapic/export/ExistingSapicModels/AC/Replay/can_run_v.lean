@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `can_run_v` of `examples/sapic/export/ExistingSapicModels/AC.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sapic.export.ExistingSapicModels.AC.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `can_run_v` of `examples/sapic/export/ExistingSapicModels/AC.spthy`.
+-- The trace and its checks use `Distribution.examples.sapic.export.ExistingSapicModels.AC.ReplayModel`.
 import Distribution.examples.sapic.export.ExistingSapicModels.AC.ReplayModel
 
 set_option tamarin.corpusLemmas true

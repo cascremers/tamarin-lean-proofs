@@ -1,5 +1,5 @@
--- The replay of Tamarin's trace for lemma `semicolon_binds_stronger_than_parallel` of `examples/sapic/fast/basic/operator-precedence-1.spthy` (spthy2lean replay,
--- design document §9, D228): the trace and the checks; the theory is `Distribution.examples.sapic.fast.basic.operator_precedence_1.ReplayModel`. Regenerate instead of editing.
+-- The replay of Tamarin's trace for lemma `semicolon_binds_stronger_than_parallel` of `examples/sapic/fast/basic/operator-precedence-1.spthy`.
+-- The trace and its checks use `Distribution.examples.sapic.fast.basic.operator_precedence_1.ReplayModel`.
 import Distribution.examples.sapic.fast.basic.operator_precedence_1.ReplayModel
 
 set_option tamarin.corpusLemmas true

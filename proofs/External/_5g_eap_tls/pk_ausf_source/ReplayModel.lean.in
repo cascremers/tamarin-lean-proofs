@@ -1,6 +1,5 @@
--- The theory of `corpus-large/5g-eap-tls/pk_ausf_source.spthy` for the modules of its replayed lemmas in `Replay/`
--- (spthy2lean replay, D398). Regenerate instead of editing.
-/- The spthy file from `pk_ausf_source.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+-- The theory of `corpus-large/5g-eap-tls/pk_ausf_source.spthy` for the modules of its replayed lemmas in `Replay/`.
+/- The spthy file from `pk_ausf_source.spthy`, verbatim. -/
 import TamarinDyLean.Replay.Semantics
 
 open Tamarin.DSL
