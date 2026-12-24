@@ -3,8 +3,8 @@
   `examples/accountability/masters-thesis-morio/WhoDunit.spthy` (and of its copy
   `examples/accountability/csf21-acc-unbounded/previous/whodunit.spthy`), a trace lemma into which
   Tamarin translates `lemma acc: blamed accounts for "…"`, on which Tamarin times out within the
-  corpus's limits (`corpus/replay.tsv` status `tamarin-timeout`). Without hypotheses (D70); listed
-  in `corpus/beyond.tsv` (coverage counts the lemmas that Tamarin decides, D80).
+  corpus's limits (`results/replay.tsv` status `tamarin-timeout`). Without hypotheses (D70); listed
+  in the historical `beyond.tsv` inventory (coverage counts the lemmas that Tamarin decides, D80).
 
   The judge's process logs `event Unequal(sid); event Blame(sid, $x)`: in Tamarin's translation the
   step that logs `Blame` (`eventBlamesidx_0_11111112111211111121`) consumes the state that only the

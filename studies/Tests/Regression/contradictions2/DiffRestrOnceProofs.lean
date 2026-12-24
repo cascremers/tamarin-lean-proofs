@@ -1,5 +1,5 @@
 /-
-  Scan 2, diff track: `tests/contradictions2/DiffRestrOnce.spthy` (diff mode). Tamarin
+  Scan 2, diff track: `Tests/Inputs/contradictions2/DiffRestrOnce.spthy` (diff mode). Tamarin
   (`--diff --prove`, default options) reports `Observational_equivalence : verified (40 steps)`;
   Lean refutes the generated statement.
 

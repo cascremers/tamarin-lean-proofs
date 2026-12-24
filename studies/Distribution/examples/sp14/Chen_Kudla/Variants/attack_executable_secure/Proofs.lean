@@ -6,7 +6,7 @@ design decisions D414, D415).
 `Reveal_session_key` reveals any stored `sessKey` where this one reveals a stored `kdf(sek)`. Each
 instance of this rule is one of that rule, so an all-traces lemma that holds there holds here too
 (`Tamarin.Semantics.Holds.of_rule_instances`). The proof takes that file's theorem in Tamarin's
-semantics (`TamarinSemanticsHolds`), and Lean checks that the signature is that file's (`rfl`), that
+semantics (`Generated.SemanticResults`), and Lean checks that the signature is that file's (`rfl`), that
 the rules are its rules or instances of them, in their order (`rfl` for eight rules,
 `reveal_session_key_instance` for `Reveal_session_key`), that its restrictions are among the
 configuration's, in their order (`restrictions_sublist`), and that the lemma is an all-traces lemma
@@ -41,7 +41,7 @@ theorem reveal_session_key_instance {FreshValue PublicConstant : Type} [PubConst
       Term.subst]
 
 /-- **`key_secrecy_ephemeral_no_WPFS`**: the proof for `examples/ake/bilinear/Chen_Kudla.spthy`, whose
-    rules are these or have these as instances (`TamarinTests/BpBaseChenKudlaProofs.lean`). -/
+    rules are these or have these as instances (`Distribution/examples/ake/bilinear/Chen_Kudla/Proofs.lean`). -/
 theorem key_secrecy_ephemeral_no_WPFS_of_instances : key_secrecy_ephemeral_no_WPFS :=
   Chen_Kudla.key_secrecy_ephemeral_no_WPFS.holds.of_rule_instances rfl rfl
     (by

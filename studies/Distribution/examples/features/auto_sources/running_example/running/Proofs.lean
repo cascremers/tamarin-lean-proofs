@@ -2,10 +2,10 @@
   Beyond Tamarin (improvement item 20, D268): `nonce_secrecy` of
   `examples/features/auto-sources/running-example/running.spthy` (the running example of
   Tamarin's automatic sources), which Tamarin does not decide within the corpus's limits
-  (`corpus/replay.tsv` status `tamarin-timeout`): without a sources lemma the responder's
+  (`results/replay.tsv` status `tamarin-timeout`): without a sources lemma the responder's
   received `x` is a partial deconstruction that the backward search cannot close. Proven with
   Bob DyLean's methodology, without hypotheses (D70), as `JCS12TypingExampleNoSLProofs`;
-  listed in `corpus/beyond.tsv` (coverage counts the lemmas that Tamarin decides, D80).
+  listed in the historical `beyond.tsv` inventory (coverage counts the lemmas that Tamarin decides, D80).
 
   The initiator `I` sends `aenc{'req', I, ~n}pk(R)`, the responder returns `aenc{'rep', x}pk(I)`
   for the `I` it received. The labels, usages and predicates:

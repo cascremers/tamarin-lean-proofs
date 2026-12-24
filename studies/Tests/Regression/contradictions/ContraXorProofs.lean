@@ -1,5 +1,5 @@
 /-
-  A conflicting verdict (`tests/contradictions/ContraXor.spthy`): a soundness bug of Tamarin
+  A conflicting verdict (`Tests/Inputs/contradictions/ContraXor.spthy`): a soundness bug of Tamarin
   with exclusive or.
 
   Tamarin reports both exists-trace lemmas as verified (it finds a "trace"), but no trace

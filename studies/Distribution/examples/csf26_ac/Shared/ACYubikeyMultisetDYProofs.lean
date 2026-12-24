@@ -2,7 +2,7 @@
   Design document §14 item 38 (D204, D205): `injective_correspondance` of
   `examples/csf26-ac/multiset-UD/YubiSecure_KS_STM12/Yubikey_multiset.spthy` (and its identical copy in
   `fast/`), the copy whose multiset union is the user-defined AC symbol `add`, with Bob DyLean's labels:
-  the proof of `TamarinTests/YubikeyMultisetDYProofs.lean` ported (`scripts/port_ac_multiset.py`), with
+  the proof of `Distribution/examples/related_work/YubiSecure_KS_STM12/Yubikey_multiset/YubikeyMultisetDYProofs.lean` ported (`scripts/port_ac_multiset.py`), with
   the label theory for user multisets (`TamarinDyLean/ProtocolProofs/ACLabels.lean`: `KnownEqsAC`,
   `App.attackerPublishableAC`, the tuple lemmas) in place of `KnownEqs`. The original's description
   follows.

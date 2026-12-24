@@ -1,7 +1,7 @@
 /-
   Design document §16: the lemmas `helpingStackHash` and `helpingUpdateKey` of `examples/csf18-xor/LAK06_state_proof-executability.spthy` (and its copy in `jcs19-xor`), a copy of
   `examples/features/xor/LAK06_state.spthy` printed by Tamarin (its `let`s expanded), proven as for
-  `LAK06_state` (`TamarinTests/XorLAK06StateProofs.lean`), without hypotheses.
+  `LAK06_state` (`Distribution/examples/jcs19_xor/LAK06_state/XorLAK06StateProofs.lean`), without hypotheses.
 
   No secret is needed: every fresh value has the public label and every hash is publishable (the
   hash predicate holds of every value). The invariant is that the stored keys (`TagK`, `ReaderK`,
@@ -9,8 +9,8 @@
   The actions `Key` and `Update` name a stored key or a hash. For `helpingUpdateKey`, each stored
   key also carries the `Update` that was logged for it, and `Key(k, r)` names a stored key whose
   `Update(k, r)` came before (as in `XorLAK06StateProofs`). Tamarin does not finish
-  `helpingUpdateKey` of this copy within the corpus's limits (`corpus/replay.tsv` status
-  `tamarin-timeout`): beyond Tamarin (improvement item 20, D268), listed in `corpus/beyond.tsv`.
+  `helpingUpdateKey` of this copy within the corpus's limits (`results/replay.tsv` status
+  `tamarin-timeout`): beyond Tamarin (improvement item 20, D268), listed in the historical `beyond.tsv` inventory.
 -/
 import Distribution.examples.csf18_xor.LAK06_state_proof_executability.Theory
 import TamarinDyLean.ProtocolProofs.ProofSetup

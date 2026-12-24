@@ -1,5 +1,5 @@
 /- The invariant for the printed non-binding 5G models. Each key carries its serving network and the evidence of the corresponding HSS run.
-Adapted from TamarinTests5G/AKAInvSetup.lean for the printed rules. -/
+Adapted from Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/_5G_AKA/AKAInvSetup.lean for the printed rules. -/
 import Distribution.examples.csf26_ac.ccs18_5G_xor_UD._5G_AKA_nonBindingChannel._5G_AKA.Theory
 import TamarinDyLean.ProtocolProofs.ACProofSetup
 import TamarinDyLean.Traces.Origin

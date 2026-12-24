@@ -18,7 +18,7 @@
   For `matching_detects_prior_misuse`, the premise is impossible: a responder's session holds the
   fresh `~nr` of its step, which an initiator's session logged earlier could not hold.
 
-  (In `TamarinTestsAlt`, with its own copy of the theory: `TamarinTests/Csf17Iso9798Proofs.lean`
+  (This proof uses its own copy of the theory. `Distribution/examples/csf17/iso_iec9798_modified/Csf17Iso9798Proofs.lean`
   proves other lemmas of the same theory, with the same generated proof setup.)
 -/
 import Distribution.examples.csf17.iso_iec9798_modified.DyLeanTheory

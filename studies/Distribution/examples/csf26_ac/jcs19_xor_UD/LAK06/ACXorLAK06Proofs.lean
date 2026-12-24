@@ -2,7 +2,7 @@
   Design document §14 item 38 (D204, D205): `helpingSecrecy` of
   `examples/csf26-ac/jcs19-xor-UD/LAK06.spthy`, the copy whose exclusive or is the user-defined AC symbol
   `xorr` with unit `zeroo` (`xorr/2 [AC]` with the equations of an exclusive or), with Bob DyLean's labels:
-  the proof of `TamarinTests/XorLAK06Proofs.lean` ported, with the label theory for user AC symbols
+  the proof of `Distribution/examples/csf18_xor/LAK06/XorLAK06Proofs.lean` ported, with the label theory for user AC symbols
   (`TamarinDyLean/ProtocolProofs/ACLabels.lean`: a sum of `xorr` is a generic node, the meet of its elements' labels, as
   the builtin `xor` without pads; `mkAC_Invariant`; the `_ac` proof setup). The printed rules' flat sums
   (`xorr(~k, ~r1, r0)`) are nested binary sums in the generated theory. The original's description follows.

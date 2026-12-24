@@ -1,5 +1,5 @@
 /-
-  The review of 1 December 2026, finding 4 (`tests/review/DiffBP.spthy`, diff mode, bilinear
+  The review of 1 December 2026, finding 4 (`Tests/Inputs/review/DiffBP.spthy`, diff mode, bilinear
   pairing). Tamarin (`--diff --prove`) reports an attack on `Observational_equivalence` through
   its deconstruction rule `Destrd_em`; Lean refutes the generated statement (D103), now that the
   environment has Tamarin's bilinear-pairing deconstructions (D294, `Diff.destrApplies`).

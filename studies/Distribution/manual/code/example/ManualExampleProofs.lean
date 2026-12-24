@@ -1,7 +1,7 @@
 /-
   Design document §16 (D57): `Accept_Secret` of `manual/code/example.spthy` (Diffie-Hellman
   with a MAC under a shared private key), the same theory `ex1` as `examples/cav13/DH_example.spthy`
-  (`TamarinTests/DHExampleProofs.lean`, from which this proof is copied), proven with Bob DyLean's methodology, without hypotheses.
+  (`Distribution/manual/code/example/Proofs.lean`, from which this proof is copied), proven with Bob DyLean's methodology, without hypotheses.
 
   The labels, usages and predicates:
   * the private constant `shk` has the protocol's label for private symbols: corrupt once

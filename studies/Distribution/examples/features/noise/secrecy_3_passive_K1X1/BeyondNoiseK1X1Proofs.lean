@@ -1,9 +1,9 @@
 /-
   Beyond Tamarin (improvement item 20, D267): the eleven lemmas of
   `examples/features/noise/secrecy_3_passive_K1X1.spthy` that Tamarin does not decide within the
-  corpus's limits (60 s, 4 GB; `corpus/replay.tsv` status `tamarin-timeout`), proven with the labels
+  corpus's limits (60 s, 4 GB; `results/replay.tsv` status `tamarin-timeout`), proven with the labels
   and invariants of `NoiseK1X1Proofs` (D81), without hypotheses (D70). They are listed in
-  `corpus/beyond.tsv` with Tamarin's result under a longer limit; coverage counts in-scope lemmas
+  the historical `beyond.tsv` inventory with Tamarin's result under a longer limit; coverage counts in-scope lemmas
   only (D80), so it does not count them.
 
   The adversary is passive (`channel_send`/`channel_receive`): Tamarin must still explore every

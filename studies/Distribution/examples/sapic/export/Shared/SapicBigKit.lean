@@ -1,5 +1,5 @@
 /-
-  Tactics for the label proofs of the large SAPIC models (`TamarinTests*/SapicBig*Proofs.lean`;
+  Tactics for the label proofs of the large SAPIC models (`Distribution/examples/sapic/export/`;
   design document §14 item 31).
 
   A SAPIC translation has one state fact per process position, and its rules mostly pass their

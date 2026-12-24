@@ -1,5 +1,5 @@
 /-
-  A conflicting verdict (`tests/contradictions2/MiscPrivDest.spthy`; scan 2, track misc).
+  A conflicting verdict (`Tests/Inputs/contradictions2/MiscPrivDest.spthy`; scan 2, track misc).
 
   `MiscPrivGround` with `d/1 [destructor]` (design document §14 item 34). Tamarin (`--prove`,
   default options): `got_reach (exists-trace): falsified - no trace found`, `got_never

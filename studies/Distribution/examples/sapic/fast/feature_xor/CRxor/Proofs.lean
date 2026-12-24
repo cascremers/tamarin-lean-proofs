@@ -2,7 +2,7 @@
   Design document §14 item 31 (D99): `alive` of `examples/sapic/fast/feature-xor/CRxor.spthy`, on
   Tamarin's translation of the process `new ~k; !(Initiator || Responder)` (a challenge-response
   protocol whose response is `h(na ⊕ k ⊕ nb)`), with Bob DyLean's methodology and the origin lemmas;
-  in `TamarinTestsAlt`, as its theory is also named `CRXOR` (as `examples/features/xor/CRxor.spthy`,
+  built separately, as its theory is also named `CRXOR` (as `examples/features/xor/CRxor.spthy`,
   whose proof `XorCRxorProofs` this one follows).
 
   The key `~k` is secret. The hash predicate says that `h(x)` hashes `k' ⊕ nb' ⊕ na'` for the state

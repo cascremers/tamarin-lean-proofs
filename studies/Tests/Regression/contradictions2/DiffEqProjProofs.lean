@@ -1,6 +1,6 @@
 /-
-  Scan 2, diff track: `tests/contradictions2/DiffEqProj.spthy` (diff mode), the smallest of 22
-  accepted theories that the equation fuzzer `tests/contradictions2/fuzz/efuzz.py` found
+  Scan 2, diff track: `Tests/Inputs/contradictions2/DiffEqProj.spthy` (diff mode), the smallest of 22
+  accepted theories that the equation fuzzer `Tests/Inputs/contradictions2/fuzz/efuzz.py` found
   (Tamarin verifies, the frames are not statically equivalent). Tamarin (`--diff --prove`,
   default options) reports `Observational_equivalence : verified (37 steps)`; Lean refutes the generated
   statement.

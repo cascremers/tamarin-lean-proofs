@@ -2,10 +2,10 @@
   Beyond Tamarin (improvement item 20, D267): `helping_reader_start`, `helping_keys_disjoint_challenge`,
   `helping_keys_disjoint_DD`, `helping_keys_disjoint_XX` and `helping_keys_disjoint_OutX` of
   `examples/jcs19-xor/LD07.spthy`, on which Tamarin times out within the corpus's limits
-  (`corpus/replay.tsv` status `tamarin-timeout`), with the origins of stored facts (the origin kit,
+  (`results/replay.tsv` status `tamarin-timeout`), with the origins of stored facts (the origin kit,
   D82) and the parities of sums (`TamarinDyLean/ProtocolProofs/XorNormal.lean`), as for `OTYT06`
-  (`TamarinTestsAlt2/XorOTYT06Jcs19Proofs.lean`, `BeyondXorOTYT06Jcs19Proofs.lean`), without hypotheses
-  (D70); listed in `corpus/beyond.tsv`.
+  (`Distribution/examples/jcs19_xor/OTYT06/XorOTYT06Jcs19Proofs.lean`, `BeyondXorOTYT06Jcs19Proofs.lean`), without hypotheses
+  (D70); listed in the historical `beyond.tsv` inventory.
 
   Keys are fresh values of the one `Setup` (its two) and of `reader2` (`KeyVal`), challenges of
   `reader1`, and fresh values of differently named rules differ: a key is no challenge

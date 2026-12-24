@@ -21,7 +21,7 @@
   `NewUpdateKey` of `o`'s link (the fresh value two positions before `o`, D62), so a received
   `aenc(<USR, UK, CD>, pk(o))` is that link user's, unless `o` was revealed.
 
-  (In `TamarinTestsAlt`, with its own copy of the theory: `TamarinTests/Dnp3Proofs.lean` proves
+  (This proof uses its own copy of the theory. `Distribution/examples/jcs18/dnp3/Dnp3Proofs.lean` proves
   `countervalue_uniqueness` of the same theory.)
 -/
 import Distribution.examples.jcs18.dnp3.DyLeanTheory

@@ -7,7 +7,7 @@
   same step of `new fr` (fresh values identify their step, `freshValue_inj₂`), and a linear fact is
   consumed once (`consumed_once`): the two events are one.
 
-  `unic_2`: as in `TamarinTests/SapicXOTPLocProofs.lean`, with the enclave's `let challenge =
+  `unic_2`: as in `Distribution/examples/sapic/fast/feature_locations/OTP/SapicXOTPLocProofs.lean`, with the enclave's `let challenge =
   sdec(cypher, shared_k)` a pattern match (three more steps, `Let` facts): both `Ask(pw, ch, fr, k)` go
   back to the same step of `new fr`, and forwards from it each linear fact is consumed once.
 -/

@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 38 (D204): the proof of `TamarinTests/AletheaVotMalSProofs.lean` ported to
+  Design document §14 item 38 (D204): the proof of `Distribution/examples/csf18_alethea/alethea_votingphase_malS/Proofs.lean` ported to
   `examples/csf26-ac/multiset-UD/csf18-alethea/alethea_votingphase_malS.spthy`, the copy whose multiset union is the user-defined AC symbol `add`
   (`add/2 [AC]`, element destructor `unionUD`). `x + y`, `mkUnion`, `unionArgs` and `UGood` become
   `add(x, y)`, `mkUnionN "add"`, `unionArgsN "add"` and `UGoodN "add"` (`TamarinDyLean/ProtocolProofs/ACMultiset.lean`:

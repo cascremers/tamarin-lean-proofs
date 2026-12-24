@@ -1,4 +1,4 @@
-/- A copy of `TamarinTests/RfidFeldhoferProofs.lean` for
+/- A copy of `Distribution/examples/ccs15/rfid_feldhofer/RfidFeldhoferProofs.lean` for
    `features/auto-sources/tamarin-repo/ccs15/rfid-feldhofer-wsl`, which differs from
    `ccs15/rfid-feldhofer` only in a lemma that is commented out (the rules are the same). -/
 /-

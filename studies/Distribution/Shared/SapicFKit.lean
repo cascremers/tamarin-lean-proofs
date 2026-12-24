@@ -1,5 +1,5 @@
 /-
-  Helpers for the proofs of the SAPIC feature tests (`TamarinTests/SapicF*Proofs.lean`; design
+  Helpers for the proofs of the SAPIC feature tests (`Distribution/examples/sapic/fast/`; design
   document §14 item 31, D99).
 
   A SAPIC theory is Tamarin's translation of its processes into multiset rewriting rules: a state

@@ -1,7 +1,7 @@
 /-
   Design document §16: the lemma `recentalive_tag` of
   `examples/features/xor/obsolete/KCL07-manualproof.spthy`, a copy of `KCL07.spthy` printed by
-  Tamarin, proven as for `KCL07` (`TamarinTests/XorKCL07Proofs.lean`), without hypotheses.
+  Tamarin, proven as for `KCL07` (`Distribution/examples/csf18_xor/KCL07/Proofs.lean`), without hypotheses.
 
   A sum is a generic node (the meet of its elements' labels), so the tag's answer is publishable
   only if `id` is: here `id` is public and only the key `k` is secret. The hash predicate says that

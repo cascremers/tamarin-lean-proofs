@@ -1,17 +1,17 @@
 /-
   Beyond Tamarin (improvement item 20, D268): the proof below, copied from
-  `TamarinTests/NSLPK3DyLeanProofs.lean` except for this comment and the import, checked against
+  `Distribution/examples/classic/NSLPK3/Proofs.lean` except for this comment and the import, checked against
   `manual/code/NSLPK3.spthy` (the manual's copy), which is `examples/classic/NSLPK3.spthy` up to
   the layout of its rules, without the sources lemma `types` and the lemmas `injective_agree` and
   `session_key_setup_possible`.
   The manual's copy has its sources lemma `types` inside a comment (an exercise: "comment out
   this source invariant ... try to complete the proof of the 'nonce_secrecy' lemma"), and Tamarin
-  does not decide `nonce_secrecy` within the corpus's limits (`corpus/replay.tsv` status
+  does not decide `nonce_secrecy` within the corpus's limits (`results/replay.tsv` status
   `tamarin-timeout`): without the sources lemma its backward search meets partial deconstructions
   that it cannot close. The translator omits sources lemmas anyway (they mention `KU`), and the
   proof never used one: invariants on labels and stored facts do the work of a sources lemma. The
   sibling's `injective_agree_proof` is left out: this copy has no such lemma. Listed in
-  `corpus/beyond.tsv`; coverage counts in-scope lemmas only (D80).
+  the historical `beyond.tsv` inventory; coverage counts in-scope lemmas only (D80).
 
   The sibling's comment follows.
 -/

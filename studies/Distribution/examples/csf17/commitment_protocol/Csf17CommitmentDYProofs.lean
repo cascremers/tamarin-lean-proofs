@@ -15,7 +15,7 @@
   commitment `sign(…, ~newtok)` with the fresh value of its step, which an initiator's session
   logged earlier could not hold (its components are well-formed when it is logged).
 
-  (In `TamarinTestsAlt`, with its own copy of the theory: `TamarinTests/Csf17CommitmentProofs.lean`
+  (This proof uses its own copy of the theory. `Distribution/examples/csf17/commitment_protocol/Csf17CommitmentProofs.lean`
   proves other lemmas of the same theory, with the same generated proof setup.)
 -/
 import Distribution.examples.csf17.commitment_protocol.DyLeanTheory

@@ -2,14 +2,14 @@
   Beyond Tamarin (improvement item 20, D268): `Client_auth` of
   `examples/features/auto-sources/tamarin-repo/loops/JCS12_Typing_Example-without-SL.spthy`, which
   Tamarin does not decide within the corpus's limits without the sources lemma
-  (`corpus/replay.tsv` status `tamarin-timeout`), proven without hypotheses (D70); listed in
-  `corpus/beyond.tsv` (coverage counts the lemmas that Tamarin decides, D80). A copy of the theory
-  in this library, as `TamarinTests` proves `Client_session_key_secrecy` of the same theory with
+  (`results/replay.tsv` status `tamarin-timeout`), proven without hypotheses (D70); listed in
+  the historical `beyond.tsv` inventory (coverage counts the lemmas that Tamarin decides, D80). A copy of the theory
+  is needed because a separate proof establishes `Client_session_key_secrecy` of the same theory with
   invariants that do not record the server's `ReceivedKey` (`JCS12TypingExampleNoSLProofs`).
 
   The proof joins that of `JCS12TypingExampleNoSLProofs` (the server reads the client's name
   `C = fst(snd(adec(request, ltkS)))` directly, without `_restrict`) with the argument for
-  `Client_auth` of `TamarinTestsAlt/JCS12TypingExampleProofs` (the theory with the sources lemma):
+  `Client_auth` of `Distribution/examples/features/auto_sources/tamarin_repo/loops/JCS12_Typing_Example/Proofs.lean` (the theory with the sources lemma):
   the client's key has a usage naming the client and its server, and the encryption predicate of
   `<'2', k>` under `C`'s key records the server's `ReceivedKey(C, S, k)`. The lemma's premise on
   `Eq` is not needed: a server that decrypts a `'2'` message returns `snd(k)` of a fresh `k`,

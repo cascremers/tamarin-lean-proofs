@@ -1,14 +1,14 @@
 /-
   Beyond Tamarin (improvement item 20, D270): `slow` of
   `examples/regression/trace/seqdfsneeded.spthy`, an exists-trace lemma on which Tamarin's default
-  search fails within the corpus's limits (`corpus/replay.tsv` status `tamarin-failure`: out of
+  search fails within the corpus's limits (`results/replay.tsv` status `tamarin-failure`: out of
   memory). The theory is a regression test of `--stop-on-trace=SEQDFS`: iterative deepening explores
   `3^depth` decoy cases before the 24-step trace, sequential depth-first search finds it at once.
   With that option Tamarin finds the trace in under a second; the replay (design document §9,
   `Replay(meta, graph).lean`) turned that trace into the Lean proof below, unchanged except that the
   replay's `#eval` checks are left out: the attacker sends a fresh `~x`, `gen` stores
   `Foo(<~x, ~x>)`, eighteen `AAA_hash` steps, `step_2`, three more and `finish` log `End()`.
-  Listed in `corpus/beyond.tsv`; coverage counts the lemmas that Tamarin decides within the
+  Listed in the historical `beyond.tsv` inventory; coverage counts the lemmas that Tamarin decides within the
   corpus's limits and default options (D80).
 -/
 import Distribution.examples.regression.trace.seqdfsneeded.Theory

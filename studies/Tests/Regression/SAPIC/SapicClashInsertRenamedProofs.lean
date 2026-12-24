@@ -1,5 +1,5 @@
 /-
-  The twin of `SapicClashInsert` (`tests/contradictions2/SapicClashInsertRenamed.spthy`, scan 2, SAPIC
+  The twin of `SapicClashInsert` (`Tests/Inputs/contradictions2/SapicClashInsertRenamed.spthy`, scan 2, SAPIC
   track): the process `(event Ins('k', 'fake')) | (lookup 'k' as v in event Got(v) else event Missing())`,
   with the event `Insert` of `SapicClashInsert` renamed `Ins`. Tamarin falsifies `got_fake` and verifies
   `no_got`, and Lean proves both on the translation: renaming an event flips the verdicts (Lean-checked on

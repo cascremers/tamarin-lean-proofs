@@ -1,5 +1,5 @@
 /-
-  Formerly a conflicting verdict from the translation (`tests/contradictions2/ContraSubAC.spthy`):
+  Formerly a conflicting verdict from the translation (`Tests/Inputs/contradictions2/ContraSubAC.spthy`):
   the subterm relation `<<` on a user-defined AC symbol.
 
   Tamarin's subterm reasoning (Cremers, Jacomme and Lukert, CSF 2023; rule S_subterm-ac-recurse,

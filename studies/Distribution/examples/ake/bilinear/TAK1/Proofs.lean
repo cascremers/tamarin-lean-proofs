@@ -1,12 +1,12 @@
 /-
   Beyond Tamarin (improvement item 20, D267): `Session_Key_Secrecy` of
   `examples/ake/bilinear/TAK1.spthy`, on which Tamarin times out within the corpus's limits
-  (`corpus/replay.tsv` status `tamarin-timeout`; it verifies the lemma of `examples/sp14/TAK1.spthy`).
+  (`results/replay.tsv` status `tamarin-timeout`; it verifies the lemma of `examples/sp14/TAK1.spthy`).
   The theory differs from `sp14/TAK1` only in `Reveal_sessk`, which reveals any stored session key
   (`!SessKey(~sid, sessKey)`) rather than one of the form `kdf(sessKey)`, and in an exists-trace
-  lemma. The proof of `TamarinTests/BPTAK1Sp14Proofs.lean`, with `reveal_sessk_ok` reading the
+  lemma. The proof of `Distribution/examples/sp14/TAK1/Proofs.lean`, with `reveal_sessk_ok` reading the
   `kdf` form from the invariant of the stored key. Without hypotheses (D70); listed in
-  `corpus/beyond.tsv`. The original's description follows.
+  the historical `beyond.tsv` inventory. The original's description follows.
 -/
 /-
   Design document §14 item 33 (step 4, D153) and §16: `Session_Key_Secrecy` of

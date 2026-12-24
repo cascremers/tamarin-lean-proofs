@@ -1,5 +1,5 @@
 /-
-  The review of 1 December 2026, finding 2b (`tests/review/DiffOrder.spthy`, diff mode): Tamarin
+  The review of 1 December 2026, finding 2b (`Tests/Inputs/review/DiffOrder.spthy`, diff mode): Tamarin
   reports an attack on diff-equivalence (found trace, 7 steps), but the two sides *are*
   observationally equivalent; Lean proves it (fixed by D292).
 
@@ -7,7 +7,7 @@
   `[ ] --> [ Out('A'), Out('B') ]` and the right projection `[ ] --> [ Out('B'), Out('A') ]`: the
   same multiset rewriting rule, whose conclusions are a multiset. Before D292 the environment's
   `out n` named the network messages in the order a step writes them, so Lean refuted the
-  equivalence (`tests/review/DiffOrder.evidence.lean`). Now a step's outputs wait on the network
+  equivalence (`Tests/Inputs/review/DiffOrder.evidence.lean`). Now a step's outputs wait on the network
   and the environment receives one of them with `recv`, chosen by the side (BDS15's `OUT`), so
   it does not see that order. Tamarin's diff-equivalence requires the *mirror* of each
   dependency graph (the same instance of the bi-rule), which outputs `'B'` where the left

@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 38 (D204): the proof of `TamarinTests5G/AKAPrintedSourcesProofs.lean` ported to
+  Design document §14 item 38 (D204): the proof of `Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/proofs/Shared/AKAPrintedSourcesProofs.lean` ported to
   `examples/csf26-ac/ccs18-5G-multiset-UD/5G-AKA-nonBindingChannel/5G_AKA_fix.spthy`, the copy whose multiset union is the user-defined AC symbol `add`
   (`add/2 [AC]`, element destructor `unionUD`). `x + y`, `mkUnion`, `unionArgs` and `UGood` become
   `add(x, y)`, `mkUnionN "add"`, `unionArgsN "add"` and `UGoodN "add"` (`TamarinDyLean/ProtocolProofs/ACMultiset.lean`:

@@ -1,5 +1,5 @@
 /- Serving network rules, with flattened channel payloads.
-Adapted from TamarinTests5G/AKARulesG3.lean for the printed rules. -/
+Adapted from Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/_5G_AKA/AKARulesG3.lean for the printed rules. -/
 import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs.Shared.AkaExportInvSetup
 
 open DY Tamarin

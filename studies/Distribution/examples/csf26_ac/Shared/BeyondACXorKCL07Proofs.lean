@@ -2,11 +2,11 @@
   Beyond Tamarin (improvement item 20, D267): `recentalive_tag` of `examples/csf26-ac/fast/KCL07.spthy`
   (and of `examples/csf26-ac/jcs19-xor-UD/KCL07.spthy`, the same text), the copy of `KCL07` whose
   exclusive or is the user-defined AC symbol `xorr` with unit `zeroo`, on which Tamarin times out
-  within the corpus's limits (`corpus/replay.tsv` status `tamarin-timeout`; it verifies the lemma of
-  the builtin original). The proof of `TamarinTests/XorKCL07Proofs.lean` ported as
+  within the corpus's limits (`results/replay.tsv` status `tamarin-timeout`; it verifies the lemma of
+  the builtin original). The proof of `Distribution/examples/csf18_xor/KCL07/Proofs.lean` ported as
   `ACXorCRxorFastProofs` was (`KnownEqsAC` and the `_ac` proof setup, `mkXorU`, `xor_cancelU`,
   `mkAC_publishable`; design document §14 item 38, D204–D206). Without hypotheses (D70); listed in
-  `corpus/beyond.tsv`. The original's description follows.
+  the historical `beyond.tsv` inventory. The original's description follows.
 -/
 /-
   Design document §16: the lemma `recentalive_tag` of `examples/features/xor/KCL07.spthy`, an RFID

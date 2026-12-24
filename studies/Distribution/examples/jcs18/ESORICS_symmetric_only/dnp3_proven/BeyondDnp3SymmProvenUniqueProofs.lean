@@ -1,10 +1,10 @@
 /-
   Beyond Tamarin (improvement item 20, D267): `authed_sessions_unique` and `asdu_injective_agreement` (and, at the end, `CSQ_Uniqueness`, from its `csq_unique`) of `examples/jcs18/ESORICS-symmetric-only/dnp3-proven.spthy`, the copy of `examples/jcs18/ESORICS-symmetric-only/dnp3.spthy` that
   Tamarin printed with its proofs (functions instead of builtins, `let`s expanded, conjunctions
-  nested to the left), on which Tamarin times out within the corpus's limits (`corpus/replay.tsv`
-  status `tamarin-timeout`; it verifies the first two for the original, not `CSQ_Uniqueness`). The proof of `TamarinTests/Dnp3SymmUniqueProofs.lean`,
+  nested to the left), on which Tamarin times out within the corpus's limits (`results/replay.tsv`
+  status `tamarin-timeout`; it verifies the first two for the original, not `CSQ_Uniqueness`). The proof of `Distribution/examples/jcs18/ESORICS_symmetric_only/dnp3/Dnp3SymmUniqueProofs.lean`,
   unchanged except for the import, the namespace and the left-nested premise. Without hypotheses
-  (D70); listed in `corpus/beyond.tsv`. The original's description follows.
+  (D70); listed in the historical `beyond.tsv` inventory. The original's description follows.
 -/
 /-
   Design document §16 (D70): `authed_sessions_unique` and `asdu_injective_agreement` of

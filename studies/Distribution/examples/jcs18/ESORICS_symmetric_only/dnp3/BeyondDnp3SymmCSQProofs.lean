@@ -1,11 +1,11 @@
 /-
   Beyond Tamarin (improvement item 20, D267): `CSQ_Uniqueness` of `examples/jcs18/ESORICS-symmetric-only/dnp3.spthy`, on which Tamarin times out
-  within the corpus's limits (`corpus/replay.tsv` status `tamarin-timeout`; the theory notes that it
+  within the corpus's limits (`results/replay.tsv` status `tamarin-timeout`; the theory notes that it
   "takes a while to do automatically, but can be solved by picking the proof methods with
   counter-related names"). `Dnp3SymmUniqueProofs` already proves it as the helper `csq_unique`
   for `asdu_injective_agreement`: a step that logs `CSQ(id, v)` consumes the linear counter value
   `L_CounterValue(id, v)`, which one `CountUp` step stores (stored counters of one `id` are unique), so
-  two such steps are one. Without hypotheses (D70); listed in `corpus/beyond.tsv`.
+  two such steps are one. Without hypotheses (D70); listed in the historical `beyond.tsv` inventory.
 -/
 import Distribution.examples.jcs18.ESORICS_symmetric_only.dnp3.Dnp3Symm
 import Distribution.examples.jcs18.ESORICS_symmetric_only.dnp3.Dnp3SymmUniqueProofs

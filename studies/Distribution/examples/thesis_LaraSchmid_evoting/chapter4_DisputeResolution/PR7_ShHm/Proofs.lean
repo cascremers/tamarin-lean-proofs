@@ -1,6 +1,6 @@
 /-
   (The thesis's copy of the CSF'20 theory, with the lemmas `TimelyP` and `AuthP` renamed `DRvoterT` and
-  `DRauth`; the proofs are those of `TamarinTests/PR7ShHmProofs.lean`.)
+  `DRauth`; the proofs are those of `Distribution/examples/csf20_disputeResolution/PR7_ShHm/Proofs.lean`.)
   Design document §16, user equations (D54): the lemmas `onlyonce3`, `onlyonce5` and `DRauth`
   of `examples/thesis-LaraSchmid-evoting/chapter4_DisputeResolution/PR7_ShHm.spthy` (dispute resolution in voting, protocol
   PR7), proven with Bob DyLean's methodology.

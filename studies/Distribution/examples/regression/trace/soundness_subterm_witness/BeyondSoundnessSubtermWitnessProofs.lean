@@ -1,10 +1,10 @@
 /-
   Beyond Tamarin (improvement item 20, D269): the three lemmas of
   `examples/regression/trace/soundness-subterm-witness.spthy` that Tamarin cannot decide: its
-  search stops with "analysis cannot be finished" (`corpus/replay.tsv` status `incomplete`), as
+  search stops with "analysis cannot be finished" (`results/replay.tsv` status `incomplete`), as
   the theory's comment demands ("the residual n << x constraint does not justify a witness; both
   searches must remain incomplete, not claim a trace"). Proven here without hypotheses (D70);
-  listed in `corpus/beyond.tsv` (coverage counts the lemmas that Tamarin decides, D80).
+  listed in the historical `beyond.tsv` inventory (coverage counts the lemmas that Tamarin decides, D80).
 
   The secret `n` of `Gen` is never sent, so the attacker never knows a message that contains it
   (`NoN n`: neither `n` nor a message with `n` strictly below). By DyLean's least fixpoint of the

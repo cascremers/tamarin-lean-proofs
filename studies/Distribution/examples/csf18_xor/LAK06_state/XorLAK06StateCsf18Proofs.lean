@@ -1,7 +1,7 @@
 /-
   Design document §16: the lemmas `helpingStackHash` and `helpingUpdateKey` of `examples/csf18-xor/LAK06_state.spthy`, a copy of
   `examples/features/xor/LAK06_state.spthy` (the paper's copy, whose lemmas differ only in their attributes), proven as for `LAK06_state`
-  (`TamarinTests/XorLAK06StateProofs.lean`), without hypotheses.
+  (`Distribution/examples/jcs19_xor/LAK06_state/XorLAK06StateProofs.lean`), without hypotheses.
 
   No secret is needed: every fresh value has the public label and every hash is publishable (the
   hash predicate holds of every value). The invariant is that the stored keys (`TagK`, `ReaderK`,

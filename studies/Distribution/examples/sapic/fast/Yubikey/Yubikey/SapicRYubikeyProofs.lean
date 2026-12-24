@@ -1,13 +1,12 @@
 /-
   Design document §14 item 31, §16 (D70, D71): `no_replay` and `Login_invalidates_smaller_counters`
   of `examples/sapic/fast/Yubikey/Yubikey.spthy`, on Tamarin's translation of the processes,
-  without hypotheses. (The theory is named `Yubikey`, as `TamarinTests/Yubikey.lean`, so it lives in
-  `TamarinTestsAlt`.)
+  without hypotheses. (The theory is named `Yubikey`, as `Distribution/examples/related_work/YubiSecure_KS_STM12/Yubikey/Theory.lean`, so Lake builds it separately.)
 
   Both follow from the restriction `slightly_weaker_invariant`: of two logins of `pid` with key `k`,
   the later one has a counter `tc1 + z`, a multiset union with a further element. A union with a
   further element is not the value itself (`no_absorb`), and unions are associative (`assoc`); these
-  multiset lemmas are those of `TamarinTests/YubikeyMultisetProofs.lean`. Two logins at one position
+  multiset lemmas are those of `Distribution/examples/related_work/YubiSecure_KS_STM12/Yubikey_multiset/YubikeyMultisetProofs.lean`. Two logins at one position
   are one step, with one counter.
 -/
 import Distribution.examples.sapic.fast.Yubikey.Yubikey.SapicRYubikey

@@ -1,5 +1,5 @@
 /-
-  A conflicting verdict (`tests/contradictions2/ContraNdc.spthy`): a wrong `[NDC]` declaration.
+  A conflicting verdict (`Tests/Inputs/contradictions2/ContraNdc.spthy`): a wrong `[NDC]` declaration.
 
   `transform(pdec(c, k)) = dec(c, k)` does not have the No-Deconstruction-Chain property (Tamarin
   itself says so when the attribute is absent: "Function transform does not have the NDC property").

@@ -1,5 +1,5 @@
 /-
-  Scan 2, diff track: `tests/contradictions2/DiffNestF.spthy` (diff mode; the theory `diffF` of
+  Scan 2, diff track: `Tests/Inputs/contradictions2/DiffNestF.spthy` (diff mode; the theory `diffF` of
   Tamarin issue #849, "Constant function symbol in equivalence mode", open). Tamarin
   (`--diff --prove`, default options) reports `Observational_equivalence : verified (44 steps)`;
   Lean refutes the generated statement.

@@ -2,16 +2,14 @@
   Design document §14 item 38 (D204, D205): `helpingStackHash` and `helpingUpdateKey` of
   `examples/csf26-ac/jcs19-xor-UD/LAK06_state.spthy`, the copy whose exclusive or is the user-defined AC
   symbol `xorr` with unit `zeroo`, with Bob DyLean's labels: the proof of
-  `TamarinTestsAlt5/XorLAK06StateCsf18Proofs.lean` ported (a sum of `xorr` is a generic node,
+  `Distribution/examples/csf18_xor/LAK06_state/XorLAK06StateCsf18Proofs.lean` ported (a sum of `xorr` is a generic node,
   `mkAC_Invariant`; the `_ac` proof setup; the original's `let`s `acceptreaderNew.x` and `acceptreaderOld.x`
-  defined, written out as the printed rules have them). Every `TamarinTestsAlt*` library already has a theory
-  named `LAK06_state`, so this copy is in `TamarinTests5G`, whose modules are built on their own and never
-  imported together. The original's description follows.
+  defined, written out as the printed rules have them). Lake builds this copy of `LAK06_state` independently to avoid name collisions. The original's description follows.
 -/
 /-
   Design document §16: the lemmas `helpingStackHash` and `helpingUpdateKey` of `examples/csf18-xor/LAK06_state.spthy`, a copy of
   `examples/features/xor/LAK06_state.spthy` (the paper's copy, whose lemmas differ only in their attributes), proven as for `LAK06_state`
-  (`TamarinTests/XorLAK06StateProofs.lean`), without hypotheses.
+  (`Distribution/examples/jcs19_xor/LAK06_state/XorLAK06StateProofs.lean`), without hypotheses.
 
   No secret is needed: every fresh value has the public label and every hash is publishable (the
   hash predicate holds of every value). The invariant is that the stored keys (`TagK`, `ReaderK`,

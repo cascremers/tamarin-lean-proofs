@@ -2,7 +2,7 @@
   Design document §14 item 31, §16 (D70, D152): `init_server`, `one_count_foreach_login` and
   `injective_correspondance` of `examples/sapic/fast/Yubikey/Yubikey.spthy`, on Tamarin's
   translation of the processes, proven with Bob DyLean's methodology, without hypotheses (the
-  theory copy and `no_replay` are those of `TamarinTestsAlt/SapicRYubikeyProofs.lean`).
+  theory copy and `no_replay` are those of `Distribution/examples/sapic/fast/Yubikey/Yubikey/SapicRYubikeyProofs.lean`).
 
   The proof runs in the restricted transition system (`TamarinDyLean/ProtocolProofs/Restricted.lean`), whose steps
   keep `P`: the restrictions `set_in` and `predicate_eq`, and `SemiUniq` (one instance of the
@@ -755,7 +755,7 @@ theorem init_server_proof : init_server := by
   exact ⟨he, j, hj', hlt⟩
 
 /-- **`injective_correspondance`**: `one_count_foreach_login`, and `no_replay`
-    (`TamarinTestsAlt/SapicRYubikeyProofs.lean`). -/
+    (`Distribution/examples/sapic/fast/Yubikey/Yubikey/SapicRYubikeyProofs.lean`). -/
 theorem injective_correspondance_proof : injective_correspondance := by
   intro tr h hlin hres pid k x t2 hl
   exact ⟨one_count_foreach_login_proof tr h hlin hres pid k x t2 hl, fun t3 h3 =>

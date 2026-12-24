@@ -2,7 +2,7 @@
   Design document §14 item 38 (D204–D206): `recentalive_reader`, `noninjectiveagreement_tag` and
   `noninjectiveagreement_reader` of `examples/csf26-ac/jcs19-xor-UD/CH07.spthy`, the copy whose exclusive or is
   the user-defined AC symbol `xorr` with unit `zeroo`, with Bob DyLean's labels: the proof of
-  `TamarinTests/XorCH07Proofs.lean` ported (`XorNormal.lean`'s lemmas for `xorr`, `TamarinDyLean/ProtocolProofs/ACXorNormal.lean`;
+  `Distribution/examples/csf18_xor/CH07/Proofs.lean` ported (`XorNormal.lean`'s lemmas for `xorr`, `TamarinDyLean/ProtocolProofs/ACXorNormal.lean`;
   `KnownEqsAC` and the `_ac` proof setup; `pub_of_countU` from `acArgs_publishable`). The original's
   description follows.
 -/

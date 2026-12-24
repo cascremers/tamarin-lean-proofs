@@ -246,15 +246,15 @@ theorem asku_before_ask {es pre42 : List (Entry DFact DFact)}
   rw [← hc, ← hx39, ← hx40, appN_of_freeSymN sig (f := "pair") (by decide), node_view] at hv
   cases hv
 
-/-- **`valid`**: the file's proof (`TamarinTests/SapicLocOTPProofs.lean`). -/
+/-- **`valid`**: the file's proof (`Distribution/examples/sapic/fast/feature_locations/OTP/SapicLocOTPProofs.lean`). -/
 theorem valid_of_file : valid :=
   OTP.valid.holds.of_restrictions_sublist rfl rfl (by restrictions_sublist) rfl
 
-/-- **`unic`**: the file's proof (`TamarinTests/SapicXOTPLocProofs.lean`). -/
+/-- **`unic`**: the file's proof (`Distribution/examples/sapic/fast/feature_locations/OTP/SapicXOTPLocProofs.lean`). -/
 theorem unic_of_file : unic :=
   OTP.unic.holds.of_restrictions_sublist rfl rfl (by restrictions_sublist) rfl
 
-/-- **`unic_2`**: the file's proof (`TamarinTests/SapicXOTPLocProofs.lean`). -/
+/-- **`unic_2`**: the file's proof (`Distribution/examples/sapic/fast/feature_locations/OTP/SapicXOTPLocProofs.lean`). -/
 theorem unic_2_of_file : unic_2 :=
   OTP.unic_2.holds.of_restrictions_sublist rfl rfl (by restrictions_sublist) rfl
 

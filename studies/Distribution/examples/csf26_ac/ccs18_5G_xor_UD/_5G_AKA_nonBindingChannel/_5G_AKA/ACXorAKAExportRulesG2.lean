@@ -1,5 +1,5 @@
 /- UE rules. Normalize the mask order with mask_union before applying the MAC invariant.
-Adapted from TamarinTests5G/AKARulesG2.lean for the printed rules. -/
+Adapted from Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/_5G_AKA/AKARulesG2.lean for the printed rules. -/
 import Distribution.examples.csf26_ac.ccs18_5G_xor_UD._5G_AKA_nonBindingChannel._5G_AKA.ACXorAKAExportInvSetup
 
 open DY Tamarin

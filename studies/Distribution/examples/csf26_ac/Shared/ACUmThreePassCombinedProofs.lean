@@ -3,7 +3,7 @@
   `examples/csf26-ac/multiset-UD/dh/UM_three_pass_combined.spthy` (and its identical copy in `fast/`), the
   copy whose multiset union is the user-defined AC symbol `add`, on the trace of the replay
   (`.corpus/…/UM_three_pass_combined.replay.CK_secure_UM3.lean`), as for the original
-  (`TamarinTests/UmThreePassCombinedProofs.lean`). The printed rule `I_Complete` has no `let`s, so the
+  (`Distribution/examples/ake/dh/UM_three_pass_combined/Proofs.lean`). The printed rule `I_Complete` has no `let`s, so the
   session identifier and key are written out (`sidC`, `keyC`). The original's description follows.
 -/
 /-

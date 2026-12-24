@@ -1,7 +1,7 @@
 /-
   Design document §16: the lemmas `tag_start` and `reader_start` of
   `examples/features/xor/OTYT06-attacks-manual.spthy`, a copy of `OTYT06.spthy` printed by Tamarin,
-  proven as for `OTYT06` (`TamarinTests/XorOTYT06Proofs.lean`), without hypotheses.
+  proven as for `OTYT06` (`Distribution/examples/features/xor/OTYT06/XorOTYT06Proofs.lean`), without hypotheses.
 
   No secret is needed: every fresh value has the public label, so every stored value is
   publishable, and so are the protocol's sums (`mkXor_publishable`) and hashes. The invariant is

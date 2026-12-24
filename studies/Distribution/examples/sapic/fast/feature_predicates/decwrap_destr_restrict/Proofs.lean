@@ -2,12 +2,12 @@
   Design document §14 item 31, §16 (D70, D152, D208): `cannot_obtain_key` of
   `examples/sapic/fast/feature-predicates/decwrap-destr-restrict.spthy`, on Tamarin's translation of
   the processes, proven with Bob DyLean's methodology, without hypotheses. (The theory is named
-  `DecWrapDestr`, as the other `decwrap-destr` theories, so it lives in `TamarinTestsAlt`.)
+  `DecWrapDestr`, as the other `decwrap-destr` theories, so Lake builds it separately.)
 
   The theory is `basic/running-example.spthy` with a lock around the attacker's `insert <'att', h>,
   'wrap'`, and the check `if IsTrue(encSucc(c, k))` (the user equation
   `encSucc(senc(x, y), y) = true`) in the decryption process. The proof is that of
-  `TamarinTests/SapicSDecWrapVariantProofs.lean` (see there, and `SapicSRunningExampleProofs.lean`),
+  `Distribution/examples/sapic/fast/feature_predicates/decwrap_destr_restrict_variant/Proofs.lean` (see there, and `SapicSRunningExampleProofs.lean`),
   with the restriction of that `if` in `P`: `encSucc(c, k) = true` holds only for `c = senc_u(m, k)`.
 
   The user equation over `senc` renames it `senc_u` (D72), so the builtin's

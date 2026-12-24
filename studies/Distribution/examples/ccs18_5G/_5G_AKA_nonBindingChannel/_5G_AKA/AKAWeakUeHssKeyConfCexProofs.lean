@@ -2,7 +2,7 @@
   Counterexample to `weakagreement_ue_hss_keyConf_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev`
   of `examples/ccs18-5G/5G-AKA-nonBindingChannel/5G_AKA.spthy`.
 
-  Extends the 10-step counterexample trace of `TamarinTests5G.AKAWeakUeHssCexProofs` by two steps:
+  Extends the 10-step counterexample trace of `Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA.AKAWeakUeHssCexProofs` by two steps:
   since the attacker already revealed `~k` and recovered `~sqn_root`, it computes `K_seaf` and sends
   `f1(K_seaf, 'SEAF')`, causing the UE to fire `ue_key_confirmation` and emit `CommitConf` to the HSS
   without any HSS `Running` action.

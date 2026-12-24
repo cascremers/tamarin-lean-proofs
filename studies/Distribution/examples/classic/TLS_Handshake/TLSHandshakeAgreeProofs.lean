@@ -1,7 +1,7 @@
 /-
   Design document §16 (D70): the lemma `injective_agree` of `examples/classic/TLS_Handshake.spthy`,
   proven with Bob DyLean's methodology, without hypotheses. The labels are those of
-  `TamarinTests/TLSHandshakeProofs.lean` (`session_key_secrecy`), with an encryption predicate: an
+  `Distribution/examples/classic/TLS_Handshake/TLSHandshakeProofs.lean` (`session_key_secrecy`), with an encryption predicate: an
   encrypted `<'33', sid, MS, nc, pc, C, ns, ps, S>` comes with the client's
   `Running(S, C, <'server', MS, Skey, Ckey>)`, an encrypted `<'4', …>` with the server's
   `Running(C, S, <'client', MS, Skey, Ckey>)`. A party that commits received such a message under a
@@ -12,7 +12,7 @@
   value is stored once (by the step that generated it), so two commits on the same parameters
   consume the same fact (`Linear`).
 
-  (In `TamarinTestsAlt`: `TamarinTests/TLSHandshakeProofs.lean` sets up the same theory.)
+  (Built separately because `Distribution/examples/classic/TLS_Handshake/TLSHandshakeProofs.lean` sets up the same theory.)
 
   The client sends a fresh pre-master secret `pms` under the server's public key and signs
   `<'32', h('32', ns, S, pms)>`; both sides derive their keys `h(<'serverKey', nc, ns, MS>)` and

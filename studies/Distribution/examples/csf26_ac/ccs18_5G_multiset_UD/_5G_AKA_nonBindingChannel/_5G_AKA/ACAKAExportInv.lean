@@ -1,5 +1,5 @@
 /- Every rule of the printed model preserves the invariant.
-Adapted from TamarinTests5G/AKAInv.lean for the printed rules. -/
+Adapted from Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/_5G_AKA/AKAInv.lean for the printed rules. -/
 import Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_nonBindingChannel._5G_AKA.ACAKAExportRulesG1
 import Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_nonBindingChannel._5G_AKA.ACAKAExportRulesG2
 import Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_nonBindingChannel._5G_AKA.ACAKAExportRulesG3

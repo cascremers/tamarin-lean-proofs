@@ -1,5 +1,5 @@
 /-
-  A conflicting verdict (`tests/contradictions/ContraSources.spthy`).
+  A conflicting verdict (`Tests/Inputs/contradictions/ContraSources.spthy`).
 
   Tamarin reports `secret` as verified, but it is false: Lean refutes it. Rule `Dec` is a
   decryption oracle: the attacker sends `Enc`'s ciphertext `senc(~m, k)` to it and learns

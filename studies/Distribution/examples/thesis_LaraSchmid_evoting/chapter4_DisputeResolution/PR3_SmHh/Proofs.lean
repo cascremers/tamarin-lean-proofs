@@ -1,6 +1,6 @@
 /-
   (The thesis's copy of the CSF'20 theory, with the lemmas `TimelyP` and `AuthP` renamed `DRvoterT` and
-  `DRauth`; the proofs are those of `TamarinTests/PR3SmHhProofs.lean`.)
+  `DRauth`; the proofs are those of `Distribution/examples/csf20_disputeResolution/PR3_SmHh/Proofs.lean`.)
   Design document §16, dispute resolution (D55): the lemma `DRvoterT` of
   `examples/thesis-LaraSchmid-evoting/chapter4_DisputeResolution/PR3_SmHh.spthy` (protocol PR3 with a malicious server,
   modelled by the attacker, and an honest voter), proven with Bob DyLean's methodology, as for

@@ -2,7 +2,7 @@
   Design document §16 (D70): the lemmas `update_key_sourced` and `sessionkeys_sourced` of
   `examples/jcs18/dnp3-amoah-attack.spthy` (and its copy in `ESORICS-symmetric-only`), proven with
   Bob DyLean's methodology, without hypotheses: the invariants and proofs of `dnp3.spthy`'s
-  (`TamarinTestsAlt/Dnp3SymmDYProofs` before its ASDU lemmas), with the model's variable names. The
+  (`Distribution/examples/jcs18/ESORICS_symmetric_only/dnp3/Dnp3SymmDYProofs.lean` before its ASDU lemmas), with the model's variable names. The
   model's aggressive-mode MACs lack the `'amode'` tag (Amoah's attack); these lemmas do not depend
   on it.
 

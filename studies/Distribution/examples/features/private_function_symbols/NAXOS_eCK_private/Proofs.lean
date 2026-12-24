@@ -2,7 +2,7 @@
   Design document §16 (D70): `eCK_key_secrecy` of
   `examples/features/private_function_symbols/NAXOS_eCK_private.spthy` (the October 2012 NAXOS model
   with a private function symbol: `A`'s long-term key is `sk(A)`), proven with Bob DyLean's
-  methodology, without hypotheses, as for `ake/dh/NAXOS_eCK.spthy` (`TamarinTestsAlt/NAXOSeCKdhProofs`).
+  methodology, without hypotheses, as for `ake/dh/NAXOS_eCK.spthy` (`Distribution/examples/ake/dh/NAXOS_eCK/Proofs.lean`).
 
   The label of `sk(A)` is the protocol's label of a private symbol (`privLabel`): corrupt once
   `RevealLtk(A)` is logged. Every agent has a single long-term key, so the case of a responder with

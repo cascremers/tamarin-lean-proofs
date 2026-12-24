@@ -1,6 +1,6 @@
 /-
-  Scan 2, diff track: `tests/contradictions2/DiffEqFhy.spthy` (diff mode), found by the equation
-  fuzzer `tests/contradictions2/fuzz/efuzz.py`. Tamarin (`--diff --prove`, default options)
+  Scan 2, diff track: `Tests/Inputs/contradictions2/DiffEqFhy.spthy` (diff mode), found by the equation
+  fuzzer `Tests/Inputs/contradictions2/fuzz/efuzz.py`. Tamarin (`--diff --prove`, default options)
   reports `Observational_equivalence : verified (46 steps)`; Lean refutes the generated statement.
 
   The rule `out` outputs `diff(h(g(~x)), g(~x))`; the equations are `f(h(x), y) = y` and

@@ -3,7 +3,7 @@
   `examples/csf26-ac/multiset-UD/YubiSecure_KS_STM12/Yubikey_multiset.spthy` (and its identical copy in
   `fast/`), the copy whose multiset union is the user-defined AC symbol `add`, on the replay's trace (the
   replay's witness, `.corpus/…/Yubikey_multiset.replay.Login_reachable.lean`): as for the original
-  (`TamarinTests/YubikeyMultisetReplayProofs.lean`), the restriction `smaller` needs the witness
+  (`Distribution/examples/related_work/YubiSecure_KS_STM12/Yubikey_multiset/YubikeyMultisetReplayProofs.lean`), the restriction `smaller` needs the witness
   `z = '1'` of `Smaller('1', add('1', '1'))`. The original's description follows.
 -/
 /-

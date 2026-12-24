@@ -3,7 +3,7 @@
   `noninjectiveagreement_reader` of `examples/sapic/fast/feature-xor/CH07.spthy`, on Tamarin's
   translation of the process `!(new ~k; new ~id; !(Reader || Tag))` (an RFID protocol whose tag sends
   `lh(h(c) ⊕ rot(id, h(c)))` for `c = k ⊕ r2 ⊕ r1`, and whose reader answers `rh(h(c) ⊕ rot(id, h(c)))`
-  after its check), with Bob DyLean's methodology; in `TamarinTestsAlt`, as its theory is also named
+  after its check), with Bob DyLean's methodology; built separately, as its theory is also named
   `CH07` (as `examples/features/xor/CH07.spthy`, whose proof `XorCH07Proofs` this one follows).
 
   `lh` and `rh` are one-way functions (the role `hash`, D86), whose predicate sees the symbol: `lh(z)`

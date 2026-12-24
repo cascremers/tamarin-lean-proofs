@@ -1,5 +1,5 @@
 /-
-  A conflicting verdict (`tests/contradictions2/MiscDestForward.spthy`; scan 2, track misc).
+  A conflicting verdict (`Tests/Inputs/contradictions2/MiscDestForward.spthy`; scan 2, track misc).
 
   Tamarin (`--prove`, default options): `forward (exists-trace): falsified - no trace found`,
   `never_forward (all-traces): verified`. Both are wrong: rule `Emit` sends the stuck term

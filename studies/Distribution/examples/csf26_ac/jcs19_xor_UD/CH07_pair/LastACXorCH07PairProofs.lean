@@ -2,7 +2,7 @@
   Design document §14 item 38 (D204–D206): `recentalive_reader` of
   `examples/csf26-ac/jcs19-xor-UD/CH07_pair.spthy`, the copy of `CH07` with the user-defined AC
   symbol `xorr` (unit `zeroo`) whose `Running`/`Commit` claims carry the tuple `<k, r1, r2>`
-  instead of the sum `k ⊕ r1 ⊕ r2`. The proof is `TamarinTestsAlt3/ACXorCH07Proofs.lean`'s with the
+  instead of the sum `k ⊕ r1 ⊕ r2`. The proof is `Distribution/examples/csf26_ac/jcs19_xor_UD/CH07/ACXorCH07Proofs.lean`'s with the
   predicates restated: a tag's `lh(z)` and a reader's `rh(z)` no longer mention `Running` (only
   `recentalive_reader` is proven here, which needs the `Challenge`/`Response` actions), and a
   tag's `z` is `rot(id, h(c)) ⊕ h(c)` for the sum `c = r1 ⊕ r2 ⊕ k` of its own step.

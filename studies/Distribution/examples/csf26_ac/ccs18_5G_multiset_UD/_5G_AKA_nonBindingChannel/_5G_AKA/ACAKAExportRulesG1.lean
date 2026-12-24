@@ -1,5 +1,5 @@
 /- Channels, initialization, reveals and linear counters.
-Adapted from TamarinTests5G/AKARulesG1.lean for the printed rules. -/
+Adapted from Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/_5G_AKA/AKARulesG1.lean for the printed rules. -/
 import Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_nonBindingChannel._5G_AKA.ACAKAExportInvSetup
 
 open DY Tamarin

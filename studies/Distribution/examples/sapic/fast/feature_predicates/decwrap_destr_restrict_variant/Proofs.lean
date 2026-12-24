@@ -5,7 +5,7 @@
 
   The theory is `basic/running-example.spthy` with a lock around the attacker's `insert <'att', h>,
   'wrap'` and the check `if EncSucc(c, k)` (a predicate: `∃ m. senc(m, k) = c`) in the decryption
-  process; the proof is that of `TamarinTests/SapicSRunningExampleProofs.lean` (see there), with
+  process; the proof is that of `Distribution/examples/sapic/fast/basic/running_example/Proofs.lean` (see there), with
   the restriction of `EncSucc` in `P`.
 -/
 import Distribution.examples.sapic.fast.feature_predicates.decwrap_destr_restrict_variant.Theory

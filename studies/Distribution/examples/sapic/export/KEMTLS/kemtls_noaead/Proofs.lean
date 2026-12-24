@@ -4,7 +4,7 @@
   `leak(senc(m, sk)) = m` reveals every plaintext), on Tamarin's translation of the processes (75 rules),
   with Bob DyLean's methodology, without hypotheses.
 
-  Generated from the proof of `kemtls.spthy` (`TamarinTests/SapicKemTlsProofs.lean`) by
+  Generated from the proof of `kemtls.spthy` (`Distribution/examples/sapic/export/KEMTLS/kemtls/Proofs.lean`) by
   `scripts/gen_kemtls_proofs.py`: the same labels, predicates and lemmas, see there. The differences:
   * the model has no compromise: the server keys `~skS` and the client's KEM secret `sss` are secret
     (`kL = Label.secret`), and `auth` says that `AcceptS()` was logged before `AcceptP()`;

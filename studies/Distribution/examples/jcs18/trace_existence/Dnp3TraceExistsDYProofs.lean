@@ -3,7 +3,7 @@
   `session_key_secrecy`, `sessionkeys_sourced` and `skiup_agreement` of
   `examples/jcs18/trace-existence.spthy`, proven with Bob DyLean's methodology, without hypotheses.
   The theory is Tamarin's export of `dnp3.spthy`'s model, and the proofs are those of
-  `TamarinTestsAlt/Dnp3DYProofs`: the export prints right-nested tuples flat (`tpc`,
+  `Distribution/examples/jcs18/dnp3/Dnp3DYProofs.lean`: the export prints right-nested tuples flat (`tpc`,
   `tuple_tail_pub`, `wfr_flat`, `senc_sks_flat`) and conjunctions nested to the left, and its rule
   `authority_asymm_priv_key_reveal` never fires, as no rule stores `!AuthorityPrivateKey`.
   The notes below are those of `dnp3.spthy`.
@@ -26,7 +26,7 @@
   `NewUpdateKey` of `o`'s link (the fresh value two positions before `o`, D62), so a received
   `aenc(<USR, UK, CD>, pk(o))` is that link user's, unless `o` was revealed.
 
-  (In `TamarinTestsAlt`, with its own copy of the theory: `TamarinTests/Dnp3Proofs.lean` proves
+  (This proof uses its own copy of the theory. `Distribution/examples/jcs18/dnp3/Dnp3Proofs.lean` proves
   `countervalue_uniqueness` of the same theory.)
 -/
 import Distribution.examples.jcs18.trace_existence.Theory

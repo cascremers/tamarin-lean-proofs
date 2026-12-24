@@ -1,6 +1,6 @@
 /-
   A conflicting verdict with a user-defined AC symbol without equations
-  (`tests/contradictions2/ContraPureAC.spthy`): a multiset `madd/2 [AC]` with the element destructor
+  (`Tests/Inputs/contradictions2/ContraPureAC.spthy`): a multiset `madd/2 [AC]` with the element destructor
   `elem`, as in `examples/csf26-ac/multiset-UD`.
 
   Tamarin reports `learn_key` as verified (a trace in which the attacker sends the key) and falsifies

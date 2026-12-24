@@ -1,5 +1,5 @@
 /-
-  A conflicting verdict of scan 2 (`tests/contradictions2/MiscVariantBP.spthy`; track misc), fixed
+  A conflicting verdict of scan 2 (`Tests/Inputs/contradictions2/MiscVariantBP.spthy`; track misc), fixed
   in the translation (D293); Lean now agrees with Tamarin.
 
   Tamarin (`--prove`, default options): `generic_witness (exists-trace): verified`,

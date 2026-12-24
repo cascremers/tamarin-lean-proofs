@@ -1,13 +1,13 @@
 /-
   Beyond Tamarin (improvement item 20, D267): `TalliedAsRec_1…8` of
   `examples/thesis-LaraSchmid-evoting/chapter3_Alethea/alethea_vot_SmHh_functional.spthy`, on which
-  Tamarin times out within the corpus's limits (`corpus/replay.tsv` status `tamarin-timeout`).
+  Tamarin times out within the corpus's limits (`results/replay.tsv` status `tamarin-timeout`).
   `ThAletheaVotSmHhFProofs` proves `indivVerif1` and `indivVerif2` and left these out. The proof is
   that of `Tall_As_Rec_1…8` in `ThAletheaVotSmHhProofs`, on the helpers of `ThAletheaVotSmHhFProofs`
   (`core_T`), with the premise and conclusion nested to the left as printed. The statement adds
   `not(sskD1 = sskD2)`: the auditor's keys `sskDa`, `sskDb` are those of `Setup`'s `BB_pskDs`, the
   hashes `h(<'H1', ~x1>)` and `h(<'H2', ~x2>)`, which differ (`keys_ne`). Without hypotheses (D70);
-  listed in `corpus/beyond.tsv`.
+  listed in the historical `beyond.tsv` inventory.
 -/
 import Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.alethea_vot_SmHh_functional.ThAletheaVotSmHhF
 import Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.alethea_vot_SmHh_functional.ThAletheaVotSmHhFProofs

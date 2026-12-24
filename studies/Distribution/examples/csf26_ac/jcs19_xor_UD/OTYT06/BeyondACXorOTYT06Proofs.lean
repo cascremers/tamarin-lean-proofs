@@ -2,13 +2,13 @@
   Beyond Tamarin (improvement item 20, D267): `helping_keys_disjoint_XS`, `helping_keys_disjoint_XX`,
   `helping_keys_disjoint_OutX` and `helping_tag_start` of `examples/csf26-ac/jcs19-xor-UD/OTYT06.spthy`
   (and, at the end, `helping_reader_start`, `helping_keys_disjoint_challenge` and
-  `helping_keys_disjoint_DD`, as in `TamarinTestsAlt2/BeyondXorOTYT06Jcs19Proofs.lean`),
+  `helping_keys_disjoint_DD`, as in `Distribution/examples/jcs19_xor/OTYT06/BeyondXorOTYT06Jcs19Proofs.lean`),
   the copy of `jcs19-xor/OTYT06` whose exclusive or is the user-defined AC symbol `xorr` with unit
-  `zeroo`, on which Tamarin times out within the corpus's limits (`corpus/replay.tsv` status
+  `zeroo`, on which Tamarin times out within the corpus's limits (`results/replay.tsv` status
   `tamarin-timeout`; it verifies the first four of the builtin original). The proof of
-  `TamarinTestsAlt2/XorOTYT06Jcs19Proofs.lean` ported: `xorr` is `mkXorU` (`app_xorU`), with
+  `Distribution/examples/jcs19_xor/OTYT06/XorOTYT06Jcs19Proofs.lean` ported: `xorr` is `mkXorU` (`app_xorU`), with
   `xor2_ne_atomU` and `xor2_eq_xor2U` (design document §14 item 38, D206). Without hypotheses (D70);
-  listed in `corpus/beyond.tsv`. The original's description follows.
+  listed in the historical `beyond.tsv` inventory. The original's description follows.
 -/
 /-
   Design document §16: the lemmas `helping_tag_start`, `helping_keys_disjoint_XX`,
@@ -24,7 +24,7 @@
   same step), and not a sum `kp ⊕ k1` of a key and the next one (`OutX`). A tag's state descends
   from the one `Setup` (`helping_tag_start`).
 
-  The aliveness proofs in `TamarinTestsTrace/AcOTYT06Authentication.lean` assign the reader keys
+  The aliveness proofs in `Distribution/examples/csf26_ac/jcs19_xor_UD/OTYT06/AcOTYT06Authentication.lean` assign the reader keys
   to one pad group. The public sum of two keys then hides its individual components.
 -/
 import Distribution.examples.csf26_ac.jcs19_xor_UD.OTYT06.BeyondACXorOTYT06

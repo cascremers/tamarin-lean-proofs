@@ -5,7 +5,7 @@ design decision D414).
 The flag `ruleBased` adds only restrictions: the configuration has the rules and the signature of
 the file, and it admits only traces that the file admits. So an all-traces lemma that holds of the
 file holds here too (`Tamarin.Semantics.Holds.of_restrictions_sublist`). Each proof takes the file's
-theorem in Tamarin's semantics (`TamarinSemanticsHolds`), and Lean checks that the rules and the
+theorem in Tamarin's semantics (`Generated.SemanticResults`), and Lean checks that the rules and the
 signature are the file's (`rfl`), that the file's restrictions are among the configuration's, in
 their order (`restrictions_sublist`), and that the lemma is an all-traces lemma (`rfl`). -/
 import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Phoolproof_EA.Variants.ruleBased.Theory
@@ -14,7 +14,7 @@ import Tamarin.Proofs.Restrictions
 
 namespace Phoolproof_EA_ruleBased
 
-/-- **`device_authentication`**: the file's proof (`TamarinTests/PhoolproofEAProofs.lean`). -/
+/-- **`device_authentication`**: the file's proof (`Distribution/examples/thesis_LaraSchmid_evoting/chapter5_HumanErrors/AuthenticationProtocols/Phoolproof_EA/Proofs.lean`). -/
 theorem device_authentication_of_file : device_authentication :=
   Phoolproof_EA.device_authentication.holds.of_restrictions_sublist rfl rfl (by restrictions_sublist) rfl
 

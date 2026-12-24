@@ -2,11 +2,11 @@
   Beyond Tamarin (improvement item 20, D267): `Key_UsageImpliesInitialization`, `IV_Uniqueness` and
   `Counter_Monotonicity` of `examples/csf26-ac/multiset-UD/csf19-wrapping/siv.spthy`, the copy of
   `csf19-wrapping/siv` whose multiset is the user-defined AC symbol `add`, on which Tamarin times out
-  within the corpus's limits (`corpus/replay.tsv` status `tamarin-timeout`; it verifies them for the
-  builtin original). The proof of `TamarinTests/Csf19SivProofs.lean` ported
+  within the corpus's limits (`results/replay.tsv` status `tamarin-timeout`; it verifies them for the
+  builtin original). The proof of `Distribution/examples/csf19_wrapping/siv/Csf19SivProofs.lean` ported
   (`scripts/port_ac_multiset.py`, design document §14 item 38, D204), adapted to the printed rules
   (`add('1', ctr)`) and the left-nested premise. Without hypotheses (D70); listed in
-  `corpus/beyond.tsv`. The original's description follows.
+  the historical `beyond.tsv` inventory. The original's description follows.
 -/
 /-
   Design document §16 (D70, D71): `Key_UsageImpliesInitialization`, `IV_Uniqueness` and

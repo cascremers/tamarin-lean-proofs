@@ -15,7 +15,7 @@
   and `Nonces(~id, ni, ~nr)`: the received `ni` is publishable before the step's `Gen(~nr)`, so
   `ni ≠ ~nr`; a label `pub` for the nonces could not show this.)
 
-  (In `TamarinTestsAlt`, with its own copy of the theory: `TamarinTests/CounterProtocolProofs.lean`
+  (This proof uses its own copy of the theory. `Distribution/examples/csf17/counter_protocol/CounterProtocolProofs.lean`
   proves other lemmas of the same theory, with the same generated proof setup.)
 -/
 import Distribution.examples.csf17.counter_protocol.DyLeanTheory

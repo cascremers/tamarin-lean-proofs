@@ -2,7 +2,7 @@
   Design document §14 item 38 (D204, D205) and item 33 (D153, D210): `Session_Key_Secrecy` of
   `examples/csf26-ac/fast/TAK1.spthy` (and its identical copy in `multiset-UD/bilinear/`), the copy of
   TAK-1 whose multiset union is the user-defined AC symbol `add`, printed by Tamarin. Like the `sp14`
-  copy (`TamarinTests/BPTAK1Sp14Proofs.lean`) and unlike the builtin original `ake/bilinear/TAK1`
+  copy (`Distribution/examples/sp14/TAK1/Proofs.lean`) and unlike the builtin original `ake/bilinear/TAK1`
   (whose lemma Tamarin does not decide in time), it reveals `kdf(sessKey)`. The proof of the `sp14`
   copy, ported (`scripts/port_ac_multiset.py`; `KnownEqsAC` and the `_ac` proof setup): the printed rules
   write out the `let`s, the unions are `add(add(A, B), C)` and `add(add(tag(XB), tag(XC)), tag(XA))`,

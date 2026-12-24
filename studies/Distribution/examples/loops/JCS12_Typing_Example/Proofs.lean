@@ -2,7 +2,7 @@
   Design document §16 (D70): the lemmas `Client_session_key_secrecy` and `Client_auth` of
   `examples/loops/JCS12_Typing_Example.spthy` (the version whose server checks the client's name
   with `_restrict`), proven with Bob DyLean's methodology, without hypotheses: the proof of the copy
-  in `auto-sources` (`TamarinTestsAlt/JCS12TypingExampleProofs`), whose text differs only in a `let`
+  in `auto-sources` (`Distribution/examples/features/auto_sources/tamarin_repo/loops/JCS12_Typing_Example/Proofs.lean`), whose text differs only in a `let`
   and the position of the restriction among the actions.
 
   As for the version without `_restrict` (`JCS12TypingExampleNoSLProofs`), with two changes:

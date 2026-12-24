@@ -32,7 +32,7 @@
   reply with the same `AR` has the same MAC and session key, whose usage gives the direction and the
   link, and the message's shape gives the mode.
 
-  (In `TamarinTestsAlt`, with its own copy of the theory: `TamarinTests/Dnp3SymmProofs.lean` proves
+  (This proof uses its own copy of the theory. `Distribution/examples/jcs18/ESORICS_symmetric_only/dnp3/Dnp3SymmProofs.lean` proves
   `countervalue_uniqueness` of the same theory.)
 -/
 import Distribution.examples.jcs18.ESORICS_symmetric_only.dnp3.DyLeanTheory

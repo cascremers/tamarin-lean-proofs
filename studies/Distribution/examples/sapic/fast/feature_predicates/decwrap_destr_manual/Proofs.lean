@@ -2,11 +2,11 @@
   Design document §14 item 31, §16 (D70, D152, D208): `cannot_obtain_key` of
   `examples/sapic/fast/feature-predicates/decwrap-destr-manual.spthy`, on Tamarin's translation of
   the processes, proven with Bob DyLean's methodology, without hypotheses. (The theory is named
-  `DecWrapDestr`, as the other `decwrap-destr` theories, so it lives in `TamarinTestsAlt2`.)
+  `DecWrapDestr`, as the other `decwrap-destr` theories, so Lake builds it separately.)
 
   The theory is `decwrap-destr-restrict` with the check written by hand: the decryption process logs
   the event `IsTrue(encSucc(c, k))`, and the restriction `True_is_true` asks that its argument is
-  `true`. The proof is that of `TamarinTestsAlt/SapicKDecWrapRestrictProofs.lean` (see there), with
+  `true`. The proof is that of `Distribution/examples/sapic/fast/feature_predicates/decwrap_destr_restrict/Proofs.lean` (see there), with
   `True_is_true` in `P` in place of the `if`'s restriction. The builtin's `sdec(senc_u(x, y), y) = x`
   over the renamed user `senc_u` (D72) is handled by `TamarinDyLean/ProtocolProofs/RenamedDest.lean` (D208).
 -/

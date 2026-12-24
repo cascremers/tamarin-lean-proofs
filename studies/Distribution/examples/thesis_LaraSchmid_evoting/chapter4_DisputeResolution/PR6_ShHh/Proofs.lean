@@ -1,6 +1,6 @@
 /-
   (The thesis's copy of the CSF'20 theory, with the lemmas `TimelyP` and `AuthP` renamed `DRvoterT` and
-  `DRauth`; the proofs are those of `TamarinTests/PR6ShHhProofs.lean`.)
+  `DRauth`; the proofs are those of `Distribution/examples/csf20_disputeResolution/PR6_ShHh/Proofs.lean`.)
   Design document §16, dispute resolution (D55): the lemmas `DRvoterT` and `DRauth` of
   `examples/thesis-LaraSchmid-evoting/chapter4_DisputeResolution/PR6_ShHh.spthy` (protocol PR6, honest server and voter),
   proven with Bob DyLean's methodology, as for PR1 (`PR1ShHhProofs.lean`). In PR6 the voter

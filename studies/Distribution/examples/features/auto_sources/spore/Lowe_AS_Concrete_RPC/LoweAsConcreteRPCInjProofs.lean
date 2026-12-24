@@ -2,7 +2,7 @@
   Design document §16 (D70): the lemmas `injectiveagreement_A` and `injectiveagreement_B` of
   `examples/features/auto-sources/spore/Lowe_AS_Concrete_RPC.spthy` (BAN concrete Andrew Secure
   RPC with Lowe's fix), proven with Bob DyLean's methodology, without hypotheses. The labels are
-  those of `TamarinTests/LoweAsConcreteRPCProofs.lean` (the non-injective agreements), with a
+  those of `Distribution/examples/features/auto_sources/spore/Lowe_AS_Concrete_RPC/LoweAsConcreteRPCProofs.lean` (the non-injective agreements), with a
   finer usage of `B`'s session key: `kabpUsage x B s na k` also names the nonce `na` of the first
   message and the key `k` itself. Injectivity comes from the entries of the trace (the origin
   lemmas and `stored_inv`, which gives the invariant of a stored fact):
@@ -13,7 +13,7 @@
     made by `A` after its commit on `kabp` (the encryption predicate), and that commit's `na` is
     the one in `kabp`'s usage; two commits of `B` on the same `na` lead to `A`'s one commit for
     `na` and hence to the same `kabp`.
-  (In `TamarinTestsAlt`: `TamarinTests/LoweAsConcreteRPCProofs.lean` sets up the same theory.)
+  (Built separately because `Distribution/examples/features/auto_sources/spore/Lowe_AS_Concrete_RPC/LoweAsConcreteRPCProofs.lean` sets up the same theory.)
 
   The original description of the labels:
 

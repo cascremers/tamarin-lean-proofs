@@ -1,5 +1,5 @@
 /-
-  Scan 2, diff track: `tests/contradictions2/DiffDestrProj.spthy` (diff mode, a destructor),
+  Scan 2, diff track: `Tests/Inputs/contradictions2/DiffDestrProj.spthy` (diff mode, a destructor),
   minimised from a candidate of the equation fuzzer (`efuzz.py` with `DESTR=1`: 21 of 200 theories
   Tamarin verifies although the frames are not statically equivalent, 19 accepted). Tamarin
   (`--diff --prove`, default options) reports `Observational_equivalence : verified (37 steps)`;

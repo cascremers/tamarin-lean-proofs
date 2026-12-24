@@ -1,6 +1,6 @@
 /-
   Design document §14 item 31 (D99): `oneEventAlways` of `examples/sapic/fast/basic/ndc-nested-4.spthy`,
-  in `TamarinTestsAlt` (its theory is also named `nestedNDC3`), on Tamarin's translation of the process `event A() + ((!event B()) + (!event C()))` with progress.
+  built separately (its theory is also named `nestedNDC3`), on Tamarin's translation of the process `event A() + ((!event B()) + (!event C()))` with progress.
 
   `Init` (restriction `progressInit`) logs `ProgressFrom_(prog)`; its progress restriction gives
   `ProgressTo_11`, `ProgressTo_2111` or `ProgressTo_2211`, logged with `A`, `B` or `C`.

@@ -3,7 +3,7 @@
   sees the earlier bindings, and the facts see the last binding of each name. Each binding is a
   definition `R.x σ fr`; a binding whose name is taken (by an earlier binding, a variable of
   the rule or a generated name) is primed. `LetShadow` is generated from
-  `tests/spthy/LetShadow.spthy`, which the unit tests check against Tamarin.
+  `Tests/Inputs/spthy/LetShadow.spthy`, which the unit tests check against Tamarin.
 -/
 import Regression.spthy.LetShadow
 

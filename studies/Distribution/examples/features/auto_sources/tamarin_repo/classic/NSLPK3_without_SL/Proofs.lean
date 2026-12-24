@@ -1,13 +1,13 @@
 /-
   Beyond Tamarin (improvement item 20, D268): the proof below, copied unchanged from
-  `TamarinTests/NSLPK3DyLeanProofs.lean` except for this comment and the import, checked against
+  `Distribution/examples/classic/NSLPK3/Proofs.lean` except for this comment and the import, checked against
   `examples/features/auto-sources/tamarin-repo/classic/NSLPK3-without-SL.spthy`, which is `examples/features/auto-sources/tamarin-repo/classic/NSLPK3.spthy` without its sources lemma.
   Tamarin does not decide `injective_agree`, `nonce_secrecy` of this theory within the corpus's limits (60 s, 4 GB;
-  `corpus/replay.tsv` status `tamarin-timeout`): without the sources lemma its backward search
+  `results/replay.tsv` status `tamarin-timeout`): without the sources lemma its backward search
   meets partial deconstructions that it cannot close (the theory is an input of Tamarin's
   `--auto-sources` tests). The translator omits sources lemmas (they mention `KU`), so the Lean
   theories differ only in that lemma's text, and the proof never used it: invariants on labels
-  and stored facts do the work of a sources lemma. Listed in `corpus/beyond.tsv`; coverage
+  and stored facts do the work of a sources lemma. Listed in the historical `beyond.tsv` inventory; coverage
   counts in-scope lemmas only (D80).
 
   The sibling's comment follows.

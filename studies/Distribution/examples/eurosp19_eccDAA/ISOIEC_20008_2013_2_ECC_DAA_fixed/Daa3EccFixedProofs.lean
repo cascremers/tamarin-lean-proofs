@@ -1,7 +1,7 @@
 /-
   Design document §14 item 37 (D221, D222): the lemmas `weak_agreement`, `ni_agreement` and
   `secrecy_cre` of `examples/eurosp19-eccDAA/ISOIEC_20008_2013_2_ECC_DAA.fixed.spthy`, proven with Bob
-  DyLean's methodology, without hypotheses. (`TamarinTests/Daa2EccFixedProofs.lean` proves the theory's
+  DyLean's methodology, without hypotheses. (`Distribution/examples/eurosp19_eccDAA/ISOIEC_20008_2013_2_ECC_DAA_fixed/Daa2EccFixedProofs.lean` proves the theory's
   other all-traces lemmas with coarser labels.)
 
   **Labels of `multp` (D221).** `multp` and `s` get the role `kdf`: `multp(x, y)` is corrupt if both

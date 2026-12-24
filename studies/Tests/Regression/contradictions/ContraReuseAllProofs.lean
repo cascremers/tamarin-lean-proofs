@@ -1,5 +1,5 @@
 /-
-  A conflicting verdict (`tests/contradictions/ContraReuseAll.spthy`).
+  A conflicting verdict (`Tests/Inputs/contradictions/ContraReuseAll.spthy`).
 
   Tamarin reports `never` as verified, but it is false: Lean refutes it. Tamarin proves
   `never` assuming the `[reuse]` lemma `bad`, which it falsifies itself (Tamarin issue

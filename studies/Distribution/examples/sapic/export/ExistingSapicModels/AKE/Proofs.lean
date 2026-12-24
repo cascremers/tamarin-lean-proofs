@@ -4,7 +4,7 @@
   `dest-pairing` and `dest-asymmetric-encryption`), on Tamarin's translation of the processes, without
   hypotheses.
 
-  The proof is that of `TamarinTests/SapicXAKELocProofs.lean` (see there). With `adec` a destructor,
+  The proof is that of `Distribution/examples/sapic/fast/feature_locations/AKE/Proofs.lean` (see there). With `adec` a destructor,
   the verifier's `let k = adec(cypher, skV)` is a pattern match: it continues only for
   `cypher = aenc(k, pk(skV))`. The check `cypher = check_rep(signed, <'loc', pk(skV)>)` gives
   `signed = rep(aenc(k', pk(skV)), <'loc', pk(skV)>)` with `SessionP(pk(skV), k')` before, so `k = k'`.

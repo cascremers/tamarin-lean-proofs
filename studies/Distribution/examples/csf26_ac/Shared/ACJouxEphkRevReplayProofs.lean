@@ -3,7 +3,7 @@
   `examples/csf26-ac/multiset-UD/bilinear/Joux_EphkRev.spthy` (and its identical copy in `fast/`), the copy
   whose multiset union is the user-defined AC symbol `add`, an all-traces lemma that Tamarin falsifies,
   refuted on the trace of the replay (`.corpus/…/Joux_EphkRev.replay.Session_Key_Secrecy_PFS.lean`), as the
-  original (`TamarinTests/BPJouxEphkRevReplayProofs.lean`): the formula binds `B` and `C` in
+  original (`Distribution/examples/ake/bilinear/Joux_EphkRev/Proofs.lean`): the formula binds `B` and `C` in
   `SessionKey(A, add(B, C), sessKey)` below the AC symbol, which `TamarinDyLean.ev` does not pin, so they are
   given by hand. The original's description follows.
 -/

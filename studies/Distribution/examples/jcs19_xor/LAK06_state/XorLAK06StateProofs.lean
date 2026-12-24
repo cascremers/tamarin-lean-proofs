@@ -4,10 +4,10 @@
   the same text as `examples/jcs19-xor/LAK06_state.spthy`), proven with Bob DyLean's methodology,
   without hypotheses. Tamarin verifies `helpingStackHash`; on `helpingUpdateKey` (here with the
   attributes `[use_induction, reuse]`) it does not finish within the corpus's limits
-  (`corpus/replay.tsv` status `tamarin-timeout`), although it verifies the lemma of the paper's
+  (`results/replay.tsv` status `tamarin-timeout`), although it verifies the lemma of the paper's
   copy `examples/csf18-xor/LAK06_state.spthy`, whose lemmas differ only in their attributes
-  (`TamarinTestsAlt5/XorLAK06StateCsf18Proofs.lean`, the same proof). Beyond Tamarin (improvement
-  item 20, D268): listed in `corpus/beyond.tsv`.
+  (`Distribution/examples/csf18_xor/LAK06_state/XorLAK06StateCsf18Proofs.lean`, the same proof). Beyond Tamarin (improvement
+  item 20, D268): listed in the historical `beyond.tsv` inventory.
 
   No secret is needed: every fresh value has the public label and every hash is publishable (the
   hash predicate holds of every value). The invariant is that the stored keys (`TagK`, `ReaderK`,

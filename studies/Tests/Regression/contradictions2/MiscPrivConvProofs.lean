@@ -1,5 +1,5 @@
 /-
-  A conflicting verdict (`tests/contradictions2/MiscPrivConv.spthy`; scan 2, track misc).
+  A conflicting verdict (`Tests/Inputs/contradictions2/MiscPrivConv.spthy`; scan 2, track misc).
 
   Tamarin (`--prove`, default options): `got_reach (exists-trace): falsified - no trace found`,
   `got_never (all-traces): verified`. The `[convergent]` equation `d(c(x)) = g(x)` (design

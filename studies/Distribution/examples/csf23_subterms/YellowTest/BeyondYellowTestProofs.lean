@@ -1,9 +1,9 @@
 /-
   Beyond Tamarin (improvement item 20, D269): `YellowRed` and `YellowGreen` of
   `examples/csf23-subterms/YellowTest.spthy`, which Tamarin cannot decide: its search stops with
-  "analysis cannot be finished" (`corpus/replay.tsv` status `incomplete`), because the subterm
+  "analysis cannot be finished" (`results/replay.tsv` status `incomplete`), because the subterm
   restriction `Start2Complication` meets `fst(~s)`, a term whose top symbol is reducible (Tamarin
-  leaves such a subterm constraint unfinished, design document §14 item 26). Without hypotheses (D70); listed in `corpus/beyond.tsv`.
+  leaves such a subterm constraint unfinished, design document §14 item 26). Without hypotheses (D70); listed in the historical `beyond.tsv` inventory.
 
   In the library, `x << y` is the strict subterm relation on normal forms (design document §14
   item 9): `fst(~s)` of a fresh `~s` is a normal form, a node `fst` over `~s`, so

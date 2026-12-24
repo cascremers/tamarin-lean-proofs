@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 38 (D204): the proof of `TamarinTests/MultisetCounterProofs.lean` ported to
+  Design document §14 item 38 (D204): the proof of `Distribution/examples/features/multiset/counter/MultisetCounterProofs.lean` ported to
   `examples/csf26-ac/multiset-UD/multiset/counter.spthy` (and its identical copy in `fast/`), the copy whose multiset union is the user-defined AC symbol `add`
   (`add/2 [AC]`, element destructor `unionUD`). `x + y`, `mkUnion`, `unionArgs` and `UGood` become
   `add(x, y)`, `mkUnionN "add"`, `unionArgsN "add"` and `UGoodN "add"` (`TamarinDyLean/ProtocolProofs/ACMultiset.lean`:

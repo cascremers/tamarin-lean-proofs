@@ -1,6 +1,6 @@
 /-
   Tamarin's SAPIC translation reads a user event named `Insert` as a store update
-  (`tests/contradictions2/SapicClashInsert.spthy`, scan 2, SAPIC track).
+  (`Tests/Inputs/contradictions2/SapicClashInsert.spthy`, scan 2, SAPIC track).
 
   The process `(event Insert('k', 'fake')) | (lookup 'k' as v in event Got(v) else event Missing())`
   inserts nothing, so in the process semantics the lookup always takes its `else` branch and `Got` never

@@ -3,8 +3,8 @@
   `examples/ake/dh/UM_three_pass_combined_fixed.spthy` (the one-pass and the three-pass Unified Model
   in one theory, with the protocol's name in the hashed values), proven with Bob DyLean's methodology,
   without hypotheses. The proof of `CK_secure_UM3` is that of `UM_three_pass`
-  (`TamarinTests/UmThreePassProofs.lean`), with the one-pass sessions' keys in the labels; that of
-  `CK_secure` is that of `UM_one_pass_fix` (`TamarinTests/UMOnePassFixProofs.lean`).
+  (`Distribution/examples/ake/dh/UM_three_pass/Proofs.lean`), with the one-pass sessions' keys in the labels; that of
+  `CK_secure` is that of `UM_one_pass_fix` (`Distribution/examples/ake/dh/UM_one_pass_fix/Proofs.lean`).
 
   The labels: a long-term key of `A` is corrupt once `Corrupt(A)` is logged; ephemeral exponents are
   never corrupt (the session-state reveals never fire); their usage names the session's actor. The

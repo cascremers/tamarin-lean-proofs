@@ -4,7 +4,7 @@
   destructor builtins `dest-pairing`, `dest-asymmetric-encryption` and `dest-symmetric-encryption`),
   on Tamarin's translation of the processes, without hypotheses.
 
-  As `TamarinTests/SapicLocOTPProofs` (the copy in `feature-locations`): every subterm of what the
+  As `Distribution/examples/sapic/fast/feature_locations/OTP/SapicLocOTPProofs.lean` (the copy in `feature-locations`): every subterm of what the
   attacker knows at a prefix of the trace satisfies `RepOk` (a report `rep(m, 'loc')` is
   `rep(aenc(k, p), 'loc')` with `SessionP(p, k)` before the end of the prefix; no `check_rep(…)` is
   stuck). The destructors are translated into `let` patterns (`let shared_k = adec(cypher, skV)`

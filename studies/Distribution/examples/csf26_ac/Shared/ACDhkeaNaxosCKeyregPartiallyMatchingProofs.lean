@@ -1,7 +1,7 @@
 /-
   Design document §14 item 38 (D204, D205): `eCK_key_secrecy` of
   `examples/csf26-ac/multiset-UD/dh/DHKEA_NAXOS_C_eCK_PFS_keyreg_partially_matching.spthy` (and its identical copy in `fast/`), the copy whose
-  multiset union is the user-defined AC symbol `add`, with Bob DyLean's labels: the proof of `TamarinTests/DhkeaNaxosCKeyregPartiallyMatchingProofs.lean` ported
+  multiset union is the user-defined AC symbol `add`, with Bob DyLean's labels: the proof of `Distribution/examples/ake/dh/DHKEA_NAXOS_C_eCK_PFS_keyreg_partially_matching/Proofs.lean` ported
   (`scripts/port_ac_multiset.py`; `KnownEqsAC` and the `_ac` proof setup). The printed rules have no `let`s:
   the original's `Init_NAXOS_2.kstring`, `….key`, `….conf`, … are defined here from the original's `let`s
   (`@[simp]`), and each rewriting equation `eX` about one also has an unfolded copy `eX'` for the printed

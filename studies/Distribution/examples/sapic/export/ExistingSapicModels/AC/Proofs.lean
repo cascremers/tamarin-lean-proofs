@@ -4,7 +4,7 @@
   `dest-pairing` and the store), on Tamarin's translation of the processes, without hypotheses.
 
   The theory is `feature-locations/AC.spthy` with `dest-pairing`; the proof is that of
-  `TamarinTests/SapicXACLocProofs.lean`. As in `SapicXReportConditionProofs.lean`: every report `rep(m, 'loc')` that the attacker knows has
+  `Distribution/examples/sapic/fast/feature_locations/AC/Proofs.lean`. As in `SapicXReportConditionProofs.lean`: every report `rep(m, 'loc')` that the attacker knows has
   its `Remote(m, 'loc')`, and no `check_rep(…)` is stuck (`RepOk`, for every subterm). The remote
   server's output `<o, rep(<o, i, lio>, 'loc')>` contains the input `i` and the value `lio` that it
   looked up in the store, so the invariant also covers the store: every value inserted

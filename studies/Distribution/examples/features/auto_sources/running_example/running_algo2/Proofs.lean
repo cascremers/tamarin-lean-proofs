@@ -1,10 +1,10 @@
 /-
   Beyond Tamarin (improvement item 20, D268): `password_secrecy` of
   `examples/features/auto-sources/running-example/running-algo2.spthy`, which Tamarin does not
-  decide within the corpus's limits (`corpus/replay.tsv` status `tamarin-timeout`): the rule
+  decide within the corpus's limits (`results/replay.tsv` status `tamarin-timeout`): the rule
   `Auth` forwards `Ch(x)` to `Ch(x)`, and without a sources lemma (the theory is an input of
   Tamarin's `--auto-sources` tests) the backward search follows that loop. Proven with Bob
-  DyLean's methodology, without hypotheses (D70); listed in `corpus/beyond.tsv` (coverage counts
+  DyLean's methodology, without hypotheses (D70); listed in the historical `beyond.tsv` inventory (coverage counts
   the lemmas that Tamarin decides, D80).
 
   A password `pw` has the label `pwL pw`, corrupt once `Corrupt(pw)` is logged (a label that

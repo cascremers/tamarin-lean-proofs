@@ -1,5 +1,5 @@
 /-
-  A conflicting verdict with a private user-defined AC symbol (`tests/contradictions2/ContraPrivAC.spthy`).
+  A conflicting verdict with a private user-defined AC symbol (`Tests/Inputs/contradictions2/ContraPrivAC.spthy`).
 
   Tamarin reports `got` as verified and falsifies `never_got` after simplification alone: it never
   opens the goal `KU(kk(x, y))`, an AC term over message variables (`isTrivialACFunSymTerm` in

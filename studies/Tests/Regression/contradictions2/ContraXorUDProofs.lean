@@ -1,7 +1,7 @@
 /-
-  A conflicting verdict with a user-defined AC symbol (`tests/contradictions2/ContraXorUD.spthy`).
+  A conflicting verdict with a user-defined AC symbol (`Tests/Inputs/contradictions2/ContraXorUD.spthy`).
 
-  `ContraXor` of the first scan (`tests/contradictions/`) with the exclusive or declared by the user,
+  `ContraXor` of the first scan (`Tests/Inputs/contradictions/`) with the exclusive or declared by the user,
   `xorr/2 [AC]` with unit `zeroo`, as in `examples/csf26-ac`. With its default options Tamarin reports
   both exists-trace lemmas as verified and falsifies `queried_first`, with the same non-trace as for the
   builtin `xor`; with `--no-ndc`, the option of the gatekeeper and the replay for AC symbols (D159), it

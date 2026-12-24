@@ -9,7 +9,7 @@
   scc)` for the nonces and counter in the hashed transcript. The check `Eq(verify(…), true)` is a
   restriction, so the action invariant of `Complete('C', …)` is conditional on it.
 
-  (In `TamarinTestsAlt`, with its own copy of the theory: `TamarinTests/Csf17KeylessProofs.lean`
+  (This proof uses its own copy of the theory. `Distribution/examples/csf17/keylessssl_modified/Csf17KeylessProofs.lean`
   proves other lemmas of the same theory, with the same generated proof setup.)
 -/
 import Distribution.examples.csf17.keylessssl_modified.DyLeanTheory

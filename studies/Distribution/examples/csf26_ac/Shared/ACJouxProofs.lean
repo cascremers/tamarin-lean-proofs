@@ -2,7 +2,7 @@
   Design document §14 item 38 (D204, D205): `Session_Key_Secrecy_PFS` of
   `examples/csf26-ac/multiset-UD/bilinear/Joux.spthy` (and its identical copy in `fast/`), the copy whose
   multiset union is the user-defined AC symbol `add`, with Bob DyLean's labels: the proof of
-  `TamarinTests/BPJouxProofs.lean` ported (`scripts/port_ac_multiset.py`; `KnownEqsAC` and the `_ac` proof
+  `Distribution/examples/ake/bilinear/Joux/Proofs.lean` ported (`scripts/port_ac_multiset.py`; `KnownEqsAC` and the `_ac` proof
   setup). `BPLabels.lean`'s `normal_ugood_bp` (normal forms with Diffie-Hellman and bilinear pairing are
   good) is restated here for `add` (`normal_ugood_bpA`, with the `UGoodA_*` lemmas), the original's `let`
   `Proto1.hkA` is defined (the printed rule writes it out), and the conclusion's disjunctions nest to the

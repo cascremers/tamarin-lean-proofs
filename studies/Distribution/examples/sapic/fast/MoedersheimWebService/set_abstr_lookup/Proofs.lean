@@ -3,9 +3,9 @@
   `examples/sapic/fast/MoedersheimWebService/set-abstr-lookup.spthy` (Mödersheim's PKI example, with
   the server's database and the clients' keys in the store), on Tamarin's translation of the
   processes, proven with Bob DyLean's methodology, without hypotheses. (The theory is named
-  `SetAbst`, as `TamarinTests/SapicRSetAbstr.lean`, so it lives in `TamarinTestsAlt`.)
+  `SetAbst`, as `Distribution/examples/sapic/fast/MoedersheimWebService/set_abstr/Theory.lean`, so Lake builds it separately.)
 
-  The proof is that of `set-abstr.spthy` (`TamarinTests/SapicRSetAbstrProofs.lean`), where the
+  The proof is that of `set-abstr.spthy` (`Distribution/examples/sapic/fast/MoedersheimWebService/set_abstr/Proofs.lean`), where the
   client's key is a linear fact `ClientKey(user, ~sk)`. Here the client looks it up,
   `lookup <'USER', user> as ~sk`, which may return any fresh value, unless the restriction `set_in`
   holds: then `~sk` is the value of the last `Insert(<'USER', user>, ~sk)`, an honest key (the

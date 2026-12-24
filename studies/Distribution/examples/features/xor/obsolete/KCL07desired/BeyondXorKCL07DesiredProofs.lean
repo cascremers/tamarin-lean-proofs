@@ -3,9 +3,9 @@
   `examples/features/xor/obsolete/KCL07desired.spthy`, the version of `KCL07` whose reader receives the
   tag's answer as a pair `<idr2, hashr2>` and checks `idr2 ⊕ hashr2 = id ⊕ h(<r1, k>)` ("this is how
   it should be"; the theory notes that only the single `xoredhash` made Tamarin's proof work). Tamarin
-  times out on it within the corpus's limits (`corpus/replay.tsv` status `tamarin-timeout`). The
+  times out on it within the corpus's limits (`results/replay.tsv` status `tamarin-timeout`). The
   proof of `KCL07` (`XorKCL07Proofs`), with the received sum `idr2 ⊕ hashr2` publishable because its
-  elements are. Without hypotheses (D70); listed in `corpus/beyond.tsv`. The original's description
+  elements are. Without hypotheses (D70); listed in the historical `beyond.tsv` inventory. The original's description
   follows.
 -/
 /-

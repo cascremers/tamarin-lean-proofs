@@ -2,7 +2,7 @@
   Design document §14 item 38 (D204, D205): `lesser_senc_secret` of
   `examples/csf26-ac/multiset-UD/multiset/counter.spthy` (and its identical copy in `fast/`), the copy
   whose multiset union is the user-defined AC symbol `add`, with Bob DyLean's labels: the proof of
-  `TamarinTests/MultisetCounterDYProofs.lean` ported (`scripts/port_ac_multiset.py`), with the label
+  `Distribution/examples/features/multiset/counter/MultisetCounterDYProofs.lean` ported (`scripts/port_ac_multiset.py`), with the label
   theory for user multisets (`TamarinDyLean/ProtocolProofs/ACLabels.lean`: `KnownEqsAC`, `App.attackerPublishableAC`)
   in place of `#tamarin_proof_invariant`'s `KnownEqs`. The original's description follows.
 -/

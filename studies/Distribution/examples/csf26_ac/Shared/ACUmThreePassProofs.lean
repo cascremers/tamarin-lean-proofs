@@ -2,7 +2,7 @@
   Design document §14 item 38 (D204, D205): `CK_secure_UM3` of
   `examples/csf26-ac/multiset-UD/dh/UM_three_pass.spthy` (and its identical copy in `fast/`), the copy whose
   multiset union is the user-defined AC symbol `add`, with Bob DyLean's labels: the proof of
-  `TamarinTests/UmThreePassProofs.lean` ported (`scripts/port_ac_multiset.py`; `KnownEqsAC` and the `_ac`
+  `Distribution/examples/ake/dh/UM_three_pass/Proofs.lean` ported (`scripts/port_ac_multiset.py`; `KnownEqsAC` and the `_ac`
   proof setup). The printed rules have no `let`s: the original's `I_Complete.sid`, `R_Activate.conf`, …
   are defined here, written out (`@[simp]`); the statement's disjunctions nest to the left, which the
   final step converts from the original's (`Concl`). The original's description follows.

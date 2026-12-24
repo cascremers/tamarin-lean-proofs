@@ -1,5 +1,5 @@
 /-
-  The twin of `SapicClashPredEq` (`tests/contradictions2/SapicClashPredEqRenamed.spthy`, scan 2, SAPIC
+  The twin of `SapicClashPredEq` (`Tests/Inputs/contradictions2/SapicClashPredEqRenamed.spthy`, scan 2, SAPIC
   track): the event `Pred_Eq(x, y)` renamed `PE(x, y)`. Tamarin falsifies `got_eq` and verifies `got_neq`;
   Lean proves both on the translation with the replay of Tamarin's trace for `got_neq` (inputs `x ≠ y`).
   For `SapicClashPredEq` Tamarin and Lean give the opposite verdicts (`SapicClashPredEqProofs`).

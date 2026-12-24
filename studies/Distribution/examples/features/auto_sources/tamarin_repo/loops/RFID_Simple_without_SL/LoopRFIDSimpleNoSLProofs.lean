@@ -1,6 +1,6 @@
 /-
   (The copy `examples/features/auto-sources/tamarin-repo/loops/RFID_Simple-without-SL.spthy`, whose sources
-  lemma is commented out; the proofs are those of `TamarinTests/LoopRFIDSimpleProofs.lean`.)
+  lemma is commented out; the proofs are those of `Distribution/examples/loops/RFID_Simple/Proofs.lean`.)
   Design document §16 (D70): `Device_ToBob` and `Device_Init_Use_Set` of
   `examples/loops/RFID_Simple.spthy`, without hypotheses.
 

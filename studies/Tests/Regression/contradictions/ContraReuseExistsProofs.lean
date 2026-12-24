@@ -1,5 +1,5 @@
 /-
-  A conflicting verdict (`tests/contradictions/ContraReuseExists.spthy`).
+  A conflicting verdict (`Tests/Inputs/contradictions/ContraReuseExists.spthy`).
 
   Tamarin reports the exists-trace lemma `reachable` as falsified (no trace found), but
   Lean proves it. Tamarin's search for a trace assumes the `[reuse]` lemma `bad`, which it

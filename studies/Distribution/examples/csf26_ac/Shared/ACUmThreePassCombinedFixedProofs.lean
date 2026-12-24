@@ -2,7 +2,7 @@
   Design document §14 item 38 (D204, D205): `CK_secure_UM3` and `CK_secure` of
   `examples/csf26-ac/multiset-UD/dh/UM_three_pass_combined_fixed.spthy` (and its identical copy in `fast/`),
   the copy whose multiset union is the user-defined AC symbol `add`, with Bob DyLean's labels: the proof of
-  `TamarinTestsAlt/UmThreePassCombinedFixedProofs.lean` ported as `TamarinTestsAlt/ACUmThreePassProofs.lean`
+  `Distribution/examples/ake/dh/UM_three_pass_combined_fixed/Proofs.lean` ported as `Distribution/examples/csf26_ac/Shared/ACUmThreePassProofs.lean`
   (`KnownEqsAC`, the `_ac` proof setup, the original rules' `let`s written out, the printed statements'
   left-nested disjunctions). The original's description follows.
 -/
@@ -11,8 +11,8 @@
   `examples/ake/dh/UM_three_pass_combined_fixed.spthy` (the one-pass and the three-pass Unified Model
   in one theory, with the protocol's name in the hashed values), proven with Bob DyLean's methodology,
   without hypotheses. The proof of `CK_secure_UM3` is that of `UM_three_pass`
-  (`TamarinTests/UmThreePassProofs.lean`), with the one-pass sessions' keys in the labels; that of
-  `CK_secure` is that of `UM_one_pass_fix` (`TamarinTests/UMOnePassFixProofs.lean`).
+  (`Distribution/examples/ake/dh/UM_three_pass/Proofs.lean`), with the one-pass sessions' keys in the labels; that of
+  `CK_secure` is that of `UM_one_pass_fix` (`Distribution/examples/ake/dh/UM_one_pass_fix/Proofs.lean`).
 
   The labels: a long-term key of `A` is corrupt once `Corrupt(A)` is logged; ephemeral exponents are
   never corrupt (the session-state reveals never fire); their usage names the session's actor. The

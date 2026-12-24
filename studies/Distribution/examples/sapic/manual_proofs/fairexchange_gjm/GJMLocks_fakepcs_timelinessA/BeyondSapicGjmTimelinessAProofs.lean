@@ -1,10 +1,10 @@
 /-
   Beyond Tamarin (improvement item 20, D267): `timelinessA` of
   `examples/sapic/manual-proofs/fairexchange-gjm/GJMLocks_fakepcs_timelinessA.spthy`, on which Tamarin
-  times out within the corpus's limits (`corpus/replay.tsv` status `tamarin-timeout`). The theory is
-  `GJMLocks_fakepcs_a2b2` without its lemma `cleanup`; the proof of `TamarinTests/SapicGjmA2b2Proofs.lean`
+  times out within the corpus's limits (`results/replay.tsv` status `tamarin-timeout`). The theory is
+  `GJMLocks_fakepcs_a2b2` without its lemma `cleanup`; the proof of `Distribution/examples/sapic/manual_proofs/fairexchange_gjm/Shared/SapicGjmA2b2Proofs.lean`
   (and its kit), unchanged except for the imports. Without hypotheses (D70); listed in
-  `corpus/beyond.tsv`. The original's description follows.
+  the historical `beyond.tsv` inventory. The original's description follows.
 -/
 /-
   Design document §14 item 31 (D70): `timelinessA` of

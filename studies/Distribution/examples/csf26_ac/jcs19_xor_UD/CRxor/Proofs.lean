@@ -1,7 +1,7 @@
 /-
   Design document §14 item 38 (D204–D206): `alive` of `examples/csf26-ac/jcs19-xor-UD/CRxor.spthy`, the copy
   whose exclusive or is the user-defined AC symbol `xorr` with unit `zeroo`, with Bob DyLean's labels: the
-  proof of `TamarinTests/XorCRxorProofs.lean` ported (`XorNormal.lean`'s counting lemmas for `xorr`,
+  proof of `Distribution/examples/csf18_xor/CRxor/Proofs.lean` ported (`XorNormal.lean`'s counting lemmas for `xorr`,
   `TamarinDyLean/ProtocolProofs/ACXorNormal.lean`; `KnownEqsAC` and the `_ac` proof setup; a sum of `xorr` is a generic node).
   The printed rules order the elements of the sums differently (`xorr(~k, ~nb, na)`), which the predicate
   `responded` and the counting follow. The original's description follows.

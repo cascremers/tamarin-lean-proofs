@@ -2,7 +2,7 @@
   Design document §16 (D70): `Session_Key_Secrecy_PFS` of `examples/sp14/Joux_EphkRev.spthy`,
   an all-traces lemma that Tamarin falsifies, refuted on the trace of the replay (design document
   §14, items 25 and 33), as for its copy `ake/bilinear/Joux_EphkRev` (`BPJouxEphkRevReplayProofs`;
-  this module is in `TamarinTestsAlt` for its theory name). The replay finds Tamarin's attack but
+  Lake builds this module separately because the theory names coincide). The replay finds Tamarin's attack but
   cannot prove `¬ L`: the formula binds `B` and `C` in `SessionKey(A, B + C, sessKey)` below the
   multiset union, which `TamarinDyLean.ev` does not pin. Here they are given by hand.
 

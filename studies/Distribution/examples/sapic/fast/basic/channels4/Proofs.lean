@@ -1,7 +1,7 @@
 /-
   Design document §14 item 31 (D99): `secret` of `examples/sapic/fast/basic/channels4.spthy`, on
   Tamarin's translation of the process `new c; ((new a; event Secret(a); out(c, a)) ||
-  (in(c, x); event Received(x)))`, with Bob DyLean's methodology; in `TamarinTestsAlt`, as its theory
+  (in(c, x); event Received(x)))`, with Bob DyLean's methodology; built separately, as its theory
   is also named `ChannelsTestOne` (as `channels1`).
 
   Tamarin sees that the channel `c` is never sent, so the translation has only the private

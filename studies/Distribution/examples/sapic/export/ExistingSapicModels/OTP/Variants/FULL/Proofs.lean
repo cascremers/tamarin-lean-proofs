@@ -300,15 +300,15 @@ theorem asku_before_ask {es pre86 : List (Entry DFact DFact)}
   rw [ep86, ep85, ep84, ep83, ep82, ef86, ef85, ef84, ef83, ef82, e1, e2, ep62, ef62]
   exact hA
 
-/-- **`valid`**: the file's proof (`TamarinTestsAlt/SapicLocOTPExportProofs.lean`). -/
+/-- **`valid`**: the file's proof (`Distribution/examples/sapic/export/ExistingSapicModels/OTP/SapicLocOTPExportProofs.lean`). -/
 theorem valid_of_file : valid :=
   OTP.valid.holds.of_restrictions_sublist rfl rfl (by restrictions_sublist) rfl
 
-/-- **`unic`**: the file's proof (`TamarinTestsAlt/SapicXOTPExportProofs.lean`). -/
+/-- **`unic`**: the file's proof (`Distribution/examples/sapic/export/ExistingSapicModels/OTP/SapicXOTPExportProofs.lean`). -/
 theorem unic_of_file : unic :=
   OTP.unic.holds.of_restrictions_sublist rfl rfl (by restrictions_sublist) rfl
 
-/-- **`unic_2`**: the file's proof (`TamarinTestsAlt/SapicXOTPExportProofs.lean`). -/
+/-- **`unic_2`**: the file's proof (`Distribution/examples/sapic/export/ExistingSapicModels/OTP/SapicXOTPExportProofs.lean`). -/
 theorem unic_2_of_file : unic_2 :=
   OTP.unic_2.holds.of_restrictions_sublist rfl rfl (by restrictions_sublist) rfl
 

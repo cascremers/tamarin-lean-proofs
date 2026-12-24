@@ -390,7 +390,7 @@ theorem logged_unique {tr : ExecTrace} {r1 r2 : RuleInstance Action} {i : Nat}
 
 theorem prevFresh_fr {L : Nat} : prevFresh (freshAt (L + 2)) = freshAt (L + 1) := prevFresh_freshAt (L + 1)
 
-/-! ### Diffie-Hellman equations (as in `TamarinTests/WireguardProofs`) -/
+/-! ### Diffie-Hellman equations (as in `Distribution/examples/wireguard/wireguard/WireguardProofs.lean`) -/
 
 /-- A Diffie-Hellman atom: a fresh value. -/
 def DA (x : Bytes) : Prop := dhFactors x = [(x, 1)] ∧ x ≠ node "one" []

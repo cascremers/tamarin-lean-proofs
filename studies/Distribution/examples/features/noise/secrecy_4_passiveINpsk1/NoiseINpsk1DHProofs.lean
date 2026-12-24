@@ -535,7 +535,7 @@ theorem hsOk_two {n k a b m : Bytes} {tr : ProofTrace} : hsOk ⟪n, aead(k, a, b
   rw [haead] at h3
   exact absurd (node_inj h3).1 (by decide)
 
-/-! ### Diffie-Hellman equations (as in `TamarinTestsAlt2/WireguardSecrecyProofs`) -/
+/-! ### Diffie-Hellman equations (as in `Distribution/examples/wireguard/wireguard/WireguardSecrecyProofs.lean`) -/
 
 /-- A Diffie-Hellman atom: a fresh value. -/
 def DA (x : Bytes) : Prop := dhFactors x = [(x, 1)] ∧ x ≠ node "one" []

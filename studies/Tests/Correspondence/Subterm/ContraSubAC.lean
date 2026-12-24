@@ -1,5 +1,5 @@
 /-
-  `#tamarin_semantics_iff` (`TamarinDyLean/SemanticsIff.lean`) for `tests/contradictions2/ContraSubAC.spthy`:
+  `#tamarin_semantics_iff` (`TamarinDyLean/SemanticsIff.lean`) for `Tests/Inputs/contradictions2/ContraSubAC.spthy`:
   `<<` with the user-defined AC symbol `madd/2 [AC]`, which has no neutral element. The book's
   relation and the DSL's both have `madd($x, $y) << madd($x, madd($y, $z))`.
   The command proves the hypotheses of `semantics_iff_dsl` for the theory and, for each lemma `L` of

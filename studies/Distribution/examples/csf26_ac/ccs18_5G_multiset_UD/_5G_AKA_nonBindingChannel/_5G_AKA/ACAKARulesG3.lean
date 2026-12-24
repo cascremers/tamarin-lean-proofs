@@ -1,5 +1,5 @@
 /-
-  Design document §14 item 38 (D204, D205): `TamarinTests5G/AKAPrintedRulesG3.lean` ported to
+  Design document §14 item 38 (D204, D205): `Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/proofs/Shared/AKAPrintedRulesG3.lean` ported to
   `examples/csf26-ac/ccs18-5G-multiset-UD/5G-AKA-nonBindingChannel/5G_AKA.spthy`, the copy of 5G AKA whose
   multiset union is the user-defined AC symbol `add` (`scripts/port_ac_multiset.py`; the label theory for
   user multisets, `TamarinDyLean/ProtocolProofs/ACLabels.lean`, and the `_ac` proof setup, `TamarinDyLean/ProtocolProofs/ACProofSetup.lean`,

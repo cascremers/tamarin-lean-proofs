@@ -1,5 +1,5 @@
 /-
-  The twin of `SapicClashInit` (`tests/contradictions2/SapicClashInit.spthy`, scan 2, SAPIC track):
+  The twin of `SapicClashInit` (`Tests/Inputs/contradictions2/SapicClashInit.spthy`, scan 2, SAPIC track):
   the process `!(in(x); event Init(); event Got(x))` with the event `Init()` renamed `Start()`.
 
   Tamarin's SAPIC translation logs the action `Init()` in its own `Init` rule and restricts traces to one

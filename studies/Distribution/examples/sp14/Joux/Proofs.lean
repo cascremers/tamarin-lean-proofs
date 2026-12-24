@@ -3,7 +3,7 @@
   `examples/sp14/Joux.spthy` (Joux's tripartite key agreement with signatures, perfect forward
   secrecy), proven with Bob DyLean's methodology and the label rule of points. The theory is the
   copy of `ake/bilinear/Joux` without its exists-trace lemma (in an `#ifdef`), and the proof that of
-  `TamarinTests/BPJouxProofs.lean`; this module is in `TamarinTestsAlt` for its theory name.
+  `Distribution/examples/ake/bilinear/Joux/Proofs.lean`; Lake builds this module separately because the theory names coincide.
 
   The protocol: `A` sends `pmult(~ekA, 'P')`, signed with its long-term key together with its
   group `B + C`; it accepts the key `em(XB, XC)^~ekA` for points `XB`, `XC` signed by `B` and `C`.

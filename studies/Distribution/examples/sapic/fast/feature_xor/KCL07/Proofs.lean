@@ -1,8 +1,7 @@
 /-
   Design document §14 item 31 (D99): `recentalive_tag` of `examples/sapic/fast/feature-xor/KCL07.spthy`,
   on Tamarin's translation of the process `new ~k; new ~id; (!Reader || !Tag)` (an RFID protocol whose
-  tag answers `<id ⊕ r2, h(<r1, k>) ⊕ r2>`), with Bob DyLean's methodology and the origin lemmas; in
-  `TamarinTestsAlt2`, as its theory is also named `KCL07` (as `examples/features/xor/KCL07.spthy`,
+  tag answers `<id ⊕ r2, h(<r1, k>) ⊕ r2>`), with Bob DyLean's methodology and the origin lemmas; built separately, as its theory is also named `KCL07` (as `examples/features/xor/KCL07.spthy`,
   whose proof `XorKCL07Proofs` this one follows).
 
   The key `k` is secret; `id` and the tag's nonce `r2` are public. The reader's nonce `r1` is corrupt
