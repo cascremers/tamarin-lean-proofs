@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTests5G.ACXorAKABindFixSqnUeSrcProofs
+import Generated.SemanticResults.Distribution.examples.csf26_ac.ccs18_5G_xor_UD._5G_AKA_bindingChannel._5G_AKA_fix.ACXorAKABindFixSqnUeSrcProofs
 
 theorem TamarinProofs.Distribution.examples.csf26_ac.ccs18_5G_xor_UD._5G_AKA_bindingChannel._5G_AKA_fix.sqn_ue_src.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.«5G_aka_fix».deep _root_.«5G_aka_fix».sqn_ue_src.deep :=

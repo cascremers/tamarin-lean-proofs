@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTests5G.NC_cleanAttack_secrecy_ue_supi_noRev_ChannelSeafProofs
+import Generated.SemanticResults.Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs._5G_aka_attack_cleanAttack_secrecy_ue_supi_noRev.NC_cleanAttack_secrecy_ue_supi_noRev_ChannelSeafProofs
 
 theorem TamarinProofs.Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs._5G_aka_attack_cleanAttack_secrecy_ue_supi_noRev.secrecy_seaf_kseaf_noKeyRev_noSupiRev_noSqnRev_noAsyKeyRev.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.«5G_aka».deep _root_.«5G_aka».secrecy_seaf_kseaf_noKeyRev_noSupiRev_noSqnRev_noAsyKeyRev.deep :=

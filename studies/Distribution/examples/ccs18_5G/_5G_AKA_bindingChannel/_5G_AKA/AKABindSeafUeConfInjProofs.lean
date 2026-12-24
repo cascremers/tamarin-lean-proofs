@@ -1,5 +1,5 @@
 import Generated.Correspondence.Distribution.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA.Theory
-import TamarinSemanticsHolds.TamarinTests5G.AKABindLabelProofs
+import Generated.SemanticResults.Distribution.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA.AKABindLabelProofs
 
 open DY Tamarin
 open Tamarin.Notation
