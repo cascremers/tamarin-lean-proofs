@@ -161,7 +161,7 @@ def check_fixtures():
         fixtures.add(path)
     sources = set()
     for path, source, expected, *_ in records("fixture-sources.tsv"):
-        root = PROOFS if source.startswith("Tests/Inputs/") else ROOT / "corpus/distribution"
+        root = PROOFS if source.startswith("Tests/Regression/") else ROOT / "corpus/distribution"
         require(path in fixtures and digest(root / source) == expected, f"source mismatch for {path} and {source}")
         sources.add(source)
     require(sources, "missing fixture sources")

@@ -1,6 +1,6 @@
 /-
   Tamarin's SAPIC translation reads a user event named `Pred_Eq` as the condition of an `if`
-  (`Tests/Inputs/contradictions2/SapicClashPredEq.spthy`, scan 2, SAPIC track).
+  (`SapicClashPredEq.spthy`, scan 2, SAPIC track).
 
   The process `(in(<x, y>); event Pred_Eq(x, y); event Got(x, y)) | (in(z); if z = 'a' then event A())`
   receives arbitrary `x` and `y`, so in the process semantics `got_eq` is false. The translation of the `if`

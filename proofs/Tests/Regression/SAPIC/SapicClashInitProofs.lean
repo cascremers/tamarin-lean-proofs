@@ -1,6 +1,6 @@
 /-
   Tamarin's SAPIC translation reads a user event `Init()` as the action of its own `Init` rule
-  (`Tests/Inputs/contradictions2/SapicClashInit.spthy`, scan 2, SAPIC track).
+  (`SapicClashInit.spthy`, scan 2, SAPIC track).
 
   The process `!(in(x); event Init(); event Got(x))` reaches `Got` after one input. The translation logs
   `Init()` in its `Init` rule, which starts the process, and restricts traces to one `Init()`

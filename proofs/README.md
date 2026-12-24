@@ -101,7 +101,14 @@ Each replay imports its study’s `ReplayModel.lean`. For example, the [tutorial
 | [`ProofReuse/`](ProofReuse/) | Source text and commands for rechecking proof fragments across models, grouped by protocol family. |
 | [`Tests/Correspondence`](Tests/Correspondence/) | Separate checks of the correspondence between the two formulations for [selected theories](Tests/Correspondence/Sample/modules.tsv). |
 
-The [`Tests/Inputs/`](Tests/Inputs/) directory contains small Tamarin inputs for regression tests, including theories that use `#include`. See also the [regression tests](Tests/Regression/). The test libraries use `Tests/` as their source root so the module names start with `Regression` or `Correspondence`.
+The test libraries use `Tests/` as their source root. Their module names start with `Regression` or `Correspondence`. Run `lake build Regression` from `proofs/` to check the regression cases.
+
+| Regression group | What to look for |
+| --- | --- |
+| [Trace properties](Tests/Regression/VerdictComparisons/TraceProperties/) and [observational equivalence](Tests/Regression/VerdictComparisons/ObservationalEquivalence/) | Comparisons with Tamarin verdicts, including earlier discrepancies that have since been resolved. The comments record the original scans and reviews. |
+| [Language examples](Tests/Regression/LanguageExamples/) and [includes](Tests/Regression/Includes/) | Small Tamarin inputs alongside their Lean tests. The nested fragments exercise relative includes. |
+| [Syntax](Tests/Regression/Syntax/), [equational theories](Tests/Regression/EquationalTheories/) and [semantics](Tests/Regression/Semantics/) | Focused tests of the language and trace model. |
+| [Guide examples](Tests/Regression/GuideExamples/) and [SAPIC](Tests/Regression/SAPIC/) | Worked examples and tests of translated processes. |
 
 The default `TamarinProofs` target lists the `Theorems/` directories in [lakefile.toml](lakefile.toml). When adding or moving a theory, update the sorted list of globs and the index together. Run `python3 check.py` from the repository root to verify them.
 

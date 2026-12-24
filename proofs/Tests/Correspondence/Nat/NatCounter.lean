@@ -4,7 +4,7 @@
   constant `%1`, the addition `%+` in rules and in formulas, a public variable `$A`, a
   constant, and the subterm relation `<<` in a restriction and in lemmas: between numbers, and
   between a number and a hash of a larger number. The theory extends that of
-  `Tests/Regression/NatDataTests.lean`. The command proves the hypotheses of `semantics_iff_dsl` for the
+  `Tests/Regression/EquationalTheories/NatDataTests.lean`. The command proves the hypotheses of `semantics_iff_dsl` for the
   theory and, for each lemma `L` of the theory, `L.semantics_iff`.
 -/
 import TamarinDyLean.ProofFixture
