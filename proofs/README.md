@@ -86,6 +86,8 @@ Correspondence and shared results live beside their implementations. When severa
 
 The [5G AKA studies](Distribution/examples/ccs18_5G/) use `Shared/` directories for proofs reused by several printed copies of the same theory. Within a case directory the implementation filename describes the proof. The directory already identifies the channel model, property and assumptions. The published theorem paths retain their original names.
 
+For the non-binding channel, [shared proofs](Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/proofs/Shared/) are grouped by [secrecy](Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/proofs/Shared/Secrecy/), [weak agreement](Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/proofs/Shared/WeakAgreement/), [non-injective agreement](Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/proofs/Shared/NoninjectiveAgreement/) and [injective agreement](Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/proofs/Shared/InjectiveAgreement/). The [printed](Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/proofs/Shared/PrintedModels/) and [exported](Distribution/examples/ccs18_5G/_5G_AKA_nonBindingChannel/proofs/Shared/ExportedModels/) model helpers are separate. Each group keeps its own correspondence and shared result files where needed.
+
 Each replay imports its study’s `ReplayModel.lean`. For example, the [tutorial replay](Distribution/examples/Tutorial/Replay/Client_session_key_honest_setup.lean) checks a trace against the [corresponding model](Distribution/examples/Tutorial/ReplayModel.lean). Some direct proofs also use these models.
 
 ### Directory guide

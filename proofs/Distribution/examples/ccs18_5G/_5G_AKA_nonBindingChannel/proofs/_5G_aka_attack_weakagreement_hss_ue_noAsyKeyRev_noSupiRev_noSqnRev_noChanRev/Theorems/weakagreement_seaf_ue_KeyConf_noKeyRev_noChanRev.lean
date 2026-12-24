@@ -1,4 +1,4 @@
-import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs.Shared.SharedResults.NC_cleanAttack_injectiveagreement_seaf_ue_supi_noRev_WeakConfProofs
+import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs.Shared.InjectiveAgreement.SharedResults.NC_cleanAttack_injectiveagreement_seaf_ue_supi_noRev_WeakConfProofs
 
 set_option autoImplicit false
 

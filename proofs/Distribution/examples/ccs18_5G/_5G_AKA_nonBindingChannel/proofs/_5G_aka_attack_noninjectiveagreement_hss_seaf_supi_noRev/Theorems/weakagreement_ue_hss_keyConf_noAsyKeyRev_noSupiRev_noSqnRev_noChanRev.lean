@@ -1,4 +1,4 @@
-import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs.Shared.SharedResults.NCPrintedWeakUeHssKeyConfCexProofs
+import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs.Shared.PrintedModels.SharedResults.NCPrintedWeakUeHssKeyConfCexProofs
 
 set_option autoImplicit false
 

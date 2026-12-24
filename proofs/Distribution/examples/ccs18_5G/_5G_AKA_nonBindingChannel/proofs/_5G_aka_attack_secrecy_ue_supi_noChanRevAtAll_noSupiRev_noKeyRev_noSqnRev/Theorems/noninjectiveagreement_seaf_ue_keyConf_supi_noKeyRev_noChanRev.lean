@@ -1,4 +1,4 @@
-import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs.Shared.SharedResults.NC_cleanAttack_secrecy_hss_supi_noRev_SeafUeConfProofs
+import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs.Shared.Secrecy.SharedResults.NC_cleanAttack_secrecy_hss_supi_noRev_SeafUeConfProofs
 
 set_option autoImplicit false
 
