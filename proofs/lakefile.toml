@@ -1317,17 +1317,17 @@ name = "Correspondence"
 srcDir = "Tests"
 globs = [
   "Correspondence.Basic", "Correspondence.Convergent.*",
-  "Correspondence.DH.*", "Correspondence.Diff.*",
-  "Correspondence.Multiset.*", "Correspondence.Nat.*",
-  "Correspondence.Subterm.*", "Correspondence.AC.+"
+  "Correspondence.DiffieHellman.*", "Correspondence.ObservationalEquivalence.*",
+  "Correspondence.Multiset.*", "Correspondence.NaturalNumbers.*",
+  "Correspondence.SubtermRelation.*", "Correspondence.AssociativeCommutative.+"
 ]
 
 # The sample includes optional external models.
 [[lean_lib]]
 name = "CorrespondenceSample"
 srcDir = "Tests"
-roots = ["Correspondence.Sample"]
-globs = ["Correspondence.Sample.+"]
+roots = ["Correspondence.CorpusSample"]
+globs = ["Correspondence.CorpusSample.+"]
 
 # Build precisely the indexed theorems, one module per result. The enclosing
 # study libraries also contain unindexed examples. check.py verifies this list.

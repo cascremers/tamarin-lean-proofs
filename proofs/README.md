@@ -99,7 +99,7 @@ Each replay imports its study’s `ReplayModel.lean`. For example, the [tutorial
 | [`SharedResults.lean`](Distribution/examples/ake/bilinear/RYY/SharedResults.lean) | Trace results used by other proofs or published for multiple theories. |
 | [`Distribution/Shared/`](Distribution/Shared/) | Models, lemmas and invariants shared across distribution studies. |
 | [`ProofReuse/`](ProofReuse/) | Source text and commands for rechecking proof fragments across models, grouped by protocol family. |
-| [`Tests/Correspondence`](Tests/Correspondence/) | Separate checks of the correspondence between the two formulations for [selected theories](Tests/Correspondence/Sample/modules.tsv). |
+| [`Tests/Correspondence`](Tests/Correspondence/) | Separate checks of the correspondence between the two formulations for [selected theories](Tests/Correspondence/CorpusSample/modules.tsv). |
 
 The test libraries use `Tests/` as their source root. Their module names start with `Regression` or `Correspondence`. Run `lake build Regression` from `proofs/` to check the regression cases.
 
@@ -111,6 +111,10 @@ The test libraries use `Tests/` as their source root. Their module names start w
 | [Guide examples](Tests/Regression/GuideExamples/) and [SAPIC](Tests/Regression/SAPIC/) | Worked examples and tests of translated processes. |
 
 The default `TamarinProofs` target lists the `Theorems/` directories in [lakefile.toml](lakefile.toml). When adding or moving a theory, update the sorted list of globs and the index together. Run `python3 check.py` from the repository root to verify them.
+
+The focused correspondence tests cover [associative and commutative operators](Tests/Correspondence/AssociativeCommutative/), [Diffie–Hellman](Tests/Correspondence/DiffieHellman/), [natural numbers](Tests/Correspondence/NaturalNumbers/), [the subterm relation](Tests/Correspondence/SubtermRelation/), [multisets](Tests/Correspondence/Multiset/) and [convergent theories](Tests/Correspondence/Convergent/). The [observational equivalence examples](Tests/Correspondence/ObservationalEquivalence.lean) check each side of a bi-system separately. They do not prove equivalence of the two sides.
+
+The [sample index](Tests/Correspondence/CorpusSample/modules.tsv) maps original corpus identifiers to modules under [Distribution](Tests/Correspondence/CorpusSample/Distribution/) and [External](Tests/Correspondence/CorpusSample/External/). Flag combinations use a `Variants/` subdirectory.
 
 Use `lake build Distribution Regression Correspondence` for the distribution and focused tests. Use `lake build CorrespondenceSample` for the separate sample after fetching the external models. See [the full build precautions](#large-5g-eap-tls-certificates) before checking the entire index.
 

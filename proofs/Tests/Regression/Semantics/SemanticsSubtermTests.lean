@@ -2,7 +2,7 @@
   Tests of the subterm relation `<<` of the semantics (`Subterm`, `Tamarin/Semantics/Subterm.lean`), on
   small messages. `Tests/Regression/Semantics/SemanticsTests.lean` has two examples without rewriting rules; here
   are examples with rewriting rules, and examples where the relation does not hold. They use
-  the lemmas of `Correspondence/Subterm.lean` that need no values of the DSL.
+  the lemmas of `Correspondence/SubtermRelation.lean` that need no values of the DSL.
 
   * With pairing, whose equations are `fst(<x, y>) = x` and `snd(<x, y>) = y`: `'a' << <'a', 'b'>`
     and `fst(<'a', 'b'>) << <'a', 'b'>`, since the normal form of `fst(<'a', 'b'>)` is `'a'`; but

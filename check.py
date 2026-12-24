@@ -42,6 +42,26 @@ def check_external():
     return missing
 
 
+def check_correspondence_sample():
+    """Check the sample inventory even before external models are fetched."""
+    tests = PROOFS / "Tests"
+    sample = tests / "Correspondence" / "CorpusSample"
+    modules = set()
+    sources = set()
+    for line in (sample / "modules.tsv").read_text(encoding="utf-8").splitlines():
+        if line.startswith("#"):
+            continue
+        source, module, _ = line.split("\t")
+        require(source not in sources and module not in modules, f"duplicate sample entry: {line}")
+        sources.add(source)
+        modules.add(module)
+    files = {path.with_suffix("") if path.suffix == ".in" else path
+             for pattern in ("*.lean", "*.lean.in") for path in sample.rglob(pattern)}
+    actual = {".".join(path.relative_to(tests).with_suffix("").parts) for path in files}
+    require(modules and modules == actual, f"sample inventory mismatch: {modules ^ actual}")
+    print(f"Verified {len(modules)} correspondence sample modules")
+
+
 def check_study_imports(index):
     """Follow each public theorem to the implementation and its axiom check."""
     shared = {p for group in ("Distribution", "External")
@@ -172,6 +192,7 @@ if __name__ == "__main__":
     try:
         proof_inputs.update()
         check_fixtures()
+        check_correspondence_sample()
         missing = check_external()
         index = check_index(missing)
         check_summary(index)

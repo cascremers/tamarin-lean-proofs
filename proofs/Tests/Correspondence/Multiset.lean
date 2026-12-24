@@ -12,8 +12,8 @@
 
   Theories with user-defined AC symbols (`f/2 [AC]`). `ACYubiHSM` has `add/2 [AC]` with an element
   destructor. The other theories of `examples/csf26-ac` repeat the names of theories of this
-  library, so their modules are with their theories: `Tests/Correspondence/AC/SemanticsIffACCounter.lean` and
-  `Tests/Correspondence/AC/SemanticsIffACYubikey.lean` (`add/2 [AC]` with an element destructor),
+  library, so their modules are with their theories: `Tests/Correspondence/AssociativeCommutative/SemanticsIffACCounter.lean` and
+  `Tests/Correspondence/AssociativeCommutative/SemanticsIffACYubikey.lean` (`add/2 [AC]` with an element destructor),
   `Distribution/examples/csf26_ac/jcs19_xor_UD/LAK06/SemanticsIffACLAK06.lean` and `Distribution/examples/csf26_ac/jcs19_xor_UD/CRxor/SemanticsIffACCRxor.lean` (`xorr/2 [AC]`
   with the neutral element `zeroo`), and `Distribution/examples/csf26_ac/ccs18_5G_multiset_UD/_5G_AKA_bindingChannel/_5G_AKA_fix/SemanticsIffACAKABindFix.lean` (the built-in
   `xor` together with `add/2 [AC]`).

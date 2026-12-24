@@ -84,7 +84,7 @@ __pycache__/
 /proofs/External/matter_case/case/Variants/LKGT/ReplayModel.lean
 /proofs/External/mpinspector_gcp/gcptamarin/ReplayModel.lean
 /proofs/External/ssi_reference/ss_theory/ReplayModel.lean
-/proofs/Tests/Correspondence/Sample/Corpus_large_ble_sc_pairing_BLE_SC_KeyboardDisplay_KeyboardDisplay.lean
-/proofs/Tests/Correspondence/Sample/Corpus_large_emv_relay_mobile_visa_Mobile_Visa.lean
-/proofs/Tests/Correspondence/Sample/Corpus_large_saml_sso_SAML_signed_norelaystate_weakid_corpus_Executables.lean
-/proofs/Tests/Correspondence/Sample/Corpus_large_tls13_draft21_proofs_lemmas_auth_1.lean
+/proofs/Tests/Correspondence/CorpusSample/External/ble_sc_pairing/BLE_SC_KeyboardDisplay_KeyboardDisplay.lean
+/proofs/Tests/Correspondence/CorpusSample/External/emv_relay_mobile_visa/Mobile_Visa.lean
+/proofs/Tests/Correspondence/CorpusSample/External/saml_sso/SAML_signed_norelaystate_weakid_corpus/Variants/Executables.lean
+/proofs/Tests/Correspondence/CorpusSample/External/tls13_draft21/proofs/lemmas_auth_1.lean
