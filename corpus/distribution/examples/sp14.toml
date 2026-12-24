@@ -95,7 +95,7 @@ url = "https://www.ieee-security.org/TC/SP2014/papers/AutomatedVerificationofGro
 file = "sp14/Chen_Kudla.spthy"
 flags = ["attack", "executable", "secure"]
 lemma_only = true
-module = "TamarinTestsConfig.ChenKudlaAttackExecutableSecure"
+module = "Distribution.examples.sp14.Chen_Kudla.Variants.attack_executable_secure.Theory"
 
 [variant.paper]
 reference = "Benedikt Schmidt, Ralf Sasse, Cas Cremers, David A. Basin: \"Automated Verification of Group Key Agreement Protocols\". IEEE Symposium on Security and Privacy (S&P) 2014"
@@ -120,7 +120,7 @@ url = "https://www.ieee-security.org/TC/SP2014/papers/AutomatedVerificationofGro
 file = "sp14/GDH.spthy"
 flags = ["executable2", "executable3", "executable4", "executable5", "secure"]
 lemma_only = true
-module = "TamarinTestsTrace.GDH"
+module = "Distribution.examples.sp14.GDH.Variants.executable2_executable3_executable4_executable5_secure.Theory"
 
 [[variant]]
 file = "sp14/Joux.spthy"
@@ -136,7 +136,7 @@ lemma_only = true
 file = "sp14/RYY.spthy"
 flags = ["attack", "executable", "secure"]
 lemma_only = true
-module = "TamarinTestsConfig.RYYAttackExecutableSecure"
+module = "Distribution.examples.sp14.RYY.Variants.attack_executable_secure.Theory"
 
 [variant.paper]
 reference = "Benedikt Schmidt, Ralf Sasse, Cas Cremers, David A. Basin: \"Automated Verification of Group Key Agreement Protocols\". IEEE Symposium on Security and Privacy (S&P) 2014"

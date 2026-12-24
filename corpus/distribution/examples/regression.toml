@@ -5,19 +5,19 @@
 file = "regression/sapic/sapic-destructor-auxiliary.spthy"
 flags = ["PROGRESS"]
 doc = "test suite sapic-destructor-auxiliary.spthy.test.json, case nested-progress"
-module = "TamarinTestsConfig.SapicDestructorAuxiliaryPROGRESS"
+module = "Distribution.examples.regression.sapic.sapic_destructor_auxiliary.Variants.PROGRESS.Theory"
 
 [[variant]]
 file = "regression/sapic/sapic-destructor-auxiliary.spthy"
 flags = ["ROOT"]
 doc = "test suite sapic-destructor-auxiliary.spthy.test.json, case root"
-module = "TamarinTestsConfig.SapicDestructorAuxiliaryROOT"
+module = "Distribution.examples.regression.sapic.sapic_destructor_auxiliary.Variants.ROOT.Theory"
 
 [[variant]]
 file = "regression/sapic/sapic-let-macros.spthy"
 flags = ["PROGRESS"]
 doc = "test suite sapic-let-macros.spthy.test.json, case macro-evaluation-progress"
-module = "TamarinTestsConfig.SapicLetMacrosPROGRESS"
+module = "Distribution.examples.regression.sapic.sapic_let_macros.Variants.PROGRESS.Theory"
 
 [[variant]]
 file = "regression/trace/auto-sources-rule-name-collision.spthy"
@@ -34,7 +34,7 @@ file = "regression/trace/proof-method-exhaustion.spthy"
 flags = ["INVALID"]
 doc = "test suite proof-method-exhaustion.spthy.test.json, case reject-unfinishable-when-a-method-applies"
 lemma_only = true
-module = "TamarinTestsConfig.ProofMethodExhaustionINVALID"
+module = "Distribution.examples.regression.trace.proof_method_exhaustion.Variants.INVALID.Theory"
 
 [[variant]]
 file = "regression/trace/proof-method-exhaustion.spthy"
@@ -45,7 +45,7 @@ doc = "test suite proof-method-exhaustion.spthy.test.json, case tactic-stop-rema
 file = "regression/trace/sapic-destructor-nullary.spthy"
 flags = ["PROGRESS"]
 doc = "test suite sapic-destructor-nullary.spthy.test.json, case progress"
-module = "TamarinTestsConfig.SapicDestructorNullaryPROGRESS"
+module = "Distribution.examples.regression.trace.sapic_destructor_nullary.Variants.PROGRESS.Theory"
 
 [[variant]]
 file = "regression/trace/sapic-destructor-sorted-patterns.spthy"
@@ -66,7 +66,7 @@ doc = "test suite sapic-destructor-sorted-patterns.spthy.test.json, case public"
 file = "regression/trace/sapic-lookup-destructor-progress.spthy"
 flags = ["NESTED"]
 doc = "test suite sapic-lookup-destructor-progress.spthy.test.json, case nested-compressed-lookup"
-module = "TamarinTestsConfig.SapicLookupDestructorProgressNESTED"
+module = "Distribution.examples.regression.trace.sapic_lookup_destructor_progress.Variants.NESTED.Theory"
 
 [[variant]]
 file = "regression/trace/sapic-lookup-destructor-progress.spthy"
@@ -81,37 +81,37 @@ doc = "test suite subterm-witness-public.spthy.test.json, case knowledge-guard"
 [[variant]]
 file = "regression/trace/manual-variant-action-alignment.spthy"
 flags = ["PINNED_AC"]
-module = "TamarinTestsConfig.ManualVariantActionAlignmentPINNED_AC"
+module = "Distribution.examples.regression.trace.manual_variant_action_alignment.Variants.PINNED_AC.Theory"
 doc = "test suite manual-variant-action-alignment.spthy.test.json, case pinned-ac-alignment"
 
 [[variant]]
 file = "regression/trace/manual-variant-action-alignment.spthy"
 flags = ["AC_BACKTRACK"]
-module = "TamarinTestsConfig.ManualVariantActionAlignmentAC_BACKTRACK"
+module = "Distribution.examples.regression.trace.manual_variant_action_alignment.Variants.AC_BACKTRACK.Theory"
 doc = "test suite manual-variant-action-alignment.spthy.test.json, case complete-ac-backtracking"
 
 [[variant]]
 file = "regression/trace/manual-variant-action-alignment.spthy"
 flags = ["LATE_PINNED_AC"]
-module = "TamarinTestsConfig.ManualVariantActionAlignmentLATE_PINNED_AC"
+module = "Distribution.examples.regression.trace.manual_variant_action_alignment.Variants.LATE_PINNED_AC.Theory"
 doc = "test suite manual-variant-action-alignment.spthy.test.json, case late-pinned-ac-alignment"
 
 [[variant]]
 file = "regression/trace/manual-variant-action-alignment.spthy"
 flags = ["PROPAGATION"]
-module = "TamarinTestsConfig.ManualVariantActionAlignmentPROPAGATION"
+module = "Distribution.examples.regression.trace.manual_variant_action_alignment.Variants.PROPAGATION.Theory"
 doc = "test suite manual-variant-action-alignment.spthy.test.json, case propagate-ordered-bindings"
 
 [[variant]]
 file = "regression/trace/manual-variant-action-alignment.spthy"
 flags = ["ORDERED_EXTRA_ACTIONS"]
-module = "TamarinTestsConfig.ManualVariantActionAlignmentORDERED_EXTRA_ACTIONS"
+module = "Distribution.examples.regression.trace.manual_variant_action_alignment.Variants.ORDERED_EXTRA_ACTIONS.Theory"
 doc = "test suite manual-variant-action-alignment.spthy.test.json, case accept-ordered-extra-actions"
 
 [[variant]]
 file = "regression/trace/manual-variant-action-alignment.spthy"
 flags = ["AC_VARIABLE_SHARING"]
-module = "TamarinTestsConfig.ManualVariantActionAlignmentAC_VARIABLE_SHARING"
+module = "Distribution.examples.regression.trace.manual_variant_action_alignment.Variants.AC_VARIABLE_SHARING.Theory"
 doc = "test suite manual-variant-action-alignment.spthy.test.json, case ac-variable-sharing"
 
 [[variant]]

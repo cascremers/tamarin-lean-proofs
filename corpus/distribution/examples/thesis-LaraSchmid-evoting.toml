@@ -2272,7 +2272,7 @@ url = "thesis-LaraSchmid-evoting/chapter4_DisputeResolution/aletheaDR_SmHh.spthy
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Cronto_EA.spthy"
 flags = ["infallible"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model infallible"
-module = "TamarinTestsConfig.CrontoEAInfallible"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Cronto_EA.Variants.infallible.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -2304,13 +2304,13 @@ url = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Cr
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Cronto_EA.spthy"
 flags = ["ruleBased"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model ruleBased"
-module = "TamarinTestsConfig.CrontoEARuleBased"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Cronto_EA.Variants.ruleBased.Theory"
 
 [[variant]]
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Cronto_EA.spthy"
 flags = ["untrained"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model untrained"
-module = "TamarinTestsConfig.CrontoEAUntrained"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Cronto_EA.Variants.untrained.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -2342,7 +2342,7 @@ url = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Cr
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Cronto_MA.spthy"
 flags = ["infallible"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model infallible"
-module = "TamarinTestsConfig.CrontoMAInfallible"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Cronto_MA.Variants.infallible.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -2367,7 +2367,7 @@ url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/f1de72
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Cronto_MA.spthy"
 flags = ["ruleBased"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model ruleBased"
-module = "TamarinTestsConfig.CrontoMARuleBased"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Cronto_MA.Variants.ruleBased.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -2416,7 +2416,7 @@ url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/f1de72
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Google2Step_EA.spthy"
 flags = ["infallible"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model infallible"
-module = "TamarinTestsConfig.Google2StepEAInfallible"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Google2Step_EA.Variants.infallible.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -2448,13 +2448,13 @@ url = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Go
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Google2Step_EA.spthy"
 flags = ["ruleBased"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model ruleBased"
-module = "TamarinTestsConfig.Google2StepEARuleBased"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Google2Step_EA.Variants.ruleBased.Theory"
 
 [[variant]]
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Google2Step_EA.spthy"
 flags = ["untrained"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model untrained"
-module = "TamarinTestsConfig.Google2StepEAUntrained"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Google2Step_EA.Variants.untrained.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -2486,7 +2486,7 @@ url = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Go
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Google2Step_MA.spthy"
 flags = ["infallible"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model infallible"
-module = "TamarinTestsConfig.Google2StepMAInfallible"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Google2Step_MA.Variants.infallible.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -2511,7 +2511,7 @@ url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/f1de72
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Google2Step_MA.spthy"
 flags = ["ruleBased"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model ruleBased"
-module = "TamarinTestsConfig.Google2StepMARuleBased"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Google2Step_MA.Variants.ruleBased.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -2560,7 +2560,7 @@ url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/f1de72
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/MPAuth_EA.spthy"
 flags = ["infallible"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model infallible"
-module = "TamarinTestsConfig.MPAuthEAInfallible"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.MPAuth_EA.Variants.infallible.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -2613,7 +2613,7 @@ url = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/MP
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/MPAuth_EA.spthy"
 flags = ["ruleBased"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model ruleBased"
-module = "TamarinTestsConfig.MPAuthEARuleBased"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.MPAuth_EA.Variants.ruleBased.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -2666,7 +2666,7 @@ url = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/MP
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/MPAuth_EA.spthy"
 flags = ["untrained"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model untrained"
-module = "TamarinTestsConfig.MPAuthEAUntrained"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.MPAuth_EA.Variants.untrained.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -2719,7 +2719,7 @@ url = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/MP
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/MPAuth_MA.spthy"
 flags = ["infallible"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model infallible"
-module = "TamarinTestsConfig.MPAuthMAInfallible"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.MPAuth_MA.Variants.infallible.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -2777,7 +2777,7 @@ doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model infal
 [[variant]]
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/MPAuth_MA_NoTellExceptOK.spthy"
 flags = ["ruleBased"]
-module = "TamarinTestsConfig.MPAuthMANoTellExceptOKRuleBased"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.MPAuth_MA_NoTellExceptOK.Variants.ruleBased.Theory"
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model ruleBased"
 
 [variant.paper]
@@ -2805,7 +2805,7 @@ doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model infal
 [[variant]]
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/MPAuth_MA_NoTellOK.spthy"
 flags = ["ruleBased"]
-module = "TamarinTestsConfig.MPAuthMANoTellOKRuleBased"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.MPAuth_MA_NoTellOK.Variants.ruleBased.Theory"
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model ruleBased"
 
 [variant.paper]
@@ -2828,7 +2828,7 @@ doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model untra
 [[variant]]
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/MPAuth_VC.spthy"
 flags = ["infallible"]
-module = "TamarinTestsConfig.MPAuthVCInfallible"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.MPAuth_VC.Variants.infallible.Theory"
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model infallible"
 
 [variant.paper]
@@ -2854,7 +2854,7 @@ url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/f1de72
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/MPAuth_VC.spthy"
 flags = ["ruleBased"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model ruleBased"
-module = "TamarinTestsConfig.MPAuthVCRuleBased"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.MPAuth_VC.Variants.ruleBased.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -2903,7 +2903,7 @@ url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/f1de72
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/OTPoverSMS_EA.spthy"
 flags = ["infallible"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model infallible"
-module = "TamarinTestsConfig.OTPoverSMSEAInfallible"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.OTPoverSMS_EA.Variants.infallible.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -2935,13 +2935,13 @@ url = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/OT
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/OTPoverSMS_EA.spthy"
 flags = ["ruleBased"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model ruleBased"
-module = "TamarinTestsConfig.OTPoverSMSEARuleBased"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.OTPoverSMS_EA.Variants.ruleBased.Theory"
 
 [[variant]]
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/OTPoverSMS_EA.spthy"
 flags = ["untrained"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model untrained"
-module = "TamarinTestsConfig.OTPoverSMSEAUntrained"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.OTPoverSMS_EA.Variants.untrained.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -2973,7 +2973,7 @@ url = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/OT
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/OTPoverSMS_MA.spthy"
 flags = ["infallible"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model infallible"
-module = "TamarinTestsConfig.OTPoverSMSMAInfallible"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.OTPoverSMS_MA.Variants.infallible.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -2998,7 +2998,7 @@ url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/f1de72
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/OTPoverSMS_MA.spthy"
 flags = ["ruleBased"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model ruleBased"
-module = "TamarinTestsConfig.OTPoverSMSMARuleBased"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.OTPoverSMS_MA.Variants.ruleBased.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -3047,7 +3047,7 @@ url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/f1de72
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Phoolproof_EA.spthy"
 flags = ["infallible"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model infallible"
-module = "TamarinTestsConfig.PhoolproofEAInfallible"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Phoolproof_EA.Variants.infallible.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -3079,13 +3079,13 @@ url = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Ph
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Phoolproof_EA.spthy"
 flags = ["ruleBased"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model ruleBased"
-module = "TamarinTestsConfig.PhoolproofEARuleBased"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Phoolproof_EA.Variants.ruleBased.Theory"
 
 [[variant]]
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Phoolproof_EA.spthy"
 flags = ["untrained"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model untrained"
-module = "TamarinTestsConfig.PhoolproofEAUntrained"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Phoolproof_EA.Variants.untrained.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -3170,7 +3170,7 @@ url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/f1de72
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Soundproof_EA.spthy"
 flags = ["infallible"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model infallible"
-module = "TamarinTestsConfig.SoundproofEAInfallible"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Soundproof_EA.Variants.infallible.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -3209,13 +3209,13 @@ url = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/So
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Soundproof_EA.spthy"
 flags = ["ruleBased"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model ruleBased"
-module = "TamarinTestsConfig.SoundproofEARuleBased"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Soundproof_EA.Variants.ruleBased.Theory"
 
 [[variant]]
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/Soundproof_EA.spthy"
 flags = ["untrained"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model untrained"
-module = "TamarinTestsConfig.SoundproofEAUntrained"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Soundproof_EA.Variants.untrained.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -3254,7 +3254,7 @@ url = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/So
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/HPagree.spthy"
 flags = ["infallible"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model infallible"
-module = "TamarinTestsConfig.HPagreeInfallible"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.HPagree.Variants.infallible.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -3286,7 +3286,7 @@ url = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/HPagree.spthy#L18"
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/HPagree.spthy"
 flags = ["ruleBased"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model ruleBased"
-module = "TamarinTestsConfig.HPagreeRuleBased"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.HPagree.Variants.ruleBased.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -3349,7 +3349,7 @@ url = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/HPagree.spthy#L23"
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/aletheaD_vot_HE_ShHh.spthy"
 flags = ["infallible"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model infallible"
-module = "TamarinTestsConfig.AletheaDVotHEShHhInfallible"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_ShHh.Variants.infallible.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -3479,7 +3479,7 @@ url = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/aletheaD_vot_HE_ShHh.spthy
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/aletheaD_vot_HE_ShHh.spthy"
 flags = ["ruleBased"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model ruleBased"
-module = "TamarinTestsConfig.AletheaDVotHEShHhRuleBased"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_ShHh.Variants.ruleBased.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -3609,7 +3609,7 @@ url = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/aletheaD_vot_HE_ShHh.spthy
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/aletheaD_vot_HE_ShHh.spthy"
 flags = ["untrained"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model untrained"
-module = "TamarinTestsConfig.AletheaDVotHEShHhUntrained"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_ShHh.Variants.untrained.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -3739,7 +3739,7 @@ url = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/aletheaD_vot_HE_ShHh.spthy
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/aletheaD_vot_HE_SmHh.spthy"
 flags = ["infallible"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model infallible"
-module = "TamarinTestsConfig.AletheaDVotHESmHhInfallible"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh.Variants.infallible.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -3862,7 +3862,7 @@ url = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/aletheaD_vot_HE_SmHh.spthy
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/aletheaD_vot_HE_SmHh.spthy"
 flags = ["ruleBased"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model ruleBased"
-module = "TamarinTestsConfig.AletheaDVotHESmHhRuleBased"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh.Variants.ruleBased.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -3985,7 +3985,7 @@ url = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/aletheaD_vot_HE_SmHh.spthy
 file = "thesis-LaraSchmid-evoting/chapter5_HumanErrors/aletheaD_vot_HE_SmHh.spthy"
 flags = ["untrained"]
 doc = "README.md of thesis-LaraSchmid-evoting, line 237: human error model untrained"
-module = "TamarinTestsConfig.AletheaDVotHESmHhUntrained"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh.Variants.untrained.Theory"
 
 [variant.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."

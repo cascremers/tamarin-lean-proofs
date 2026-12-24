@@ -8,7 +8,7 @@ open Lean System
 private def fileFor (moduleName : Name) : Option FilePath := do
   let base ← match moduleName.getRoot.toString with
     | "TamarinProofs" => some "../proofs"
-    | "CorpusLarge" | "Distribution" | "TamarinSemanticsHolds" | "TamarinTestsConfig" | "TamarinTestsTrace" =>
+    | "CorpusLarge" | "Distribution" | "TamarinSemanticsHolds" | "TamarinTestsTrace" =>
       some "../studies"
     | "TamarinDyLean" => some "../.method/tamarindylean"
     | _ => none

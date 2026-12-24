@@ -1,0 +1,199 @@
+import Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEiSecPEi.Theory
+import TamarinDyLean.Replay.Semantics
+
+/-! Functionality witness for `ble+LegPEiSecPEi` (`legPEi_secPEi_functional`). -/
+
+#tamarin_dylean BluetoothLowEnergyPairing_LegPEiSecPEi.deep as BluetoothLowEnergyPairing_LegPEiSecPEi.Replay
+namespace BluetoothLowEnergyPairing_LegPEiSecPEi.Replay
+open DY Tamarin
+set_option maxRecDepth 8192
+def s0 : ExecTrace := Trace.empty
+def bs1 : TamarinDyLean.Replay.Bindings := [(⟨"cap", .pub⟩, .pub "KeyboardOnly"), (⟨"id", .pub⟩, .pub "alice")]
+def i1 : transition.Input := ⟨.rule ⟨0, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs1, [])⟩
+def s1 : ExecTrace := runStep transition s0 i1
+def bs2 : TamarinDyLean.Replay.Bindings := [(⟨"cap", .pub⟩, .pub "KeyboardOnly"), (⟨"id", .pub⟩, .pub "bob")]
+def i2 : transition.Input := ⟨.rule ⟨0, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs2, [])⟩
+def s2 : ExecTrace := runStep transition s1 i2
+def i3 : transition.Input := ⟨.isend, (.app "pair" [.pub "bob", .app "pair" [.pub "KeyboardOnly", .pub "strong"]] : GTerm).eval sig⟩
+def s3 : ExecTrace := runStep transition s2 i3
+def bs4 : TamarinDyLean.Replay.Bindings := [(⟨"capI", .pub⟩, .pub "KeyboardOnly"), (⟨"capR", .pub⟩, .pub "KeyboardOnly"), (⟨"idI", .pub⟩, .pub "alice"), (⟨"idR", .pub⟩, .pub "bob"), (⟨"keysizeI", .pub⟩, .pub "strong"), (⟨"keysizeR", .pub⟩, .pub "strong")]
+def i4 : transition.Input := ⟨.rule ⟨1, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs4, [1, 7])⟩
+def s4 : ExecTrace := runStep transition s3 i4
+def i5 : transition.Input := ⟨.isend, (.app "pair" [.pub "alice", .app "pair" [.pub "KeyboardOnly", .pub "strong"]] : GTerm).eval sig⟩
+def s5 : ExecTrace := runStep transition s4 i5
+def bs6 : TamarinDyLean.Replay.Bindings := [(⟨"capI", .pub⟩, .pub "KeyboardOnly"), (⟨"capR", .pub⟩, .pub "KeyboardOnly"), (⟨"idI", .pub⟩, .pub "alice"), (⟨"idR", .pub⟩, .pub "bob"), (⟨"keysizeI", .pub⟩, .pub "strong"), (⟨"keysizeR", .pub⟩, .pub "strong")]
+def i6 : transition.Input := ⟨.rule ⟨2, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs6, [4, 11])⟩
+def s6 : ExecTrace := runStep transition s5 i6
+def bs7 : TamarinDyLean.Replay.Bindings := [(⟨"capI", .pub⟩, .pub "KeyboardOnly"), (⟨"capR", .pub⟩, .pub "KeyboardOnly"), (⟨"idI", .pub⟩, .pub "alice"), (⟨"idR", .pub⟩, .pub "bob"), (⟨"keysizeI", .pub⟩, .pub "strong"), (⟨"keysizeR", .pub⟩, .pub "strong")]
+def i7 : transition.Input := ⟨.rule ⟨3, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs7, [9])⟩
+def s7 : ExecTrace := runStep transition s6 i7
+def bs8 : TamarinDyLean.Replay.Bindings := [(⟨"capI", .pub⟩, .pub "KeyboardOnly"), (⟨"capR", .pub⟩, .pub "KeyboardOnly"), (⟨"idI", .pub⟩, .pub "alice"), (⟨"idR", .pub⟩, .pub "bob"), (⟨"keysizeI", .pub⟩, .pub "strong"), (⟨"keysizeR", .pub⟩, .pub "strong")]
+def i8 : transition.Input := ⟨.rule ⟨5, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs8, [15])⟩
+def s8 : ExecTrace := runStep transition s7 i8
+def bs9 : TamarinDyLean.Replay.Bindings := [(⟨"capI", .pub⟩, .pub "KeyboardOnly"), (⟨"capR", .pub⟩, .pub "KeyboardOnly"), (⟨"idI", .pub⟩, .pub "alice"), (⟨"idR", .pub⟩, .pub "bob"), (⟨"keysizeI", .pub⟩, .pub "strong"), (⟨"keysizeR", .pub⟩, .pub "strong")]
+def i9 : transition.Input := ⟨.rule ⟨4, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs9, [13])⟩
+def s9 : ExecTrace := runStep transition s8 i9
+def bs10 : TamarinDyLean.Replay.Bindings := [(⟨"capI", .pub⟩, .pub "KeyboardOnly"), (⟨"capR", .pub⟩, .pub "KeyboardOnly"), (⟨"idI", .pub⟩, .pub "alice"), (⟨"idR", .pub⟩, .pub "bob"), (⟨"keysizeI", .pub⟩, .pub "strong"), (⟨"keysizeR", .pub⟩, .pub "strong")]
+def i10 : transition.Input := ⟨.rule ⟨6, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs10, [22])⟩
+def s10 : ExecTrace := runStep transition s9 i10
+def i11 : transition.Input := ⟨.isend, (.app "pair" [.app "e" [.pub "C", .app "DH_neutral" [], .pub "g"], .app "e" [.pub "C", .app "DH_neutral" [], .pub "g"]] : GTerm).eval sig⟩
+def s11 : ExecTrace := runStep transition s10 i11
+def bs12 : TamarinDyLean.Replay.Bindings := [(⟨"rs", .fresh⟩, .fresh 29), (⟨"pkI", .msg⟩, .app "pair" [.app "e" [.pub "C", .app "DH_neutral" [], .pub "g"], .app "e" [.pub "C", .app "DH_neutral" [], .pub "g"]]), (⟨"capI", .pub⟩, .pub "KeyboardOnly"), (⟨"capR", .pub⟩, .pub "KeyboardOnly"), (⟨"idI", .pub⟩, .pub "alice"), (⟨"idR", .pub⟩, .pub "bob"), (⟨"keysizeI", .pub⟩, .pub "strong"), (⟨"keysizeR", .pub⟩, .pub "strong")]
+def i12 : transition.Input := ⟨.rule ⟨13, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs12, [26, 28])⟩
+def s12 : ExecTrace := runStep transition s11 i12
+def i13 : transition.Input := ⟨.isend, (.app "DH_neutral" [] : GTerm).eval sig⟩
+def s13 : ExecTrace := runStep transition s12 i13
+def bs14 : TamarinDyLean.Replay.Bindings := [(⟨"rs", .fresh⟩, .fresh 29), (⟨"n", .msg⟩, .pub "g"), (⟨"pkIy", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .pub "g"]), (⟨"pkRx", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]]), (⟨"pkRy", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]]), (⟨"r", .msg⟩, .app "DH_neutral" []), (⟨"capI", .pub⟩, .pub "KeyboardOnly"), (⟨"capR", .pub⟩, .pub "KeyboardOnly"), (⟨"idI", .pub⟩, .pub "alice"), (⟨"idR", .pub⟩, .pub "bob"), (⟨"keysizeI", .pub⟩, .pub "strong"), (⟨"keysizeR", .pub⟩, .pub "strong")]
+def i14 : transition.Input := ⟨.rule ⟨14, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs14, [31, 34])⟩
+def s14 : ExecTrace := runStep transition s13 i14
+def bs15 : TamarinDyLean.Replay.Bindings := [(⟨"dh", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]]), (⟨"pkI", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .pub "g"]), (⟨"pkR", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]]), (⟨"capI", .pub⟩, .pub "KeyboardOnly"), (⟨"capR", .pub⟩, .pub "KeyboardOnly"), (⟨"idI", .pub⟩, .pub "alice"), (⟨"idR", .pub⟩, .pub "bob"), (⟨"keysizeI", .pub⟩, .pub "strong"), (⟨"keysizeR", .pub⟩, .pub "strong")]
+def i15 : transition.Input := ⟨.rule ⟨15, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs15, [36, 21])⟩
+def s15 : ExecTrace := runStep transition s14 i15
+def bs16 : TamarinDyLean.Replay.Bindings := [(⟨"passkey", .fresh⟩, .fresh 40)]
+def i16 : transition.Input := ⟨.rule ⟨25, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs16, [18, 17, 38, 24])⟩
+def s16 : ExecTrace := runStep transition s15 i16
+def bs17 : TamarinDyLean.Replay.Bindings := [(⟨"passkey", .msg⟩, .fresh 40), (⟨"capI", .pub⟩, .pub "KeyboardOnly"), (⟨"capR", .pub⟩, .pub "KeyboardOnly"), (⟨"idI", .pub⟩, .pub "alice"), (⟨"idR", .pub⟩, .pub "bob"), (⟨"keysizeI", .pub⟩, .pub "strong"), (⟨"keysizeR", .pub⟩, .pub "strong")]
+def i17 : transition.Input := ⟨.rule ⟨7, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs17, [19, 42])⟩
+def s17 : ExecTrace := runStep transition s16 i17
+def bs18 : TamarinDyLean.Replay.Bindings := [(⟨"ni", .fresh⟩, .fresh 47), (⟨"TK", .msg⟩, .app "low_entropy" [.fresh 40]), (⟨"capI", .pub⟩, .pub "KeyboardOnly"), (⟨"capR", .pub⟩, .pub "KeyboardOnly"), (⟨"idI", .pub⟩, .pub "alice"), (⟨"idR", .pub⟩, .pub "bob"), (⟨"keysizeI", .pub⟩, .pub "strong"), (⟨"keysizeR", .pub⟩, .pub "strong")]
+def i18 : transition.Input := ⟨.rule ⟨8, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs18, [45])⟩
+def s18 : ExecTrace := runStep transition s17 i18
+def i19 : transition.Input := ⟨.isend, (.app "c1" [.app "low_entropy" [.fresh 40], .fresh 47, .pub "KeyboardOnly", .pub "KeyboardOnly", .pub "alice", .pub "bob", .pub "strong", .pub "strong"] : GTerm).eval sig⟩
+def s19 : ExecTrace := runStep transition s18 i19
+def bs20 : TamarinDyLean.Replay.Bindings := [(⟨"ni", .fresh⟩, .fresh 47), (⟨"Ci", .msg⟩, .app "c1" [.app "low_entropy" [.fresh 40], .fresh 47, .pub "KeyboardOnly", .pub "KeyboardOnly", .pub "alice", .pub "bob", .pub "strong", .pub "strong"]), (⟨"Cr", .msg⟩, .app "c1" [.app "low_entropy" [.fresh 40], .fresh 47, .pub "KeyboardOnly", .pub "KeyboardOnly", .pub "alice", .pub "bob", .pub "strong", .pub "strong"]), (⟨"TK", .msg⟩, .app "low_entropy" [.fresh 40]), (⟨"capI", .pub⟩, .pub "KeyboardOnly"), (⟨"capR", .pub⟩, .pub "KeyboardOnly"), (⟨"idI", .pub⟩, .pub "alice"), (⟨"idR", .pub⟩, .pub "bob"), (⟨"keysizeI", .pub⟩, .pub "strong"), (⟨"keysizeR", .pub⟩, .pub "strong")]
+def i20 : transition.Input := ⟨.rule ⟨9, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs20, [49, 52])⟩
+def s20 : ExecTrace := runStep transition s19 i20
+def i21 : transition.Input := ⟨.isend, (.fresh 47 : GTerm).eval sig⟩
+def s21 : ExecTrace := runStep transition s20 i21
+def bs22 : TamarinDyLean.Replay.Bindings := [(⟨"ni", .fresh⟩, .fresh 47), (⟨"Ci", .msg⟩, .app "c1" [.app "low_entropy" [.fresh 40], .fresh 47, .pub "KeyboardOnly", .pub "KeyboardOnly", .pub "alice", .pub "bob", .pub "strong", .pub "strong"]), (⟨"TK", .msg⟩, .app "low_entropy" [.fresh 40]), (⟨"nr", .msg⟩, .fresh 47), (⟨"capI", .pub⟩, .pub "KeyboardOnly"), (⟨"capR", .pub⟩, .pub "KeyboardOnly"), (⟨"idI", .pub⟩, .pub "alice"), (⟨"idR", .pub⟩, .pub "bob"), (⟨"keysizeI", .pub⟩, .pub "strong"), (⟨"keysizeR", .pub⟩, .pub "strong")]
+def i22 : transition.Input := ⟨.rule ⟨10, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs22, [54, 57])⟩
+def s22 : ExecTrace := runStep transition s21 i22
+def bs23 : TamarinDyLean.Replay.Bindings := [(⟨"ni", .fresh⟩, .fresh 47), (⟨"Ci", .msg⟩, .app "c1" [.app "low_entropy" [.fresh 40], .fresh 47, .pub "KeyboardOnly", .pub "KeyboardOnly", .pub "alice", .pub "bob", .pub "strong", .pub "strong"]), (⟨"Cr", .msg⟩, .app "c1" [.app "low_entropy" [.fresh 40], .fresh 47, .pub "KeyboardOnly", .pub "KeyboardOnly", .pub "alice", .pub "bob", .pub "strong", .pub "strong"]), (⟨"TK", .msg⟩, .app "low_entropy" [.fresh 40]), (⟨"nr", .msg⟩, .fresh 47), (⟨"capI", .pub⟩, .pub "KeyboardOnly"), (⟨"capR", .pub⟩, .pub "KeyboardOnly"), (⟨"idI", .pub⟩, .pub "alice"), (⟨"idR", .pub⟩, .pub "bob"), (⟨"keysizeI", .pub⟩, .pub "strong"), (⟨"keysizeR", .pub⟩, .pub "strong")]
+def i23 : transition.Input := ⟨.rule ⟨11, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs23, [59])⟩
+def s23 : ExecTrace := runStep transition s22 i23
+def bs24 : TamarinDyLean.Replay.Bindings := []
+def i24 : transition.Input := ⟨.rule ⟨30, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs24, [61])⟩
+def s24 : ExecTrace := runStep transition s23 i24
+def bs25 : TamarinDyLean.Replay.Bindings := [(⟨"ni", .fresh⟩, .fresh 47), (⟨"Ci", .msg⟩, .app "c1" [.app "low_entropy" [.fresh 40], .fresh 47, .pub "KeyboardOnly", .pub "KeyboardOnly", .pub "alice", .pub "bob", .pub "strong", .pub "strong"]), (⟨"Cr", .msg⟩, .app "c1" [.app "low_entropy" [.fresh 40], .fresh 47, .pub "KeyboardOnly", .pub "KeyboardOnly", .pub "alice", .pub "bob", .pub "strong", .pub "strong"]), (⟨"TK", .msg⟩, .app "low_entropy" [.fresh 40]), (⟨"chosenKeysize", .msg⟩, .pub "strong"), (⟨"nr", .msg⟩, .fresh 47), (⟨"capI", .pub⟩, .pub "KeyboardOnly"), (⟨"capR", .pub⟩, .pub "KeyboardOnly"), (⟨"idI", .pub⟩, .pub "alice"), (⟨"idR", .pub⟩, .pub "bob"), (⟨"keysizeI", .pub⟩, .pub "strong"), (⟨"keysizeR", .pub⟩, .pub "strong")]
+def i25 : transition.Input := ⟨.rule ⟨12, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs25, [62, 64])⟩
+def s25 : ExecTrace := runStep transition s24 i25
+def i26 : transition.Input := ⟨.isend, (.app "c1" [.app "low_entropy" [.fresh 40], .fresh 47, .pub "KeyboardOnly", .pub "KeyboardOnly", .pub "alice", .pub "bob", .pub "strong", .pub "strong"] : GTerm).eval sig⟩
+def s26 : ExecTrace := runStep transition s25 i26
+def i27 : transition.Input := ⟨.isend, (.fresh 47 : GTerm).eval sig⟩
+def s27 : ExecTrace := runStep transition s26 i27
+def i28 : transition.Input := ⟨.isend, (.pub "KeyboardOnly" : GTerm).eval sig⟩
+def s28 : ExecTrace := runStep transition s27 i28
+def i29 : transition.Input := ⟨.isend, (.pub "KeyboardOnly" : GTerm).eval sig⟩
+def s29 : ExecTrace := runStep transition s28 i29
+def i30 : transition.Input := ⟨.isend, (.pub "alice" : GTerm).eval sig⟩
+def s30 : ExecTrace := runStep transition s29 i30
+def i31 : transition.Input := ⟨.isend, (.pub "bob" : GTerm).eval sig⟩
+def s31 : ExecTrace := runStep transition s30 i31
+def i32 : transition.Input := ⟨.isend, (.pub "strong" : GTerm).eval sig⟩
+def s32 : ExecTrace := runStep transition s31 i32
+def i33 : transition.Input := ⟨.isend, (.pub "strong" : GTerm).eval sig⟩
+def s33 : ExecTrace := runStep transition s32 i33
+def bs34 : TamarinDyLean.Replay.Bindings := [(⟨"N", .msg⟩, .fresh 47), (⟨"capI", .msg⟩, .pub "KeyboardOnly"), (⟨"capR", .msg⟩, .pub "KeyboardOnly"), (⟨"idI", .msg⟩, .pub "alice"), (⟨"idR", .msg⟩, .pub "bob"), (⟨"keysizeI", .msg⟩, .pub "strong"), (⟨"keysizeR", .msg⟩, .pub "strong"), (⟨"passkey", .msg⟩, .fresh 40)]
+def i34 : transition.Input := ⟨.rule ⟨21, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs34, [46, 70, 72, 74, 76, 78, 80, 82, 84])⟩
+def s34 : ExecTrace := runStep transition s33 i34
+def i35 : transition.Input := ⟨.isend, (.app "aes_cmac" [.pub "ni1", .app "pair" [.app "e" [.pub "C", .app "DH_neutral" [], .pub "g"], .app "pair" [.app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]], .app "split1" [.fresh 40]]]] : GTerm).eval sig⟩
+def s35 : ExecTrace := runStep transition s34 i35
+def bs36 : TamarinDyLean.Replay.Bindings := [(⟨"nr", .fresh⟩, .fresh 89), (⟨"Ci", .msg⟩, .app "aes_cmac" [.pub "ni1", .app "pair" [.app "e" [.pub "C", .app "DH_neutral" [], .pub "g"], .app "pair" [.app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]], .app "split1" [.fresh 40]]]]), (⟨"dh", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]]), (⟨"passkey", .msg⟩, .fresh 40), (⟨"pkI", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .pub "g"]), (⟨"pkR", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]]), (⟨"capI", .pub⟩, .pub "KeyboardOnly"), (⟨"capR", .pub⟩, .pub "KeyboardOnly"), (⟨"idI", .pub⟩, .pub "alice"), (⟨"idR", .pub⟩, .pub "bob"), (⟨"keysizeI", .pub⟩, .pub "strong"), (⟨"keysizeR", .pub⟩, .pub "strong")]
+def i36 : transition.Input := ⟨.rule ⟨16, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs36, [39, 43, 88])⟩
+def s36 : ExecTrace := runStep transition s35 i36
+def i37 : transition.Input := ⟨.isend, (.pub "ni1" : GTerm).eval sig⟩
+def s37 : ExecTrace := runStep transition s36 i37
+def bs38 : TamarinDyLean.Replay.Bindings := [(⟨"nr", .fresh⟩, .fresh 89), (⟨"Cr", .msg⟩, .app "aes_cmac" [.fresh 89, .app "pair" [.app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]], .app "pair" [.app "e" [.pub "C", .app "DH_neutral" [], .pub "g"], .app "split1" [.fresh 40]]]]), (⟨"dh", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]]), (⟨"ni", .msg⟩, .pub "ni1"), (⟨"passkey", .msg⟩, .fresh 40), (⟨"pkI", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .pub "g"]), (⟨"pkR", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]]), (⟨"capI", .pub⟩, .pub "KeyboardOnly"), (⟨"capR", .pub⟩, .pub "KeyboardOnly"), (⟨"idI", .pub⟩, .pub "alice"), (⟨"idR", .pub⟩, .pub "bob"), (⟨"keysizeI", .pub⟩, .pub "strong"), (⟨"keysizeR", .pub⟩, .pub "strong")]
+def i38 : transition.Input := ⟨.rule ⟨17, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs38, [91, 95])⟩
+def s38 : ExecTrace := runStep transition s37 i38
+def i39 : transition.Input := ⟨.isend, (.app "aes_cmac" [.pub "ni2", .app "pair" [.app "e" [.pub "C", .app "DH_neutral" [], .pub "g"], .app "pair" [.app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]], .app "split2" [.fresh 40]]]] : GTerm).eval sig⟩
+def s39 : ExecTrace := runStep transition s38 i39
+def bs40 : TamarinDyLean.Replay.Bindings := [(⟨"nr", .fresh⟩, .fresh 101), (⟨"Ci", .msg⟩, .app "aes_cmac" [.pub "ni2", .app "pair" [.app "e" [.pub "C", .app "DH_neutral" [], .pub "g"], .app "pair" [.app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]], .app "split2" [.fresh 40]]]]), (⟨"dh", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]]), (⟨"passkey", .msg⟩, .fresh 40), (⟨"pkI", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .pub "g"]), (⟨"pkR", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]]), (⟨"capI", .pub⟩, .pub "KeyboardOnly"), (⟨"capR", .pub⟩, .pub "KeyboardOnly"), (⟨"idI", .pub⟩, .pub "alice"), (⟨"idR", .pub⟩, .pub "bob"), (⟨"keysizeI", .pub⟩, .pub "strong"), (⟨"keysizeR", .pub⟩, .pub "strong")]
+def i40 : transition.Input := ⟨.rule ⟨18, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs40, [97, 100])⟩
+def s40 : ExecTrace := runStep transition s39 i40
+def i41 : transition.Input := ⟨.isend, (.pub "ni2" : GTerm).eval sig⟩
+def s41 : ExecTrace := runStep transition s40 i41
+def bs42 : TamarinDyLean.Replay.Bindings := [(⟨"nr", .fresh⟩, .fresh 101), (⟨"Cr", .msg⟩, .app "aes_cmac" [.fresh 101, .app "pair" [.app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]], .app "pair" [.app "e" [.pub "C", .app "DH_neutral" [], .pub "g"], .app "split2" [.fresh 40]]]]), (⟨"dh", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]]), (⟨"ni", .msg⟩, .pub "ni2"), (⟨"passkey", .msg⟩, .fresh 40), (⟨"pkI", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .pub "g"]), (⟨"pkR", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]]), (⟨"capI", .pub⟩, .pub "KeyboardOnly"), (⟨"capR", .pub⟩, .pub "KeyboardOnly"), (⟨"idI", .pub⟩, .pub "alice"), (⟨"idR", .pub⟩, .pub "bob"), (⟨"keysizeI", .pub⟩, .pub "strong"), (⟨"keysizeR", .pub⟩, .pub "strong")]
+def i42 : transition.Input := ⟨.rule ⟨19, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs42, [103, 107])⟩
+def s42 : ExecTrace := runStep transition s41 i42
+def i43 : transition.Input := ⟨.isend, (.app "aes_cmac" [.app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]], .app "pair" [.pub "ni2", .app "pair" [.fresh 101, .app "pair" [.fresh 40, .app "pair" [.pub "KeyboardOnly", .app "pair" [.pub "alice", .pub "bob"]]]]]] : GTerm).eval sig⟩
+def s43 : ExecTrace := runStep transition s42 i43
+def bs44 : TamarinDyLean.Replay.Bindings := [(⟨"nr", .fresh⟩, .fresh 101), (⟨"dh", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]]), (⟨"ni", .msg⟩, .pub "ni2"), (⟨"pkI", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .pub "g"]), (⟨"pkR", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]]), (⟨"ri", .msg⟩, .fresh 40), (⟨"rr", .msg⟩, .fresh 40), (⟨"capI", .pub⟩, .pub "KeyboardOnly"), (⟨"capR", .pub⟩, .pub "KeyboardOnly"), (⟨"idI", .pub⟩, .pub "alice"), (⟨"idR", .pub⟩, .pub "bob"), (⟨"keysizeI", .pub⟩, .pub "strong"), (⟨"keysizeR", .pub⟩, .pub "strong")]
+def i44 : transition.Input := ⟨.rule ⟨22, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs44, [109, 112])⟩
+def s44 : ExecTrace := runStep transition s43 i44
+def bs45 : TamarinDyLean.Replay.Bindings := [(⟨"nr", .fresh⟩, .fresh 101), (⟨"dh", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]]), (⟨"ni", .msg⟩, .pub "ni2"), (⟨"pkI", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .pub "g"]), (⟨"pkR", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]]), (⟨"capI", .pub⟩, .pub "KeyboardOnly"), (⟨"capR", .pub⟩, .pub "KeyboardOnly"), (⟨"idI", .pub⟩, .pub "alice"), (⟨"idR", .pub⟩, .pub "bob"), (⟨"keysizeI", .pub⟩, .pub "strong"), (⟨"keysizeR", .pub⟩, .pub "strong")]
+def i45 : transition.Input := ⟨.rule ⟨23, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs45, [114])⟩
+def s45 : ExecTrace := runStep transition s44 i45
+def bs46 : TamarinDyLean.Replay.Bindings := []
+def i46 : transition.Input := ⟨.rule ⟨26, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs46, [117])⟩
+def s46 : ExecTrace := runStep transition s45 i46
+def i47 : transition.Input := ⟨.isend, (.app "senc" [.pub "init", .app "reduce_key" [.app "f5_ltk" [.app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]], .pub "ni2", .fresh 101, .pub "btle", .pub "alice", .pub "bob"], .pub "strong"]] : GTerm).eval sig⟩
+def s47 : ExecTrace := runStep transition s46 i47
+def bs48 : TamarinDyLean.Replay.Bindings := [(⟨"nr", .fresh⟩, .fresh 101), (⟨"chosenKeysize", .msg⟩, .pub "strong"), (⟨"dh", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]]), (⟨"ni", .msg⟩, .pub "ni2"), (⟨"pkI", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .pub "g"]), (⟨"pkR", .msg⟩, .app "e" [.pub "C", .app "DH_neutral" [], .app "exp" [.pub "g", .fresh 29]]), (⟨"capI", .pub⟩, .pub "KeyboardOnly"), (⟨"capR", .pub⟩, .pub "KeyboardOnly"), (⟨"idI", .pub⟩, .pub "alice"), (⟨"idR", .pub⟩, .pub "bob"), (⟨"keysizeI", .pub⟩, .pub "strong"), (⟨"keysizeR", .pub⟩, .pub "strong")]
+def i48 : transition.Input := ⟨.rule ⟨24, by decide +kernel⟩, (TamarinDyLean.Replay.env sig bs48, [118, 120, 122])⟩
+def s48 : ExecTrace := runStep transition s47 i48
+theorem r0 : s0.Reachable transition := .base
+theorem r1 : s1.Reachable transition := reachable_step r0 i1 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.CreateDevice.deep bs1 (by native_decide) (by native_decide))
+theorem r2 : s2.Reachable transition := reachable_step r1 i2 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.CreateDevice.deep bs2 (by native_decide) (by native_decide))
+theorem r3 : s3.Reachable transition := reachable_step r2 i3 (Deriv.sound sig s2 (.sent 5) _ (by native_decide))
+theorem r4 : s4.Reachable transition := reachable_step r3 i4 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.InitPreparePairing.deep bs4 (by native_decide) (by native_decide))
+theorem r5 : s5.Reachable transition := reachable_step r4 i5 (Deriv.sound sig s4 (.sent 2) _ (by native_decide))
+theorem r6 : s6.Reachable transition := reachable_step r5 i6 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.RespPreparePairing.deep bs6 (by native_decide) (by native_decide))
+theorem r7 : s7.Reachable transition := reachable_step r6 i7 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.InitPrepareLegPE.deep bs7 (by native_decide) (by native_decide))
+theorem r8 : s8.Reachable transition := reachable_step r7 i8 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.InitDoLegPEi.deep bs8 (by native_decide) (by native_decide))
+theorem r9 : s9.Reachable transition := reachable_step r8 i9 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.RespPrepareSecPE.deep bs9 (by native_decide) (by native_decide))
+theorem r10 : s10.Reachable transition := reachable_step r9 i10 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.RespChooseSecPEi.deep bs10 (by native_decide) (by native_decide))
+theorem r11 : s11.Reachable transition := reachable_step r10 i11 (Deriv.sound sig s10 (.app "pair" [.app "e" [.pub "C", .app "DH_neutral" [], .pub "g"], .app "e" [.pub "C", .app "DH_neutral" [], .pub "g"]]) _ (by native_decide))
+theorem r12 : s12.Reachable transition := reachable_step r11 i12 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.RespSendPublicKey.deep bs12 (by native_decide) (by native_decide))
+theorem r13 : s13.Reachable transition := reachable_step r12 i13 (Deriv.sound sig s12 (.app "DH_neutral" []) _ (by native_decide))
+theorem r14 : s14.Reachable transition := reachable_step r13 i14 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.RespDeriveNormalDHKey.deep bs14 (by native_decide) (by native_decide))
+theorem r15 : s15.Reachable transition := reachable_step r14 i15 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.RespTriggerSecPE.deep bs15 (by native_decide) (by native_decide))
+theorem r16 : s16.Reachable transition := reachable_step r15 i16 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.UserInputInitInputResp.deep bs16 (by native_decide) (by native_decide))
+theorem r17 : s17.Reachable transition := reachable_step r16 i17 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.InitStartLegPE.deep bs17 (by native_decide) (by native_decide))
+theorem r18 : s18.Reachable transition := reachable_step r17 i18 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.InitPairingConfirm.deep bs18 (by native_decide) (by native_decide))
+theorem r19 : s19.Reachable transition := reachable_step r18 i19 (Deriv.sound sig s18 (.sent 50) _ (by native_decide))
+theorem r20 : s20.Reachable transition := reachable_step r19 i20 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.InitPairingRandom.deep bs20 (by native_decide) (by native_decide))
+theorem r21 : s21.Reachable transition := reachable_step r20 i21 (Deriv.sound sig s20 (.sent 55) _ (by native_decide))
+theorem r22 : s22.Reachable transition := reachable_step r21 i22 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.InitEndPairing.deep bs22 (by native_decide) (by native_decide))
+theorem r23 : s23.Reachable transition := reachable_step r22 i23 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.InitLegChooseKeysize.deep bs23 (by native_decide) (by native_decide))
+theorem r24 : s24.Reachable transition := reachable_step r23 i24 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.InitSelectKeysizeSS.deep bs24 (by native_decide) (by native_decide))
+theorem r25 : s25.Reachable transition := reachable_step r24 i25 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.InitDeriveSTK.deep bs25 (by native_decide) (by native_decide))
+theorem r26 : s26.Reachable transition := reachable_step r25 i26 (Deriv.sound sig s25 (.sent 50) _ (by native_decide))
+theorem r27 : s27.Reachable transition := reachable_step r26 i27 (Deriv.sound sig s26 (.sent 55) _ (by native_decide))
+theorem r28 : s28.Reachable transition := reachable_step r27 i28 (Deriv.sound sig s27 (.pub "KeyboardOnly") _ (by native_decide))
+theorem r29 : s29.Reachable transition := reachable_step r28 i29 (Deriv.sound sig s28 (.pub "KeyboardOnly") _ (by native_decide))
+theorem r30 : s30.Reachable transition := reachable_step r29 i30 (Deriv.sound sig s29 (.pub "alice") _ (by native_decide))
+theorem r31 : s31.Reachable transition := reachable_step r30 i31 (Deriv.sound sig s30 (.pub "bob") _ (by native_decide))
+theorem r32 : s32.Reachable transition := reachable_step r31 i32 (Deriv.sound sig s31 (.pub "strong") _ (by native_decide))
+theorem r33 : s33.Reachable transition := reachable_step r32 i33 (Deriv.sound sig s32 (.pub "strong") _ (by native_decide))
+theorem r34 : s34.Reachable transition := reachable_step r33 i34 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.Oracle_passkey.deep bs34 (by native_decide) (by native_decide))
+theorem r35 : s35.Reachable transition := reachable_step r34 i35 (Deriv.sound sig s34 (.app "f4" [.app "e" [.pub "C", .app "DH_neutral" [], .pub "g"], .app "fst" [.sent 32], .pub "ni1", .app "split1" [.sent 86]]) _ (by native_decide))
+theorem r36 : s36.Reachable transition := reachable_step r35 i36 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.RespSecPESendConfirm1.deep bs36 (by native_decide) (by native_decide))
+theorem r37 : s37.Reachable transition := reachable_step r36 i37 (Deriv.sound sig s36 (.pub "ni1") _ (by native_decide))
+theorem r38 : s38.Reachable transition := reachable_step r37 i38 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.RespSecPESendRandom1.deep bs38 (by native_decide) (by native_decide))
+theorem r39 : s39.Reachable transition := reachable_step r38 i39 (Deriv.sound sig s38 (.app "f4" [.app "e" [.pub "C", .app "DH_neutral" [], .pub "g"], .app "fst" [.sent 32], .pub "ni2", .app "split2" [.sent 86]]) _ (by native_decide))
+theorem r40 : s40.Reachable transition := reachable_step r39 i40 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.RespSecPESendConfirm2.deep bs40 (by native_decide) (by native_decide))
+theorem r41 : s41.Reachable transition := reachable_step r40 i41 (Deriv.sound sig s40 (.pub "ni2") _ (by native_decide))
+theorem r42 : s42.Reachable transition := reachable_step r41 i42 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.RespSecPESendRandom2.deep bs42 (by native_decide) (by native_decide))
+theorem r43 : s43.Reachable transition := reachable_step r42 i43 (Deriv.sound sig s42 (.app "f6" [.app "fst" [.sent 32], .pub "ni2", .sent 110, .sent 86, .pub "KeyboardOnly", .pub "alice", .pub "bob"]) _ (by native_decide))
+theorem r44 : s44.Reachable transition := reachable_step r43 i44 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.RespDHKeyCheck.deep bs44 (by native_decide) (by native_decide))
+theorem r45 : s45.Reachable transition := reachable_step r44 i45 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.RespSecChooseKeysize.deep bs45 (by native_decide) (by native_decide))
+theorem r46 : s46.Reachable transition := reachable_step r45 i46 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.RespSelectKeysizeSS.deep bs46 (by native_decide) (by native_decide))
+theorem r47 : s47.Reachable transition := reachable_step r46 i47 (Deriv.sound sig s46 (.app "senc" [.pub "init", .app "reduce_key" [.app "f5_ltk" [.app "fst" [.sent 32], .pub "ni2", .sent 110, .pub "btle", .pub "alice", .pub "bob"], .pub "strong"]]) _ (by native_decide))
+theorem r48 : s48.Reachable transition := reachable_step r47 i48 (TamarinDyLean.Replay.wf sig BluetoothLowEnergyPairing_LegPEiSecPEi.RespSecSendmsg.deep bs48 (by native_decide) (by native_decide))
+#tamarin_model_correspondence
+namespace At48
+theorem reachable : s48.Reachable transition := r48
+theorem linear : Linear TamarinDyLean.DFact s48 := linear_of_nodup s48 (by native_decide)
+theorem restrictions_hold : theoryData.restrictionsHold s48 := TamarinDyLean.Replay.restrictions _ _ (by native_decide)
+namespace Claim1
+theorem proof : BluetoothLowEnergyPairing_LegPEiSecPEi.legPEi_secPEi_functional := (semantics_iff BluetoothLowEnergyPairing_LegPEiSecPEi.legPEi_secPEi_functional.deep (by repeat (first | exact List.Mem.head _ | apply List.Mem.tail)) (by decide +kernel)).2 ⟨s48, reachable, linear, restrictions_hold, TamarinDyLean.ev_true (actionAt_iff s48) (by native_decide)⟩
+end Claim1
+end At48
+end BluetoothLowEnergyPairing_LegPEiSecPEi.Replay
+
+namespace BluetoothLowEnergyPairing_LegPEiSecPEi
+
+theorem legPEi_secPEi_functional_proof : legPEi_secPEi_functional := Replay.At48.Claim1.proof
+
+end BluetoothLowEnergyPairing_LegPEiSecPEi

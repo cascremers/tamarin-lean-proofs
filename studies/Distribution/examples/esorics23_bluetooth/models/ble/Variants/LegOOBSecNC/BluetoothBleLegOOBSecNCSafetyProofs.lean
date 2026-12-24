@@ -1,0 +1,26 @@
+import Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegOOBSecNC.Theory
+import Distribution.examples.esorics23_bluetooth.models.Shared.BluetoothSafetyProofs
+
+namespace BluetoothLowEnergyPairing_LegOOBSecNC
+
+/-- Each rule producing one of these names requires another name in the list. -/
+private def missing : List String :=
+  [ "ResponderFinishedSecPairing",
+    "RespSecExpectKeysize",
+    "RespEndedDHKeyCheck",
+    "RespEndedStep2",
+    "RespUserProceed" ]
+
+private theorem closedMissing : Bluetooth.Functionality.closed deep missing = true := by
+  decide +kernel
+
+theorem legOOB_secNC_auth_resp_proof : legOOB_secNC_auth_resp :=
+  Bluetooth.Safety.of_closed deep missing closedMissing legOOB_secNC_auth_resp.deep rfl (by decide +kernel)
+
+theorem legOOB_secNC_weaksecret_resp_proof : legOOB_secNC_weaksecret_resp :=
+  Bluetooth.Safety.of_closed deep missing closedMissing legOOB_secNC_weaksecret_resp.deep rfl (by decide +kernel)
+
+theorem legOOB_secNC_double_impersonation_proof : legOOB_secNC_double_impersonation :=
+  Bluetooth.Safety.of_closed deep missing closedMissing legOOB_secNC_double_impersonation.deep rfl (by decide +kernel)
+
+end BluetoothLowEnergyPairing_LegOOBSecNC

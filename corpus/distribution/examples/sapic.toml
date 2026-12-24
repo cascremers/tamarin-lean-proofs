@@ -588,7 +588,7 @@ file = "sapic/export/ExistingSapicModels/OTP.spthy"
 flags = ["FULL"]
 lemma_only = true
 namespace = "OTP_ExistingSapicModels_FULL"
-module = "TamarinTestsConfig.ExistingSapicModelsOTPFULL"
+module = "Distribution.examples.sapic.export.ExistingSapicModels.OTP.Variants.FULL.Theory"
 
 [variant.paper]
 reference = "Charlie Jacomme, Steve Kremer, Guillaume Scerri, \"Symbolic Models for Isolated Execution Environments\", IEEE European Symposium on Security and Privacy (EuroS&P) 2017"
@@ -607,7 +607,7 @@ file = "sapic/fast/feature-locations/OTP.spthy"
 flags = ["FULL"]
 lemma_only = true
 namespace = "OTP_feature_locations_FULL"
-module = "TamarinTestsConfig.FeatureLocationsOTPFULL"
+module = "Distribution.examples.sapic.fast.feature_locations.OTP.Variants.FULL.Theory"
 
 [variant.paper]
 reference = "Charlie Jacomme, Steve Kremer, Guillaume Scerri, \"Symbolic Models for Isolated Execution Environments\", IEEE European Symposium on Security and Privacy (EuroS&P) 2017"

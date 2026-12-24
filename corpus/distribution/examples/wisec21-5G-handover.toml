@@ -395,7 +395,7 @@ url = "wisec21-5G-handover/intra-5G/xn/5G_handover.spthy#L1621"
 [[variant]]
 file = "wisec21-5G-handover/intra-5G/xn/5G_handover.spthy"
 flags = ["exec_hkd_hkd_hkd", "exec_hkd_hkd_vkd", "exec_hkd_vkd_hkd", "exec_hkd_vkd_vkd"]
-module = "TamarinTestsTrace.HandoverXnThree"
+module = "Distribution.examples.wisec21_5G_handover.intra_5G.xn._5G_handover.Variants.exec_hkd_hkd_hkd_exec_hkd_hkd_vkd_exec_hkd_vkd_hkd_exec_hkd_vkd_vkd.Theory"
 lemma_only = true
 
 [variant.paper]
