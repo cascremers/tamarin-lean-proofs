@@ -8,7 +8,7 @@ import sys
 from fetch_models import manifest
 
 ROOT = Path(__file__).resolve().parent
-SUPPORT = ROOT / "support"
+STUDIES = ROOT / "studies"
 
 
 def records(name):
@@ -75,28 +75,28 @@ def check_replays(index, missing):
             continue
         key = theory, lemma
         path = ROOT / index[key]["implementation"]
-        require(path not in seen and path.is_relative_to(SUPPORT / "TamarinReplay"), f"unexpected replay {path}")
+        require(path not in seen and path.is_relative_to(STUDIES / "TamarinReplay"), f"unexpected replay {path}")
         seen.add(path)
         # The replay digest covers the imported theory first, then the proof text.
         text = path.read_bytes()
         match = re.search(rb"^import TamarinCorpus\.([A-Za-z0-9_.]+)$", text, re.MULTILINE)
         require(match, f"no theory import in {path}")
-        model = SUPPORT / "TamarinCorpus" / (match[1].decode().replace(".", "/") + ".lean")
+        model = STUDIES / "TamarinCorpus" / (match[1].decode().replace(".", "/") + ".lean")
         model_hash = missing.get(model.relative_to(ROOT).as_posix()) or digest(model)
         actual = hashlib.sha256(model_hash.encode() + b"\n" + text).hexdigest()
         require(hashes == [actual], f"replay or model changed for {key}")
-    require(seen and seen == set((SUPPORT / "TamarinReplay").rglob("*.lean")), "replay inventory differs")
+    require(seen and seen == set((STUDIES / "TamarinReplay").rglob("*.lean")), "replay inventory differs")
     print(f"Verified {len(seen)} replay digests")
 
 
 def check_fixtures():
     fixtures = set()
     for path, expected in records("proof-fixtures.tsv"):
-        require(path not in fixtures and digest(SUPPORT / path) == expected, f"fixture mismatch for {path}")
+        require(path not in fixtures and digest(STUDIES / path) == expected, f"fixture mismatch for {path}")
         fixtures.add(path)
     sources = set()
     for path, source, expected, *_ in records("fixture-sources.tsv"):
-        root = SUPPORT if source.startswith("tests/") else ROOT / "corpus/distribution"
+        root = STUDIES if source.startswith("tests/") else ROOT / "corpus/distribution"
         require(path in fixtures and digest(root / source) == expected, f"source mismatch for {path} and {source}")
         sources.add(source)
     require(sources, "missing fixture sources")

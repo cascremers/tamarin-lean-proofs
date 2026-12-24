@@ -5,7 +5,7 @@ leanOptions = { autoImplicit = false }
 
 [[require]]
 name = "tamarin-studies"
-path = "../support"
+path = "../studies"
 
 [[lean_lib]]
 name = "TamarinProofs"

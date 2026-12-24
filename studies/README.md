@@ -45,4 +45,4 @@ Other proofs establish the trace property directly or replay a trace found by Ta
 
 The [`tests/`](tests/) directory contains small Tamarin inputs for regression tests, including theories that use `#include`. The top-level `*Inputs.lean` and `*Shared.lean` files let related studies reuse declarations. The [Lake configuration](lakefile.toml) records the source files they depend on.
 
-A bare `lake build` in `support/` builds the default targets listed there. To recheck the full indexed collection, [fetch all external models](../README.md#fetch-external-models) and run `lake build` in [`proofs/`](../proofs/README.md#large-5g-eap-tls-certificates).
+A bare `lake build` in `studies/` builds the default targets listed there. To recheck the full indexed collection, [fetch all external models](../README.md#fetch-external-models) and run `lake build` in [`proofs/`](../proofs/README.md#large-5g-eap-tls-certificates).

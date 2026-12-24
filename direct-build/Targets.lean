@@ -9,7 +9,7 @@ private def fileFor (moduleName : Name) : Option FilePath := do
   let base ← match moduleName.getRoot.toString with
     | "TamarinProofs" => some "../proofs"
     | "TamarinTestsTrace" | "TamarinTestsConfig" | "TamarinSemanticsHolds" | "CorpusLarge" =>
-      some "../support"
+      some "../studies"
     | "TamarinDyLean" => some "../.method/tamarindylean"
     | _ => none
   let path := moduleName.toString.replace "«" "" |>.replace "»" "" |>.replace "." "/"

@@ -26,7 +26,7 @@ Results marked `native` also trust Lean’s compiler.
 
 ## Recheck the DyLean example
 
-To recheck the [worked proof of `Accept_Secret`](../support/TamarinTestsAlt/ManualExampleProofs.lean), run this command from `proofs/` after the setup above.
+To recheck the [worked proof of `Accept_Secret`](../studies/TamarinTestsAlt/ManualExampleProofs.lean), run this command from `proofs/` after the setup above.
 
 ```sh
 lake build TamarinTestsAlt.ManualExampleProofs
