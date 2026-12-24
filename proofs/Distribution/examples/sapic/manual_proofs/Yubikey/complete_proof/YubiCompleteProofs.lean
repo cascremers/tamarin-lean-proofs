@@ -1,6 +1,6 @@
 import ProofReuse.YubiKey.Complete
 import Distribution.examples.sapic.manual_proofs.Yubikey.complete_proof.Theory
-import Distribution.Shared.SharedProofCommands
+import ProofReuse.Commands
 import TamarinDyLean.ProtocolProofs.GroundBindings
 import TamarinDyLean.ProtocolProofs.StateProvenance
 import TamarinDyLean.ProtocolProofs.LinearStages

@@ -1,4 +1,4 @@
-import Distribution.Shared.ReplaySteps
+import ProofReuse.ReplaySteps
 
 /- Recheck the IBS0 initiator witness on both IBS1 presentations. -/
 elab "#ibs1_initiator" : command =>

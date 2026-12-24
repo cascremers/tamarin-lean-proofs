@@ -1,6 +1,6 @@
 import ProofReuse.POIDC.Thesis.PairwisePOIDCHSteps
 import Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_Pairwise_POIDC_H.Theory
-import Distribution.Shared.ReplaySteps
+import ProofReuse.ReplaySteps
 import TamarinDyLean.Replay.Semantics
 
 set_option tamarin.corpusLemmas true

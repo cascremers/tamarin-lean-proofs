@@ -1,5 +1,5 @@
 import Shared.Inputs.DenningSaccoProofInputs
-import Distribution.Shared.SharedProofCommands
+import ProofReuse.Commands
 import TamarinDyLean.ProofFixture
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.SemanticsIff

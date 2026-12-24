@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_timelinessB.GjmResponderSignatures
-import Distribution.Shared.SharedProofCommands
+import ProofReuse.Commands
 
 namespace GJMLocks.ResponderSignature
 open Tamarin.Semantics

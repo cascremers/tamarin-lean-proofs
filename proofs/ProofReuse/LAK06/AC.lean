@@ -1,4 +1,4 @@
-import Distribution.Shared.SharedProofCommands
+import ProofReuse.Commands
 
 namespace AcLAK06Commands
 open Lean Elab Command

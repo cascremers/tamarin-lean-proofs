@@ -1,7 +1,7 @@
 import ProofReuse.NoiseIK.ResponderDishonestRs
 import Distribution.examples.features.noise.secrecy_2_IK_proof.Theory
 import Distribution.examples.features.noise.secrecy_2_IK_proof.NoiseSecrecy2IKPrintedExecutableProofs
-import Distribution.Shared.ReplaySteps
+import ProofReuse.ReplaySteps
 
 set_option tamarin.corpusLemmas true
 set_option maxRecDepth 8192

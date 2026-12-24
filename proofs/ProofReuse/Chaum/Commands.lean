@@ -1,5 +1,5 @@
 import Shared.Inputs.ChaumMintingInputs
-import Distribution.Shared.SharedProofCommands
+import ProofReuse.Commands
 namespace ChaumMintingCommands
 open Lean Elab Command
 

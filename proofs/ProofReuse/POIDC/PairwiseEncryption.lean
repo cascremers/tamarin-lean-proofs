@@ -1,4 +1,4 @@
-import Distribution.Shared.PairwiseLoginRuleCommands
+import ProofReuse.POIDC.PairwiseRules
 
 namespace PairwiseLoginEncrypted
 open Lean Elab Command

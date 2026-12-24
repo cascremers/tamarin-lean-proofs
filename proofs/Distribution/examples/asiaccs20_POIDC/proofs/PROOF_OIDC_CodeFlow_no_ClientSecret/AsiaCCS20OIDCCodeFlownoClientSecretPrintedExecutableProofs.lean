@@ -1,6 +1,6 @@
 import ProofReuse.POIDC.AsiaCCS.OIDCCodeFlowNoClientSecretSteps
 import Distribution.examples.asiaccs20_POIDC.proofs.PROOF_OIDC_CodeFlow_no_ClientSecret.Theory
-import Distribution.Shared.ReplaySteps
+import ProofReuse.ReplaySteps
 import TamarinDyLean.Replay.Semantics
 
 set_option tamarin.corpusLemmas true

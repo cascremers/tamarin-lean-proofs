@@ -1,6 +1,6 @@
 import ProofReuse.POIDC.AsiaCCS.PairwiseSteps
 import Distribution.examples.asiaccs20_POIDC.proofs.PROOF_POIDC_pairwise.Theory
-import Distribution.Shared.ReplaySteps
+import ProofReuse.ReplaySteps
 import TamarinDyLean.Replay.Semantics
 
 set_option tamarin.corpusLemmas true

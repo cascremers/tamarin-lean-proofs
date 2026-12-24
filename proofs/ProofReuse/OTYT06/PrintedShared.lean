@@ -1,4 +1,4 @@
-import Distribution.Shared.SharedProofCommands
+import ProofReuse.Commands
 
 namespace FeatureOTYT06PrintedShared
 open Lean Elab Command

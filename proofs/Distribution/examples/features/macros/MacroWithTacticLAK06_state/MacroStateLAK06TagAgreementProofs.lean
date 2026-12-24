@@ -1,6 +1,6 @@
 import Distribution.examples.features.macros.MacroWithTacticLAK06_state.Theory
-import Distribution.Shared.StateLAK06Commands
-import Distribution.Shared.StateLAK06Copies
+import ProofReuse.LAK06.State
+import ProofReuse.LAK06.StateCopies
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.ProtocolProofs.XorNormal
 import TamarinDyLean.ProtocolProofs.TraceInvP

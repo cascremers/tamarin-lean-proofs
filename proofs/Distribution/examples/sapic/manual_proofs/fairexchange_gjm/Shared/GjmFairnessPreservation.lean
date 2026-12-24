@@ -1,5 +1,5 @@
 import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.Shared.GjmFairnessMessages
-import Distribution.Shared.SharedProofCommands
+import ProofReuse.Commands
 
 namespace GJMLocks.Fairness
 open Tamarin.Semantics Response

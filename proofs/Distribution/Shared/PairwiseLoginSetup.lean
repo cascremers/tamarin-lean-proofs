@@ -1,5 +1,5 @@
 import Distribution.Shared.PairwiseLoginModel
-import Distribution.Shared.PairwiseLoginCommon
+import ProofReuse.POIDC.PairwiseSources
 
 run_cmd do
   SharedProofCommands.check "pairwise sessions" (PairwiseLoginCommon.localize (← PairwiseLoginCommon.sessions))

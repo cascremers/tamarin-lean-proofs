@@ -1,4 +1,4 @@
-import Distribution.Shared.PairwiseLoginEncryptedCommands
+import ProofReuse.POIDC.PairwiseEncryption
 import TamarinDyLean.ProtocolProofs.QuotientApplication
 
 namespace PairwiseLoginProofCommands
@@ -37,7 +37,7 @@ def check (printed asia : Bool) (encrypted := false) : CommandElabM Unit := do
     asiaRules (source.replace "Pairwise_POIDC_H" "POIDC_pairwise" |>.replace "\"nonce\"" "\"rp_nonce\""
       |>.replace "\"rnd\"" "\"user_nonce\"" |>.replace "\"rnd_2\"" "\"user_nonce_2\""
       |>.replace "User_Authentication" "Intent_Consent_and_Correct_Browser") else if encrypted then source.replace "Pairwise_POIDC_H" "Pairwise_POIDC_enc_A" else source)
-  let model := include_str "PairwiseLoginModel.lean"
+  let model := include_str "../../Distribution/Shared/PairwiseLoginModel.lean"
   let model := if encrypted then PairwiseLoginEncrypted.model model else model
   here "pairwise subject interpretation" (if printed then equations model encrypted else model)
   here "session origins" (PairwiseLoginCommon.localize (← PairwiseLoginCommon.sessions))
@@ -45,10 +45,10 @@ def check (printed asia : Bool) (encrypted := false) : CommandElabM Unit := do
   here "signature origins" (PairwiseLoginCommon.localize (if encrypted then PairwiseLoginEncrypted.signatures signs else signs))
   let verify := PairwiseLoginCommon.verification
   here "signature verification" (PairwiseLoginCommon.localize (if encrypted then PrivateLoginEncryption.verification .aggregator verify else verify))
-  here "pairwise consent" (include_str "PairwiseLoginEvidence.lean")
+  here "pairwise consent" (include_str "../../Distribution/Shared/PairwiseLoginEvidence.lean")
   let inv ← PairwiseLoginRules.invariant
   here "rule preservation" (PairwiseLoginCommon.localize (← ruleOrder (if encrypted then PairwiseLoginEncrypted.invariant inv else inv) printed asia))
-  let proof := (include_str "../examples/thesis_SvenHammann_POIDC/Pairwise_POIDC_H/Proofs.lean").replace "User_Authentication_proof" "pairwiseLogin"
+  let proof := (include_str "../../Distribution/examples/thesis_SvenHammann_POIDC/Pairwise_POIDC_H/Proofs.lean").replace "User_Authentication_proof" "pairwiseLogin"
   let proof := if printed then proof.replace "⟨⟨seen,noIdp,noRp⟩,noRegister⟩" "⟨⟨⟨seen,noIdp⟩,noRp⟩,noRegister⟩"
     |>.replace "⟨consent,start,account,?_,br,session,lt,earlier⟩" "⟨⟨⟨⟨⟨⟨⟨consent,start⟩,account⟩,?_⟩,br⟩,session⟩,lt⟩,earlier⟩"
     else proof

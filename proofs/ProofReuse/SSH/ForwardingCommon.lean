@@ -1,4 +1,4 @@
-import Distribution.Shared.SharedProofCommands
+import ProofReuse.Commands
 
 namespace SSH.ForwardingProofs
 open Lean Elab Command

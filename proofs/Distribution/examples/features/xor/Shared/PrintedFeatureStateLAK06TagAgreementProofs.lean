@@ -1,6 +1,6 @@
 import Distribution.examples.features.xor.Shared.XorLAK06StateSecrecy
-import Distribution.Shared.StateLAK06Commands
-import Distribution.Shared.PrintedStateLAK06Copies
+import ProofReuse.LAK06.State
+import ProofReuse.LAK06.PrintedCopies
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.ProtocolProofs.XorNormal
 import TamarinDyLean.ProtocolProofs.TraceInvP

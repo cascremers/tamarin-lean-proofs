@@ -1,5 +1,5 @@
 import Shared.Inputs.YahalomProofInputs
-import Distribution.Shared.SharedProofCommands
+import ProofReuse.Commands
 
 namespace YahalomProofCommands
 open Lean Elab Command

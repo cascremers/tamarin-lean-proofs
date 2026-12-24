@@ -1,6 +1,6 @@
 import ProofReuse.YubiKey.Model
 import Distribution.examples.sapic.manual_proofs.Yubikey.model_used_in_proofs.Theory
-import Distribution.Shared.SharedProofCommands
+import ProofReuse.Commands
 import Distribution.examples.sapic.manual_proofs.Yubikey.model_used_in_proofs.YubiModelUnlock
 
 /- Check the shared argument in this source theory's environment. -/

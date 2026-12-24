@@ -1,5 +1,5 @@
 import Distribution.examples.features.auto_sources.spore.Denning_Sacco_SK_Lowe.DenningSaccoProofCommands
-import Distribution.Shared.SharedProofCommands
+import ProofReuse.Commands
 import TamarinDyLean.ProofFixture
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.SemanticsIff

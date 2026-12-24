@@ -1,5 +1,5 @@
 import Distribution.examples.jcs19_xor.LAK06_state.Theory
-import Distribution.Shared.StateLAK06Commands
+import ProofReuse.LAK06.State
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.ProtocolProofs.XorNormal
 

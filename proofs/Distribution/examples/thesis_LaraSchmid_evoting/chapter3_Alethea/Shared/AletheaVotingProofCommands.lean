@@ -1,5 +1,5 @@
 import Shared.Inputs.AletheaVotingProofInputs
-import Distribution.Shared.SharedProofCommands
+import ProofReuse.Commands
 import TamarinDyLean.Replay.Semantics
 
 namespace AletheaVotingProofCommands

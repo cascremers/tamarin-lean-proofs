@@ -1,5 +1,5 @@
 import Shared.Inputs.Dnp3PrintedInputs
-import Distribution.Shared.SharedProofCommands
+import ProofReuse.Commands
 
 namespace Dnp3PrintedProofCommands
 open Lean Elab Command

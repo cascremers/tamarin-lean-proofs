@@ -1,6 +1,6 @@
 import Distribution.examples.csf18_xor.LAK06_state.XorLAK06StateCsf18
-import Distribution.Shared.StateLAK06Commands
-import Distribution.Shared.StateLAK06Copies
+import ProofReuse.LAK06.State
+import ProofReuse.LAK06.StateCopies
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.ProtocolProofs.XorNormal
 import TamarinDyLean.ProtocolProofs.TraceInvP

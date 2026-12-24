@@ -1,5 +1,5 @@
 import Shared.Inputs.YahalomUniquenessInputs
-import Distribution.Shared.SharedProofCommands
+import ProofReuse.Commands
 import Distribution.examples.features.auto_sources.spore.Yahalom_Lowe.Theory
 import Distribution.examples.features.auto_sources.spore.Yahalom_Lowe.YahalomLoweInitiatorAgreementProofs
 import TamarinDyLean.Traces.Origin

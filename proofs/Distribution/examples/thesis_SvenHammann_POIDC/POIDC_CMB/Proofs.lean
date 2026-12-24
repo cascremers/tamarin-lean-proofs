@@ -1,5 +1,5 @@
 import Distribution.examples.thesis_SvenHammann_POIDC.POIDC_CMB.ReplayModel
-import Distribution.Shared.PrivateLoginProofCommands
+import ProofReuse.POIDC.PrivateLogin
 
 run_cmd PrivateLoginProofCommands.check false true .combined
 

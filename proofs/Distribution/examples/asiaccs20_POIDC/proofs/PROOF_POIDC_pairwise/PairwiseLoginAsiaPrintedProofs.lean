@@ -1,5 +1,5 @@
 import Distribution.examples.asiaccs20_POIDC.proofs.PROOF_POIDC_pairwise.Theory
-import Distribution.Shared.PairwiseLoginProofCommands
+import ProofReuse.POIDC.PairwiseLogin
 
 run_cmd PairwiseLoginProofCommands.check true true
 

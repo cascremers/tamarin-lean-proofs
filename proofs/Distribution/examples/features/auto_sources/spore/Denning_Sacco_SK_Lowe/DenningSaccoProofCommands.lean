@@ -1,5 +1,5 @@
 import Shared.Inputs.DenningSaccoLoweInputs
-import Distribution.Shared.SharedProofCommands
+import ProofReuse.Commands
 
 namespace DenningSaccoProofCommands
 open Lean Elab Command

@@ -1,6 +1,6 @@
 import Distribution.examples.eurosp19_eccDAA.ISOIEC_20008_2013_2_ECC_DAA_linkability.ReplayModel
 import Shared.Inputs.DaaGroupVerificationInputs
-import Distribution.Shared.SharedProofCommands
+import ProofReuse.Commands
 
 set_option tamarin.corpusLemmas true
 

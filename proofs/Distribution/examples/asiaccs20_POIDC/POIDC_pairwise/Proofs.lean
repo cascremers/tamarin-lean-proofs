@@ -1,5 +1,5 @@
 import Distribution.examples.asiaccs20_POIDC.POIDC_pairwise.ReplayModel
-import Distribution.Shared.PairwiseLoginProofCommands
+import ProofReuse.POIDC.PairwiseLogin
 
 run_cmd PairwiseLoginProofCommands.check false true
 

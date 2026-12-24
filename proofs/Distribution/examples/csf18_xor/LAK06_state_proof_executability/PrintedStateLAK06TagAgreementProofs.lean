@@ -1,6 +1,6 @@
 import Distribution.examples.csf18_xor.LAK06_state_proof_executability.Theory
-import Distribution.Shared.StateLAK06Commands
-import Distribution.Shared.PrintedStateLAK06Commands
+import ProofReuse.LAK06.State
+import ProofReuse.LAK06.PrintedInvariant
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.ProtocolProofs.XorNormal
 import TamarinDyLean.ProtocolProofs.TraceInvP

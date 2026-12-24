@@ -1,5 +1,5 @@
 import Shared.Inputs.CardIssuerProofInputs
-import Distribution.Shared.SharedProofCommands
+import ProofReuse.Commands
 import TamarinDyLean.ProtocolProofs.ExecutionInvariant
 import TamarinDyLean.ProtocolProofs.ExposureAlgebra
 import TamarinDyLean.ProtocolProofs.QuotientApplication

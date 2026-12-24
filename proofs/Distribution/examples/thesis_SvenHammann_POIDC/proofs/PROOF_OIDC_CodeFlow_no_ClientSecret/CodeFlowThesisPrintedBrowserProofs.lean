@@ -1,5 +1,5 @@
 import Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_OIDC_CodeFlow_no_ClientSecret.Theory
-import Distribution.Shared.CodeFlowProofCommands
+import ProofReuse.POIDC.CodeFlow
 
 run_cmd CodeFlowProofCommands.check true true
 

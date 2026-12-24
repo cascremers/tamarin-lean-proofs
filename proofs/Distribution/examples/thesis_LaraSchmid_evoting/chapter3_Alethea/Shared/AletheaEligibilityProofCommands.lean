@@ -1,5 +1,5 @@
 import Shared.Inputs.AletheaEligibilityInputs
-import Distribution.Shared.SharedProofCommands
+import ProofReuse.Commands
 import TamarinDyLean.ProtocolProofs.Multiset
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.Traces.Origin

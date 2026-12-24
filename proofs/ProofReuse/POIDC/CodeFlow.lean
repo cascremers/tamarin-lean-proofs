@@ -1,4 +1,4 @@
-import Distribution.Shared.SharedProofCommands
+import ProofReuse.Commands
 import TamarinDyLean.ProtocolProofs.AllocationConclusion
 import TamarinDyLean.ProtocolProofs.EquationModel
 import TamarinDyLean.ProtocolProofs.QuotientApplication
@@ -31,10 +31,10 @@ private def printedFormula (source : String) : String :=
       "⟨⟨⟨⟨⟨⟨⟨⟨consent,start⟩,account⟩,gotCode⟩,browser⟩,linked⟩,lt⟩,finishAfter⟩,earlier⟩"
 
 def check (printed thesis : Bool) (clientSecret := false) : CommandElabM Unit := do
-  let sessions := include_str "CodeFlowSessions.lean"
-  let messages := include_str "CodeFlowMessages.lean"
-  let invariant := include_str "CodeFlowInvariant.lean"
-  let conclusion := include_str "../examples/asiaccs20_POIDC/OIDC_CodeFlow_no_ClientSecret/Proofs.lean"
+  let sessions := include_str "../../Distribution/Shared/CodeFlowSessions.lean"
+  let messages := include_str "../../Distribution/Shared/CodeFlowMessages.lean"
+  let invariant := include_str "../../Distribution/Shared/CodeFlowInvariant.lean"
+  let conclusion := include_str "../../Distribution/examples/asiaccs20_POIDC/OIDC_CodeFlow_no_ClientSecret/Proofs.lean"
   let inModel := fun (source : String) => if clientSecret then
     source.replace "OIDC_CodeFlow_no_ClientSecret" "OIDC_CodeFlow_with_ClientSecret" else source
   let checkHere := fun name source => SharedProofCommands.check name (inModel source)

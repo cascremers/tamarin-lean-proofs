@@ -1,6 +1,6 @@
 import ProofReuse.NoiseIK.Executable
 import Distribution.examples.features.noise.secrecy_2_IK_proof.Theory
-import Distribution.Shared.ReplaySteps
+import ProofReuse.ReplaySteps
 import TamarinDyLean.Replay.Semantics
 
 set_option tamarin.corpusLemmas true

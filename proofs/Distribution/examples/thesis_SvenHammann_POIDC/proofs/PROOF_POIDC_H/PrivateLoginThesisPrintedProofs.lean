@@ -1,5 +1,5 @@
 import Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_POIDC_H.Theory
-import Distribution.Shared.PrivateLoginProofCommands
+import ProofReuse.POIDC.PrivateLogin
 
 run_cmd PrivateLoginProofCommands.check true true
 

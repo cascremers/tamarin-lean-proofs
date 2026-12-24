@@ -1,6 +1,6 @@
 import Distribution.examples.csf18_xor.LAK06_state_proof_secrecy.Theory
-import Distribution.Shared.StateLAK06Commands
-import Distribution.Shared.PrintedStateLAK06Copies
+import ProofReuse.LAK06.State
+import ProofReuse.LAK06.PrintedCopies
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.ProtocolProofs.XorNormal
 import TamarinDyLean.ProtocolProofs.TraceInvP

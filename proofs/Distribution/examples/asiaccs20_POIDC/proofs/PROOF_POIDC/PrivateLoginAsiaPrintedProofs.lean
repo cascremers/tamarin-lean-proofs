@@ -1,5 +1,5 @@
 import Distribution.examples.asiaccs20_POIDC.proofs.PROOF_POIDC.Theory
-import Distribution.Shared.PrivateLoginProofCommands
+import ProofReuse.POIDC.PrivateLogin
 
 run_cmd PrivateLoginProofCommands.check true false
 

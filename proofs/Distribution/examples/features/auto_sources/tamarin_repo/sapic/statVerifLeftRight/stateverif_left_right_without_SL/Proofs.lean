@@ -7,7 +7,7 @@ import TamarinDyLean.ProtocolProofs.AllocationConclusion
 import TamarinDyLean.ProtocolProofs.ExecutionAgreement
 import TamarinDyLean.ProtocolProofs.SealedExposure
 import TamarinDyLean.Replay.Kernel
-import Distribution.Shared.SharedProofCommands
+import ProofReuse.Commands
 
 /- Both source variants declare the same namespace. Replay the declarations
 under this theory's import so every rule and restriction is checked again. -/

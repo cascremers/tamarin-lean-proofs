@@ -1,5 +1,5 @@
 import Shared.Inputs.IBSProofInputs
-import Distribution.Shared.SharedProofCommands
+import ProofReuse.Commands
 
 namespace IdBasedProofCommands
 open Lean Elab Command

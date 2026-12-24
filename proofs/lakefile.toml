@@ -154,6 +154,14 @@ name = "ProofReuse_CardPayments_TerminalCommands"
 roots = ["ProofReuse.CardPayments.TerminalCommands"]
 needs = ["ProofReuse_CardPayments_TerminalCommands_input1"]
 
+[[lean_lib]]
+name = "ProofReuse_Chaum_Commands"
+roots = ["ProofReuse.Chaum.Commands"]
+
+[[lean_lib]]
+name = "ProofReuse_Commands"
+roots = ["ProofReuse.Commands"]
+
 [[input_dir]]
 name = "ProofReuse_DAA_CredentialPrivacyCommands_input1"
 path = "Distribution/examples/asiaccs20_eccDAA/Shared"
@@ -446,6 +454,37 @@ name = "ProofReuse_LAK06_AC"
 roots = ["ProofReuse.LAK06.AC"]
 needs = ["ProofReuse_LAK06_AC_input1"]
 
+[[input_file]]
+name = "ProofReuse_LAK06_PrintedCopies_input1"
+path = "Distribution/examples/csf18_xor/LAK06_state_proof_executability/PrintedStateLAK06TagAgreementProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_LAK06_PrintedCopies"
+roots = ["ProofReuse.LAK06.PrintedCopies"]
+needs = ["ProofReuse_LAK06_PrintedCopies_input1"]
+
+[[input_file]]
+name = "ProofReuse_LAK06_PrintedInvariant_input1"
+path = "Distribution/Shared/StateLAK06AgreementInvariant.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_LAK06_PrintedInvariant"
+roots = ["ProofReuse.LAK06.PrintedInvariant"]
+needs = ["ProofReuse_LAK06_PrintedInvariant_input1"]
+
+[[input_dir]]
+name = "ProofReuse_LAK06_State_input1"
+path = "Distribution/Shared"
+text = true
+filter = { fileName = ["FeatureLAK06AgreementAlgebra.lean", "FeatureLAK06AgreementInvariant.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_LAK06_State"
+roots = ["ProofReuse.LAK06.State"]
+needs = ["ProofReuse_LAK06_State_input1"]
+
 [[input_dir]]
 name = "ProofReuse_LAK06_StateAC_input1"
 path = "Distribution/Shared"
@@ -466,6 +505,27 @@ text = true
 name = "ProofReuse_LAK06_StateAC"
 roots = ["ProofReuse.LAK06.StateAC"]
 needs = ["ProofReuse_LAK06_StateAC_input1", "ProofReuse_LAK06_StateAC_input2", "ProofReuse_LAK06_StateAC_input3"]
+
+[[input_dir]]
+name = "ProofReuse_LAK06_StateCopies_input1"
+path = "Distribution/Shared"
+text = true
+filter = { fileName = ["StateLAK06AgreementAlgebra.lean", "StateLAK06AgreementInvariant.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_LAK06_StateCopies"
+roots = ["ProofReuse.LAK06.StateCopies"]
+needs = ["ProofReuse_LAK06_StateCopies_input1"]
+
+[[input_file]]
+name = "ProofReuse_LAK06_StateSteps_input1"
+path = "Distribution/examples/csf18_xor/LAK06_state/Csf18XorLak06StateExecutableProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_LAK06_StateSteps"
+roots = ["ProofReuse.LAK06.StateSteps"]
+needs = ["ProofReuse_LAK06_StateSteps_input1"]
 
 [[input_file]]
 name = "ProofReuse_LD07_AttackSteps_input1"
@@ -616,6 +676,83 @@ name = "ProofReuse_POIDC_AsiaCCS_PairwiseSteps"
 roots = ["ProofReuse.POIDC.AsiaCCS.PairwiseSteps"]
 needs = ["ProofReuse_POIDC_AsiaCCS_PairwiseSteps_input1"]
 
+[[input_dir]]
+name = "ProofReuse_POIDC_CodeFlow_input1"
+path = "Distribution/Shared"
+text = true
+filter = { fileName = ["CodeFlowInvariant.lean", "CodeFlowMessages.lean", "CodeFlowSessions.lean"] }
+
+[[input_file]]
+name = "ProofReuse_POIDC_CodeFlow_input2"
+path = "Distribution/examples/asiaccs20_POIDC/OIDC_CodeFlow_no_ClientSecret/Proofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_POIDC_CodeFlow"
+roots = ["ProofReuse.POIDC.CodeFlow"]
+needs = ["ProofReuse_POIDC_CodeFlow_input1", "ProofReuse_POIDC_CodeFlow_input2"]
+
+[[lean_lib]]
+name = "ProofReuse_POIDC_PairwiseEncryption"
+roots = ["ProofReuse.POIDC.PairwiseEncryption"]
+
+[[input_dir]]
+name = "ProofReuse_POIDC_PairwiseLogin_input1"
+path = "Distribution/Shared"
+text = true
+filter = { fileName = ["PairwiseLoginEvidence.lean", "PairwiseLoginModel.lean"] }
+
+[[input_file]]
+name = "ProofReuse_POIDC_PairwiseLogin_input2"
+path = "Distribution/examples/thesis_SvenHammann_POIDC/Pairwise_POIDC_H/Proofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_POIDC_PairwiseLogin"
+roots = ["ProofReuse.POIDC.PairwiseLogin"]
+needs = ["ProofReuse_POIDC_PairwiseLogin_input1", "ProofReuse_POIDC_PairwiseLogin_input2"]
+
+[[input_file]]
+name = "ProofReuse_POIDC_PairwiseRules_input1"
+path = "Distribution/Shared/PrivateLoginInvariant.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_POIDC_PairwiseRules"
+roots = ["ProofReuse.POIDC.PairwiseRules"]
+needs = ["ProofReuse_POIDC_PairwiseRules_input1"]
+
+[[input_dir]]
+name = "ProofReuse_POIDC_PairwiseSources_input1"
+path = "Distribution/Shared"
+text = true
+filter = { fileName = ["PrivateLoginSessions.lean", "PrivateLoginSignatures.lean", "PrivateLoginVerification.lean"] }
+
+[[lean_lib]]
+name = "ProofReuse_POIDC_PairwiseSources"
+roots = ["ProofReuse.POIDC.PairwiseSources"]
+needs = ["ProofReuse_POIDC_PairwiseSources_input1"]
+
+[[lean_lib]]
+name = "ProofReuse_POIDC_PrivateEncryption"
+roots = ["ProofReuse.POIDC.PrivateEncryption"]
+
+[[input_dir]]
+name = "ProofReuse_POIDC_PrivateLogin_input1"
+path = "Distribution/Shared"
+text = true
+filter = { fileName = ["PrivateLoginEvidence.lean", "PrivateLoginInvariant.lean", "PrivateLoginSessions.lean", "PrivateLoginSignatures.lean", "PrivateLoginVerification.lean"] }
+
+[[input_file]]
+name = "ProofReuse_POIDC_PrivateLogin_input2"
+path = "Distribution/examples/asiaccs20_POIDC/POIDC/Proofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_POIDC_PrivateLogin"
+roots = ["ProofReuse.POIDC.PrivateLogin"]
+needs = ["ProofReuse_POIDC_PrivateLogin_input1", "ProofReuse_POIDC_PrivateLogin_input2"]
+
 [[input_file]]
 name = "ProofReuse_POIDC_Thesis_EncryptedASteps_input1"
 path = "Distribution/examples/thesis_SvenHammann_POIDC/POIDC_enc_A/Replay/executable.lean"
@@ -695,6 +832,10 @@ text = true
 name = "ProofReuse_POIDC_Thesis_PairwisePOIDCHSteps"
 roots = ["ProofReuse.POIDC.Thesis.PairwisePOIDCHSteps"]
 needs = ["ProofReuse_POIDC_Thesis_PairwisePOIDCHSteps_input1"]
+
+[[lean_lib]]
+name = "ProofReuse_ReplaySteps"
+roots = ["ProofReuse.ReplaySteps"]
 
 [[input_dir]]
 name = "ProofReuse_SSH_ForwardingCommon_input1"

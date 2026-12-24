@@ -1,6 +1,6 @@
 import Distribution.examples.jcs19_xor.LAK06_state_proof_executability.ReplayModel
 import TamarinDyLean.Replay.Semantics
-import Distribution.Shared.Csf18XorLak06StateSteps
+import ProofReuse.LAK06.StateSteps
 
 set_option tamarin.corpusLemmas true
 

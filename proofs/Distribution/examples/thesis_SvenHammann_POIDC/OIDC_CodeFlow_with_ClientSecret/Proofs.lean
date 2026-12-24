@@ -1,5 +1,5 @@
 import Distribution.examples.thesis_SvenHammann_POIDC.OIDC_CodeFlow_with_ClientSecret.ReplayModel
-import Distribution.Shared.CodeFlowProofCommands
+import ProofReuse.POIDC.CodeFlow
 
 run_cmd CodeFlowProofCommands.check false true (clientSecret := true)
 

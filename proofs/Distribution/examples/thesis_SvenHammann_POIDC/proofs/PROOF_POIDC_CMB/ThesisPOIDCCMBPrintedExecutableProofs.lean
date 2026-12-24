@@ -1,6 +1,6 @@
 import ProofReuse.POIDC.Thesis.POIDCCMBSteps
 import Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_POIDC_CMB.Theory
-import Distribution.Shared.ReplaySteps
+import ProofReuse.ReplaySteps
 import TamarinDyLean.Replay.Semantics
 
 set_option tamarin.corpusLemmas true

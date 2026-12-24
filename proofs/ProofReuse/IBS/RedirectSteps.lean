@@ -1,4 +1,4 @@
-import Distribution.Shared.ReplaySteps
+import ProofReuse.ReplaySteps
 
 /- Instantiate the same trace for each IBS version, rechecking all
 derivations with the corresponding signature format and pairing order. -/

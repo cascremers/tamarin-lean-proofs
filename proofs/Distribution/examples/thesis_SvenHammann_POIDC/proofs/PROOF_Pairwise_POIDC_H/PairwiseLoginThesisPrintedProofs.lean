@@ -1,5 +1,5 @@
 import Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_Pairwise_POIDC_H.Theory
-import Distribution.Shared.PairwiseLoginProofCommands
+import ProofReuse.POIDC.PairwiseLogin
 
 run_cmd PairwiseLoginProofCommands.check true false
 

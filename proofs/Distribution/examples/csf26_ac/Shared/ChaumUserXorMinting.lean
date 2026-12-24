@@ -1,4 +1,4 @@
-import Distribution.Shared.ChaumMintingCommands
+import ProofReuse.Chaum.Commands
 import TamarinDyLean.ProofFixture
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.ProtocolProofs.BlindSig
