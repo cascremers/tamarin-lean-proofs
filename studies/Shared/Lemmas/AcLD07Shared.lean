@@ -1,9 +1,9 @@
-import TamarinTestsTrace.SharedProofCommands
+import Distribution.Shared.SharedProofCommands
 
 namespace AcLD07Shared
 open Lean Elab Command
 
-private def proof := include_str "../../TamarinTests/XorLD07WAAttackAliveProofs.lean"
+private def proof := include_str "../../Distribution/examples/jcs19_xor/LD07_proof_WA_attack/XorLD07WAAttackAliveProofs.lean"
 
 /-- Re-elaborate the RFID invariant against the printed AC model. Its normal form uses
 `xorr` and `zeroo` for the printed exclusive-or operator and its unit. -/

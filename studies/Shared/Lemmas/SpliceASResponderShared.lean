@@ -1,9 +1,9 @@
-import TamarinTestsTrace.SharedProofCommands
+import Distribution.Shared.SharedProofCommands
 
 namespace SpliceASResponderShared
 open Lean Elab Command
 
-private def proofText := include_str "../../TamarinTestsTrace/SpliceAS2ResponderInvariant.lean"
+private def proofText := include_str "../../Distribution/examples/features/auto_sources/spore/SpliceAS_2/SpliceAS2ResponderInvariant.lean"
 
 /-- Elaborate the shared invariant declarations in the third SPLICE/AS model. -/
 def reuse (start stop : String) : CommandElabM Unit := do

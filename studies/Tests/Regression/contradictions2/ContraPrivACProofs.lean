@@ -10,7 +10,7 @@
   `In(kk(x, y))`, and for normal `x`, `y` the sum `kk(x, y)` is a `kk` node.
 -/
 import Regression.contradictions2.ContraPrivAC
-import TamarinTests.SapicRKit
+import Distribution.Shared.SapicRKit
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.ProtocolProofs.ACMultiset
 import TamarinDyLean.ProtocolProofs.Secrecy

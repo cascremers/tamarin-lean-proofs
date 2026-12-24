@@ -348,7 +348,7 @@ url = "https://discovery.dundee.ac.uk/ws/files/39889676/paper.pdf#page=30"
 
 [[file]]
 path = "jcs19-xor/LD07.spthy"
-module = "TamarinTestsTrace.Jcs19LD07"
+module = "Distribution.examples.jcs19_xor.LD07.Jcs19LD07"
 
 [file.paper]
 reference = "Jannik Dreier, Lucca Hirschi, Sasa Radomirovic, Ralf Sasse: \"Verification of stateful cryptographic protocols with exclusive OR\". Journal of Computer Security 28(1), pp. 1-34, 2020 (online 2019)"
@@ -441,7 +441,7 @@ url = "https://discovery.dundee.ac.uk/ws/files/39889676/paper.pdf#page=29"
 
 [[file]]
 path = "jcs19-xor/LD07_proof-WA-attack.spthy"
-module = "TamarinTestsTrace.Jcs19LD07Agreement"
+module = "Distribution.examples.jcs19_xor.LD07_proof_WA_attack.Jcs19LD07Agreement"
 
 [file.paper]
 reference = "Jannik Dreier, Lucca Hirschi, Sasa Radomirovic, Ralf Sasse: \"Verification of stateful cryptographic protocols with exclusive OR\". Journal of Computer Security 28(1), pp. 1-34, 2020 (online 2019)"
@@ -534,7 +534,7 @@ url = "https://discovery.dundee.ac.uk/ws/files/39889676/paper.pdf#page=29"
 
 [[file]]
 path = "jcs19-xor/LD07_proof-recentalive-tag-bounded.spthy"
-module = "TamarinTestsTrace.Jcs19LD07RecentAlive"
+module = "Distribution.examples.jcs19_xor.LD07_proof_recentalive_tag_bounded.Jcs19LD07RecentAlive"
 
 [file.paper]
 reference = "Jannik Dreier, Lucca Hirschi, Sasa Radomirovic, Ralf Sasse: \"Verification of stateful cryptographic protocols with exclusive OR\". Journal of Computer Security 28(1), pp. 1-34, 2020 (online 2019)"

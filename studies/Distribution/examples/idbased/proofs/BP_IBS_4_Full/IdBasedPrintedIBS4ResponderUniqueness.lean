@@ -1,0 +1,3 @@
+import Distribution.examples.idbased.proofs.BP_IBS_4_Full.IdBasedPrintedIBS4EventOrder
+
+run_cmd IdBasedProofCommands.check "IdBasedIBS4ResponderUniqueness.lean" IBSProofInputs.ibs4ResponderUniqueness

@@ -1,0 +1,4 @@
+import TamarinCorpus.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_LocalAuth_CopyIAD_OnlinePIN_High
+import Distribution.examples.fm24_cardpayments.Shared.CardOnlineIssuerProofCommands
+
+run_cmd CardOnlineIssuerProofCommands.check "C8_LocalAuth_CopyIAD_OnlinePIN_High"

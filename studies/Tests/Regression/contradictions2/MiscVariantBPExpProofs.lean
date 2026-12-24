@@ -20,7 +20,7 @@
   the replay's trace (the attacker sends a public name `'?x'`, then `R___VARIANT_1` fires).
 -/
 import Regression.contradictions2.MiscVariantBPExp
-import TamarinTests.SapicRKit
+import Distribution.Shared.SapicRKit
 
 open DY Tamarin
 open Tamarin.Notation

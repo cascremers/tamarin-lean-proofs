@@ -9,7 +9,7 @@
   with the same `v`. By the restriction `set_in`, some step logs `Insert('k', v)`; no rule does.
 -/
 import Regression.SAPIC.SapicClashInsertRenamed
-import TamarinTests.SapicFKit
+import Distribution.Shared.SapicFKit
 
 open DY Tamarin Tamarin.SapicF
 

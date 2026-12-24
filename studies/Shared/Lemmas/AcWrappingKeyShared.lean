@@ -1,4 +1,4 @@
-import TamarinTestsTrace.SharedProofCommands
+import Distribution.Shared.SharedProofCommands
 
 namespace AcWrappingKeyShared
 open Lean Elab Command
@@ -8,8 +8,8 @@ inductive Variant where
   | siv
 
 private def proofText : Variant → String
-  | .gcm => include_str "../../TamarinTests/Csf19GcmKeyProofs.lean"
-  | .siv => include_str "../../TamarinTests/Csf19SivKeyProofs.lean"
+  | .gcm => include_str "../../Distribution/examples/csf19_wrapping/gcm/Csf19GcmKeyProofs.lean"
+  | .siv => include_str "../../Distribution/examples/csf19_wrapping/siv/Csf19SivKeyProofs.lean"
 
 /-- Recheck the key invariant and fresh-key argument against the selected AC theory. Its
     public constructor for counters is named `add` and uses the user-multiset proof kit. -/

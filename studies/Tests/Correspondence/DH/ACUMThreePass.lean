@@ -7,7 +7,7 @@
   the theory, `L.semantics_iff`. One module has one use of the command, since the command creates the
   DyLean instances of the theory's model.
 -/
-import TamarinTests.ACUmThreePassCombinedFixed
+import Distribution.examples.csf26_ac.Shared.ACUmThreePassCombinedFixed
 import TamarinDyLean.SemanticsIff
 
 open Tamarin

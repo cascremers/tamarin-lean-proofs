@@ -8,7 +8,7 @@
   the theory, `L.semantics_iff`. One module has one use of the command, since the command creates the
   DyLean instances of the theory's model.
 -/
-import TamarinTestsAlt2.ACJoux
+import Distribution.examples.csf26_ac.Shared.ACJoux
 import TamarinDyLean.SemanticsIff
 
 open Tamarin

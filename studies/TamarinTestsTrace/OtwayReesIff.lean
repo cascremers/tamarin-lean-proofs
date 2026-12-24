@@ -1,5 +1,0 @@
-import TamarinTestsTrace.OtwayReesInvariant
-
-namespace OtwayChecked
-#tamarin_semantics_iff
-end OtwayChecked

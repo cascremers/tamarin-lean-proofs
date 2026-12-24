@@ -1,0 +1,5 @@
+import Distribution.examples.features.auto_sources.spore.Otway_Rees.OtwayReesInvariant
+
+namespace OtwayChecked
+#tamarin_semantics_iff
+end OtwayChecked

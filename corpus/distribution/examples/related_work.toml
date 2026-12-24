@@ -3,7 +3,7 @@
 
 [[file]]
 path = "related_work/SAPIC_K_POST15/pkcs11-templates.spthy"
-module = "TamarinTestsTrace.Post15Pkcs11Templates"
+module = "Distribution.examples.related_work.SAPIC_K_POST15.pkcs11_templates.Theory"
 
 [[file]]
 path = "related_work/AIF_Moedersheim_CCS10/Keyserver.spthy"

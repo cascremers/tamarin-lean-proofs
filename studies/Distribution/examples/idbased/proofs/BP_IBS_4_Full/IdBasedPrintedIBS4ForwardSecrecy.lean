@@ -1,0 +1,4 @@
+import Distribution.examples.idbased.proofs.BP_IBS_4_Full.IdBasedPrintedIBS4SecretSessions
+import Distribution.examples.idbased.proofs.BP_IBS_4_Full.IdBasedPrintedIBS4EventOrder
+
+run_cmd IdBasedProofCommands.check "IdBasedIBS4ForwardSecrecy.lean" IBSProofInputs.ibs4ForwardSecrecy

@@ -1,9 +1,9 @@
-import TamarinTestsTrace.SharedProofCommands
+import Distribution.Shared.SharedProofCommands
 
 namespace WideMouthedFrogShared
 open Lean Elab Command
 
-private def proofText := include_str "../../TamarinTestsTrace/WideMouthedFrogInvariant.lean"
+private def proofText := include_str "../../Distribution/examples/features/auto_sources/spore/Wide_Mouthed_Frog/WideMouthedFrogInvariant.lean"
 
 /-- Elaborate the shared invariant declarations in the extended model. -/
 def reuse (start stop : String) : CommandElabM Unit := do

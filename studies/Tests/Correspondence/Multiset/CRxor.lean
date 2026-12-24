@@ -5,7 +5,7 @@
   the theory, `L.semantics_iff`. One module has one use of the command, since the command creates the
   DyLean instances of the theory's model.
 -/
-import TamarinTests.XorCRxor
+import Distribution.examples.csf18_xor.CRxor.Theory
 import TamarinDyLean.SemanticsIff
 
 open Tamarin

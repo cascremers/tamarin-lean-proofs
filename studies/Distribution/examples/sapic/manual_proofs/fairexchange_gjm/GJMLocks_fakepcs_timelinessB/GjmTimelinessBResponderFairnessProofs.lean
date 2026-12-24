@@ -1,0 +1,12 @@
+import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_timelinessB.Theory
+import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_timelinessB.GjmTimelinessBInitiatorFairnessProofs
+import TamarinSemanticsHolds.TamarinTestsTrace.GjmResponderTimelinessProofs
+import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_timelinessB.GjmMarkedResponderFairnessCommands
+
+run_cmd GjmMarkedResponderFairnessCommands.check
+
+namespace GJMLocks
+
+theorem fullfairnessB_proof : fullfairnessB := responderFairness
+
+end GJMLocks

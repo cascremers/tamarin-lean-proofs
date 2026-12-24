@@ -8,7 +8,7 @@
   the theory, `L.semantics_iff`. One module has one use of the command, since the command creates the
   DyLean instances of the theory's model.
 -/
-import TamarinTests.ConvChaumOffline
+import Distribution.examples.csf18_xor.chaum_offline_anonymity.Theory
 import TamarinDyLean.SemanticsIff
 
 open Tamarin

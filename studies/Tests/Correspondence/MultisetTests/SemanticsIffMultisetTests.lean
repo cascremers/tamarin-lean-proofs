@@ -25,7 +25,7 @@ import Correspondence.Multiset.CRxor
 import Correspondence.Multiset.KCL07
 import Correspondence.Multiset.FiveGAka
 import Correspondence.Multiset.ACYubiHSM
-import TamarinTests.XorCH07
+import Distribution.examples.csf18_xor.CH07.Theory
 
 open Tamarin Tamarin.Semantics TamarinDyLean
 

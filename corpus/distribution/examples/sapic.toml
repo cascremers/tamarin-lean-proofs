@@ -128,7 +128,7 @@ url = "https://www.usenix.org/system/files/sec22-cheval.pdf#page=14"
 
 [[file]]
 path = "sapic/export/LAKE/lake-edhoc-DHmode-FS-KCI.spthy"
-module = "TamarinTestsTrace.LakeEdhocDh"
+module = "Distribution.examples.sapic.export.LAKE.lake_edhoc_DHmode_FS_KCI.Theory"
 
 [file.paper]
 reference = "Vincent Cheval, Charlie Jacomme, Steve Kremer, Robert Künnemann, \"SAPIC+: protocol verifiers of the world, unite!\", USENIX Security Symposium 2022"
@@ -187,7 +187,7 @@ url = "sapic/export/LAKE/lake-edhoc.spthy#L113"
 
 [[file]]
 path = "sapic/export/SSH/ssh-with-forwarding-bounded.spthy"
-module = "TamarinTestsTrace.SapicSshBounded"
+module = "Distribution.examples.sapic.export.SSH.ssh_with_forwarding_bounded.Theory"
 
 [file.paper]
 reference = "Vincent Cheval, Charlie Jacomme, Steve Kremer, Robert Künnemann, \"SAPIC+: protocol verifiers of the world, unite!\", USENIX Security Symposium 2022"
@@ -210,7 +210,7 @@ url = "https://www.usenix.org/system/files/sec22-cheval.pdf#page=14"
 
 [[file]]
 path = "sapic/export/SSH/ssh-with-one-forwarding.spthy"
-module = "TamarinTestsTrace.SapicSshForwarding"
+module = "Distribution.examples.sapic.export.SSH.ssh_with_one_forwarding.SapicSshForwarding"
 
 [file.paper]
 reference = "Vincent Cheval, Charlie Jacomme, Steve Kremer, Robert Künnemann, \"SAPIC+: protocol verifiers of the world, unite!\", USENIX Security Symposium 2022"
@@ -350,7 +350,7 @@ url = "sapic/fast/SCADA/opc_ua_secure_conversation.spthy#L111"
 
 [[file]]
 path = "sapic/fast/Yubikey/Yubikey.spthy"
-module = "TamarinTestsTrace.SapicYubikeyLogin"
+module = "Distribution.examples.sapic.fast.Yubikey.Yubikey.SapicYubikeyLogin"
 
 [file.paper]
 reference = "Steve Kremer, Robert Künnemann, \"Automated analysis of security protocols with global state\", Journal of Computer Security 24(5), 2016"
@@ -490,7 +490,7 @@ url = "https://inria.hal.science/hal-01396291/file/main.pdf#page=15"
 
 [[file]]
 path = "sapic/fast/feature-secret-channel/U2F.spthy"
-module = "TamarinTestsTrace.SapicU2F"
+module = "Distribution.examples.sapic.fast.feature_secret_channel.U2F.Theory"
 
 [[file]]
 path = "sapic/manual-proofs/fairexchange-gjm/GJMLocks_fakepcs_fairnessB.spthy"
@@ -554,7 +554,7 @@ url = "sapic/manual-proofs/fairexchange-gjm/GJMLocks_fakepcs_timelinessB.spthy#L
 
 [[file]]
 path = "sapic/slow/encWrapDecUnwrap/encwrapdecunwrap-nolocks.spthy"
-module = "TamarinTestsTrace.WrapDecNoLocks"
+module = "Distribution.examples.sapic.slow.encWrapDecUnwrap.encwrapdecunwrap_nolocks.Theory"
 
 [file.paper]
 reference = "Steve Kremer, Robert Künnemann, \"Automated analysis of security protocols with global state\", Journal of Computer Security 24(5), 2016"
@@ -623,12 +623,12 @@ url = "https://inria.hal.science/hal-01396291/file/main.pdf#page=15"
 
 [[file]]
 path = "sapic/manual-proofs/Yubikey/complete_proof.spthy"
-module = "TamarinTestsTrace.YubikeyComplete"
+module = "Distribution.examples.sapic.manual_proofs.Yubikey.complete_proof.Theory"
 
 [[file]]
 path = "sapic/manual-proofs/Yubikey/manual_part.spthy"
-module = "TamarinTestsTrace.YubikeyManual"
+module = "Distribution.examples.sapic.manual_proofs.Yubikey.manual_part.Theory"
 
 [[file]]
 path = "sapic/manual-proofs/Yubikey/model_used_in_proofs.spthy"
-module = "TamarinTestsTrace.YubikeyModel"
+module = "Distribution.examples.sapic.manual_proofs.Yubikey.model_used_in_proofs.Theory"

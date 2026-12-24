@@ -25,12 +25,12 @@ url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin
 
 [[file]]
 path = "experiments/DJB.spthy"
-module = "TamarinTestsTrace.DjbHandshake"
+module = "Distribution.examples.experiments.DJB.Theory"
 
 [[file]]
 path = "experiments/A-GDH2.spthy"
-module = "TamarinTestsTrace.AGdh2"
+module = "Distribution.examples.experiments.A_GDH2.Theory"
 
 [[file]]
 path = "experiments/Partial_Eval_RoleScript.spthy"
-module = "TamarinTestsTrace.RoleScript"
+module = "Distribution.examples.experiments.Partial_Eval_RoleScript.Theory"

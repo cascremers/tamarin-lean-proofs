@@ -413,7 +413,7 @@ url = "thesis-LaraSchmid-evoting/chapter3_Alethea/aletheaD_vot_ShHh.spthy#L23"
 
 [[file]]
 path = "thesis-LaraSchmid-evoting/chapter3_Alethea/aletheaD_vot_SmHh.spthy"
-module = "TamarinTestsTrace.AletheaDVotingSmHh"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_vot_SmHh.AletheaDVotingSmHh"
 
 [file.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -590,7 +590,7 @@ url = "thesis-LaraSchmid-evoting/chapter3_Alethea/aletheaD_vot_SmHh.spthy#L23"
 
 [[file]]
 path = "thesis-LaraSchmid-evoting/chapter3_Alethea/aletheaD_vot_SmHh_functional.spthy"
-module = "TamarinTestsTrace.AletheaDVotingSmHhFunctional"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_vot_SmHh_functional.AletheaDVotingSmHhFunctional"
 
 [file.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -959,7 +959,7 @@ url = "thesis-LaraSchmid-evoting/chapter3_Alethea/alethea_vot_ShHh.spthy#L20"
 
 [[file]]
 path = "thesis-LaraSchmid-evoting/chapter3_Alethea/alethea_vot_SmHh.spthy"
-module = "TamarinTestsTrace.AletheaVotingSmHh"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.alethea_vot_SmHh.AletheaVotingSmHh"
 
 [file.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."
@@ -1066,7 +1066,7 @@ url = "thesis-LaraSchmid-evoting/chapter3_Alethea/alethea_vot_SmHh.spthy#L24"
 
 [[file]]
 path = "thesis-LaraSchmid-evoting/chapter3_Alethea/alethea_vot_SmHh_functional.spthy"
-module = "TamarinTestsTrace.AletheaVotingSmHhFunctional"
+module = "Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.alethea_vot_SmHh_functional.AletheaVotingSmHhFunctional"
 
 [file.paper]
 reference = "Lara Schmid: \"Advancing the Formal Foundations for Voting Protocols\". Doctoral thesis (Diss. ETH No. 26770), ETH Zurich, 2020."

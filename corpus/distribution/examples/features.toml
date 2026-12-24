@@ -648,16 +648,16 @@ url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=13"
 
 [[file]]
 path = "features/noise/secrecy_2_IK_proof.spthy"
-module = "TamarinTestsTrace.NoiseSecrecy2IKPrinted"
+module = "Distribution.examples.features.noise.secrecy_2_IK_proof.Theory"
 
 [[file]]
 path = "features/xor/obsolete/KCL07desired.spthy"
-module = "TamarinTestsTrace.KCL07Desired"
+module = "Distribution.examples.features.xor.obsolete.KCL07desired.KCL07Desired"
 
 [[file]]
 path = "features/predicates/functionappl.spthy"
-module = "TamarinTestsTrace.FunctionAppl"
+module = "Distribution.examples.features.predicates.functionappl.Theory"
 
 [[file]]
 path = "features/multiset/NumberSubtermTests.spthy"
-module = "TamarinTestsTrace.NumberSubterms"
+module = "Distribution.examples.features.multiset.NumberSubtermTests.Theory"

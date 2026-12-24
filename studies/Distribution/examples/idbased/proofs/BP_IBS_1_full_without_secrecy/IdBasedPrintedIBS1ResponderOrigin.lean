@@ -1,0 +1,3 @@
+import Distribution.examples.idbased.proofs.BP_IBS_1_full_without_secrecy.IdBasedPrintedIBS1Origin
+
+run_cmd IdBasedProofCommands.check "IdBasedIBS1ResponderOrigin.lean" (IBSProofInputs.ibs1ResponderOrigin.replace "BP_IBS_1.Signature" "BP_IBS_1__BPIBS_1_ORACLE_auth_4004.Signature")

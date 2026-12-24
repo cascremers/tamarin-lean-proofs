@@ -133,7 +133,7 @@ url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=13"
 
 [[file]]
 path = "csf18-xor/LAK06_state.spthy"
-module = "TamarinTestsTrace.Csf18XorLak06State"
+module = "Distribution.examples.csf18_xor.LAK06_state.Csf18XorLak06State"
 
 [file.paper]
 reference = "Jannik Dreier, Lucca Hirschi, Sasa Radomirovic, Ralf Sasse: \"Automated Unbounded Verification of Stateful Cryptographic Protocols with Exclusive OR\". CSF 2018 (IEEE 31st Computer Security Foundations Symposium), pp. 359-373, 2018"

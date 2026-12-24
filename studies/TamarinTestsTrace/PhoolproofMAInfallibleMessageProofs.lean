@@ -1,5 +1,5 @@
 import TamarinCorpus.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Phoolproof_MA_infallible
-import TamarinTestsTrace.PhoolproofSentMessage
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Phoolproof_MA.Shared.PhoolproofSentMessage
 import Tamarin.Proofs.Restrictions
 
 namespace Phoolproof_MA_infallible

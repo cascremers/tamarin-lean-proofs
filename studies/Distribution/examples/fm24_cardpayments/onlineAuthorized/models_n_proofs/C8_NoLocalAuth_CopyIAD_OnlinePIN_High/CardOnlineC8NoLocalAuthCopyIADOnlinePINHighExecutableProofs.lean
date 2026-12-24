@@ -1,0 +1,22 @@
+import TamarinCorpus.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_NoLocalAuth_CopyIAD_OnlinePIN_High
+import Distribution.examples.fm24_cardpayments.Shared.CardTransaction
+
+set_option tamarin.corpusLemmas true
+
+namespace C8_NoLocalAuth_CopyIAD_OnlinePIN_High.Replay
+open DY Tamarin
+
+#card_trace NoLocalAuth CopyIAD OnlinePIN High online
+
+#tamarin_model_correspondence
+
+theorem restrictions_hold : theoryData.restrictionsHold s36 :=
+  TamarinDyLean.Replay.restrictions _ _ (by native_decide)
+
+theorem executable_proof : executable := by
+  apply (semantics_iff executable.deep
+    (by repeat (first | exact List.Mem.head _ | apply List.Mem.tail)) (by decide +kernel)).2
+  exact ⟨s36, reachable, linear, restrictions_hold,
+    TamarinDyLean.ev_true (actionAt_iff s36) (by native_decide)⟩
+
+end C8_NoLocalAuth_CopyIAD_OnlinePIN_High.Replay

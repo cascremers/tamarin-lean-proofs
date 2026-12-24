@@ -7,7 +7,7 @@
   the theory, `L.semantics_iff`. One module has one use of the command, since the command creates the
   DyLean instances of the theory's model.
 -/
-import TamarinTests.BpScott
+import Distribution.examples.ake.bilinear.Scott.Theory
 import TamarinDyLean.SemanticsIff
 
 open Tamarin

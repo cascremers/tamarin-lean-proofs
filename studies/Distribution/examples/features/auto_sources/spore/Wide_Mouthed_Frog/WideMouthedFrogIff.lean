@@ -1,0 +1,5 @@
+import Distribution.examples.features.auto_sources.spore.Wide_Mouthed_Frog.WideMouthedFrogInvariant
+
+namespace FrogChecked
+#tamarin_semantics_iff
+end FrogChecked

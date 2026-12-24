@@ -1,15 +1,15 @@
 [[file]]
 path = "asiaccs20-POIDC/proofs/PROOF_OIDC_CodeFlow_no_ClientSecret.spthy"
-module = "TamarinTestsTrace.AsiaCCS20OIDCCodeFlownoClientSecretPrinted"
+module = "Distribution.examples.asiaccs20_POIDC.proofs.PROOF_OIDC_CodeFlow_no_ClientSecret.Theory"
 
 [[file]]
 path = "asiaccs20-POIDC/proofs/PROOF_OIDC_CodeFlow_with_ClientSecret.spthy"
-module = "TamarinTestsTrace.AsiaCCS20OIDCCodeFlowwithClientSecretPrinted"
+module = "Distribution.examples.asiaccs20_POIDC.proofs.PROOF_OIDC_CodeFlow_with_ClientSecret.Theory"
 
 [[file]]
 path = "asiaccs20-POIDC/proofs/PROOF_POIDC.spthy"
-module = "TamarinTestsTrace.AsiaCCS20POIDCPrinted"
+module = "Distribution.examples.asiaccs20_POIDC.proofs.PROOF_POIDC.Theory"
 
 [[file]]
 path = "asiaccs20-POIDC/proofs/PROOF_POIDC_pairwise.spthy"
-module = "TamarinTestsTrace.AsiaCCS20POIDCpairwisePrinted"
+module = "Distribution.examples.asiaccs20_POIDC.proofs.PROOF_POIDC_pairwise.Theory"

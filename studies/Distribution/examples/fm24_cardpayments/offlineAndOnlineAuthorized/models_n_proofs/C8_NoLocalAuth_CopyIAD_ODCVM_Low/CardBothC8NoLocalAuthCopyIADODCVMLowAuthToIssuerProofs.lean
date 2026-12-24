@@ -1,0 +1,17 @@
+import TamarinCorpus.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_NoLocalAuth_CopyIAD_ODCVM_Low
+import Distribution.examples.fm24_cardpayments.Shared.CardAuthenticationProofCommands
+
+set_option linter.unusedSimpArgs false in
+run_cmd CardAuthenticationProofCommands.check "C8_NoLocalAuth_CopyIAD_ODCVM_Low"
+
+namespace C8_NoLocalAuth_CopyIAD_ODCVM_Low
+open Tamarin.Semantics
+
+theorem auth_to_issuer_proof : auth_to_issuer := by
+  intro tr adm θ ht bank _ peer _ role _ t _ u commit
+  obtain ⟨ex,ok,rfl⟩ := adm.1
+  rcases CardReplay.CardAuthentication.commitCorrespondence ok adm θ ht commit with run | leaked
+  · exact Or.inl ⟨run,fun ⟨b,_,p,_,v,other,ne⟩ => ne (CardReplay.CardAuthentication.commitTime ok adm θ ht other commit)⟩
+  · exact Or.inr leaked
+
+end C8_NoLocalAuth_CopyIAD_ODCVM_Low

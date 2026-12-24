@@ -15,7 +15,7 @@
   user's event `eventPredEqxy_0_11`, which logged `Pred_Eq(x, y)`; `predicate_eq` gives `x = y`.
 -/
 import Regression.SAPIC.SapicClashPredEq
-import TamarinTests.SapicFKit
+import Distribution.Shared.SapicFKit
 
 open DY Tamarin Tamarin.SapicF
 

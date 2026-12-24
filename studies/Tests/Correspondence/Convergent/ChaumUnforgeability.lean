@@ -8,7 +8,7 @@
   the theory, `L.semantics_iff`. One module has one use of the command, since the command creates the
   DyLean instances of the theory's model.
 -/
-import TamarinTests.ConvChaumUnforgeability
+import Distribution.examples.post17.chaum_unforgeability.Theory
 import TamarinDyLean.SemanticsIff
 
 open Tamarin

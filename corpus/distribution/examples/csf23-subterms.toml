@@ -1,3 +1,3 @@
 [[file]]
 path = "csf23-subterms/ParserTests.spthy"
-module = "TamarinTestsTrace.ParserSubterms"
+module = "Distribution.examples.csf23_subterms.ParserTests.Theory"

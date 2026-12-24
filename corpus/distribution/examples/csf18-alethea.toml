@@ -187,7 +187,7 @@ url = "csf18-alethea/alethea_votingphase_malS.spthy#L79"
 
 [[file]]
 path = "csf18-alethea/alethea_votingphase_malS_Proof_functional.spthy"
-module = "TamarinTestsTrace.AletheaPaperVotingFunctional"
+module = "Distribution.examples.csf18_alethea.alethea_votingphase_malS_Proof_functional.AletheaPaperVotingFunctional"
 
 [file.paper]
 reference = "David Basin, Sasa Radomirovic, Lara Schmid: \"Alethea: A Provably Secure Random Sample Voting Protocol\". IEEE CSF 2018, pp. 283-297, IEEE, 2018."

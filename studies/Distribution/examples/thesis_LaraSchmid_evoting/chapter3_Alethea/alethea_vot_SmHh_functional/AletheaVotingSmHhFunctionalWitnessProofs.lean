@@ -1,0 +1,10 @@
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.alethea_vot_SmHh_functional.AletheaVotingSmHhFunctional
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.Shared.AletheaVotingProofCommands
+
+run_cmd AletheaVotingProofCommands.check "alethea_vot_SmHh"
+
+namespace alethea_vot_SmHh_functional
+
+theorem functional_proof : functional := Replay.checked_functional
+
+end alethea_vot_SmHh_functional

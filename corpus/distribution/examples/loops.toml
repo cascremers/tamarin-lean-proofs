@@ -40,7 +40,7 @@ url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d54645
 
 [[file]]
 path = "loops/TESLA_Scheme2.spthy"
-module = "TamarinTestsTrace.TeslaScheme2Full"
+module = "Distribution.examples.loops.TESLA_Scheme2.Theory"
 
 [file.paper]
 reference = "Simon Meier: \"Advancing automated security protocol verification\", PhD thesis, ETH Zurich, 2013"

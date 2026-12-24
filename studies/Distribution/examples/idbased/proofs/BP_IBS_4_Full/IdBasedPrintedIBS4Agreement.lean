@@ -1,0 +1,12 @@
+import Distribution.examples.idbased.proofs.BP_IBS_4_Full.IdBasedPrintedIBS4Signature
+import TamarinDyLean.ProtocolProofs.ExecutionInvariant
+import TamarinDyLean.ProtocolProofs.ActionArguments
+
+run_cmd IdBasedProofCommands.check "IdBasedIBS4Messages.lean" IBSProofInputs.ibs4Messages
+run_cmd IdBasedProofCommands.check "IdBasedIBS4Invariant.lean" IBSProofInputs.ibs4Invariant
+run_cmd IdBasedProofCommands.check "IdBasedIBS4Preservation.lean" IBSProofInputs.ibs4Preservation
+run_cmd IdBasedProofCommands.check "IdBasedIBS4Protocol.lean" IBSProofInputs.ibs4Protocol
+run_cmd IdBasedProofCommands.check "IdBasedIBS4Origin.lean" IBSProofInputs.ibs4Origin
+run_cmd IdBasedProofCommands.check "IdBasedIBS4Actions.lean" IBSProofInputs.ibs4Actions
+run_cmd IdBasedProofCommands.check "IdBasedIBS4InitiatorAgreement.lean" IBSProofInputs.ibs4InitiatorAgreement
+run_cmd IdBasedProofCommands.check "IdBasedIBS4Agreement.lean" IBSProofInputs.ibs4Agreement

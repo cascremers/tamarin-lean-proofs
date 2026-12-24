@@ -6,7 +6,7 @@
   the theory, `L.semantics_iff`. One module has one use of the command, since the command creates the
   DyLean instances of the theory's model.
 -/
-import TamarinTests.SignedDHPFS
+import Distribution.examples.csf12.SignedDH_PFS.Theory
 import TamarinDyLean.SemanticsIff
 
 open Tamarin

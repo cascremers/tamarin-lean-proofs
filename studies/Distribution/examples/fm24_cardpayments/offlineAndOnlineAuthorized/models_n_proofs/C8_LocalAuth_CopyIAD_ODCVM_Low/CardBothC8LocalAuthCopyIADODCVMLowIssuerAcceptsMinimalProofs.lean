@@ -1,0 +1,10 @@
+import TamarinCorpus.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_LocalAuth_CopyIAD_ODCVM_Low
+import Distribution.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_LocalAuth_CopyIAD_ODCVM_Low.CardBothC8LocalAuthCopyIADODCVMLowIssuerAcceptsProofs
+
+namespace C8_LocalAuth_CopyIAD_ODCVM_Low
+
+theorem issuer_accepts_minimal_proof : issuer_accepts_minimal := by
+  intro tr adm θ ht t built u ⟨_,accepted⟩
+  exact issuer_accepts_proof tr adm θ ht t built u accepted
+
+end C8_LocalAuth_CopyIAD_ODCVM_Low

@@ -1,9 +1,9 @@
-import TamarinTestsTrace.SharedProofCommands
+import Distribution.Shared.SharedProofCommands
 
 namespace AcYubiHsmShared
 open Lean Elab Command
 
-private def proofText := include_str "../../TamarinTests/YubikeyHSMMultisetDYProofs.lean"
+private def proofText := include_str "../../Distribution/examples/related_work/YubiSecure_KS_STM12/Yubikey_and_YubiHSM_multiset/YubikeyHSMMultisetDYProofs.lean"
 
 /-- Recheck the HSM invariant against the printed theory with the user-defined counter. -/
 def reuse (start stop : String) : CommandElabM Unit := do

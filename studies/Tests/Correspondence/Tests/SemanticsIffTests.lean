@@ -5,7 +5,7 @@
   in the default build (with `RulesCorr` and `L.semantics_iff`), one whose rules are kept as written
   (no `L.semantics_iff`), and the confluence check on equations that overlap.
 -/
-import TamarinTests.FirstExample
+import Distribution.manual.code.FirstExample.Theory
 import TamarinDyLean.SemanticsIff
 
 open Tamarin

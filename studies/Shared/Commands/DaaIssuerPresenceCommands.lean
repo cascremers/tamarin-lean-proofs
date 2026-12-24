@@ -1,13 +1,13 @@
-import TamarinTestsTrace.SharedProofCommands
+import Distribution.Shared.SharedProofCommands
 
 namespace DaaIssuerPresenceCommands
 open Lean Elab Command
 
-private def proof := include_str "../../TamarinTestsTrace/DaaCertifyNoBsnIssuerPresence.lean"
-private def conclusion := include_str "../../TamarinTestsTrace/DaaCertifyNoBsnIssuerParticipationProofs.lean"
-private def normal := include_str "../../TamarinTestsTrace/DaaCertifyNoBsnNormal.lean"
-private def identity := include_str "../../TamarinTestsTrace/DaaCertifyNoBsnIdentity.lean"
-private def verification := include_str "../../TamarinTestsTrace/DaaCertifyNoBsnVerification.lean"
+private def proof := include_str "../../Distribution/examples/asiaccs20_eccDAA/CERTIFY/TPM_DAA_JoinCertify_with_fix_noBSN/DaaCertifyNoBsnIssuerPresence.lean"
+private def conclusion := include_str "../../Distribution/examples/asiaccs20_eccDAA/CERTIFY/TPM_DAA_JoinCertify_with_fix_noBSN/DaaCertifyNoBsnIssuerParticipationProofs.lean"
+private def normal := include_str "../../Distribution/examples/asiaccs20_eccDAA/Shared/DaaCertifyNoBsnNormal.lean"
+private def identity := include_str "../../Distribution/examples/asiaccs20_eccDAA/Shared/DaaCertifyNoBsnIdentity.lean"
+private def verification := include_str "../../Distribution/examples/asiaccs20_eccDAA/Shared/DaaCertifyNoBsnVerification.lean"
 
 private def between (src start stop : String) : CommandElabM String := do
   let [_, tail] := src.splitOn ("\n" ++ start) | throwError "expected one {start}"

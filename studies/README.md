@@ -15,8 +15,8 @@ If a model or its Lean representation is missing, [fetch the external model](../
 
 Consider [`Client_auth` in the tutorial](../corpus/distribution/examples/Tutorial.spthy#L321), with no flags. The lemma states that on every trace, if a client sets up a session key with a server, then the server answered the request or its long-term key was revealed before the client set up the key.
 
-1. [`TamarinTests/Tutorial.lean`](TamarinTests/Tutorial.lean) embeds the Tamarin theory in Lean.
-2. [`TamarinTests/TutorialProofs.lean`](TamarinTests/TutorialProofs.lean#L291) proves `Tutorial.client_auth` using DyLean. The proof applies an invariant for the client’s `SessKeyC` action to obtain the two cases above.
+1. [`Distribution/examples/Tutorial/Theory.lean`](Distribution/examples/Tutorial/Theory.lean) embeds the Tamarin theory in Lean.
+2. [`Distribution/examples/Tutorial/Proofs.lean`](Distribution/examples/Tutorial/Proofs.lean#L291) proves `Tutorial.client_auth` using DyLean. The proof applies an invariant for the client’s `SessKeyC` action to obtain the two cases above.
 3. [`TamarinSemanticsHolds/Theory/TamarinTests/Tutorial.lean`](TamarinSemanticsHolds/Theory/TamarinTests/Tutorial.lean) establishes the correspondence between the DyLean formulation and Tamarin’s trace semantics. [`TamarinSemanticsHolds/TamarinTests/TutorialProofs.lean`](TamarinSemanticsHolds/TamarinTests/TutorialProofs.lean#L9) applies this equivalence to `Tutorial.client_auth` to obtain `Tutorial.Client_auth.holds`.
 4. The [public theorem](../proofs/TamarinProofs/Distribution/examples/Tutorial/Client_auth.lean) imports that result and gives it the name `TamarinProofs.Distribution.examples.Tutorial.Client_auth.holds`.
 
@@ -35,7 +35,6 @@ Other proofs establish the trace property directly or replay a trace found by Ta
 | Modules | Purpose |
 | --- | --- |
 | [`Distribution/`](Distribution/) | Theories grouped by source path. Compare the [DH](Distribution/examples/ake/dh/NAXOS_eCK/Proofs.lean) and [CSF12](Distribution/examples/csf12/NAXOS_eCK/Proofs.lean) NAXOS proofs. Lake builds each module independently so both theories can retain their original namespace. |
-| [`TamarinTests`](TamarinTests/) and [`TamarinTestsAlt`](TamarinTestsAlt/) through [`TamarinTestsAlt5`](TamarinTestsAlt5/) | Theories from the Tamarin distribution and their proofs. Separate libraries keep theories with the same name from being imported together. |
 | [`TamarinTests5G`](TamarinTests5G/) | 5G AKA theories and proofs. Lake builds the modules separately because many theories share the same name. |
 | [`TamarinTestsConfig`](TamarinTestsConfig/) | Theories and proofs for particular combinations of `-D` flags. The [case descriptors](../corpus/README.md#case-descriptors) identify the configurations. |
 | [`CorpusLarge`](CorpusLarge/) | Models and proofs for the [external case studies](../corpus/external/). |

@@ -141,12 +141,12 @@ reason = "negative test cases (exit_code = 1) in manual-variant-singleton.spthy.
 
 [[file]]
 path = "regression/trace/issue326.spthy"
-module = "TamarinTestsTrace.Issue326"
+module = "Distribution.examples.regression.trace.issue326.Theory"
 
 [[file]]
 path = "regression/trace/manual-variant-invalid-member.spthy"
-module = "TamarinTestsTrace.ManualVariantInvalidMember"
+module = "Distribution.examples.regression.trace.manual_variant_invalid_member.Theory"
 
 [[file]]
 path = "regression/trace/soundness-dh-products-outside-exponents.spthy"
-module = "TamarinTestsTrace.DHProducts"
+module = "Distribution.examples.regression.trace.soundness_dh_products_outside_exponents.Theory"

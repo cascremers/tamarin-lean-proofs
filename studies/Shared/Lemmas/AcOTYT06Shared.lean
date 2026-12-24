@@ -1,10 +1,10 @@
-import TamarinTestsTrace.SharedProofCommands
+import Distribution.Shared.SharedProofCommands
 import TamarinDyLean.ProtocolProofs.ProofSetup
 
 namespace AcOTYT06Shared
 open Lean Elab Command
 
-private def proof := include_str "../../TamarinTestsAlt2/XorOTYT06Jcs19AliveProofs.lean"
+private def proof := include_str "../../Distribution/examples/jcs19_xor/OTYT06/XorOTYT06Jcs19AliveProofs.lean"
 
 /-- Recheck a contiguous set of declarations from the journal model in a variant. -/
 def original (start stop : String) : CommandElabM Unit := do

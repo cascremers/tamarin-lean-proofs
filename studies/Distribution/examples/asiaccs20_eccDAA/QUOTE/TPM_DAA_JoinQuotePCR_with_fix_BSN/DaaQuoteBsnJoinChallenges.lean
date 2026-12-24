@@ -1,0 +1,11 @@
+import Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN.DaaQuoteBsnJoinPlatform
+import Distribution.examples.asiaccs20_eccDAA.Shared.DaaJoinRuleCommands
+
+namespace TPM_DAA_JoinQuote_with_fix_BSN.JoinSecurity
+open Tamarin.Semantics JoinBase
+set_option maxHeartbeats 15000000
+set_option maxRecDepth 8192
+
+run_cmd DaaJoinAgreementCommands.preservationProof .quoteBsn true
+
+end TPM_DAA_JoinQuote_with_fix_BSN.JoinSecurity

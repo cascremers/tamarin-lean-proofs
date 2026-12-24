@@ -1,4 +1,4 @@
 # The SIGN theory has no replay module. Keep its Lean copy in sync with the corpus run.
 [[file]]
 path = "asiaccs20-eccDAA/SIGN/TPM_DAA_JoinSign_withFix_BSN.spthy"
-module = "TamarinTestsTrace.DaaSignBsn"
+module = "Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_BSN.Theory"

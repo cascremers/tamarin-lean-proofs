@@ -15,7 +15,7 @@
   the `Init` rule's step, which comes strictly earlier and also logs `Init()`, against `single_session`.
 -/
 import Regression.SAPIC.SapicClashInit
-import TamarinTests.SapicFKit
+import Distribution.Shared.SapicFKit
 
 open DY Tamarin Tamarin.SapicF
 

@@ -1,0 +1,29 @@
+import Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_BSN.Theory
+import Distribution.examples.asiaccs20_eccDAA.Shared.DaaJoinAgreementCommands
+import TamarinDyLean.Equations.ConfluenceCheck
+import TamarinDyLean.ProtocolProofs.EquationModel
+import TamarinDyLean.ProtocolProofs.ActionArguments
+import TamarinDyLean.ProtocolProofs.BoundedInvariant
+import TamarinDyLean.ProtocolProofs.LinearStages
+import TamarinDyLean.ProtocolProofs.QuotientApplication
+import TamarinDyLean.ProtocolProofs.RegisteredBudget
+
+namespace TPM_DAA_JoinSign_withFix_BSN.JoinBase
+open Tamarin.Semantics
+set_option maxHeartbeats 15000000
+set_option maxRecDepth 8192
+
+run_cmd DaaJoinAgreementCommands.foundation .signBsn
+
+end TPM_DAA_JoinSign_withFix_BSN.JoinBase
+
+namespace TPM_DAA_JoinSign_withFix_BSN.JoinSecurity
+open Tamarin.Semantics JoinBase
+set_option maxHeartbeats 15000000
+set_option maxRecDepth 8192
+
+run_cmd DaaJoinAgreementCommands.platformProof .signBsn
+run_cmd DaaJoinAgreementCommands.fieldInfo .signBsn
+run_cmd DaaJoinAgreementCommands.challengeInfo .signBsn
+
+end TPM_DAA_JoinSign_withFix_BSN.JoinSecurity

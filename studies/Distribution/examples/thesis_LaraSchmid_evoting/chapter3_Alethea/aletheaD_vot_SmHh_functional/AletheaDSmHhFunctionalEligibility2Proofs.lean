@@ -1,0 +1,11 @@
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_vot_SmHh_functional.ThAletheaDVotSmHhF
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_vot_SmHh_functional.AletheaDSmHhFunctionalEligibility
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.Shared.AletheaFunctionalEligibilityTactic
+
+open DY Tamarin
+namespace aletheaD_vot_SmHh_functional.FunctionalEligibility
+
+theorem EligVerif_2_proof : EligVerif_2 := by
+  prove_functional_eligibility rules rules_ok act_inv encp_inj union_comm
+
+end aletheaD_vot_SmHh_functional.FunctionalEligibility

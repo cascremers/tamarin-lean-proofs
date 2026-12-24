@@ -6,7 +6,7 @@
   the theory, `L.semantics_iff`. One module has one use of the command, since the command creates the
   DyLean instances of the theory's model.
 -/
-import TamarinTests.UmThreePass
+import Distribution.examples.ake.dh.UM_three_pass.Theory
 import TamarinDyLean.SemanticsIff
 
 open Tamarin

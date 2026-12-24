@@ -5,7 +5,7 @@
   `semantics_iff_dsl` for each side and, for each lemma `L` of a side, `L.semantics_iff`. It proves nothing
   about the equivalence statement of the bi-system, which has no meaning in the semantics.
 -/
-import TamarinTests.InputOutput
+import Distribution.examples.features.equivalence.InputOutput.Theory
 import TamarinDyLean.SemanticsIff
 
 open Tamarin

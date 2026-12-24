@@ -117,7 +117,7 @@ url = "wisec21-5G-handover/inter-5G/EPS_to_5GS_over_N26/5G_handover.spthy#L719"
 
 [[file]]
 path = "wisec21-5G-handover/intra-5G/n2/5G_handover.spthy"
-module = "TamarinTestsTrace.HandoverN2"
+module = "Distribution.examples.wisec21_5G_handover.intra_5G.n2._5G_handover.TraceTheory"
 
 [file.paper]
 reference = "Aleksi Peltonen, Ralf Sasse, David Basin: \"A comprehensive formal analysis of 5G handover\". WiSec 2021, pp. 1-12, 2021."
@@ -280,7 +280,7 @@ url = "wisec21-5G-handover/intra-5G/n2/5G_handover.spthy#L2022"
 
 [[file]]
 path = "wisec21-5G-handover/intra-5G/xn/5G_handover.spthy"
-module = "TamarinTestsTrace.HandoverXn"
+module = "Distribution.examples.wisec21_5G_handover.intra_5G.xn._5G_handover.TraceTheory"
 
 [file.paper]
 reference = "Aleksi Peltonen, Ralf Sasse, David Basin: \"A comprehensive formal analysis of 5G handover\". WiSec 2021, pp. 1-12, 2021."

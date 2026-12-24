@@ -10,7 +10,7 @@
   the theory in the fragment, `L.semantics_iff`. One module has one use of the command, since the
   command creates the DyLean instances of the theory's model.
 -/
-import TamarinTests.Issue216
+import Distribution.examples.regression.trace.issue216.Theory
 import TamarinDyLean.SemanticsIff
 
 open Tamarin

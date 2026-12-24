@@ -11,7 +11,7 @@
   the theory in the fragment, `L.semantics_iff`. One module has one use of the command, since the
   command creates the DyLean instances of the theory's model.
 -/
-import TamarinTests.ConvOkamotoEligibility
+import Distribution.examples.post17.okamoto_eligibility.Theory
 import TamarinDyLean.SemanticsIff
 
 open Tamarin

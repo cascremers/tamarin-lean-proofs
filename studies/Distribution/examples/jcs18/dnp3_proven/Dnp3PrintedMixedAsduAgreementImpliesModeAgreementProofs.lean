@@ -1,0 +1,10 @@
+import Distribution.examples.jcs18.dnp3_proven.Theory
+import Distribution.examples.jcs18.dnp3_proven.Dnp3PrintedRuleSubset
+import TamarinSemanticsHolds.TamarinTestsTrace.Dnp3TraceAsduAgreementImpliesModeAgreementProofs
+
+namespace DNP3AsymmProven
+
+theorem asdu_agreement_implies_mode_agreement_proof : asdu_agreement_implies_mode_agreement :=
+  asdu_agreement_implies_mode_agreement.semantics_iff.1 (of_trace_model DNP3AsymmTraceExists.asdu_agreement_implies_mode_agreement.holds rfl)
+
+end DNP3AsymmProven

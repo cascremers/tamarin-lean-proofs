@@ -1,31 +1,31 @@
 [[file]]
 path = "thesis-SvenHammann-POIDC/proofs/PROOF_OIDC_CodeFlow_no_ClientSecret.spthy"
-module = "TamarinTestsTrace.ThesisOIDCCodeFlownoClientSecretPrinted"
+module = "Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_OIDC_CodeFlow_no_ClientSecret.Theory"
 
 [[file]]
 path = "thesis-SvenHammann-POIDC/proofs/PROOF_OIDC_CodeFlow_with_ClientSecret.spthy"
-module = "TamarinTestsTrace.ThesisOIDCCodeFlowwithClientSecretPrinted"
+module = "Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_OIDC_CodeFlow_with_ClientSecret.Theory"
 
 [[file]]
 path = "thesis-SvenHammann-POIDC/proofs/PROOF_POIDC_CMB.spthy"
-module = "TamarinTestsTrace.ThesisPOIDCCMBPrinted"
+module = "Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_POIDC_CMB.Theory"
 
 [[file]]
 path = "thesis-SvenHammann-POIDC/proofs/PROOF_POIDC_H.spthy"
-module = "TamarinTestsTrace.ThesisPOIDCHPrinted"
+module = "Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_POIDC_H.Theory"
 
 [[file]]
 path = "thesis-SvenHammann-POIDC/proofs/PROOF_POIDC_enc_A.spthy"
-module = "TamarinTestsTrace.ThesisPOIDCencAPrinted"
+module = "Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_POIDC_enc_A.Theory"
 
 [[file]]
 path = "thesis-SvenHammann-POIDC/proofs/PROOF_POIDC_enc_U.spthy"
-module = "TamarinTestsTrace.ThesisPOIDCencUPrinted"
+module = "Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_POIDC_enc_U.Theory"
 
 [[file]]
 path = "thesis-SvenHammann-POIDC/proofs/PROOF_Pairwise_POIDC_H.spthy"
-module = "TamarinTestsTrace.ThesisPairwisePOIDCHPrinted"
+module = "Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_Pairwise_POIDC_H.Theory"
 
 [[file]]
 path = "thesis-SvenHammann-POIDC/proofs/PROOF_Pairwise_POIDC_enc_A.spthy"
-module = "TamarinTestsTrace.ThesisPairwisePOIDCencAPrinted"
+module = "Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_Pairwise_POIDC_enc_A.Theory"

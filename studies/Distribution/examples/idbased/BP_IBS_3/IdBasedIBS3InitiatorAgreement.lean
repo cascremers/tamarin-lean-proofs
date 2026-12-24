@@ -1,0 +1,4 @@
+import Distribution.examples.idbased.BP_IBS_3.IdBasedIBS3Origin
+import Distribution.examples.idbased.Shared.IdBasedProofCommands
+
+run_cmd IdBasedProofCommands.inTheory "BP_IBS_3" "IdBasedIBS4InitiatorAgreement.lean" IBSProofInputs.ibs4InitiatorAgreement

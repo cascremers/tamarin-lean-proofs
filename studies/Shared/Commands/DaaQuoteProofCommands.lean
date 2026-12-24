@@ -1,4 +1,4 @@
-import TamarinTestsTrace.SharedProofCommands
+import Distribution.Shared.SharedProofCommands
 
 namespace DaaQuoteProofCommands
 open Lean Elab Command
@@ -7,13 +7,13 @@ inductive Section where
   | identity | channel | signatures | knowledge | invariant | deductions | verification
 
 private def source : Section → String
-  | .identity => include_str "../../TamarinTestsTrace/DaaQuoteNoBsnIdentity.lean"
-  | .channel => include_str "../../TamarinTestsTrace/DaaQuoteNoBsnChannel.lean"
-  | .signatures => include_str "../../TamarinTestsTrace/DaaQuoteNoBsnSignatures.lean"
-  | .knowledge => include_str "../../TamarinTestsTrace/DaaQuoteNoBsnKnowledge.lean"
-  | .invariant => include_str "../../TamarinTestsTrace/DaaQuoteNoBsnInvariant.lean"
-  | .deductions => include_str "../../TamarinTestsTrace/DaaQuoteNoBsnDeductions.lean"
-  | .verification => include_str "../../TamarinTestsTrace/DaaQuoteNoBsnVerification.lean"
+  | .identity => include_str "../../Distribution/examples/asiaccs20_eccDAA/QUOTE/TPM_DAA_JoinQuotePCR_with_fix_noBSN/DaaQuoteNoBsnIdentity.lean"
+  | .channel => include_str "../../Distribution/examples/asiaccs20_eccDAA/QUOTE/TPM_DAA_JoinQuotePCR_with_fix_noBSN/DaaQuoteNoBsnChannel.lean"
+  | .signatures => include_str "../../Distribution/examples/asiaccs20_eccDAA/QUOTE/TPM_DAA_JoinQuotePCR_with_fix_noBSN/DaaQuoteNoBsnSignatures.lean"
+  | .knowledge => include_str "../../Distribution/examples/asiaccs20_eccDAA/QUOTE/TPM_DAA_JoinQuotePCR_with_fix_noBSN/DaaQuoteNoBsnKnowledge.lean"
+  | .invariant => include_str "../../Distribution/examples/asiaccs20_eccDAA/QUOTE/TPM_DAA_JoinQuotePCR_with_fix_noBSN/DaaQuoteNoBsnInvariant.lean"
+  | .deductions => include_str "../../Distribution/examples/asiaccs20_eccDAA/QUOTE/TPM_DAA_JoinQuotePCR_with_fix_noBSN/DaaQuoteNoBsnDeductions.lean"
+  | .verification => include_str "../../Distribution/examples/asiaccs20_eccDAA/QUOTE/TPM_DAA_JoinQuotePCR_with_fix_noBSN/DaaQuoteNoBsnVerification.lean"
 
 /-- A consecutive list of rule references as it appears in the source proof. -/
 def rules (start count : Nat) : String :=

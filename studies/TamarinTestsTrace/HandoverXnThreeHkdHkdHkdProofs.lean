@@ -1,5 +1,5 @@
 import TamarinTestsTrace.HandoverXnThree
-import TamarinTestsTrace.HandoverXnPlan
+import Distribution.examples.wisec21_5G_handover.intra_5G.xn._5G_handover.Shared.HandoverXnPlan
 
 set_option tamarin.corpusLemmas true
 

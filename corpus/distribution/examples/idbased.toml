@@ -82,7 +82,7 @@ url = "idbased/BP_ABSTRACT_IBS_toyExample.spthy#L118"
 
 [[file]]
 path = "idbased/BP_IBS_0.spthy"
-module = "TamarinTestsTrace.IdBasedIBS0"
+module = "Distribution.examples.idbased.BP_IBS_0.Theory"
 
 [file.paper]
 reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
@@ -189,7 +189,7 @@ url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099
 
 [[file]]
 path = "idbased/BP_IBS_1.spthy"
-module = "TamarinTestsTrace.IdBasedIBS1"
+module = "Distribution.examples.idbased.BP_IBS_1.Theory"
 
 [file.paper]
 reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
@@ -296,7 +296,7 @@ url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099
 
 [[file]]
 path = "idbased/BP_IBS_2.spthy"
-module = "TamarinTestsTrace.IdBasedIBS2"
+module = "Distribution.examples.idbased.BP_IBS_2.Theory"
 
 [file.paper]
 reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
@@ -403,7 +403,7 @@ url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099
 
 [[file]]
 path = "idbased/BP_IBS_3.spthy"
-module = "TamarinTestsTrace.IdBasedIBS3"
+module = "Distribution.examples.idbased.BP_IBS_3.Theory"
 
 [file.paper]
 reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
@@ -510,7 +510,7 @@ url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099
 
 [[file]]
 path = "idbased/BP_IBS_4.spthy"
-module = "TamarinTestsTrace.IdBasedIBS4"
+module = "Distribution.examples.idbased.BP_IBS_4.Theory"
 
 [file.paper]
 reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
@@ -617,7 +617,7 @@ url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099
 
 [[file]]
 path = "idbased/BP_PRECISE_IBE_toyExample.spthy"
-module = "TamarinTestsTrace.IdBasedIbeExample"
+module = "Distribution.examples.idbased.BP_PRECISE_IBE_toyExample.Theory"
 
 [file.paper]
 reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
@@ -675,7 +675,7 @@ url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/70f099
 
 [[file]]
 path = "idbased/badIBSmodeling_BPIBS-4-simplified.spthy"
-module = "TamarinTestsTrace.IdBasedIBSSimplified"
+module = "Distribution.examples.idbased.badIBSmodeling_BPIBS_4_simplified.Theory"
 
 [file.paper]
 reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
@@ -698,7 +698,7 @@ url = "idbased/proofs/badIBSmodelingAttackSecrecy_BPIBS-4-simplified.spthy#L5365
 
 [[file]]
 path = "idbased/proofs/BP_IBS_0_full-without-secrecy.spthy"
-module = "TamarinTestsTrace.IdBasedPrintedIBS0"
+module = "Distribution.examples.idbased.proofs.BP_IBS_0_full_without_secrecy.Theory"
 
 [file.paper]
 reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
@@ -805,7 +805,7 @@ url = "idbased/proofs/BP_IBS_0_full-without-secrecy.spthy#L7179"
 
 [[file]]
 path = "idbased/proofs/BP_IBS_1_full-without-secrecy.spthy"
-module = "TamarinTestsTrace.IdBasedPrintedIBS1"
+module = "Distribution.examples.idbased.proofs.BP_IBS_1_full_without_secrecy.Theory"
 
 [file.paper]
 reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
@@ -912,7 +912,7 @@ url = "idbased/proofs/BP_IBS_1_full-without-secrecy.spthy#L7389"
 
 [[file]]
 path = "idbased/proofs/BP_IBS_2_Full.spthy"
-module = "TamarinTestsTrace.IdBasedPrintedIBS2"
+module = "Distribution.examples.idbased.proofs.BP_IBS_2_Full.Theory"
 
 [file.paper]
 reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
@@ -1019,7 +1019,7 @@ url = "idbased/proofs/BP_IBS_2_Full.spthy#L7879"
 
 [[file]]
 path = "idbased/proofs/BP_IBS_3_Full.spthy"
-module = "TamarinTestsTrace.IdBasedPrintedIBS3"
+module = "Distribution.examples.idbased.proofs.BP_IBS_3_Full.Theory"
 
 [file.paper]
 reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
@@ -1126,7 +1126,7 @@ url = "idbased/proofs/BP_IBS_3_Full.spthy#L8929"
 
 [[file]]
 path = "idbased/proofs/BP_IBS_4_Full.spthy"
-module = "TamarinTestsTrace.IdBasedPrintedIBS4"
+module = "Distribution.examples.idbased.proofs.BP_IBS_4_Full.Theory"
 
 [file.paper]
 reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"
@@ -1233,7 +1233,7 @@ url = "idbased/proofs/BP_IBS_4_Full.spthy#L11437"
 
 [[file]]
 path = "idbased/proofs/badIBSmodelingAttackSecrecy_BPIBS-4-simplified.spthy"
-module = "TamarinTestsTrace.IdBasedPrintedIBSSimplified"
+module = "Distribution.examples.idbased.proofs.badIBSmodelingAttackSecrecy_BPIBS_4_simplified.Theory"
 
 [file.paper]
 reference = "David A. Basin, Lucca Hirschi, Ralf Sasse: \"Symbolic Analysis of Identity-Based Protocols\". Foundations of Security, Protocols, and Equational Reasoning (Essays Dedicated to Catherine A. Meadows), LNCS 11565, 2019"

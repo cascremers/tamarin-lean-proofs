@@ -74,7 +74,7 @@ Rerunning `./setup.sh` verifies the existing `.method` without fetching the libr
 | Directory | Command | Coverage |
 |---|---|---|
 | `direct-build/` | `lake build` | Four examples with just Lean and the base Tamarin package |
-| `studies/` | `lake build TamarinTestsAlt.ManualExampleProofs` | Historical DyLean proof |
+| `studies/` | `lake build Distribution.manual.code.example.ManualExampleProofs` | Historical DyLean proof |
 | `studies/` | `lake build CorpusLarge.Tls13Draft21.UniquenessProofs` | Draft 21 uniqueness proofs, after fetching `tls13-draft21` |
 | `certificates/` | `lake build TamarinTests certcheck` then `.lake/build/bin/certcheck theory Artificial` | Certificate examples, JSON fixtures and a small registry, without DyLean |
 | `algebra-replay/` | `lake build` | DyLean replay with algebraic normalization |

@@ -6,7 +6,7 @@
   `semantics_iff_dsl` for each side and, for each lemma `L` of a side, `L.semantics_iff`. It proves nothing
   about the equivalence statement of the bi-system, which has no meaning in the semantics.
 -/
-import TamarinTests.RfidFeldhofer
+import Distribution.examples.ccs15.rfid_feldhofer.Theory
 import TamarinDyLean.SemanticsIff
 
 open Tamarin

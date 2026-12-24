@@ -1,5 +1,0 @@
-import TamarinTestsTrace.IdBasedPrintedIBS4Agreement
-
-run_cmd IdBasedProofCommands.check "IdBasedIBS4Pairing.lean" IBSProofInputs.ibs4Pairing
-run_cmd IdBasedProofCommands.check "IdBasedIBS4Sessions.lean" IBSProofInputs.ibs4Sessions
-run_cmd IdBasedProofCommands.check "IdBasedIBS4SessionAgreement.lean" IBSProofInputs.ibs4SessionAgreement

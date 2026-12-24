@@ -6,7 +6,7 @@
   the theory, `L.semantics_iff`. One module has one use of the command, since the command creates the
   DyLean instances of the theory's model.
 -/
-import TamarinTests.Csf23YellowTest
+import Distribution.examples.csf23_subterms.YellowTest.Theory
 import TamarinDyLean.SemanticsIff
 
 open Tamarin
