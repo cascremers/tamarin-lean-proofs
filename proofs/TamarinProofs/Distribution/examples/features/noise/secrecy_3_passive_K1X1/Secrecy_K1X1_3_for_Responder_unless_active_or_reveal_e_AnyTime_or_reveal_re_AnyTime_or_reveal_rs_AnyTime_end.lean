@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTests.NoiseK1X1Proofs
+import Generated.SemanticResults.Distribution.examples.features.noise.secrecy_3_passive_K1X1.NoiseK1X1Proofs
 
 theorem TamarinProofs.Distribution.examples.features.noise.secrecy_3_passive_K1X1.Secrecy_K1X1_3_for_Responder_unless_active_or_reveal_e_AnyTime_or_reveal_re_AnyTime_or_reveal_rs_AnyTime_end.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.secrecy_3_passive_K1X1.deep _root_.secrecy_3_passive_K1X1.Secrecy_K1X1_3_for_Responder_unless_active_or_reveal_e_AnyTime_or_reveal_re_AnyTime_or_reveal_rs_AnyTime_end.deep :=

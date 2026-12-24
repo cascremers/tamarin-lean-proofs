@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsAlt.ACYubikeyMultisetProofs
+import Generated.SemanticResults.Distribution.examples.csf26_ac.Shared.ACYubikeyMultisetProofs
 
 theorem TamarinProofs.Distribution.examples.csf26_ac.multiset_UD.YubiSecure_KS_STM12.Yubikey_multiset.slightly_weaker_invariant.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.YubikeyMultisets.deep _root_.YubikeyMultisets.slightly_weaker_invariant.deep :=

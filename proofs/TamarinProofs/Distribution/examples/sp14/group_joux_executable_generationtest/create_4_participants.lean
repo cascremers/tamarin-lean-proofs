@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.GroupJouxParticipants4Proofs
+import Generated.SemanticResults.Distribution.examples.sp14.group_joux.Variants.executable_generationtest.GroupJouxParticipants4Proofs
 
 theorem TamarinProofs.Distribution.examples.sp14.group_joux_executable_generationtest.create_4_participants.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.group_joux_executable_generationtest.deep _root_.group_joux_executable_generationtest.create_4_participants.deep :=

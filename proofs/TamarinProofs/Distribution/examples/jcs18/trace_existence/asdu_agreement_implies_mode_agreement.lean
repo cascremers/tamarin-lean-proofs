@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.Dnp3TraceAsduAgreementImpliesModeAgreementProofs
+import Generated.SemanticResults.Distribution.examples.jcs18.trace_existence.Dnp3TraceAsduAgreementImpliesModeAgreementProofs
 
 theorem TamarinProofs.Distribution.examples.jcs18.trace_existence.asdu_agreement_implies_mode_agreement.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.DNP3AsymmTraceExists.deep _root_.DNP3AsymmTraceExists.asdu_agreement_implies_mode_agreement.deep :=

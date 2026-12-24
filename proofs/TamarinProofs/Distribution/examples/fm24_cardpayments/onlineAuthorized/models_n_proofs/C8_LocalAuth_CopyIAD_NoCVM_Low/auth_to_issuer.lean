@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.CardOnlineC8LocalAuthCopyIADNoCVMLowAuthToIssuerProofs
+import Generated.SemanticResults.Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_LocalAuth_CopyIAD_NoCVM_Low.CardOnlineC8LocalAuthCopyIADNoCVMLowAuthToIssuerProofs
 
 theorem TamarinProofs.Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_LocalAuth_CopyIAD_NoCVM_Low.auth_to_issuer.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.C8_LocalAuth_CopyIAD_NoCVM_Low.deep _root_.C8_LocalAuth_CopyIAD_NoCVM_Low.auth_to_issuer.deep :=

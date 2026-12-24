@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.NoiseIK_Responder_Drs_RsB_RreB_RrsBProofs
+import Generated.SemanticResults.Distribution.examples.features.noise.secrecy_2_IK.NoiseIK_Responder_Drs_RsB_RreB_RrsBProofs
 
 theorem TamarinProofs.Distribution.examples.features.noise.secrecy_2_IK.Secrecy_IK_2_for_Responder_unless_dishonest_rs_or_reveal_s_Before_or_reveal_re_Before_or_reveal_rs_Before_end.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.secrecy_2_IK.deep _root_.secrecy_2_IK.Secrecy_IK_2_for_Responder_unless_dishonest_rs_or_reveal_s_Before_or_reveal_re_Before_or_reveal_rs_Before_end.deep :=

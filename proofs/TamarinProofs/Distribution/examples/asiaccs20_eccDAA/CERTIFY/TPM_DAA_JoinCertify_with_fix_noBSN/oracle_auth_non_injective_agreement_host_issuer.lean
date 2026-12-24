@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.DaaCertifyHostAgreementProofs
+import Generated.SemanticResults.Distribution.examples.asiaccs20_eccDAA.CERTIFY.TPM_DAA_JoinCertify_with_fix_noBSN.DaaCertifyHostAgreementProofs
 
 theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.CERTIFY.TPM_DAA_JoinCertify_with_fix_noBSN.oracle_auth_non_injective_agreement_host_issuer.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinCertify_with_fix_noBSN.deep _root_.TPM_DAA_JoinCertify_with_fix_noBSN.oracle_auth_non_injective_agreement_host_issuer.deep :=

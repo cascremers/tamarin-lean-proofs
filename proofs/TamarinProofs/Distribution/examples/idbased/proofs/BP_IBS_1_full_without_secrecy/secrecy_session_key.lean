@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.IdBasedPrintedIBS1SessionSecrecyProofs
+import Generated.SemanticResults.Distribution.examples.idbased.proofs.BP_IBS_1_full_without_secrecy.IdBasedPrintedIBS1SessionSecrecyProofs
 
 theorem TamarinProofs.Distribution.examples.idbased.proofs.BP_IBS_1_full_without_secrecy.secrecy_session_key.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BP_IBS_1__BPIBS_1_ORACLE_auth_4004.deep _root_.BP_IBS_1__BPIBS_1_ORACLE_auth_4004.secrecy_session_key.deep :=

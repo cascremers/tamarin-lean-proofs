@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.DaaQuoteNoBsnBindProofs
+import Generated.SemanticResults.Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_noBSN.DaaQuoteNoBsnBindProofs
 
 theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_noBSN.auto_bind_restriction.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinQuote_with_fix_noBSN.deep _root_.TPM_DAA_JoinQuote_with_fix_noBSN.auto_bind_restriction.deep :=

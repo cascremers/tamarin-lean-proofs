@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.BluetoothBleSecOOBiSecOOBoAttackProofs
+import Generated.SemanticResults.Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBiSecOOBo.BluetoothBleSecOOBiSecOOBoAttackProofs
 
 theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.ble_SecOOBiSecOOBo.secOOBi_secOOBo_auth_init.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothLowEnergyPairing_SecOOBiSecOOBo.deep _root_.BluetoothLowEnergyPairing_SecOOBiSecOOBo.secOOBi_secOOBo_auth_init.deep :=

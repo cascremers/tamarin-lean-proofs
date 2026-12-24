@@ -1,5 +1,5 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.GjmA2b2ResponderTimelinessProofs
-import TamarinSemanticsHolds.TamarinTests.SapicGjmA2b2Proofs
+import Generated.SemanticResults.Distribution.examples.sapic.manual_proofs.fairexchange_gjm.Shared.GjmA2b2ResponderTimelinessProofs
+import Generated.SemanticResults.Distribution.examples.sapic.manual_proofs.fairexchange_gjm.Shared.SapicGjmA2b2Proofs
 import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.Shared.GjmCleanupCommands
 import TamarinDyLean.ProtocolProofs.EquationModel
 import TamarinDyLean.ProtocolProofs.AllocationSlots

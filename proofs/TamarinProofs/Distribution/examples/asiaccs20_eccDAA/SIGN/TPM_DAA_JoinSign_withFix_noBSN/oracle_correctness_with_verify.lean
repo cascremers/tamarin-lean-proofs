@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.DaaSignNoBsnCorrectnessWithVerifyProofs
+import Generated.SemanticResults.Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.DaaSignNoBsnCorrectnessWithVerifyProofs
 
 theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.oracle_correctness_with_verify.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinSign_withFix_NoBSN.deep _root_.TPM_DAA_JoinSign_withFix_NoBSN.oracle_correctness_with_verify.deep :=

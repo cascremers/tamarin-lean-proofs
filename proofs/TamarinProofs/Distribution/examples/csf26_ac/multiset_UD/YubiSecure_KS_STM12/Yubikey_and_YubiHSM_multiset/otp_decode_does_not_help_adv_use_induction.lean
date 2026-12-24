@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.AcYubiHsmDecodeProofs
+import Generated.SemanticResults.Distribution.examples.csf26_ac.multiset_UD.YubiSecure_KS_STM12.Yubikey_and_YubiHSM_multiset.AcYubiHsmDecodeProofs
 
 theorem TamarinProofs.Distribution.examples.csf26_ac.multiset_UD.YubiSecure_KS_STM12.Yubikey_and_YubiHSM_multiset.otp_decode_does_not_help_adv_use_induction.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Yubikey_and_YubiHSM_multiset.deep _root_.Yubikey_and_YubiHSM_multiset.otp_decode_does_not_help_adv_use_induction.deep :=

@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTests.SapicFReliableChannelProofs
+import Generated.SemanticResults.Distribution.examples.sapic.fast.basic.reliable_channel.Proofs
 
 theorem TamarinProofs.Distribution.examples.sapic.fast.basic.reliable_channel.A_once.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.reliableChannels.deep _root_.reliableChannels.A_once.deep :=

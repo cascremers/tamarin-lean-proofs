@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.IbeInitiatorAgreementNoIndProofs
+import Generated.SemanticResults.Distribution.examples.idbased.BP_PRECISE_IBE_toyExample.IbeInitiatorAgreementNoIndProofs
 
 theorem TamarinProofs.Distribution.examples.idbased.BP_PRECISE_IBE_toyExample.nonInjectiveAgreementChallenge_Initiator_Acompro_noInd.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BP_PRECISE_IBE_toyExample.deep _root_.BP_PRECISE_IBE_toyExample.nonInjectiveAgreementChallenge_Initiator_Acompro_noInd.deep :=

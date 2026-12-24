@@ -1,6 +1,6 @@
 import TamarinDyLean.Correspondence.ReorderedSignature
 import Generated.Correspondence.Distribution.examples.jcs18.dnp3.Dnp3
-import TamarinSemanticsHolds.TamarinTests.Dnp3TraceExistsDYProofs
+import Generated.SemanticResults.Distribution.examples.jcs18.trace_existence.Dnp3TraceExistsDYProofs
 
 open Tamarin.Semantics
 

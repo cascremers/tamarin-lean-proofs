@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.AletheaDShHhFunctionalBallotsFromVotersProofs
+import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_vot_ShHh_functional.AletheaDShHhFunctionalBallotsFromVotersProofs
 
 theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_vot_ShHh_functional.ballotsFromVoters.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.aletheaD_vot_ShHh_functional.deep _root_.aletheaD_vot_ShHh_functional.ballotsFromVoters.deep :=

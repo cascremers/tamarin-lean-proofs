@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsAlt.MiscNoisePrintedDHProofs
+import Generated.SemanticResults.Distribution.examples.features.noise.secrecy_4_passiveINpsk1_proof.MiscNoisePrintedDHProofs
 
 theorem TamarinProofs.Distribution.examples.features.noise.secrecy_4_passiveINpsk1_proof.Secrecy_INpsk1_4_for_Responder_unless_active_or_reveal_e_AnyTime_or_reveal_re_AnyTime_end.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.secrecy_4_passive_INpsk1.deep _root_.secrecy_4_passive_INpsk1.Secrecy_INpsk1_4_for_Responder_unless_active_or_reveal_e_AnyTime_or_reveal_re_AnyTime_end.deep :=

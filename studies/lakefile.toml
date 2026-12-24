@@ -847,10 +847,6 @@ name = "Generated"
 globs = ["Generated.+"]
 
 [[lean_lib]]
-name = "TamarinSemanticsHolds"
-globs = ["TamarinSemanticsHolds.+"]
-
-[[lean_lib]]
 name = "Regression"
 srcDir = "Tests"
 globs = ["Regression.+"]

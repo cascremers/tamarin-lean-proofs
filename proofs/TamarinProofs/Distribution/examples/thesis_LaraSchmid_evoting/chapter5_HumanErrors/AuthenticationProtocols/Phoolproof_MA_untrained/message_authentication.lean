@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.PhoolproofMAUntrainedMessageProofs
+import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Phoolproof_MA.Variants.untrained.Proofs
 
 theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Phoolproof_MA_untrained.message_authentication.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Phoolproof_MA_untrained.deep _root_.Phoolproof_MA_untrained.message_authentication.deep :=

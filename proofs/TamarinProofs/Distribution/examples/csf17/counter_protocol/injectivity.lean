@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTests.CounterProtocolInjProofs
+import Generated.SemanticResults.Distribution.examples.csf17.counter_protocol.CounterProtocolInjProofs
 
 theorem TamarinProofs.Distribution.examples.csf17.counter_protocol.injectivity.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.counter_example.deep _root_.counter_example.injectivity.deep :=

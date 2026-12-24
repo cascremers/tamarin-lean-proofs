@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.Csf18XorLak06StateReaderExecutableProofs
+import Generated.SemanticResults.Distribution.examples.csf18_xor.LAK06_state_attack_nonInjectiveAgreementReader.Csf18XorLak06StateReaderExecutableProofs
 
 theorem TamarinProofs.Distribution.examples.csf18_xor.LAK06_state_attack_nonInjectiveAgreementReader.executable.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.LAK06_state_attack_niagree_Reader.deep _root_.LAK06_state_attack_niagree_Reader.executable.deep :=

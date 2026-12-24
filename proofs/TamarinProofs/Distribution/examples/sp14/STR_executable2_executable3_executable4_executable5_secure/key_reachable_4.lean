@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.StrReachable4Proofs
+import Generated.SemanticResults.Distribution.examples.sp14.STR.Variants.executable2_executable3_executable4_executable5_secure.StrReachable4Proofs
 
 theorem TamarinProofs.Distribution.examples.sp14.STR_executable2_executable3_executable4_executable5_secure.key_reachable_4.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.STR_executable2_executable3_executable4_executable5_secure.deep _root_.STR_executable2_executable3_executable4_executable5_secure.key_reachable_4.deep :=

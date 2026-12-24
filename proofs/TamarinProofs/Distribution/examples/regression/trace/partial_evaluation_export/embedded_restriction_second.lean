@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.PartialEvaluationExportProofs
+import Generated.SemanticResults.Distribution.examples.regression.trace.partial_evaluation_export.Proofs
 
 theorem TamarinProofs.Distribution.examples.regression.trace.partial_evaluation_export.embedded_restriction_second.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.PartialEvaluationExport.deep _root_.PartialEvaluationExport.embedded_restriction_second.deep :=

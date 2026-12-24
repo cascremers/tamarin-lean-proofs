@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTests.MixvoteShHhVerifProofs
+import Generated.SemanticResults.Distribution.examples.csf20_disputeResolution.mixvote_ShHh.MixvoteShHhVerifProofs
 
 theorem TamarinProofs.Distribution.examples.csf20_disputeResolution.mixvote_ShHh.TimelyP.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.mixvote_ShHh.deep _root_.mixvote_ShHh.TimelyP.deep :=

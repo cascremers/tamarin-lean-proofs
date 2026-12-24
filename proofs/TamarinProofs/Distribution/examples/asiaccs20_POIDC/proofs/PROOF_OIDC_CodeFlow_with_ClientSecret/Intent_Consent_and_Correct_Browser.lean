@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.CodeFlowAsiaPrintedClientSecretBrowserProofs
+import Generated.SemanticResults.Distribution.examples.asiaccs20_POIDC.proofs.PROOF_OIDC_CodeFlow_with_ClientSecret.CodeFlowAsiaPrintedClientSecretBrowserProofs
 
 theorem TamarinProofs.Distribution.examples.asiaccs20_POIDC.proofs.PROOF_OIDC_CodeFlow_with_ClientSecret.Intent_Consent_and_Correct_Browser.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.OIDC_CodeFlow_with_ClientSecret.deep _root_.OIDC_CodeFlow_with_ClientSecret.Intent_Consent_and_Correct_Browser.deep :=

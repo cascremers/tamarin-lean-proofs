@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.IBSSimplifiedResponderAgreementProofs
+import Generated.SemanticResults.Distribution.examples.idbased.badIBSmodeling_BPIBS_4_simplified.IBSSimplifiedResponderAgreementProofs
 
 theorem TamarinProofs.Distribution.examples.idbased.badIBSmodeling_BPIBS_4_simplified.noninjectiveagreemenResponderNoSignReveal.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BP_IBS_BPIBS_4.deep _root_.BP_IBS_BPIBS_4.noninjectiveagreemenResponderNoSignReveal.deep :=

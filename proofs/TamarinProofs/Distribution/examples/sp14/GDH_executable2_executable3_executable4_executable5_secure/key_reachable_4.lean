@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.GDHReachProofs
+import Generated.SemanticResults.Distribution.examples.sp14.GDH.Variants.executable2_executable3_executable4_executable5_secure.GDHReachProofs
 
 theorem TamarinProofs.Distribution.examples.sp14.GDH_executable2_executable3_executable4_executable5_secure.key_reachable_4.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.GDH_executable2_executable3_executable4_executable5_secure.deep _root_.GDH_executable2_executable3_executable4_executable5_secure.key_reachable_4.deep :=

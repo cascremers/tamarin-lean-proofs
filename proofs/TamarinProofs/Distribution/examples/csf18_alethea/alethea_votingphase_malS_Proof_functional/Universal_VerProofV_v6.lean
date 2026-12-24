@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTests.AletheaVotMalSPFProofs
+import Generated.SemanticResults.Distribution.examples.csf18_alethea.alethea_votingphase_malS_Proof_functional.AletheaVotMalSPFProofs
 
 theorem TamarinProofs.Distribution.examples.csf18_alethea.alethea_votingphase_malS_Proof_functional.Universal_VerProofV_v6.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.alethea_votingphase_malS_Proof_functional.deep _root_.alethea_votingphase_malS_Proof_functional.Universal_VerProofV_v6.deep :=

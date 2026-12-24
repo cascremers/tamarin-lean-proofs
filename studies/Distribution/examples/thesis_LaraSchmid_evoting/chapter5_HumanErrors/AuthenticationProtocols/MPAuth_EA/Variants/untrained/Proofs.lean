@@ -9,7 +9,7 @@ theorem in Tamarin's semantics (`TamarinSemanticsHolds`), and Lean checks that t
 signature are the file's (`rfl`), that the file's restrictions are among the configuration's, in
 their order (`restrictions_sublist`), and that the lemma is an all-traces lemma (`rfl`). -/
 import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.MPAuth_EA.Variants.untrained.Theory
-import TamarinSemanticsHolds.TamarinTests.MPAuthEAProofs
+import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.MPAuth_EA.Proofs
 import Tamarin.Proofs.Restrictions
 
 namespace MPAuth_EA_untrained

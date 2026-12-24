@@ -9,7 +9,7 @@ file with this protocol, and Lean checks that the rules and the signature are th
 that its restrictions are among the configuration's, in their order (`restrictions_sublist`), and
 that the lemma is an all-traces lemma (`rfl`). -/
 import Distribution.examples.sp14.RYY.Variants.attack_executable_secure.Theory
-import TamarinSemanticsHolds.TamarinTests.BpBaseRYYProofs
+import Generated.SemanticResults.Distribution.examples.ake.bilinear.RYY.Proofs
 import Tamarin.Proofs.Restrictions
 
 namespace RYY_attack_executable_secure

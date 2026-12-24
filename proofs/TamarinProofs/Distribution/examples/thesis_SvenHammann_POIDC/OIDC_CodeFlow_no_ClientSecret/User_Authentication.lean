@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.CodeFlowThesisBrowserProofs
+import Generated.SemanticResults.Distribution.examples.thesis_SvenHammann_POIDC.OIDC_CodeFlow_no_ClientSecret.Proofs
 
 theorem TamarinProofs.Distribution.examples.thesis_SvenHammann_POIDC.OIDC_CodeFlow_no_ClientSecret.User_Authentication.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.OIDC_CodeFlow_no_ClientSecret.deep _root_.OIDC_CodeFlow_no_ClientSecret.User_Authentication.deep :=

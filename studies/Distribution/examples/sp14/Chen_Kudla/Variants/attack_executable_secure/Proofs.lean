@@ -12,7 +12,7 @@ the rules are its rules or instances of them, in their order (`rfl` for eight ru
 configuration's, in their order (`restrictions_sublist`), and that the lemma is an all-traces lemma
 (`rfl`). -/
 import Distribution.examples.sp14.Chen_Kudla.Variants.attack_executable_secure.Theory
-import TamarinSemanticsHolds.TamarinTests.BpBaseChenKudlaProofs
+import Generated.SemanticResults.Distribution.examples.ake.bilinear.Chen_Kudla.Proofs
 import Tamarin.Proofs.Restrictions
 import Tamarin.Proofs.Instances
 

@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTests.AletheaVotMalSAbstainProofs
+import Generated.SemanticResults.Distribution.examples.csf18_alethea.alethea_votingphase_malS_abstain.Proofs
 
 theorem TamarinProofs.Distribution.examples.csf18_alethea.alethea_votingphase_malS_abstain.Universal_VerProofY_v3.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.alethea_votingphase_malS_abstain.deep _root_.alethea_votingphase_malS_abstain.Universal_VerProofY_v3.deep :=

@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTests.YubikeyHSMMultisetDYProofs
+import Generated.SemanticResults.Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_and_YubiHSM_multiset.YubikeyHSMMultisetDYProofs
 
 theorem TamarinProofs.Distribution.examples.related_work.YubiSecure_KS_STM12.Yubikey_and_YubiHSM_multiset.otp_decode_does_not_help_adv_use_induction.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.YubikeyHSMmultiset.deep _root_.YubikeyHSMmultiset.otp_decode_does_not_help_adv_use_induction.deep :=

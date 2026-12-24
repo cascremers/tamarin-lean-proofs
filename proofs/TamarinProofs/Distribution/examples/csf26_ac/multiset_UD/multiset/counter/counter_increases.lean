@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsAlt.ACCounterProofs
+import Generated.SemanticResults.Distribution.examples.csf26_ac.Shared.ACCounterProofs
 
 theorem TamarinProofs.Distribution.examples.csf26_ac.multiset_UD.multiset.counter.counter_increases.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.counter.deep _root_.counter.counter_increases.deep :=

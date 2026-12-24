@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTests.XorLAK06StateAttackNiagreeReaderProofs
+import Generated.SemanticResults.Distribution.examples.csf18_xor.LAK06_state_attack_nonInjectiveAgreementReader.XorLAK06StateAttackNiagreeReaderProofs
 
 theorem TamarinProofs.Distribution.examples.jcs19_xor.LAK06_state_attack_nonInjectiveAgreementReader.helpingUpdateKey.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.LAK06_state_attack_niagree_Reader.deep _root_.LAK06_state_attack_niagree_Reader.helpingUpdateKey.deep :=

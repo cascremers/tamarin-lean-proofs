@@ -16,7 +16,7 @@ trace back through the rule instances that logged its actions and concluded thei
 uses the restrictions; `<lemma>_proof` carries it to Tamarin's semantics with the model's
 `semantics_iff`, which `#tamarin_model_correspondence` proves for this theory. -/
 import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.MPAuth_EA.Variants.infallible.Theory
-import TamarinSemanticsHolds.TamarinTests.MPAuthEAProofs
+import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.MPAuth_EA.Proofs
 import Tamarin.Proofs.Restrictions
 import TamarinDyLean.DyLeanProof
 import TamarinDyLean.Traces.Origin

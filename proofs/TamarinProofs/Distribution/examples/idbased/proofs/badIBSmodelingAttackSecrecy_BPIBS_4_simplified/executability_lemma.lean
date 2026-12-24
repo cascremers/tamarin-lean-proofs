@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.IdBasedPrintedIBSSimplifiedExecutableProofs
+import Generated.SemanticResults.Distribution.examples.idbased.proofs.badIBSmodelingAttackSecrecy_BPIBS_4_simplified.IdBasedPrintedIBSSimplifiedExecutableProofs
 
 theorem TamarinProofs.Distribution.examples.idbased.proofs.badIBSmodelingAttackSecrecy_BPIBS_4_simplified.executability_lemma.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BP_IBS_BPIBS_4_simplified__BPIBS_v15_simplified_4002.deep _root_.BP_IBS_BPIBS_4_simplified__BPIBS_v15_simplified_4002.executability_lemma.deep :=

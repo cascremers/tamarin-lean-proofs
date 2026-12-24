@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.IdBasedPrintedIBS1InitiatorProofs
+import Generated.SemanticResults.Distribution.examples.idbased.proofs.BP_IBS_1_full_without_secrecy.IdBasedPrintedIBS1InitiatorProofs
 
 theorem TamarinProofs.Distribution.examples.idbased.proofs.BP_IBS_1_full_without_secrecy.injectiveagreementInitiatorNoSignReveal.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BP_IBS_1__BPIBS_1_ORACLE_auth_4004.deep _root_.BP_IBS_1__BPIBS_1_ORACLE_auth_4004.injectiveagreementInitiatorNoSignReveal.deep :=

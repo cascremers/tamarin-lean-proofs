@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTests.SapicDNonvariableResultProofs
+import Generated.SemanticResults.Distribution.examples.regression.trace.soundness_sapic_destructor_nonvariable_result.Proofs
 
 theorem TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_destructor_nonvariable_result.success_okay.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessSapicDestructorNonvariableResult.deep _root_.SoundnessSapicDestructorNonvariableResult.success_okay.deep :=

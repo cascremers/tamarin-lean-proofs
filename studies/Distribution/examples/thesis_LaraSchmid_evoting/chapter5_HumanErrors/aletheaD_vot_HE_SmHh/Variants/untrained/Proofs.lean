@@ -9,9 +9,9 @@ theorem in Tamarin's semantics (`TamarinSemanticsHolds`), and Lean checks that t
 signature are the file's (`rfl`), that the file's restrictions are among the configuration's, in
 their order (`restrictions_sublist`), and that the lemma is an all-traces lemma (`rfl`). -/
 import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh.Variants.untrained.Theory
-import TamarinSemanticsHolds.TamarinTests.ThAletheaDVotHESmHhBallotProofs
-import TamarinSemanticsHolds.TamarinTests.ThAletheaDVotHESmHhTallProofs
-import TamarinSemanticsHolds.TamarinTests.ThAletheaDVotHESmHhProofs
+import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh.ThAletheaDVotHESmHhBallotProofs
+import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh.ThAletheaDVotHESmHhTallProofs
+import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh.ThAletheaDVotHESmHhProofs
 import Tamarin.Proofs.Restrictions
 
 namespace aletheaD_vot_HE_SmHh_untrained

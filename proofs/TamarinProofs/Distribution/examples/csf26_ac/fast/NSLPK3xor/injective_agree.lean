@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.Csf26NSLPK3xorAttackProofs
+import Generated.SemanticResults.Distribution.examples.csf26_ac.Shared.Csf26NSLPK3xorAttackProofs
 
 theorem TamarinProofs.Distribution.examples.csf26_ac.fast.NSLPK3xor.injective_agree.fails :
     ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.NSLPK3XOR.deep _root_.NSLPK3XOR.injective_agree.deep :=

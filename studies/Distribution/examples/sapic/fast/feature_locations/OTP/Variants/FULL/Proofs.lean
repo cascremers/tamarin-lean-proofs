@@ -11,8 +11,8 @@ import Distribution.examples.sapic.fast.feature_locations.OTP.Variants.FULL.Theo
 import TamarinDyLean.DyLeanProof
 import TamarinDyLean.Traces.Origin
 import TamarinDyLean.ProtocolProofs.Secrecy
-import TamarinSemanticsHolds.TamarinTests.SapicLocOTPProofs
-import TamarinSemanticsHolds.TamarinTests.SapicXOTPLocProofs
+import Generated.SemanticResults.Distribution.examples.sapic.fast.feature_locations.OTP.SapicLocOTPProofs
+import Generated.SemanticResults.Distribution.examples.sapic.fast.feature_locations.OTP.SapicXOTPLocProofs
 import Tamarin.Proofs.Restrictions
 
 #tamarin_dylean OTP_feature_locations_FULL.deep as OTP_feature_locations_FULL.DyLean

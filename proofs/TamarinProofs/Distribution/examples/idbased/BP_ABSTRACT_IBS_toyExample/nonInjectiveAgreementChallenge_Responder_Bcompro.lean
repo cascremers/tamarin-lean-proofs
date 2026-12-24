@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTests.IBSToyProofs
+import Generated.SemanticResults.Distribution.examples.idbased.BP_ABSTRACT_IBS_toyExample.Proofs
 
 theorem TamarinProofs.Distribution.examples.idbased.BP_ABSTRACT_IBS_toyExample.nonInjectiveAgreementChallenge_Responder_Bcompro.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BP_ABSTRACT_IBS_toyExample.deep _root_.BP_ABSTRACT_IBS_toyExample.nonInjectiveAgreementChallenge_Responder_Bcompro.deep :=

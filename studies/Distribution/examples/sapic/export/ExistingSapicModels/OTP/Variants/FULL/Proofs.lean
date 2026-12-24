@@ -11,8 +11,8 @@ import Distribution.examples.sapic.export.ExistingSapicModels.OTP.Variants.FULL.
 import TamarinDyLean.DyLeanProof
 import TamarinDyLean.Traces.Origin
 import TamarinDyLean.ProtocolProofs.Secrecy
-import TamarinSemanticsHolds.TamarinTestsAlt.SapicLocOTPExportProofs
-import TamarinSemanticsHolds.TamarinTestsAlt.SapicXOTPExportProofs
+import Generated.SemanticResults.Distribution.examples.sapic.export.ExistingSapicModels.OTP.SapicLocOTPExportProofs
+import Generated.SemanticResults.Distribution.examples.sapic.export.ExistingSapicModels.OTP.SapicXOTPExportProofs
 import Tamarin.Proofs.Restrictions
 
 #tamarin_dylean OTP_ExistingSapicModels_FULL.deep as OTP_ExistingSapicModels_FULL.DyLean

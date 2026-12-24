@@ -9,7 +9,7 @@ theorem in Tamarin's semantics (`TamarinSemanticsHolds`), and Lean checks that t
 signature are the file's (`rfl`), that the file's restrictions are among the configuration's, in
 their order (`restrictions_sublist`), and that the lemma is an all-traces lemma (`rfl`). -/
 import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Google2Step_EA.Variants.infallible.Theory
-import TamarinSemanticsHolds.TamarinTests.Google2StepEAProofs
+import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Google2Step_EA.Proofs
 import Tamarin.Proofs.Restrictions
 
 namespace Google2Step_EA_infallible

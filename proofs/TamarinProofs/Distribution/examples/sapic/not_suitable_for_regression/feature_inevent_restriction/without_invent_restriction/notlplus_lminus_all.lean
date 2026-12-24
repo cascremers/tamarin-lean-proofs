@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.WithoutInEventRestrictionProofs
+import Generated.SemanticResults.Distribution.examples.sapic.not_suitable_for_regression.feature_inevent_restriction.without_invent_restriction.Proofs
 
 theorem TamarinProofs.Distribution.examples.sapic.not_suitable_for_regression.feature_inevent_restriction.without_invent_restriction.notlplus_lminus_all.holds :
     Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.WithoutInEventRestriction.deep _root_.WithoutInEventRestriction.notlplus_lminus_all.deep :=

@@ -16,9 +16,9 @@ trace back through the rule instances that logged its actions and concluded thei
 uses the restrictions; `<lemma>_proof` carries it to Tamarin's semantics with the model's
 `semantics_iff`, which `#tamarin_model_correspondence` proves for this theory. -/
 import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_ShHh.Variants.infallible.Theory
-import TamarinSemanticsHolds.TamarinTests.ThAletheaDVotHEShHhBallotProofs
-import TamarinSemanticsHolds.TamarinTests.ThAletheaDVotHEShHhTallProofs
-import TamarinSemanticsHolds.TamarinTests.ThAletheaDVotHEShHhProofs
+import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_ShHh.ThAletheaDVotHEShHhBallotProofs
+import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_ShHh.ThAletheaDVotHEShHhTallProofs
+import Generated.SemanticResults.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_ShHh.ThAletheaDVotHEShHhProofs
 import Tamarin.Proofs.Restrictions
 import TamarinDyLean.DyLeanProof
 import TamarinDyLean.Traces.Origin

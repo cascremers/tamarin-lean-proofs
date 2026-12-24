@@ -1,6 +1,6 @@
 import Distribution.examples.jcs18.dnp3_proven.Theory
 import Distribution.examples.jcs18.dnp3_proven.Dnp3PrintedRuleSubset
-import TamarinSemanticsHolds.TamarinTestsTrace.Dnp3TraceAsduAgreementImpliesModeAgreementProofs
+import Generated.SemanticResults.Distribution.examples.jcs18.trace_existence.Dnp3TraceAsduAgreementImpliesModeAgreementProofs
 
 namespace DNP3AsymmProven
 
