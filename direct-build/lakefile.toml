@@ -15,7 +15,7 @@ leanOptions = { autoImplicit = false }
 
 [[lean_lib]]
 name = "SemanticStudies"
-srcDir = "../studies"
+srcDir = "../proofs"
 roots = ["Distribution", "External", "Generated"]
 
 [[lean_lib]]

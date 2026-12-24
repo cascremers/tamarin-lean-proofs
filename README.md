@@ -4,14 +4,14 @@ This repository contains the protocol models and Lean proofs for the Tamarin cas
 
 The upstream sources for 19 case studies specify no licence, so this repository omits their Tamarin models and the Lean files that embed them. Run [`python3 fetch_models.py`](fetch_models.py) from the repository root to retrieve all external models and generate the corresponding Lean files. To download individual studies, see [Fetch external models](#fetch-external-models).
 
-The [proof index](proofs/index.tsv) records one theorem per lemma and configuration. Paths in the index start in this directory. [How the proofs are organised](studies/README.md) shows how to find the implementation behind each theorem. The [corpus guide](corpus/README.md) explains how to identify variants. [The summary](results/summary.tsv) groups current results by validation, trust and conclusion.
+The [proof index](proofs/index.tsv) records one theorem per lemma and configuration. Paths in the index start in this directory. [How the proofs are organised](proofs/README.md#how-the-proofs-are-organised) shows how to find the implementation behind each theorem. The [corpus guide](corpus/README.md) explains how to identify variants. [The summary](results/summary.tsv) groups current results by validation, trust and conclusion.
 
 For example, the Diffie–Hellman version of NAXOS has three entry points.
 
 | Purpose | File |
 |---|---|
 | Read the protocol and its security property | [Tamarin model](corpus/distribution/examples/ake/dh/NAXOS_eCK.spthy) |
-| Follow the Lean argument | [Proof implementation](studies/Distribution/examples/ake/dh/NAXOS_eCK/Proofs.lean) |
+| Follow the Lean argument | [Proof implementation](proofs/Distribution/examples/ake/dh/NAXOS_eCK/Proofs.lean) |
 | Recheck the individual result | [Public theorem](proofs/TamarinProofs/Distribution/examples/ake/dh/NAXOS_eCK/eCK_key_secrecy.lean) |
 
 ## Citing the paper
@@ -84,8 +84,8 @@ Rerunning `./setup.sh` verifies the existing `.method` without fetching the libr
 | Directory | Command | Coverage |
 |---|---|---|
 | `direct-build/` | `lake build` | Four examples with just Lean and the base Tamarin package |
-| `studies/` | `lake build Distribution.manual.code.example.ManualExampleProofs` | Historical DyLean proof |
-| `studies/` | `lake build External.tls13_draft21.proofs.uniqueness.Proofs` | Draft 21 uniqueness proofs, after fetching `tls13-draft21` |
+| `proofs/` | `lake build Distribution.manual.code.example.ManualExampleProofs` | Historical DyLean proof |
+| `proofs/` | `lake build External.tls13_draft21.proofs.uniqueness.Proofs` | Draft 21 uniqueness proofs, after fetching `tls13-draft21` |
 | `certificates/` | `lake build TamarinTests certcheck` then `.lake/build/bin/certcheck theory Artificial` | Certificate examples, JSON fixtures and a small registry, without DyLean |
 | `algebra-replay/` | `lake build` | DyLean replay with algebraic normalization |
 
@@ -99,6 +99,6 @@ xargs -n 100 lake build < .lake/direct-targets
 
 The [proof index](proofs/index.tsv) and [signed statement inventory](results/statements.tsv) cover 10,528 results, including 443 for [TLS 1.3 draft 21](corpus/external/tls13-draft21/README.md).
 
-Only [5G EAP-TLS replay](studies/External/_5g_eap_tls/pk_ausf_source/ReplaySetup.lean) retains the historical algebra import in the main study package. Both `studies/` and `proofs/` therefore still fetch tamarin-algebra. Of 567 indexed proofs that originally loaded it, 562 have been checked with the import removed. The [five largest certificates](proofs/README.md#large-5g-eap-tls-certificates) still need that check. The full certificate checker is confined to the separate certificate project.
+Only [5G EAP-TLS replay](proofs/External/_5g_eap_tls/pk_ausf_source/ReplaySetup.lean) retains the historical algebra import in the main study package. The `proofs/` package therefore still fetches tamarin-algebra. Of 567 indexed proofs that originally loaded it, 562 have been checked with the import removed. The [five largest certificates](proofs/README.md#large-5g-eap-tls-certificates) still need that check. The full certificate checker is confined to the separate certificate project.
 
 Original contributions by Cas Cremers, Kevin Milner, and Théophile Wallez are under [CC BY 4.0](LICENSE). Third-party inputs retain their original terms. Consult the corresponding case descriptors and notices.

@@ -7,7 +7,7 @@ import sys
 from fetch_models import manifest
 
 ROOT = Path(__file__).resolve().parent
-STUDIES = ROOT / "studies"
+PROOFS = ROOT / "proofs"
 
 
 def records(name):
@@ -41,10 +41,10 @@ def check_external():
 
 def check_study_imports(index):
     """Check both import edges of each published result without running Lean."""
-    generated = STUDIES / "Generated/SemanticResults"
+    generated = PROOFS / "Generated/SemanticResults"
     checked = set()
     for row in index.values():
-        relative = (ROOT / row["implementation"]).relative_to(STUDIES)
+        relative = (ROOT / row["implementation"]).relative_to(PROOFS)
         module = ".".join(relative.with_suffix("").parts)
         result = generated / relative
         if result not in checked:
@@ -88,7 +88,7 @@ def check_index(missing):
 
 def check_replays(index, missing):
     inventory = {p for group in ("Distribution", "External")
-                 for p in (STUDIES / group).glob("**/Replay/*.lean")}
+                 for p in (PROOFS / group).glob("**/Replay/*.lean")}
     seen = set()
     for theory, lemma, status, _, *hashes in records("replay.tsv"):
         if status != "proven":
@@ -100,7 +100,7 @@ def check_replays(index, missing):
         # The replay digest covers the imported theory first, then the proof text.
         text = path.read_bytes()
         model = path.parent.parent / "ReplayModel.lean"
-        module = ".".join(model.relative_to(STUDIES).with_suffix("").parts)
+        module = ".".join(model.relative_to(PROOFS).with_suffix("").parts)
         require(f"import {module}".encode() in text.splitlines(), f"wrong theory import in {path}")
         model_hash = missing.get(model.relative_to(ROOT).as_posix()) or digest(model)
         actual = hashlib.sha256(model_hash.encode() + b"\n" + text).hexdigest()
@@ -112,11 +112,11 @@ def check_replays(index, missing):
 def check_fixtures():
     fixtures = set()
     for path, expected in records("proof-fixtures.tsv"):
-        require(path not in fixtures and digest(STUDIES / path) == expected, f"fixture mismatch for {path}")
+        require(path not in fixtures and digest(PROOFS / path) == expected, f"fixture mismatch for {path}")
         fixtures.add(path)
     sources = set()
     for path, source, expected, *_ in records("fixture-sources.tsv"):
-        root = STUDIES if source.startswith("Tests/Inputs/") else ROOT / "corpus/distribution"
+        root = PROOFS if source.startswith("Tests/Inputs/") else ROOT / "corpus/distribution"
         require(path in fixtures and digest(root / source) == expected, f"source mismatch for {path} and {source}")
         sources.add(source)
     require(sources, "missing fixture sources")

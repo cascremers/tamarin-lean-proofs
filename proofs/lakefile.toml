@@ -1,12 +1,475 @@
 name = "tamarin-proofs"
 version = "0.1.0"
 defaultTargets = ["TamarinProofs"]
-leanOptions = { autoImplicit = false }
 
 [[require]]
-name = "tamarin-studies"
-path = "../studies"
+name = "tamarindylean"
+path = "../.method/tamarindylean"
+
+[[require]]
+name = "tamarin-integration"
+path = "../.method/integration"
+
+# Track Lean source fragments read with include_str by the shared proof commands.
+[[input_file]]
+name = "otyt06RecentProof"
+path = "Distribution/examples/jcs19_xor/OTYT06/XorOTYT06Jcs19AliveProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "AcOTYT06Shared"
+roots = ["Shared.Lemmas.AcOTYT06Shared"]
+needs = ["otyt06RecentProof"]
+
+[[input_file]]
+name = "ld07RecentProof"
+path = "Distribution/examples/jcs19_xor/LD07_proof_WA_attack/XorLD07WAAttackAliveProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "AcLD07Shared"
+roots = ["Shared.Lemmas.AcLD07Shared"]
+needs = ["ld07RecentProof"]
+
+[[input_dir]]
+name = "daaQuoteProofInputs"
+path = "Distribution/examples/asiaccs20_eccDAA/QUOTE/TPM_DAA_JoinQuotePCR_with_fix_noBSN"
+text = true
+filter = { fileName = ["DaaQuoteNoBsnChannel.lean", "DaaQuoteNoBsnDeductions.lean", "DaaQuoteNoBsnIdentity.lean", "DaaQuoteNoBsnInvariant.lean", "DaaQuoteNoBsnKnowledge.lean", "DaaQuoteNoBsnSignatures.lean", "DaaQuoteNoBsnVerification.lean"] }
+
+[[lean_lib]]
+name = "DaaQuoteProofCommands"
+roots = ["Shared.Commands.DaaQuoteProofCommands"]
+needs = ["daaQuoteProofInputs"]
+
+[[input_file]]
+name = "daaIssuerPresenceProofs1"
+path = "Distribution/examples/asiaccs20_eccDAA/Shared/DaaCertifyNoBsnIdentity.lean"
+text = true
+
+[[input_file]]
+name = "daaIssuerPresenceProofs2"
+path = "Distribution/examples/asiaccs20_eccDAA/CERTIFY/TPM_DAA_JoinCertify_with_fix_noBSN/DaaCertifyNoBsnIssuerParticipationProofs.lean"
+text = true
+
+[[input_file]]
+name = "daaIssuerPresenceProofs3"
+path = "Distribution/examples/asiaccs20_eccDAA/CERTIFY/TPM_DAA_JoinCertify_with_fix_noBSN/DaaCertifyNoBsnIssuerPresence.lean"
+text = true
+
+[[input_file]]
+name = "daaIssuerPresenceProofs4"
+path = "Distribution/examples/asiaccs20_eccDAA/Shared/DaaCertifyNoBsnNormal.lean"
+text = true
+
+[[input_file]]
+name = "daaIssuerPresenceProofs5"
+path = "Distribution/examples/asiaccs20_eccDAA/Shared/DaaCertifyNoBsnVerification.lean"
+text = true
+
+[[lean_lib]]
+name = "DaaIssuerPresenceCommands"
+roots = ["Shared.Commands.DaaIssuerPresenceCommands"]
+needs = ["daaIssuerPresenceProofs1", "daaIssuerPresenceProofs2", "daaIssuerPresenceProofs3", "daaIssuerPresenceProofs4", "daaIssuerPresenceProofs5"]
+
+[[input_file]]
+name = "phoolproofMessageTheory"
+path = "Distribution/examples/thesis_LaraSchmid_evoting/chapter5_HumanErrors/AuthenticationProtocols/Phoolproof_MA/ReplayModel.lean"
+text = true
+
+[[input_file]]
+name = "phoolproofEntityProof"
+path = "Distribution/examples/thesis_LaraSchmid_evoting/chapter5_HumanErrors/AuthenticationProtocols/Phoolproof_EA/Proofs.lean"
+text = true
+
+[[lean_lib]]
+name = "PhoolproofMessageInputs"
+roots = ["Shared.Inputs.PhoolproofMessageInputs"]
+needs = ["phoolproofMessageTheory", "phoolproofEntityProof"]
+
+[[input_file]]
+name = "yubiHsmMultisetProof"
+path = "Distribution/examples/related_work/YubiSecure_KS_STM12/Yubikey_and_YubiHSM_multiset/YubikeyHSMMultisetDYProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "AcYubiHsmShared"
+roots = ["Shared.Lemmas.AcYubiHsmShared"]
+needs = ["yubiHsmMultisetProof"]
+
+[[input_file]]
+name = "wrappingKeyProofs1"
+path = "Distribution/examples/csf19_wrapping/gcm/Csf19GcmKeyProofs.lean"
+text = true
+
+[[input_file]]
+name = "wrappingKeyProofs2"
+path = "Distribution/examples/csf19_wrapping/siv/Csf19SivKeyProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "AcWrappingKeyShared"
+roots = ["Shared.Lemmas.AcWrappingKeyShared"]
+needs = ["wrappingKeyProofs1", "wrappingKeyProofs2"]
+
+[[input_file]]
+name = "spliceResponderProof"
+path = "Distribution/examples/features/auto_sources/spore/SpliceAS_2/SpliceAS2ResponderInvariant.lean"
+text = true
+
+[[lean_lib]]
+name = "SpliceASResponderShared"
+roots = ["Shared.Lemmas.SpliceASResponderShared"]
+needs = ["spliceResponderProof"]
+
+[[input_file]]
+name = "wooLamTheory"
+path = "Distribution/examples/features/auto_sources/spore/WooLam_Pi_f/ReplayModel.lean"
+text = true
+
+[[lean_lib]]
+name = "WooLamPiInputs"
+roots = ["Shared.Inputs.WooLamPiInputs"]
+needs = ["wooLamTheory"]
+
+[[input_file]]
+name = "otwayReesTheory"
+path = "Distribution/examples/features/auto_sources/spore/Otway_Rees/ReplayModel.lean"
+text = true
+
+[[lean_lib]]
+name = "OtwayReesInputs"
+roots = ["Shared.Inputs.OtwayReesInputs"]
+needs = ["otwayReesTheory"]
+
+[[input_file]]
+name = "nsskInvariant"
+path = "Distribution/examples/features/auto_sources/spore/Nssk/NsskSessionInvariant.lean"
+text = true
+
+[[lean_lib]]
+name = "NsskAmendedShared"
+roots = ["Shared.Lemmas.NsskAmendedShared"]
+needs = ["nsskInvariant"]
+
+[[input_file]]
+name = "frogInvariant"
+path = "Distribution/examples/features/auto_sources/spore/Wide_Mouthed_Frog/WideMouthedFrogInvariant.lean"
+text = true
+
+[[lean_lib]]
+name = "WideMouthedFrogShared"
+roots = ["Shared.Lemmas.WideMouthedFrogShared"]
+needs = ["frogInvariant"]
+
+[[input_file]]
+name = "frogTheory"
+path = "Distribution/examples/features/auto_sources/spore/Wide_Mouthed_Frog/ReplayModel.lean"
+text = true
+
+[[lean_lib]]
+name = "WideMouthedFrogInputs"
+roots = ["Shared.Inputs.WideMouthedFrogInputs"]
+needs = ["frogTheory"]
+
+[[input_file]]
+name = "yahalomResponderOrigins"
+path = "Distribution/examples/features/auto_sources/spore/Yahalom/YahalomResponderKeyOrigins.lean"
+text = true
+
+[[input_file]]
+name = "yahalomResponderNonce"
+path = "Distribution/examples/features/auto_sources/spore/Yahalom/YahalomResponderNonce.lean"
+text = true
+
+[[lean_lib]]
+name = "YahalomResponderInputs"
+roots = ["Shared.Inputs.YahalomResponderInputs"]
+needs = ["yahalomResponderOrigins", "yahalomResponderNonce"]
+
+[[input_file]]
+name = "yahalomInitiatorUniqueness"
+path = "Distribution/examples/features/auto_sources/spore/Yahalom/YahalomInitiatorInjectiveProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "YahalomUniquenessInputs"
+roots = ["Shared.Inputs.YahalomUniquenessInputs"]
+needs = ["yahalomInitiatorUniqueness"]
+
+[[input_file]]
+name = "yahalomAgreementProof"
+path = "Distribution/examples/features/auto_sources/spore/Yahalom/YahalomInitiatorAgreementProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "YahalomAgreementInputs"
+roots = ["Shared.Inputs.YahalomAgreementInputs"]
+needs = ["yahalomAgreementProof"]
+
+[[input_file]]
+name = "yahalomSessionProof"
+path = "Distribution/examples/features/auto_sources/spore/Yahalom/YahalomSessionKeyProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "YahalomProofInputs"
+roots = ["Shared.Inputs.YahalomProofInputs"]
+needs = ["yahalomSessionProof"]
+
+[[input_file]]
+name = "yahalomBanTheory"
+path = "Distribution/examples/features/auto_sources/spore/Yahalom_BAN/ReplayModel.lean"
+text = true
+
+[[lean_lib]]
+name = "YahalomBanInputs"
+roots = ["Shared.Inputs.YahalomBanInputs"]
+needs = ["yahalomBanTheory"]
+
+[[input_file]]
+name = "denningSaccoTheory"
+path = "Distribution/examples/features/auto_sources/spore/Denning_Sacco_SK/ReplayModel.lean"
+text = true
+
+[[lean_lib]]
+name = "DenningSaccoProofInputs"
+roots = ["Shared.Inputs.DenningSaccoProofInputs"]
+needs = ["denningSaccoTheory"]
+
+[[input_file]]
+name = "denningSaccoLoweTheory"
+path = "Distribution/examples/features/auto_sources/spore/Denning_Sacco_SK_Lowe/ReplayModel.lean"
+text = true
+
+[[input_file]]
+name = "denningSaccoTickets"
+path = "Distribution/examples/features/auto_sources/spore/Denning_Sacco_SK/DenningSaccoTicketInvariant.lean"
+text = true
+
+[[lean_lib]]
+name = "DenningSaccoLoweInputs"
+roots = ["Shared.Inputs.DenningSaccoLoweInputs"]
+needs = ["denningSaccoLoweTheory", "denningSaccoTickets"]
+
+[[input_file]]
+name = "andrewRpcSecrecyProof"
+path = "Distribution/examples/features/auto_sources/spore/AS_RPC/AndrewRpcSecrecyProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "AndrewRpcProofInputs"
+roots = ["Shared.Inputs.AndrewRpcProofInputs"]
+needs = ["andrewRpcSecrecyProof"]
+
+[[input_file]]
+name = "chaumMintingTheory"
+path = "Distribution/examples/features/xor/chaum_offline_anonymity/ReplayModel.lean"
+text = true
+
+[[input_file]]
+name = "chaumMintingProof"
+path = "Distribution/examples/csf18_xor/chaum_offline_anonymity/Proofs.lean"
+text = true
+
+[[input_file]]
+name = "chaumUserXorTheory"
+path = "Distribution/examples/csf26_ac/fast/chaum_offline_anonymity/Theory.lean"
+text = true
+
+[[lean_lib]]
+name = "ChaumMintingInputs"
+roots = ["Shared.Inputs.ChaumMintingInputs"]
+needs = ["chaumMintingTheory", "chaumMintingProof", "chaumUserXorTheory"]
+
+[[input_file]]
+name = "daaGroupVerificationCertificate"
+path = "Distribution/examples/eurosp19_eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY_analysed/Replay/functional_correctness_group_verification.lean"
+text = true
+
+[[lean_lib]]
+name = "DaaGroupVerificationInputs"
+roots = ["Shared.Inputs.DaaGroupVerificationInputs"]
+needs = ["daaGroupVerificationCertificate"]
+
+[[input_file]]
+name = "dnp3SymmetricSource"
+path = "Distribution/examples/jcs18/ESORICS_symmetric_only/dnp3/Dnp3SymmDYProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "Dnp3PrintedInputs"
+roots = ["Shared.Inputs.Dnp3PrintedInputs"]
+needs = ["dnp3SymmetricSource"]
+
+[[input_file]]
+name = "aletheaBallotFiles1"
+path = "Distribution/examples/thesis_LaraSchmid_evoting/chapter3_Alethea/aletheaD_vot_SmHh_functional/AletheaDSmHhFunctionalEligibility.lean"
+text = true
+
+[[input_file]]
+name = "aletheaBallotFiles2"
+path = "Distribution/examples/thesis_LaraSchmid_evoting/chapter3_Alethea/aletheaD_vot_SmHh/AletheaDVotingBallotOriginProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "AletheaBallotInputs"
+roots = ["Shared.Inputs.AletheaBallotInputs"]
+needs = ["aletheaBallotFiles1", "aletheaBallotFiles2"]
+
+[[input_file]]
+name = "aletheaEligibilityFiles1"
+path = "Distribution/examples/thesis_LaraSchmid_evoting/chapter3_Alethea/aletheaD_vot_ShHh/ThAletheaDVotShHhEligProofs.lean"
+text = true
+
+[[input_file]]
+name = "aletheaEligibilityFiles2"
+path = "Distribution/examples/thesis_LaraSchmid_evoting/chapter3_Alethea/aletheaD_vot_SmHh/ThAletheaDVotSmHhEligProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "AletheaEligibilityInputs"
+roots = ["Shared.Inputs.AletheaEligibilityInputs"]
+needs = ["aletheaEligibilityFiles1", "aletheaEligibilityFiles2"]
+
+[[input_file]]
+name = "aletheaVotingFiles1"
+path = "Distribution/examples/thesis_LaraSchmid_evoting/chapter3_Alethea/aletheaD_vot_SmHh/AletheaDVotingSmHhWitnessProofs.lean"
+text = true
+
+[[input_file]]
+name = "aletheaVotingFiles2"
+path = "Distribution/examples/thesis_LaraSchmid_evoting/chapter3_Alethea/alethea_vot_SmHh/AletheaVotingSmHhWitnessProofs.lean"
+text = true
+
+[[lean_lib]]
+name = "AletheaVotingProofInputs"
+roots = ["Shared.Inputs.AletheaVotingProofInputs"]
+needs = ["aletheaVotingFiles1", "aletheaVotingFiles2"]
+
+[[input_file]]
+name = "cardPINMode"
+path = "Distribution/examples/fm24_cardpayments/offlineAndOnlineAuthorized/models_n_proofs/C8_LocalAuth_CopyIAD_OnlinePIN_High/CardPINIssuerMode.lean"
+text = true
+
+[[lean_lib]]
+name = "CardPINProofInputs"
+roots = ["Shared.Inputs.CardPINProofInputs"]
+needs = ["cardPINMode"]
+
+[[input_dir]]
+name = "cardIssuerFiles"
+path = "Distribution/examples/fm24_cardpayments/Shared"
+text = true
+filter = { fileName = ["CardOnlineIssuerAuthorization.lean", "CardOnlineIssuerFlow.lean", "CardOnlineIssuerTerms.lean"] }
+
+[[lean_lib]]
+name = "CardIssuerProofInputs"
+roots = ["Shared.Inputs.CardIssuerProofInputs"]
+needs = ["cardIssuerFiles"]
+
+[[input_dir]]
+name = "ibsBPIBS0"
+path = "Distribution/examples/idbased/BP_IBS_0"
+text = true
+filter = { fileName = ["IdBasedIBS0AlivenessResponderProofs.lean", "IdBasedIBS0ExecutableProofs.lean", "IdBasedIBS0InitiatorProofs.lean", "IdBasedIBS0Origin.lean", "IdBasedIBS0RedirectProofs.lean", "IdBasedIBS0ResponderOrigin.lean", "IdBasedIBS0SecretSessions.lean", "IdBasedIBS0SessionSecrecyProofs.lean", "Theory.lean"] }
+
+[[input_dir]]
+name = "ibsBPIBS1"
+path = "Distribution/examples/idbased/BP_IBS_1"
+text = true
+filter = { fileName = ["IdBasedIBS0Steps.lean", "IdBasedIBS1AlivenessResponderProofs.lean", "IdBasedIBS1ExecutableProofs.lean", "IdBasedIBS1InitiatorProofs.lean", "IdBasedIBS1Origin.lean", "IdBasedIBS1RedirectProofs.lean", "IdBasedIBS1ResponderOrigin.lean", "IdBasedIBS1SecretSessions.lean", "IdBasedIBS1SessionSecrecyProofs.lean", "Theory.lean"] }
+
+[[input_dir]]
+name = "ibsBPIBS2"
+path = "Distribution/examples/idbased/BP_IBS_2"
+text = true
+filter = { fileName = ["IdBasedIBS2AlivenessInitiatorProofs.lean", "IdBasedIBS2AlivenessResponderProofs.lean", "IdBasedIBS2ExecutableProofs.lean", "IdBasedIBS2InitiatorOrigin.lean", "IdBasedIBS2Origin.lean", "IdBasedIBS2PeerProofs.lean", "IdBasedIBS2RedirectProofs.lean", "IdBasedIBS2ResponderOrigin.lean", "IdBasedIBS2SecretSessions.lean", "IdBasedIBS2SessionSecrecyProofs.lean", "Theory.lean"] }
+
+[[input_dir]]
+name = "ibsBPIBS3"
+path = "Distribution/examples/idbased/BP_IBS_3"
+text = true
+filter = { fileName = ["IdBasedIBS3AlivenessInitiatorProofs.lean", "IdBasedIBS3AlivenessResponderProofs.lean", "IdBasedIBS3EventOrder.lean", "IdBasedIBS3ExecutableProofs.lean", "IdBasedIBS3InitiatorAgreement.lean", "IdBasedIBS3InjectiveInitiatorProofs.lean", "IdBasedIBS3NoninjectiveInitiatorProofs.lean", "IdBasedIBS3Origin.lean", "IdBasedIBS3RedirectProofs.lean", "IdBasedIBS3ResponderOrigin.lean", "IdBasedIBS3SecretSessions.lean", "IdBasedIBS3SessionAgreement.lean", "IdBasedIBS3SessionSecrecyProofs.lean", "IdBasedIBS3WeakagreementInitiatorProofs.lean", "Theory.lean"] }
+
+[[input_dir]]
+name = "ibsBPIBS4"
+path = "Distribution/examples/idbased/BP_IBS_4"
+text = true
+filter = { fileName = ["IdBasedIBS4Actions.lean", "IdBasedIBS4Agreement.lean", "IdBasedIBS4AlivenessInitiatorProofs.lean", "IdBasedIBS4AlivenessResponderProofs.lean", "IdBasedIBS4CommitUniqueness.lean", "IdBasedIBS4EventOrder.lean", "IdBasedIBS4ExecutableProofs.lean", "IdBasedIBS4ExponentFlow.lean", "IdBasedIBS4ForwardSecrecy.lean", "IdBasedIBS4InitiatorAgreement.lean", "IdBasedIBS4InjectiveInitiatorProofs.lean", "IdBasedIBS4InjectiveResponderProofs.lean", "IdBasedIBS4KeyIndices.lean", "IdBasedIBS4NoninjectiveInitiatorProofs.lean", "IdBasedIBS4NoninjectiveResponderProofs.lean", "IdBasedIBS4Pairing.lean", "IdBasedIBS4RedirectProofs.lean", "IdBasedIBS4ResponderAgreement.lean", "IdBasedIBS4ResponderUniqueness.lean", "IdBasedIBS4ResponseShare.lean", "IdBasedIBS4SecrecyDegree.lean", "IdBasedIBS4SecretSessions.lean", "IdBasedIBS4SessionAgreement.lean", "IdBasedIBS4SessionSecrecyProofs.lean", "IdBasedIBS4Sessions.lean", "IdBasedIBS4StrongForwardSecrecyProofs.lean", "IdBasedIBS4WeakForwardSecrecyProofs.lean", "IdBasedIBS4WeakagreementInitiatorProofs.lean", "IdBasedIBS4WeakagreementResponderProofs.lean", "Theory.lean"] }
+
+[[input_dir]]
+name = "ibsShared"
+path = "Distribution/examples/idbased/Shared"
+text = true
+filter = { fileName = ["IdBasedIBS1InitiatorSteps.lean", "IdBasedIBS4Exponent.lean", "IdBasedIBS4Invariant.lean", "IdBasedIBS4Messages.lean", "IdBasedIBS4Notation.lean", "IdBasedIBS4Origin.lean", "IdBasedIBS4Preservation.lean", "IdBasedIBS4Protocol.lean", "IdBasedIBS4Signature.lean", "IdBasedIBSRedirectSteps.lean"] }
+
+[[input_dir]]
+name = "ibsbadIBSmodelingBPIBS4simplified"
+path = "Distribution/examples/idbased/badIBSmodeling_BPIBS_4_simplified"
+text = true
+filter = { fileName = ["IdBasedIBSSimplifiedAliveAttackProofs.lean", "IdBasedIBSSimplifiedAttackProofs.lean", "IdBasedIBSSimplifiedExecutableProofs.lean", "Theory.lean"] }
+
+[[input_dir]]
+name = "ibsBPIBS0fullwithoutsecrecy"
+path = "Distribution/examples/idbased/proofs/BP_IBS_0_full_without_secrecy"
+text = true
+filter = { fileName = ["IdBasedIBS0Presentation.lean"] }
+
+[[input_dir]]
+name = "ibsBPIBS2Full"
+path = "Distribution/examples/idbased/proofs/BP_IBS_2_Full"
+text = true
+filter = { fileName = ["IdBasedIBS2PeerSteps.lean"] }
+
+[[input_dir]]
+name = "ibsbadIBSmodelingAttackSecrecyBPIBS4simplified"
+path = "Distribution/examples/idbased/proofs/badIBSmodelingAttackSecrecy_BPIBS_4_simplified"
+text = true
+filter = { fileName = ["IdBasedIBSSimplifiedSteps.lean"] }
+
+[[lean_lib]]
+name = "IBSProofInputs"
+roots = ["Shared.Inputs.IBSProofInputs"]
+needs = ["ibsBPIBS0", "ibsBPIBS1", "ibsBPIBS2", "ibsBPIBS3", "ibsBPIBS4", "ibsShared", "ibsbadIBSmodelingBPIBS4simplified", "ibsBPIBS0fullwithoutsecrecy", "ibsBPIBS2Full", "ibsbadIBSmodelingAttackSecrecyBPIBS4simplified"]
+
+# Theories may declare the same namespace. Build each module independently.
+[[lean_lib]]
+name = "Distribution"
+globs = ["Distribution.+"]
+
+[[lean_lib]]
+name = "External"
+globs = ["External.+"]
+
+[[lean_lib]]
+name = "Generated"
+globs = ["Generated.+"]
+
+# Use Tests as a source directory to avoid DyLean’s Tests module root.
+[[lean_lib]]
+name = "Regression"
+srcDir = "Tests"
+globs = ["Regression.+"]
+
+[[lean_lib]]
+name = "Correspondence"
+srcDir = "Tests"
+globs = [
+  "Correspondence.Basic", "Correspondence.Convergent.*",
+  "Correspondence.DH.*", "Correspondence.Diff.*",
+  "Correspondence.Multiset.*", "Correspondence.Nat.*",
+  "Correspondence.Subterm.*", "Correspondence.AC.+"
+]
+
+# The sample includes optional external models.
+[[lean_lib]]
+name = "CorrespondenceSample"
+srcDir = "Tests"
+roots = ["Correspondence.Sample"]
+globs = ["Correspondence.Sample.+"]
 
 [[lean_lib]]
 name = "TamarinProofs"
+leanOptions = { autoImplicit = false }
 globs = ["TamarinProofs.+"]
