@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.thesis_SvenHammann_POIDC.Pairwise_POIDC_H
+import Distribution.examples.thesis_SvenHammann_POIDC.Pairwise_POIDC_H.ReplayModel
 import TamarinDyLean.ProtocolProofs.QuotientApplication
 import TamarinDyLean.ProtocolProofs.AllocationConclusion
 import TamarinDyLean.ProtocolProofs.EquationModel

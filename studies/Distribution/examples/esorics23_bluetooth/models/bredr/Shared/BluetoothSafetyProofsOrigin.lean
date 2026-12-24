@@ -1,7 +1,7 @@
 import Distribution.examples.esorics23_bluetooth.models.bredr.Shared.BluetoothSafetyProofsContents
 import Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecNCSecNC.BluetoothBredrSecNCSecNCNumericProofs
-import TamarinCorpus.examples.esorics23_bluetooth.models.bredr_SecOOBiSecOOBo
-import TamarinCorpus.examples.esorics23_bluetooth.models.bredr_SecOOBoSecOOBi
+import Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBiSecOOBo.ReplayModel
+import Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBoSecOOBi.ReplayModel
 
 /-! A protected HMAC or ciphertext received by a participant must
 originate at a protocol output. This argument uses the entire deduction

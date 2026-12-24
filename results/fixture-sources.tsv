@@ -1,5 +1,5 @@
 # The source of the theory in each archived module of the named proof interface (results/proof-fixtures.tsv): a theory
-# module of a test library. (The theory modules of the replay, TamarinCorpus/, are generated from the source and need no row.) Recorded on 2026-12-04, when
+# module of a study. (ReplayModel.lean files are generated from the source and need no row.) Recorded on 2026-12-04, when
 # the converter that wrote these theories was removed (D397): each text was the converter's output for the source then
 # (up to comments and whitespace, and the two lines of Tamarin's build in a translation of a SAPIC theory). The
 # archive pins the modules' texts, and each row the SHA-256 of its source: a row counts while both are unchanged.

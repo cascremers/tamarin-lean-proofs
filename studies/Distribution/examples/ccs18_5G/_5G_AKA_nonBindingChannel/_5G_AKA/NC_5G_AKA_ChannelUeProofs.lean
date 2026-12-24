@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA
+import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA.ReplayModel
 import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA.NC_5G_AKA_ChannelHssProofs
 
 namespace «5G_aka».Replay

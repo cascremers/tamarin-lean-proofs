@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.sapic.export.States.scytl_voting_system
+import Distribution.examples.sapic.export.States.scytl_voting_system.ReplayModel
 import TamarinDyLean.ProtocolProofs.LinearStages
 import TamarinDyLean.ProtocolProofs.StateProvenance
 import TamarinDyLean.ProtocolProofs.UniqueProducer

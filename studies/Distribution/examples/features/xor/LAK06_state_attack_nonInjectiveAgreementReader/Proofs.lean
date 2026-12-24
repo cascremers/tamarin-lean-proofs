@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.features.xor.LAK06_state_attack_nonInjectiveAgreementReader
+import Distribution.examples.features.xor.LAK06_state_attack_nonInjectiveAgreementReader.ReplayModel
 import TamarinDyLean.Replay.Semantics
 import Distribution.Shared.Csf18XorLak06StateSteps
 

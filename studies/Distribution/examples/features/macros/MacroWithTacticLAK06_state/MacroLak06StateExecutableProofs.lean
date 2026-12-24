@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.features.macros.MacroWithTacticLAK06_state
+import Distribution.examples.features.macros.MacroWithTacticLAK06_state.ReplayModel
 import TamarinDyLean.Replay.Semantics
 import Distribution.Shared.Csf18XorLak06StateSteps
 

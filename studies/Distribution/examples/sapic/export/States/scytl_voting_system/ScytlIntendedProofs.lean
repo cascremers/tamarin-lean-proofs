@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.sapic.export.States.scytl_voting_system
+import Distribution.examples.sapic.export.States.scytl_voting_system.ReplayModel
 import Distribution.examples.sapic.export.States.scytl_voting_system.ScytlCorrectness
 
 namespace Scytl_Voting_System

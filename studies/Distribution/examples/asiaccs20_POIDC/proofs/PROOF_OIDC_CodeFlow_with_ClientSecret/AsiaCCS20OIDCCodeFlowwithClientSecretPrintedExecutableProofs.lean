@@ -9,7 +9,7 @@ namespace OIDC_CodeFlow_with_ClientSecret.Replay
 open DY Tamarin
 
 -- Re-elaborate the original witness against the printed theory.
-run_cmd ReplaySteps.elaborate (include_str "../../../../../TamarinReplay/examples/asiaccs20_POIDC/OIDC_CodeFlow_with_ClientSecret/executable.lean")
+run_cmd ReplaySteps.elaborate (include_str "../../OIDC_CodeFlow_with_ClientSecret/Replay/executable.lean")
 
 #tamarin_model_correspondence
 

@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA
+import Distribution.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA.ReplayModel
 import Distribution.examples.ccs18_5G.Shared.CounterOrder
 
 namespace «5G_aka»

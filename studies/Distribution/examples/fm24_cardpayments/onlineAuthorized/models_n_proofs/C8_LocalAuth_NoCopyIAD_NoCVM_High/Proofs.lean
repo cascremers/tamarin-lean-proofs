@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_LocalAuth_NoCopyIAD_NoCVM_High
+import Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_LocalAuth_NoCopyIAD_NoCVM_High.ReplayModel
 import Distribution.examples.fm24_cardpayments.Shared.CardIncompatibility
 
 set_option tamarin.corpusLemmas true

@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.features.auto_sources.spore.WooLam_Pi_f
+import Distribution.examples.features.auto_sources.spore.WooLam_Pi_f.ReplayModel
 import Distribution.examples.features.auto_sources.spore.WooLam_Pi_f.WooLamPiIff
 import Distribution.examples.features.auto_sources.spore.WooLam_Pi_f.WooLamPiResponderAgreementOrigin
 import Tamarin.Proofs.Restrictions

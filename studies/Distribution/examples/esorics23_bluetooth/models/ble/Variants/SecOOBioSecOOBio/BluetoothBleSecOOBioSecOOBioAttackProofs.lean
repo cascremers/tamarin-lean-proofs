@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.esorics23_bluetooth.models.ble_SecOOBioSecOOBio
+import Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBioSecOOBio.ReplayModel
 import TamarinDyLean.Replay.Semantics
 
 /-! Attack trace for BLE SecOOBioSecOOBio: KNOB keysize downgrade on pairing announcements refutes auth_init and auth_resp simultaneously. -/

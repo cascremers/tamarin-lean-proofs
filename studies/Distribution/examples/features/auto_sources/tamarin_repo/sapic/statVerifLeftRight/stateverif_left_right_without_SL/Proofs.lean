@@ -1,5 +1,5 @@
 import TamarinDyLean.ProtocolProofs.GroundBindings
-import TamarinCorpus.examples.features.auto_sources.tamarin_repo.sapic.statVerifLeftRight.stateverif_left_right_without_SL
+import Distribution.examples.features.auto_sources.tamarin_repo.sapic.statVerifLeftRight.stateverif_left_right_without_SL.ReplayModel
 import TamarinDyLean.ProtocolProofs.StateProvenance
 import TamarinDyLean.ProtocolProofs.LinearStages
 import TamarinDyLean.ProtocolProofs.AllocationConclusion

@@ -1,5 +1,5 @@
 import Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN.DaaQuoteBsnVerification
-import TamarinCorpus.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN
+import Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN.ReplayModel
 
 namespace TPM_DAA_JoinQuote_with_fix_BSN.QuoteSecurity
 open Tamarin.Semantics JoinAlgebra

@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.thesis_SvenHammann_POIDC.OIDC_CodeFlow_no_ClientSecret
+import Distribution.examples.thesis_SvenHammann_POIDC.OIDC_CodeFlow_no_ClientSecret.ReplayModel
 import Distribution.Shared.CodeFlowProofCommands
 
 run_cmd CodeFlowProofCommands.check false true

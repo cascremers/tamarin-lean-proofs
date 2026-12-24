@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.esorics23_bluetooth.models.bredr_LegPINoLegPINio
+import Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINoLegPINio.ReplayModel
 import TamarinDyLean.Replay.Semantics
 
 /-! Attack trace for BR/EDR LegPINoLegPINio: XOR reflection + Oracle_pin PIN recovery refutes auth_init, auth_resp, weaksecret_init, weaksecret_resp, and double_impersonation simultaneously. -/

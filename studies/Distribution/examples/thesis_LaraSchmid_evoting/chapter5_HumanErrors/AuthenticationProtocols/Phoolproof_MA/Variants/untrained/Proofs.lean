@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Phoolproof_MA_untrained
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Phoolproof_MA.Variants.untrained.ReplayModel
 import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Phoolproof_MA.Shared.PhoolproofSentMessage
 import Tamarin.Proofs.Restrictions
 

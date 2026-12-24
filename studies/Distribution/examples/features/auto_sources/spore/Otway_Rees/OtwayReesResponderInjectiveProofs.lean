@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.features.auto_sources.spore.Otway_Rees
+import Distribution.examples.features.auto_sources.spore.Otway_Rees.ReplayModel
 import Distribution.examples.features.auto_sources.spore.Otway_Rees.OtwayReesIff
 import Distribution.examples.features.auto_sources.spore.Otway_Rees.OtwayReesResponderInjectiveOrigin
 import Tamarin.Proofs.Restrictions

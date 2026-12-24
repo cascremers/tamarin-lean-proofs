@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.features.auto_sources.spore.Wide_Mouthed_Frog
+import Distribution.examples.features.auto_sources.spore.Wide_Mouthed_Frog.ReplayModel
 import Distribution.examples.features.auto_sources.spore.Wide_Mouthed_Frog.WideMouthedFrogIff
 import Distribution.examples.features.auto_sources.spore.Wide_Mouthed_Frog.WideMouthedFrogSecrecyOrigin
 import Tamarin.Proofs.Restrictions

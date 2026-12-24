@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.thesis_SvenHammann_POIDC.Pairwise_POIDC_enc_A
+import Distribution.examples.thesis_SvenHammann_POIDC.Pairwise_POIDC_enc_A.ReplayModel
 import Distribution.Shared.PairwiseLoginProofCommands
 
 run_cmd PairwiseLoginProofCommands.check false false true

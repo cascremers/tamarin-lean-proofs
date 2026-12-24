@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.esorics23_bluetooth.models.ble_SecOOBiSecOOBo
+import Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBiSecOOBo.ReplayModel
 import Distribution.examples.esorics23_bluetooth.models.ble.Shared.BluetoothSafetyProofsOOBBle
 
 namespace BluetoothLowEnergyPairing_SecOOBiSecOOBo

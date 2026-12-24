@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.features.auto_sources.spore.Denning_Sacco_SK_Lowe
+import Distribution.examples.features.auto_sources.spore.Denning_Sacco_SK_Lowe.ReplayModel
 import Distribution.examples.features.auto_sources.spore.Denning_Sacco_SK_Lowe.DenningSaccoLoweAuthenticationIff
 import Distribution.examples.features.auto_sources.spore.Denning_Sacco_SK_Lowe.DenningSaccoLoweInitiatorOrigin
 import Tamarin.Proofs.Restrictions

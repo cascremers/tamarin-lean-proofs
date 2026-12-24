@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.esorics23_bluetooth.models.ble_SecNCSecNC
+import Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecNCSecNC.ReplayModel
 import Distribution.examples.esorics23_bluetooth.models.Shared.BluetoothSafetyProofsNumeric
 import Distribution.examples.esorics23_bluetooth.models.ble.Shared.BluetoothSafetyProofsOOBBle
 

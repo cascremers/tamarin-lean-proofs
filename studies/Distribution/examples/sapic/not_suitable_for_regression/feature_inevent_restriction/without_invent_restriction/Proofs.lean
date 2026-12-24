@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.sapic.not_suitable_for_regression.feature_inevent_restriction.without_invent_restriction
+import Distribution.examples.sapic.not_suitable_for_regression.feature_inevent_restriction.without_invent_restriction.ReplayModel
 import TamarinDyLean.ProtocolProofs.ActionOrigin
 import TamarinDyLean.ProtocolProofs.GroundBindings
 

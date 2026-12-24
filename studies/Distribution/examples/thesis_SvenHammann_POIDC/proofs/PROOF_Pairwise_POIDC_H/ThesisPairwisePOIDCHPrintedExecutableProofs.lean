@@ -9,7 +9,7 @@ namespace Pairwise_POIDC_H.Replay
 open DY Tamarin
 
 -- Re-elaborate the original witness against the printed theory.
-run_cmd ReplaySteps.elaborate (include_str "../../../../../TamarinReplay/examples/thesis_SvenHammann_POIDC/Pairwise_POIDC_H/executable.lean")
+run_cmd ReplaySteps.elaborate (include_str "../../Pairwise_POIDC_H/Replay/executable.lean")
 
 #tamarin_model_correspondence
 

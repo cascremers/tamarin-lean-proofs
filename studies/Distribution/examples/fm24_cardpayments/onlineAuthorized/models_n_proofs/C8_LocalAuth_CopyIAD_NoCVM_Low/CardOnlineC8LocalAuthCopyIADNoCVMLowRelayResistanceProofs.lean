@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_LocalAuth_CopyIAD_NoCVM_Low
+import Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_LocalAuth_CopyIAD_NoCVM_Low.ReplayModel
 import Distribution.examples.fm24_cardpayments.Shared.CardRelayPhases
 
 namespace C8_LocalAuth_CopyIAD_NoCVM_Low

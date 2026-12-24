@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.sapic.manual_proofs.encWrapDecUnwrap.no_key_is_wrap_dec_manual_part
+import Distribution.examples.sapic.manual_proofs.encWrapDecUnwrap.no_key_is_wrap_dec_manual_part.ReplayModel
 import TamarinDyLean.ProtocolProofs.ExecutionInvariant
 import TamarinDyLean.ProtocolProofs.IndexedBudget
 import TamarinDyLean.ProtocolProofs.EquationModel

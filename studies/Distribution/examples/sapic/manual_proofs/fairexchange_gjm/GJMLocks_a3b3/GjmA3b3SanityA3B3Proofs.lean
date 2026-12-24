@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_a3b3
+import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_a3b3.ReplayModel
 
 set_option tamarin.corpusLemmas true
 

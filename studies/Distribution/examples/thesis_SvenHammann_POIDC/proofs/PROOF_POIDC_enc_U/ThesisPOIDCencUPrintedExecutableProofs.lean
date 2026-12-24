@@ -9,7 +9,7 @@ namespace POIDC_enc_U.Replay
 open DY Tamarin
 
 -- Re-elaborate the original witness against the printed theory.
-run_cmd ReplaySteps.elaborate (include_str "../../../../../TamarinReplay/examples/thesis_SvenHammann_POIDC/POIDC_enc_U/executable.lean")
+run_cmd ReplaySteps.elaborate (include_str "../../POIDC_enc_U/Replay/executable.lean")
 
 #tamarin_model_correspondence
 

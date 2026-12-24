@@ -1,5 +1,5 @@
-import TamarinCorpus.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN
-import TamarinReplay.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN.oracle_correctness_join_only
+import Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN.ReplayModel
+import Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN.Replay.oracle_correctness_join_only
 
 namespace TPM_DAA_JoinQuote_with_fix_BSN.Replay.Quote
 open DY Tamarin

@@ -1,5 +1,5 @@
 namespace OtwayReesInputs
 
-def theoryText : String := include_str "../../TamarinCorpus/examples/features/auto_sources/spore/Otway_Rees.lean"
+def theoryText : String := include_str "../../Distribution/examples/features/auto_sources/spore/Otway_Rees/ReplayModel.lean"
 
 end OtwayReesInputs

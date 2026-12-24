@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.thesis_SvenHammann_POIDC.Pairwise_POIDC_H
+import Distribution.examples.thesis_SvenHammann_POIDC.Pairwise_POIDC_H.ReplayModel
 import Distribution.examples.thesis_SvenHammann_POIDC.Pairwise_POIDC_H.PairwiseLoginInvariant
 
 namespace Pairwise_POIDC_H.Login

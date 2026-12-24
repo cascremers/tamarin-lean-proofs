@@ -1,5 +1,5 @@
 import Distribution.examples.esorics23_bluetooth.models.Shared.BluetoothSafetyProofsOOB
-import TamarinCorpus.examples.esorics23_bluetooth.models.ble_SecOOBioSecOOBio
+import Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBioSecOOBio.ReplayModel
 
 /-! The secure out-of-band rules share a fixed order. Only the two
 mode selections and their two corresponding local transitions vary.

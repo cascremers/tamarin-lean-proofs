@@ -2,7 +2,6 @@
 import csv
 import hashlib
 from pathlib import Path
-import re
 import sys
 
 from fetch_models import manifest
@@ -69,23 +68,25 @@ def check_index(missing):
 
 
 def check_replays(index, missing):
+    inventory = {p for group in ("Distribution", "External")
+                 for p in (STUDIES / group).glob("**/Replay/*.lean")}
     seen = set()
     for theory, lemma, status, _, *hashes in records("replay.tsv"):
         if status != "proven":
             continue
         key = theory, lemma
         path = ROOT / index[key]["implementation"]
-        require(path not in seen and path.is_relative_to(STUDIES / "TamarinReplay"), f"unexpected replay {path}")
+        require(path in inventory and path not in seen, f"unexpected replay {path}")
         seen.add(path)
         # The replay digest covers the imported theory first, then the proof text.
         text = path.read_bytes()
-        match = re.search(rb"^import TamarinCorpus\.([A-Za-z0-9_.]+)$", text, re.MULTILINE)
-        require(match, f"no theory import in {path}")
-        model = STUDIES / "TamarinCorpus" / (match[1].decode().replace(".", "/") + ".lean")
+        model = path.parent.parent / "ReplayModel.lean"
+        module = ".".join(model.relative_to(STUDIES).with_suffix("").parts)
+        require(f"import {module}".encode() in text.splitlines(), f"wrong theory import in {path}")
         model_hash = missing.get(model.relative_to(ROOT).as_posix()) or digest(model)
         actual = hashlib.sha256(model_hash.encode() + b"\n" + text).hexdigest()
         require(hashes == [actual], f"replay or model changed for {key}")
-    require(seen and seen == set((STUDIES / "TamarinReplay").rglob("*.lean")), "replay inventory differs")
+    require(seen and seen == inventory, "replay inventory differs")
     print(f"Verified {len(seen)} replay digests")
 
 

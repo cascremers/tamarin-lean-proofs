@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN
+import Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.ReplayModel
 import Distribution.examples.asiaccs20_eccDAA.Shared.DaaJoinAgreementCommands
 import TamarinDyLean.Equations.ConfluenceCheck
 import TamarinDyLean.ProtocolProofs.EquationModel

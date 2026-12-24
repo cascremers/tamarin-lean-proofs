@@ -1,5 +1,5 @@
-import TamarinCorpus.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA
-import TamarinReplay.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA.weakagreement_seaf_hss_noAsyKeyRev_noSupiRev_noSqnRev_noKeyRev
+import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA.ReplayModel
+import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA.Replay.weakagreement_seaf_hss_noAsyKeyRev_noSupiRev_noSqnRev_noKeyRev
 
 namespace «5G_aka».Replay
 open DY Tamarin

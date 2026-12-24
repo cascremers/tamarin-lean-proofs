@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.sp14.STR_signed_executable_secure
+import Distribution.examples.sp14.STR_signed.Variants.executable_secure.ReplayModel
 
 set_option tamarin.corpusLemmas true
 set_option tamarin.flags "executable,secure"

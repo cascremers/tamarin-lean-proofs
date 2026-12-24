@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.accountability.masters_thesis_morio.CentralizedMonitor
+import Distribution.examples.accountability.masters_thesis_morio.CentralizedMonitor.ReplayModel
 import TamarinDyLean.ProtocolProofs.ActionArguments
 import TamarinDyLean.ProtocolProofs.EquationModel
 open Tamarin.Semantics

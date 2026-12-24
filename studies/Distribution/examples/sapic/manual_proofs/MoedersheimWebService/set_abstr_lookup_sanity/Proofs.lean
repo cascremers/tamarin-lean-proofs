@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.sapic.manual_proofs.MoedersheimWebService.set_abstr_lookup_sanity
+import Distribution.examples.sapic.manual_proofs.MoedersheimWebService.set_abstr_lookup_sanity.ReplayModel
 import TamarinDyLean.ProtocolProofs.StateProvenance
 import TamarinDyLean.ProtocolProofs.AllocationConclusion
 import TamarinDyLean.ProtocolProofs.ExposureFlow

@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.loops.TESLA_Scheme2_lossless
+import Distribution.examples.loops.TESLA_Scheme2_lossless.ReplayModel
 import Distribution.examples.loops.TESLA_Scheme2_lossless.TeslaLosslessPackets
 
 namespace TESLA_Scheme2_lossless.Auth

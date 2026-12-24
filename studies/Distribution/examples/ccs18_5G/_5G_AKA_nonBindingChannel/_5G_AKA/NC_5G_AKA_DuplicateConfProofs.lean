@@ -1,5 +1,5 @@
-import TamarinCorpus.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA
-import TamarinReplay.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA.executability_keyConf_honest
+import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA.ReplayModel
+import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA.Replay.executability_keyConf_honest
 import Distribution.examples.ccs18_5G.Shared.AkaDuplicate
 
 namespace «5G_aka».Replay

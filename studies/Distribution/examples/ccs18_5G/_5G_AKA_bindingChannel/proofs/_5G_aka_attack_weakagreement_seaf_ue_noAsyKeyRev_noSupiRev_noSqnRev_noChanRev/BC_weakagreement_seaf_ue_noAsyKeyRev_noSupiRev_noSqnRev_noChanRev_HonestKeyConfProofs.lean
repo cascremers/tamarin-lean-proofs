@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.ccs18_5G._5G_AKA_bindingChannel.proofs._5G_aka_attack_weakagreement_seaf_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev
+import Distribution.examples.ccs18_5G._5G_AKA_bindingChannel.proofs._5G_aka_attack_weakagreement_seaf_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev.ReplayModel
 import Distribution.examples.ccs18_5G.Shared.AkaTrace
 
 namespace «5G_aka».Replay

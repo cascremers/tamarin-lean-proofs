@@ -1,5 +1,5 @@
-import TamarinCorpus.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA_fix
-import TamarinReplay.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA_fix.executability_keyConf_honest
+import Distribution.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA_fix.ReplayModel
+import Distribution.examples.ccs18_5G._5G_AKA_bindingChannel._5G_AKA_fix.Replay.executability_keyConf_honest
 
 namespace «5G_aka_fix».Replay
 open DY Tamarin

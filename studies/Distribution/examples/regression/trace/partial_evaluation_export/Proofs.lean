@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.regression.trace.partial_evaluation_export
+import Distribution.examples.regression.trace.partial_evaluation_export.ReplayModel
 import TamarinDyLean.Cert.ActionOrigin
 import TamarinDyLean.Replay.Kernel
 

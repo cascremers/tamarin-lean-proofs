@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.sp14.STR_executable2_executable3_executable4_executable5_secure
+import Distribution.examples.sp14.STR.Variants.executable2_executable3_executable4_executable5_secure.ReplayModel
 import Distribution.examples.sp14.STR.Variants.executable2_executable3_executable4_executable5_secure.StrBounds
 
 set_option tamarin.corpusLemmas true

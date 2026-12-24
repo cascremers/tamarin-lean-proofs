@@ -1,6 +1,6 @@
 /- The extra Unbound rule only outputs a message. The origin of Seen still
    runs through the two let steps and a lookup constrained by set_in. -/
-import TamarinCorpus.examples.regression.trace.sapic_lookup_destructor_progress_UNBOUND
+import Distribution.examples.regression.trace.sapic_lookup_destructor_progress.Variants.UNBOUND.ReplayModel
 import TamarinDyLean.DyLeanProof
 import TamarinDyLean.Traces.Origin
 

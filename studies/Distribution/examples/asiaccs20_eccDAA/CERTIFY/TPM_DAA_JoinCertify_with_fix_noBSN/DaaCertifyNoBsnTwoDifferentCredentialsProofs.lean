@@ -1,5 +1,5 @@
-import TamarinCorpus.examples.asiaccs20_eccDAA.CERTIFY.TPM_DAA_JoinCertify_with_fix_noBSN
-import TamarinReplay.examples.asiaccs20_eccDAA.CERTIFY.TPM_DAA_JoinCertify_with_fix_noBSN.oracle_correctness_no_verify
+import Distribution.examples.asiaccs20_eccDAA.CERTIFY.TPM_DAA_JoinCertify_with_fix_noBSN.ReplayModel
+import Distribution.examples.asiaccs20_eccDAA.CERTIFY.TPM_DAA_JoinCertify_with_fix_noBSN.Replay.oracle_correctness_no_verify
 
 namespace TPM_DAA_JoinCertify_with_fix_noBSN.Replay.DifferentCredentials
 open DY Tamarin

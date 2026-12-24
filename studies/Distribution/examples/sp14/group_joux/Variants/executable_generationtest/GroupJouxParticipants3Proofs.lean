@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.sp14.group_joux_executable_generationtest
+import Distribution.examples.sp14.group_joux.Variants.executable_generationtest.ReplayModel
 
 set_option tamarin.corpusLemmas true
 set_option tamarin.flags "executable,generationtest"

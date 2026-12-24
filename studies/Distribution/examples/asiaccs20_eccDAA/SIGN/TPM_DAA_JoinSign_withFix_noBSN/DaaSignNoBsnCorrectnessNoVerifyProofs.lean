@@ -1,5 +1,5 @@
-import TamarinCorpus.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN
-import TamarinReplay.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.oracle_correctness_join_only
+import Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.ReplayModel
+import Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.Replay.oracle_correctness_join_only
 
 namespace TPM_DAA_JoinSign_withFix_NoBSN.Replay.Signing
 open DY Tamarin

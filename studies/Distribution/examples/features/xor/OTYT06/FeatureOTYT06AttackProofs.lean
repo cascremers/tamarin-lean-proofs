@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.features.xor.OTYT06
+import Distribution.examples.features.xor.OTYT06.ReplayModel
 import TamarinDyLean.Replay.Semantics
 
 set_option tamarin.corpusLemmas true

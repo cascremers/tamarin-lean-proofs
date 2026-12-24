@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs._5G_aka_attack_secrecy_seaf_supi_noChanRevAtAll_noSupiRev_noKeyRev_noSqnRev
+import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs._5G_aka_attack_secrecy_seaf_supi_noChanRevAtAll_noSupiRev_noKeyRev_noSqnRev.ReplayModel
 import Distribution.examples.ccs18_5G.Shared.CounterOrder
 
 namespace «5G_aka»

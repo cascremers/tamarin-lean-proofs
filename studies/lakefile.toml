@@ -74,7 +74,7 @@ needs = ["daaIssuerPresenceProofs1", "daaIssuerPresenceProofs2", "daaIssuerPrese
 
 [[input_file]]
 name = "phoolproofMessageTheory"
-path = "TamarinCorpus/examples/thesis_LaraSchmid_evoting/chapter5_HumanErrors/AuthenticationProtocols/Phoolproof_MA.lean"
+path = "Distribution/examples/thesis_LaraSchmid_evoting/chapter5_HumanErrors/AuthenticationProtocols/Phoolproof_MA/ReplayModel.lean"
 text = true
 
 [[input_file]]
@@ -124,7 +124,7 @@ needs = ["spliceResponderProof"]
 
 [[input_file]]
 name = "wooLamTheory"
-path = "TamarinCorpus/examples/features/auto_sources/spore/WooLam_Pi_f.lean"
+path = "Distribution/examples/features/auto_sources/spore/WooLam_Pi_f/ReplayModel.lean"
 text = true
 
 [[lean_lib]]
@@ -134,7 +134,7 @@ needs = ["wooLamTheory"]
 
 [[input_file]]
 name = "otwayReesTheory"
-path = "TamarinCorpus/examples/features/auto_sources/spore/Otway_Rees.lean"
+path = "Distribution/examples/features/auto_sources/spore/Otway_Rees/ReplayModel.lean"
 text = true
 
 [[lean_lib]]
@@ -164,7 +164,7 @@ needs = ["frogInvariant"]
 
 [[input_file]]
 name = "frogTheory"
-path = "TamarinCorpus/examples/features/auto_sources/spore/Wide_Mouthed_Frog.lean"
+path = "Distribution/examples/features/auto_sources/spore/Wide_Mouthed_Frog/ReplayModel.lean"
 text = true
 
 [[lean_lib]]
@@ -219,7 +219,7 @@ needs = ["yahalomSessionProof"]
 
 [[input_file]]
 name = "yahalomBanTheory"
-path = "TamarinCorpus/examples/features/auto_sources/spore/Yahalom_BAN.lean"
+path = "Distribution/examples/features/auto_sources/spore/Yahalom_BAN/ReplayModel.lean"
 text = true
 
 [[lean_lib]]
@@ -229,7 +229,7 @@ needs = ["yahalomBanTheory"]
 
 [[input_file]]
 name = "denningSaccoTheory"
-path = "TamarinCorpus/examples/features/auto_sources/spore/Denning_Sacco_SK.lean"
+path = "Distribution/examples/features/auto_sources/spore/Denning_Sacco_SK/ReplayModel.lean"
 text = true
 
 [[lean_lib]]
@@ -239,7 +239,7 @@ needs = ["denningSaccoTheory"]
 
 [[input_file]]
 name = "denningSaccoLoweTheory"
-path = "TamarinCorpus/examples/features/auto_sources/spore/Denning_Sacco_SK_Lowe.lean"
+path = "Distribution/examples/features/auto_sources/spore/Denning_Sacco_SK_Lowe/ReplayModel.lean"
 text = true
 
 [[input_file]]
@@ -264,7 +264,7 @@ needs = ["andrewRpcSecrecyProof"]
 
 [[input_file]]
 name = "chaumMintingTheory"
-path = "TamarinCorpus/examples/features/xor/chaum_offline_anonymity.lean"
+path = "Distribution/examples/features/xor/chaum_offline_anonymity/ReplayModel.lean"
 text = true
 
 [[input_file]]
@@ -284,7 +284,7 @@ needs = ["chaumMintingTheory", "chaumMintingProof", "chaumUserXorTheory"]
 
 [[input_file]]
 name = "daaGroupVerificationCertificate"
-path = "TamarinReplay/examples/eurosp19_eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY_analysed/functional_correctness_group_verification.lean"
+path = "Distribution/examples/eurosp19_eccDAA/analysed/ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY_analysed/Replay/functional_correctness_group_verification.lean"
 text = true
 
 [[lean_lib]]
@@ -841,14 +841,6 @@ globs = ["Distribution.+"]
 [[lean_lib]]
 name = "External"
 globs = ["External.+"]
-
-[[lean_lib]]
-name = "TamarinCorpus"
-globs = ["TamarinCorpus.+"]
-
-[[lean_lib]]
-name = "TamarinReplay"
-globs = ["TamarinReplay.+"]
 
 [[lean_lib]]
 name = "TamarinSemanticsHolds"

@@ -36,13 +36,14 @@ The [HPagree study](Distribution/examples/thesis_LaraSchmid_evoting/chapter5_Hum
 
 The [5G AKA studies](Distribution/examples/ccs18_5G/) use `Shared/` directories for proofs reused by several printed copies of the same theory.
 
+Each replay imports its study’s `ReplayModel.lean`. For example, the [tutorial replay](Distribution/examples/Tutorial/Replay/Client_session_key_honest_setup.lean) checks a trace against the [corresponding model](Distribution/examples/Tutorial/ReplayModel.lean). Some direct proofs also use these models.
+
 ## Directory guide
 
 | Modules | Purpose |
 | --- | --- |
 | [`Distribution/`](Distribution/) | Theories grouped by source path. Compare the [DH](Distribution/examples/ake/dh/NAXOS_eCK/Proofs.lean) and [CSF12](Distribution/examples/csf12/NAXOS_eCK/Proofs.lean) NAXOS proofs. Lake builds each module independently so both theories can retain their original namespace. |
 | [`External`](External/) | Models and proofs for the [external case studies](../corpus/external/). |
-| [`TamarinCorpus`](TamarinCorpus/) and [`TamarinReplay`](TamarinReplay/) | Each replay imports the Lean representation of its theory from `TamarinCorpus`. The replay module records the trace and checks it in Lean. |
 | [`TamarinSemanticsHolds`](TamarinSemanticsHolds/) | Generated modules that express proof results in Tamarin’s trace semantics, as in the tutorial above. |
 | [`Tests/Correspondence`](Tests/Correspondence/) | Separate checks of the correspondence between the two formulations for [selected theories](Tests/Correspondence/Sample/modules.tsv). |
 

@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.asiaccs20_POIDC.POIDC_pairwise
+import Distribution.examples.asiaccs20_POIDC.POIDC_pairwise.ReplayModel
 import Distribution.Shared.PairwiseLoginProofCommands
 
 run_cmd PairwiseLoginProofCommands.check false true

@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.features.xor.LAK06_state_proof_executability
+import Distribution.examples.features.xor.LAK06_state_proof_executability.ReplayModel
 import TamarinDyLean.Replay.Semantics
 import Distribution.Shared.Csf18XorLak06StateSteps
 

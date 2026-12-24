@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.jcs19_xor.LAK06_state_proof_secrecy
+import Distribution.examples.jcs19_xor.LAK06_state_proof_secrecy.ReplayModel
 import TamarinDyLean.Replay.Semantics
 import Distribution.Shared.Csf18XorLak06StateSteps
 

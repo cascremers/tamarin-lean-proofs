@@ -9,7 +9,7 @@ namespace secrecy_2_IK.Replay
 open DY Tamarin
 
 -- Re-elaborate the original witness against the printed theory.
-run_cmd ReplaySteps.elaborate (include_str "../../../../../TamarinReplay/examples/features/noise/secrecy_2_IK/executabilityPassiveAdv.lean")
+run_cmd ReplaySteps.elaborate (include_str "../secrecy_2_IK/Replay/executabilityPassiveAdv.lean")
 
 #tamarin_model_correspondence
 

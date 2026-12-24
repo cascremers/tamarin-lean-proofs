@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.esorics23_bluetooth.models.bredr_SecJWSecJW
+import Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecJWSecJW.ReplayModel
 import TamarinDyLean.Replay.Semantics
 
 /-! Attack trace for BR/EDR SecJWSecJW: MitM with generator public key refutes auth_init, auth_resp, weaksecret_init, weaksecret_resp, and double_impersonation simultaneously. -/

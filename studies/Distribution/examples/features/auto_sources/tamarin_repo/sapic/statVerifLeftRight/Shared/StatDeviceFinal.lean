@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.features.auto_sources.tamarin_repo.sapic.statVerifLeftRight.stateverif_left_right
+import Distribution.examples.features.auto_sources.tamarin_repo.sapic.statVerifLeftRight.stateverif_left_right.ReplayModel
 import Distribution.examples.features.auto_sources.tamarin_repo.sapic.statVerifLeftRight.Shared.StatDeviceKnowledge
 import Distribution.examples.features.auto_sources.tamarin_repo.sapic.statVerifLeftRight.Shared.StatDeviceLocks
 

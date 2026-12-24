@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.features.noise.secrecy_2_IK
+import Distribution.examples.features.noise.secrecy_2_IK.ReplayModel
 import Distribution.examples.features.noise.Shared.NoiseIKResponderSecrecy
 
 namespace secrecy_2_IK

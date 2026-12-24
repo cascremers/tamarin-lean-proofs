@@ -1,5 +1,5 @@
-import TamarinCorpus.examples.jcs18.ESORICS_symmetric_only.dnp3_amoah_attack
-import TamarinReplay.examples.jcs18.ESORICS_symmetric_only.dnp3_amoah_attack.asdu_agreement_implies_mode_agreement
+import Distribution.examples.jcs18.ESORICS_symmetric_only.dnp3_amoah_attack.ReplayModel
+import Distribution.examples.jcs18.ESORICS_symmetric_only.dnp3_amoah_attack.Replay.asdu_agreement_implies_mode_agreement
 
 set_option tamarin.corpusLemmas true
 set_option maxRecDepth 8192

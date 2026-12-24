@@ -10,17 +10,17 @@ and its own formula there. No source model theorem is assumed.
 namespace AkaReplay
 open Lean Elab Command
 
-private def BHonestKeyConf : String := include_str "../../../../TamarinReplay/examples/ccs18_5G/_5G_AKA_bindingChannel/proofs/_5G_aka_attack_weakagreement_seaf_ue_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev/executability_keyConf_honest.lean"
-private def BSeafUeNoChan : String := include_str "../../../../TamarinReplay/examples/ccs18_5G/_5G_AKA_bindingChannel/proofs/_5G_aka_attack_weakagreement_seaf_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev/weakagreement_seaf_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev.lean"
-private def NHonestKeyConf : String := include_str "../../../../TamarinReplay/examples/ccs18_5G/_5G_AKA_nonBindingChannel/proofs/_5G_aka_attack_weakagreement_ue_seaf_noRev/executability_keyConf_honest.lean"
-private def NUeKseaf : String := include_str "../../../../TamarinReplay/examples/ccs18_5G/_5G_AKA_nonBindingChannel/proofs/_5G_aka_attack_secrecy_ue_kseaf_noChanRev_noSupiRev_noSqnRev_noAsyKeyRev/secrecy_ue_kseaf_noChanRev_noSupiRev_noSqnRev_noAsyKeyRev.lean"
-private def NHssUe : String := include_str "../../../../TamarinReplay/examples/ccs18_5G/_5G_AKA_nonBindingChannel/proofs/_5G_aka_attack_weakagreement_hss_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev/weakagreement_hss_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev.lean"
-private def NSeafUeNoChan : String := include_str "../../../../TamarinReplay/examples/ccs18_5G/_5G_AKA_nonBindingChannel/proofs/_5G_aka_attack_weakagreement_seaf_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev/weakagreement_seaf_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev.lean"
+private def BHonestKeyConf : String := include_str "../_5G_AKA_bindingChannel/proofs/_5G_aka_attack_weakagreement_seaf_ue_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev/Replay/executability_keyConf_honest.lean"
+private def BSeafUeNoChan : String := include_str "../_5G_AKA_bindingChannel/proofs/_5G_aka_attack_weakagreement_seaf_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev/Replay/weakagreement_seaf_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev.lean"
+private def NHonestKeyConf : String := include_str "../_5G_AKA_nonBindingChannel/proofs/_5G_aka_attack_weakagreement_ue_seaf_noRev/Replay/executability_keyConf_honest.lean"
+private def NUeKseaf : String := include_str "../_5G_AKA_nonBindingChannel/proofs/_5G_aka_attack_secrecy_ue_kseaf_noChanRev_noSupiRev_noSqnRev_noAsyKeyRev/Replay/secrecy_ue_kseaf_noChanRev_noSupiRev_noSqnRev_noAsyKeyRev.lean"
+private def NHssUe : String := include_str "../_5G_AKA_nonBindingChannel/proofs/_5G_aka_attack_weakagreement_hss_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev/Replay/weakagreement_hss_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev.lean"
+private def NSeafUeNoChan : String := include_str "../_5G_AKA_nonBindingChannel/proofs/_5G_aka_attack_weakagreement_seaf_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev/Replay/weakagreement_seaf_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev.lean"
 
-private def NSeafHssKeyConf : String := include_str "../../../../TamarinReplay/examples/ccs18_5G/_5G_AKA_nonBindingChannel/proofs/_5G_aka_attack_weakagreement_ue_seaf_noRev/weakagreement_seaf_hss_keyConf_noAsyKeyRev_noSupiRev_noSqnRev_noKeyRev.lean"
+private def NSeafHssKeyConf : String := include_str "../_5G_AKA_nonBindingChannel/proofs/_5G_aka_attack_weakagreement_ue_seaf_noRev/Replay/weakagreement_seaf_hss_keyConf_noAsyKeyRev_noSupiRev_noSqnRev_noKeyRev.lean"
 
-private def BFixHonestKeyConf : String := include_str "../../../../TamarinReplay/examples/ccs18_5G/_5G_AKA_bindingChannel/_5G_AKA_fix/executability_keyConf_honest.lean"
-private def NFixHonestKeyConf : String := include_str "../../../../TamarinReplay/examples/ccs18_5G/_5G_AKA_nonBindingChannel/_5G_AKA_fix/executability_keyConf_honest.lean"
+private def BFixHonestKeyConf : String := include_str "../_5G_AKA_bindingChannel/_5G_AKA_fix/Replay/executability_keyConf_honest.lean"
+private def NFixHonestKeyConf : String := include_str "../_5G_AKA_nonBindingChannel/_5G_AKA_fix/Replay/executability_keyConf_honest.lean"
 private def ADesync : String := include_str "../_5G_AKA_nonBindingChannel/_5G_AKA/AKADesyncProofs.lean"
 private def ABDesync : String := include_str "../_5G_AKA_bindingChannel/_5G_AKA/AKABindDesyncProofs.lean"
 private def AFDesync : String := include_str "../_5G_AKA_nonBindingChannel/_5G_AKA_fix/AKAFixDesyncProofs.lean"

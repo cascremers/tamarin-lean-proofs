@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.loops.Typing_and_Destructors
+import Distribution.examples.loops.Typing_and_Destructors.ReplayModel
 import TamarinDyLean.ProtocolProofs.ExecutionInvariant
 import TamarinDyLean.ProtocolProofs.SealedMessages
 

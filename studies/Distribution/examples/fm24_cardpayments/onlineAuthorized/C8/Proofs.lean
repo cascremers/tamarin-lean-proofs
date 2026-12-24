@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.fm24_cardpayments.onlineAuthorized.C8
+import Distribution.examples.fm24_cardpayments.onlineAuthorized.C8.ReplayModel
 import Distribution.examples.fm24_cardpayments.Shared.CardTransaction
 
 set_option tamarin.corpusLemmas true

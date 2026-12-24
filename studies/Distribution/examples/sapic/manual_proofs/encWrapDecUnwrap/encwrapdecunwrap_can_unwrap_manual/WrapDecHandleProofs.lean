@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.sapic.manual_proofs.encWrapDecUnwrap.encwrapdecunwrap_can_unwrap_manual
+import Distribution.examples.sapic.manual_proofs.encWrapDecUnwrap.encwrapdecunwrap_can_unwrap_manual.ReplayModel
 import Distribution.examples.sapic.manual_proofs.encWrapDecUnwrap.encwrapdecunwrap_can_unwrap_manual.WrapDecHandleSteps
 
 namespace EncWrapDecUnwrap

@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.thesis_SvenHammann_POIDC.POIDC_CMB
+import Distribution.examples.thesis_SvenHammann_POIDC.POIDC_CMB.ReplayModel
 import Distribution.Shared.PrivateLoginProofCommands
 
 run_cmd PrivateLoginProofCommands.check false true .combined

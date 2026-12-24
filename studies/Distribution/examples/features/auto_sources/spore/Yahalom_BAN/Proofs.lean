@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.features.auto_sources.spore.Yahalom_BAN
+import Distribution.examples.features.auto_sources.spore.Yahalom_BAN.ReplayModel
 import Distribution.examples.features.auto_sources.spore.Yahalom_BAN.YahalomBanKeyInvariant
 import Tamarin.Proofs.Restrictions
 

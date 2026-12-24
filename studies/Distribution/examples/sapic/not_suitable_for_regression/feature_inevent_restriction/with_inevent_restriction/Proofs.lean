@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.sapic.not_suitable_for_regression.feature_inevent_restriction.with_inevent_restriction
+import Distribution.examples.sapic.not_suitable_for_regression.feature_inevent_restriction.with_inevent_restriction.ReplayModel
 
 namespace WithInEventRestriction
 open Tamarin.Semantics

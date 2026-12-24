@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.asiaccs20_POIDC.OIDC_Implicit
+import Distribution.examples.asiaccs20_POIDC.OIDC_Implicit.ReplayModel
 import Distribution.examples.asiaccs20_POIDC.OIDC_Implicit.ImplicitInvariant
 
 namespace OIDC_Implicit.Login

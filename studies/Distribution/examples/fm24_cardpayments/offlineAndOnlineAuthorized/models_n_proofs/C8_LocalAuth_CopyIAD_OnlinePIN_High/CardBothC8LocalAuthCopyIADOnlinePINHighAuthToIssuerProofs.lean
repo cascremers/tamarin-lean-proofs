@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_LocalAuth_CopyIAD_OnlinePIN_High
+import Distribution.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_LocalAuth_CopyIAD_OnlinePIN_High.ReplayModel
 import Distribution.examples.fm24_cardpayments.Shared.CardAuthenticationProofCommands
 
 set_option linter.unusedSimpArgs false in

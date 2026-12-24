@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.features.auto_sources.spore.Denning_Sacco_SK
+import Distribution.examples.features.auto_sources.spore.Denning_Sacco_SK.ReplayModel
 import Distribution.examples.features.auto_sources.spore.Denning_Sacco_SK.DenningSaccoForwardedTickets
 import Tamarin.Proofs.Restrictions
 

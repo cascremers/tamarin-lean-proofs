@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.asiaccs20_POIDC.POIDC
+import Distribution.examples.asiaccs20_POIDC.POIDC.ReplayModel
 import Distribution.Shared.PrivateLoginInvariant
 
 namespace POIDC.Login

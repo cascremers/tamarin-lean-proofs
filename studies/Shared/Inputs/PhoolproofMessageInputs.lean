@@ -3,7 +3,7 @@ import Distribution.Shared.SharedProofCommands
 namespace PhoolproofMessageInputs
 open Lean Elab Command
 
-def theoryText := include_str "../../TamarinCorpus/examples/thesis_LaraSchmid_evoting/chapter5_HumanErrors/AuthenticationProtocols/Phoolproof_MA.lean"
+def theoryText := include_str "../../Distribution/examples/thesis_LaraSchmid_evoting/chapter5_HumanErrors/AuthenticationProtocols/Phoolproof_MA/ReplayModel.lean"
 private def eaProof := include_str "../../Distribution/examples/thesis_LaraSchmid_evoting/chapter5_HumanErrors/AuthenticationProtocols/Phoolproof_EA/Proofs.lean"
 
 /-- Recheck the common key, channel and human rules from the entity-authentication model. -/

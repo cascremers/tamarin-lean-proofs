@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.features.noise.secrecy_2_IK
+import Distribution.examples.features.noise.secrecy_2_IK.ReplayModel
 import TamarinDyLean.ProtocolProofs.DHObservation
 import TamarinDyLean.ProtocolProofs.AllocationConclusion
 import TamarinDyLean.ProtocolProofs.ActionArguments

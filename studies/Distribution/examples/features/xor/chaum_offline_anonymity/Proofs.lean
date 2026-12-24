@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.features.xor.chaum_offline_anonymity
+import Distribution.examples.features.xor.chaum_offline_anonymity.ReplayModel
 import Distribution.Shared.ChaumMinting
 import Tamarin.Proofs.Restrictions
 

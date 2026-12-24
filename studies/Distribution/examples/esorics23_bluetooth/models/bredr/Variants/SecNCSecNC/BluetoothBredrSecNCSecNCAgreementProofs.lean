@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.esorics23_bluetooth.models.bredr_SecNCSecNC
+import Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecNCSecNC.ReplayModel
 import Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecNCSecNC.BluetoothSafetyProofsComparison
 
 namespace BluetoothClassicPairing_SecNCSecNC

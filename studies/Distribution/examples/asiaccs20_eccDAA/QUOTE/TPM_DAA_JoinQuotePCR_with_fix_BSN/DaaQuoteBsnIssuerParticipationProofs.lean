@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN
+import Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN.ReplayModel
 import Shared.Commands.DaaIssuerPresenceCommands
 import TamarinDyLean.ProtocolProofs.RuleOccurrence
 import TamarinDyLean.Equations.ConfluenceCheck

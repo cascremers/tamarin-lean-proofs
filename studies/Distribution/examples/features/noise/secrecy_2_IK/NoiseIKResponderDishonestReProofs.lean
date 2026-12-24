@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.features.noise.secrecy_2_IK
+import Distribution.examples.features.noise.secrecy_2_IK.ReplayModel
 
 set_option tamarin.corpusLemmas true
 set_option maxRecDepth 8192

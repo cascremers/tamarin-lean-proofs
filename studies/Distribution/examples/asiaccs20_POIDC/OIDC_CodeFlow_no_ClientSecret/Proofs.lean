@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.asiaccs20_POIDC.OIDC_CodeFlow_no_ClientSecret
+import Distribution.examples.asiaccs20_POIDC.OIDC_CodeFlow_no_ClientSecret.ReplayModel
 import Distribution.Shared.CodeFlowInvariant
 
 namespace OIDC_CodeFlow_no_ClientSecret

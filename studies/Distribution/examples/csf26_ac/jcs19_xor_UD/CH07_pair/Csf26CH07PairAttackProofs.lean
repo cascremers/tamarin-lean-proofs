@@ -1,4 +1,4 @@
-import TamarinCorpus.examples.csf26_ac.jcs19_xor_UD.CH07_pair
+import Distribution.examples.csf26_ac.jcs19_xor_UD.CH07_pair.ReplayModel
 import TamarinDyLean.Replay.Semantics
 
 set_option tamarin.corpusLemmas true

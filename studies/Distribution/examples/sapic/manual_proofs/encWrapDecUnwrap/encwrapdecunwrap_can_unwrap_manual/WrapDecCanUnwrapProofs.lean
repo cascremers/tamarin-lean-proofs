@@ -1,5 +1,5 @@
-import TamarinCorpus.examples.sapic.manual_proofs.encWrapDecUnwrap.encwrapdecunwrap_can_unwrap_manual
-import TamarinReplay.examples.sapic.manual_proofs.encWrapDecUnwrap.encwrapdecunwrap_can_unwrap_manual.can_set_wrap
+import Distribution.examples.sapic.manual_proofs.encWrapDecUnwrap.encwrapdecunwrap_can_unwrap_manual.ReplayModel
+import Distribution.examples.sapic.manual_proofs.encWrapDecUnwrap.encwrapdecunwrap_can_unwrap_manual.Replay.can_set_wrap
 
 set_option tamarin.corpusLemmas true
 set_option maxRecDepth 8192
