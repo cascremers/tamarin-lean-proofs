@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.Theory.TamarinTests.SapicROCSPS
+import Generated.Correspondence.Distribution.examples.accountability.masters_thesis_morio.OCSPS.Theory
 import TamarinDyLean.ProtocolProofs.ConstructorFields
 import TamarinDyLean.ProtocolProofs.LocalStateHistory
 import TamarinDyLean.ProtocolProofs.TupleTags

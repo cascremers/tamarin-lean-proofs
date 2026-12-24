@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.Theory.TamarinTests.SapicROCSPS
+import Generated.Correspondence.Distribution.examples.accountability.masters_thesis_morio.OCSPS.Theory
 import TamarinDyLean.Replay.Semantics
 
 #tamarin_dylean OCSPS.deep as OCSPS.Replay

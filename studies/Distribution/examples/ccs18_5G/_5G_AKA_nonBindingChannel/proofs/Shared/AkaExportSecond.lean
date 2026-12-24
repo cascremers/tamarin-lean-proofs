@@ -2,7 +2,7 @@
 /- The counter argument of AKAPrintedSourcesProofs, the cancellation lemma of
 AKAFixLabelProofs and the confirmation origin argument of AKABindOrigin, specialized
 to the printed non-binding models and the UE's commitment to the HSS. -/
-import TamarinSemanticsHolds.Theory.TamarinTests5G.NC_cleanAttack_secrecy_hss_supi_noRev
+import Generated.Correspondence.Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs.Shared.NC_cleanAttack_secrecy_hss_supi_noRev
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.Traces.Origin
 import TamarinDyLean.ProtocolProofs.Multiset

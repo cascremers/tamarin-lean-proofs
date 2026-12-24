@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.Theory.TamarinTests5G.NC_cleanAttack_secrecy_hss_supi_noRev
+import Generated.Correspondence.Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs.Shared.NC_cleanAttack_secrecy_hss_supi_noRev
 import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs.Shared.AkaExportSecond
 
 open DY Tamarin

@@ -1,6 +1,6 @@
 /- Consequences of the invariant for agreement and disclosure of a session key.
 Adapted from TamarinTests5G/AKALabelProofs.lean for the printed rules. -/
-import TamarinSemanticsHolds.Theory.TamarinTests5G.NC_cleanAttack_injectiveagreement_seaf_ue_supi_noRev
+import Generated.Correspondence.Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs.Shared.NC_cleanAttack_injectiveagreement_seaf_ue_supi_noRev
 import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs.Shared.AkaExportInv
 import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs.Shared.AkaExportOrigin
 

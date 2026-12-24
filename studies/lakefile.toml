@@ -843,6 +843,10 @@ name = "External"
 globs = ["External.+"]
 
 [[lean_lib]]
+name = "Generated"
+globs = ["Generated.+"]
+
+[[lean_lib]]
 name = "TamarinSemanticsHolds"
 globs = ["TamarinSemanticsHolds.+"]
 

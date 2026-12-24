@@ -17,7 +17,7 @@ Consider [`Client_auth` in the tutorial](../corpus/distribution/examples/Tutoria
 
 1. [`Distribution/examples/Tutorial/Theory.lean`](Distribution/examples/Tutorial/Theory.lean) embeds the Tamarin theory in Lean.
 2. [`Distribution/examples/Tutorial/Proofs.lean`](Distribution/examples/Tutorial/Proofs.lean#L291) proves `Tutorial.client_auth` using DyLean. The proof applies an invariant for the client’s `SessKeyC` action to obtain the two cases above.
-3. [`TamarinSemanticsHolds/Theory/TamarinTests/Tutorial.lean`](TamarinSemanticsHolds/Theory/TamarinTests/Tutorial.lean) establishes the correspondence between the DyLean formulation and Tamarin’s trace semantics. [`TamarinSemanticsHolds/TamarinTests/TutorialProofs.lean`](TamarinSemanticsHolds/TamarinTests/TutorialProofs.lean#L9) applies this equivalence to `Tutorial.client_auth` to obtain `Tutorial.Client_auth.holds`.
+3. [`Generated/Correspondence/Distribution/examples/Tutorial/Theory.lean`](Generated/Correspondence/Distribution/examples/Tutorial/Theory.lean) establishes the correspondence between the DyLean formulation and Tamarin’s trace semantics. [`TamarinSemanticsHolds/TamarinTests/TutorialProofs.lean`](TamarinSemanticsHolds/TamarinTests/TutorialProofs.lean#L9) applies this equivalence to `Tutorial.client_auth` to obtain `Tutorial.Client_auth.holds`.
 4. The [public theorem](../proofs/TamarinProofs/Distribution/examples/Tutorial/Client_auth.lean) imports that result and gives it the name `TamarinProofs.Distribution.examples.Tutorial.Client_auth.holds`.
 
 This example needs no external models. From the repository root, run
@@ -44,6 +44,7 @@ Each replay imports its study’s `ReplayModel.lean`. For example, the [tutorial
 | --- | --- |
 | [`Distribution/`](Distribution/) | Theories grouped by source path. Compare the [DH](Distribution/examples/ake/dh/NAXOS_eCK/Proofs.lean) and [CSF12](Distribution/examples/csf12/NAXOS_eCK/Proofs.lean) NAXOS proofs. Lake builds each module independently so both theories can retain their original namespace. |
 | [`External`](External/) | Models and proofs for the [external case studies](../corpus/external/). |
+| [`Generated/Correspondence`](Generated/Correspondence/) | Per-theory equivalences between the DyLean and trace formulations. |
 | [`TamarinSemanticsHolds`](TamarinSemanticsHolds/) | Generated modules that express proof results in Tamarin’s trace semantics, as in the tutorial above. |
 | [`Tests/Correspondence`](Tests/Correspondence/) | Separate checks of the correspondence between the two formulations for [selected theories](Tests/Correspondence/Sample/modules.tsv). |
 

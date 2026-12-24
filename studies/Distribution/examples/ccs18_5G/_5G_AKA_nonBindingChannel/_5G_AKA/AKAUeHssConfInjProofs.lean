@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.Theory.TamarinTests5G.AKA
+import Generated.Correspondence.Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA.Theory
 import Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel._5G_AKA.AkaOriginalUe
 
 open DY Tamarin

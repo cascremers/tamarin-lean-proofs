@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.Theory.TamarinTests5G.ACAKABind
+import Generated.Correspondence.Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_bindingChannel._5G_AKA.Theory
 import Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_bindingChannel._5G_AKA.ACAKABindHonestProofs
 import Distribution.examples.ccs18_5G.Shared.AkaBindUeKey
 

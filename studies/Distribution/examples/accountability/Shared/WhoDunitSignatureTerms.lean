@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.Theory.TamarinTests.SapicRWhoDunit
+import Generated.Correspondence.Distribution.examples.accountability.Shared.SapicRWhoDunit
 import TamarinDyLean.ProtocolProofs.IndexedBudget
 import TamarinDyLean.ProtocolProofs.QuotientApplication
 import TamarinDyLean.ProtocolProofs.AllocationConclusion

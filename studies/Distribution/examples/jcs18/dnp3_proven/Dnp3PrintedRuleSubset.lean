@@ -1,5 +1,5 @@
 import TamarinDyLean.Correspondence.RuleSubset
-import TamarinSemanticsHolds.Theory.TamarinTests.BeyondDnp3Proven
+import Generated.Correspondence.Distribution.examples.jcs18.dnp3_proven.Theory
 import TamarinSemanticsHolds.TamarinTests.Dnp3TraceExistsDYProofs
 
 namespace DNP3AsymmProven

@@ -1,5 +1,5 @@
 import Distribution.examples.csf18_xor.LAK06_state.XorLAK06StateCsf18
-import TamarinSemanticsHolds.Theory.TamarinTestsAlt5.XorLAK06StateCsf18
+import Generated.Correspondence.Distribution.examples.csf18_xor.LAK06_state.XorLAK06StateCsf18
 import Distribution.examples.features.macros.MacroWithTacticLAK06_state.Replay.noninjectiveagreementREADER
 
 namespace LAK06_state

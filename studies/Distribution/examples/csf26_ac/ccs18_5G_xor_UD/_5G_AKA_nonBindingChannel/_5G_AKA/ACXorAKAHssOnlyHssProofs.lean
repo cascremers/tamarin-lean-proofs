@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.Theory.TamarinTests5G.ACXorAKA
+import Generated.Correspondence.Distribution.examples.csf26_ac.ccs18_5G_xor_UD._5G_AKA_nonBindingChannel._5G_AKA.Theory
 import Distribution.examples.csf26_ac.ccs18_5G_xor_UD._5G_AKA_nonBindingChannel._5G_AKA.ACXorAKAHonestProofs
 import Distribution.examples.ccs18_5G.Shared.AkaHssOnly
 

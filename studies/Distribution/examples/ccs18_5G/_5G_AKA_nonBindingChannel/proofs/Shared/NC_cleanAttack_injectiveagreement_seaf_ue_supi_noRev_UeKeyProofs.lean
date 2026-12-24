@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.Theory.TamarinTests5G.NC_cleanAttack_injectiveagreement_seaf_ue_supi_noRev
+import Generated.Correspondence.Distribution.examples.ccs18_5G._5G_AKA_nonBindingChannel.proofs.Shared.NC_cleanAttack_injectiveagreement_seaf_ue_supi_noRev
 import TamarinSemanticsHolds.TamarinTests5G.AKAPrintedLabelProofs
 
 open DY Tamarin

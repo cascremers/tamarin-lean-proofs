@@ -1,4 +1,4 @@
-import TamarinSemanticsHolds.Theory.TamarinTestsAlt2.SapicGjmTimelinessB
+import Generated.Correspondence.Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_timelinessB.Theory
 import TamarinDyLean.ProtocolProofs.ExecutionInvariant
 import TamarinDyLean.ProtocolProofs.EquationModel
 
