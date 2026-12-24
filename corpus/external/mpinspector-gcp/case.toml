@@ -8,7 +8,7 @@ licence = "none stated"
 [[file]]
 path = "gcptamarin.spthy"
 sha256 = "6b31ca9ac61672165adcc89606e36a633498cf489fa5a6a53893b28ba54e399e"
-module = "CorpusLarge.MpinspectorGcp.Theory"
+module = "External.mpinspector_gcp.gcptamarin.Theory"
 
 [file.paper]
 reference = "Qinying Wang et al.: \"MPInspector: A Systematic and Automatic Approach for Evaluating the Security of IoT Messaging Protocols\", USENIX Security 2021"

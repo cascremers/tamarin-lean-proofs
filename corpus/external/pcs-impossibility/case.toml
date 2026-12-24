@@ -9,7 +9,7 @@ licence = "CC-BY-4.0"
 [[file]]
 path = "Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.spthy"
 sha256 = "5bc61c52e4d048877e0a2e7ac4382a3015878b82709cc72a5684c3934e7826fb"
-module = "CorpusLarge.PcsImpossibility.Theory"
+module = "External.pcs_impossibility.Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.Theory"
 
 [file.paper]
 reference = "Cas Cremers, Niklas Medinger, Aurora Naska: \"Impossibility Results for Post-Compromise Security in Real-World Communication Systems\", IEEE S&P 2025"

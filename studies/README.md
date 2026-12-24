@@ -41,7 +41,7 @@ The [5G AKA studies](Distribution/examples/ccs18_5G/) use `Shared/` directories 
 | Modules | Purpose |
 | --- | --- |
 | [`Distribution/`](Distribution/) | Theories grouped by source path. Compare the [DH](Distribution/examples/ake/dh/NAXOS_eCK/Proofs.lean) and [CSF12](Distribution/examples/csf12/NAXOS_eCK/Proofs.lean) NAXOS proofs. Lake builds each module independently so both theories can retain their original namespace. |
-| [`CorpusLarge`](CorpusLarge/) | Models and proofs for the [external case studies](../corpus/external/). |
+| [`External`](External/) | Models and proofs for the [external case studies](../corpus/external/). |
 | [`TamarinCorpus`](TamarinCorpus/) and [`TamarinReplay`](TamarinReplay/) | Each replay imports the Lean representation of its theory from `TamarinCorpus`. The replay module records the trace and checks it in Lean. |
 | [`TamarinSemanticsHolds`](TamarinSemanticsHolds/) | Generated modules that express proof results in Tamarin’s trace semantics, as in the tutorial above. |
 | [`Tests/Correspondence`](Tests/Correspondence/) | Separate checks of the correspondence between the two formulations for [selected theories](Tests/Correspondence/Sample/modules.tsv). |

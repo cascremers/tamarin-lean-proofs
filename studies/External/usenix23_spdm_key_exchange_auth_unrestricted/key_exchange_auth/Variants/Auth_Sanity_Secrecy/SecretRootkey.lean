@@ -1,0 +1,7 @@
+import External.usenix23_spdm_key_exchange_auth.key_exchange_auth.Variants.Auth_Sanity_Secrecy_fast.SecretRootkey
+import External.usenix23_spdm_key_exchange_auth_unrestricted.key_exchange_auth.Variants.Auth_Sanity_Secrecy.Admissibility
+
+theorem spdm_kex_unrestricted.SecretRootkey.proof : spdm_kex_unrestricted.SecretRootkey :=
+  spdm_kex_unrestricted.of_fast spdm_kex.SecretRootkey.proof
+
+#tamarin_check_axioms spdm_kex_unrestricted.SecretRootkey.proof

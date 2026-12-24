@@ -1,0 +1,7 @@
+import External.usenix23_spdm_key_exchange_auth.key_exchange_auth.Variants.Auth_Sanity_Secrecy_fast.resp_authentication_before_finish
+import External.usenix23_spdm_key_exchange_auth_unrestricted.key_exchange_auth.Variants.Auth_Sanity_Secrecy.Admissibility
+
+theorem spdm_kex_unrestricted.resp_authentication_before_finish.proof : spdm_kex_unrestricted.resp_authentication_before_finish :=
+  spdm_kex_unrestricted.of_fast spdm_kex.resp_authentication_before_finish.proof
+
+#tamarin_check_axioms spdm_kex_unrestricted.resp_authentication_before_finish.proof

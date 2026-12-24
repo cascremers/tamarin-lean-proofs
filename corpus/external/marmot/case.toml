@@ -8,7 +8,7 @@ licence = "MIT"
 [[file]]
 path = "distributed_convergence_v0.spthy"
 sha256 = "485e3e97a68c4b7d56eb19c0ef4b448bec505eedcaeb1e2b2dec543d64bc58c3"
-module = "CorpusLarge.Marmot.Theory"
+module = "External.marmot.distributed_convergence_v0.Theory"
 
 [file.paper]
 reference = "mdk (Marmot Development Kit), formal/tamarin, by marmot-protocol; no publication found"

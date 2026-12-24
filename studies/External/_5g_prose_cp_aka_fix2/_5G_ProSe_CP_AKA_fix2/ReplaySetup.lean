@@ -1,0 +1,12 @@
+import External._5g_prose_cp_aka_fix2._5G_ProSe_CP_AKA_fix2.Theory
+import TamarinDyLean.Replay.Semantics
+import TamarinDyLean.Replay.Kernel
+
+set_option maxRecDepth 16384
+set_option maxHeartbeats 8000000
+
+#tamarin_dylean CP_5G_Prose_authentication_protocol.deep as CP_5G_Prose_authentication_protocol.Replay
+
+namespace CP_5G_Prose_authentication_protocol.Replay
+#tamarin_model_correspondence
+end CP_5G_Prose_authentication_protocol.Replay

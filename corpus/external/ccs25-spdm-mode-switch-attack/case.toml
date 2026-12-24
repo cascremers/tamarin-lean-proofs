@@ -8,7 +8,7 @@ licence = "CC-BY-4.0 (Zenodo record 10.5281/zenodo.15497060 of release v1.0.0, w
 [[file]]
 path = "spdm121_mode_switch_attack.spthy"
 sha256 = "2e20d61feacfba2653b17df434d696a6220436affb5e84851b15eea472239b04"
-module = "CorpusLarge.Ccs25SpdmModeSwitchAttack.Theory"
+module = "External.ccs25_spdm_mode_switch_attack.spdm121_mode_switch_attack.Theory"
 
 [file.paper]
 reference = "Cas Cremers, Alexander Dax, Aurora Naska: \"Breaking and Provably Restoring Authentication: A Formal Analysis of SPDM 1.2 including Cross-Protocol Attacks\", ACM CCS 2025"

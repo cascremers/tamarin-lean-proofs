@@ -8,7 +8,7 @@ licence = "none stated"
 [[file]]
 path = "wg_auto_source.spthy"
 sha256 = "48460a0d9531adb86ecc2235378c273be2951df35fcf0c67dca659ffe04fbea2"
-module = "CorpusLarge.WireguardAutotam.Theory"
+module = "External.wireguard_autotam.wg_auto_source.Theory"
 
 [file.paper]
 reference = "Johannes Wilson, Mikael Asplund, Niklas Johansson: \"AutoTam: Specifying Secure Protocol Implementations with Tamarin Model Generation\", arXiv:2606.19937 (CoRR), 2026"

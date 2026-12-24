@@ -8,7 +8,7 @@ licence = "none stated"
 [[file]]
 path = "BLE_SC-KeyboardDisplay_KeyboardDisplay.spthy"
 sha256 = "738ca03df9f63dd3564e0e16b34533f0b0175c7f7d6734b1249b83786e3908cb"
-module = "CorpusLarge.BleScPairing.Theory"
+module = "External.ble_sc_pairing.BLE_SC_KeyboardDisplay_KeyboardDisplay.Theory"
 
 [file.paper]
 reference = "Min Shi et al.: \"Formal Analysis and Patching of BLE-SC Pairing\", USENIX Security 2023"

@@ -16,7 +16,7 @@ file = "preshared_psk_auth.spthy"
 flags = ["Auth", "Sanity", "Secrecy"]
 doc = "the published recipe (case_studies.tamjson): Auth, Secrecy and Sanity add only lemmas"
 namespace = "spdm_psk_auth"
-module = "CorpusLarge.Usenix23SpdmPresharedPskAuth.Theory"
+module = "External.usenix23_spdm_preshared_psk_auth.preshared_psk_auth.Variants.Auth_Sanity_Secrecy.Theory"
 
 [variant.paper]
 reference = "Cas Cremers, Alexander Dax, Aurora Naska: \"Formal Analysis of SPDM: Security Protocol and Data Model version 1.2\", USENIX Security 2023"

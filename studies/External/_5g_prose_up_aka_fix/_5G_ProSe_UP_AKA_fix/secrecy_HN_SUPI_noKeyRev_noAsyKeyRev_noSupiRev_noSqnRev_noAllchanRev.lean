@@ -1,0 +1,33 @@
+import External.Shared.Prose.SubscriberIdentifier
+
+namespace UP_5G_Prose_authentication_protocol.secrecy_HN_SUPI_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev
+open Tamarin.Semantics CorpusLarge.Prose Derivation PrivateIdentifiers
+private abbrev m := Variant.up
+private abbrev R := m.theory.rules
+private abbrev E := m.equations
+set_option maxHeartbeats 6000000
+set_option maxRecDepth 8192
+
+theorem proof : UP_5G_Prose_authentication_protocol.secrecy_HN_SUPI_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev := by
+  intro tr adm θ _ who _ x _ t seen
+  obtain ⟨ex,valid,rfl⟩ := adm.1
+  by_cases channel : NoChannelLeak m ex
+  · by_cases key : TaggedCompromise m ex "skHN" t
+    · exact Or.inr (Or.inr (Or.inl key))
+    by_cases sub : TaggedCompromise m ex "supi" t
+    · exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inl sub)))))
+    apply Or.inl
+    rintro ⟨u,known⟩
+    obtain ⟨ep,he,i0,σ0,f0,rfl,same⟩ := captureSecret (m := m) valid "HN" "supi" (who := who) (x := x) seen
+    change ep ∈ [(R[21],R[21].actions[6])] at he
+    obtain rfl := List.mem_singleton.mp he
+    have record : Record m ex σ0 := homeRecord (m := m) valid f0
+    have id : m.cls (fr σ0 "supi") = m.cls x := Option.some.inj same
+    change ex.trace.actionOccursAt (row "K" [m.cls x]) u at known
+    rw [← id] at known
+    exact subscriberPrivate (m := m) (ex := ex) (σ := σ0) valid record ((f0.firingAt valid).action R[21].actions[17] (List.getElem_mem ..))
+      ((f0.firingAt valid).action R[21].actions[19] (List.getElem_mem ..)) key sub channel known
+  · exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Classical.not_not.mp channel))))))
+
+#tamarin_check_axioms proof
+end UP_5G_Prose_authentication_protocol.secrecy_HN_SUPI_noKeyRev_noAsyKeyRev_noSupiRev_noSqnRev_noAllchanRev

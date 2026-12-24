@@ -1,0 +1,265 @@
+import TamarinDyLean.ProtocolProofs.GroundSingle
+import External.matter_case_accurate_clock.case.Trace
+import TamarinDyLean.ProtocolProofs.GroundAssembly
+import TamarinDyLean.ProtocolProofs.GroundCrypto
+import TamarinDyLean.ProtocolProofs.GroundEquality
+import TamarinDyLean.ProtocolProofs.GroundRewrite
+
+namespace MatterCASE.attack_auth_I_R_IPK_peerNOsK
+open Tamarin.Semantics GroundExecution
+open MatterCASE
+
+set_option maxRecDepth 16384
+set_option maxHeartbeats 8000000
+set_option linter.unusedSimpArgs false
+
+private abbrev sourceTheory := MatterCASE.deep
+
+private def m0 : Value sourceTheory.sig := .fresh 1
+private def m1 : Value sourceTheory.sig := .fresh 2
+private def m2 : Value sourceTheory.sig := .fresh 0
+private def m3 : Value sourceTheory.sig := .app "pk" [m2] (by decide)
+private def m4 : Value sourceTheory.sig := .fresh 18
+private def m5 : Value sourceTheory.sig := .fresh 17
+private def m6 : Value sourceTheory.sig := .app "pk" [m4] (by decide)
+private def m7 : Value sourceTheory.sig := .app "pair" [m0, m6] (by decide)
+private def m8 : Value sourceTheory.sig := .app "pair" [m5, m7] (by decide)
+private def m9 : Value sourceTheory.sig := .app "sign" [m8, m2] (by decide)
+private def m10 : Value sourceTheory.sig := .app "pair" [m8, m9] (by decide)
+private def m11 : Value sourceTheory.sig := .fresh 10
+private def m12 : Value sourceTheory.sig := .fresh 9
+private def m13 : Value sourceTheory.sig := .app "pk" [m11] (by decide)
+private def m14 : Value sourceTheory.sig := .app "pair" [m0, m13] (by decide)
+private def m15 : Value sourceTheory.sig := .app "pair" [m12, m14] (by decide)
+private def m16 : Value sourceTheory.sig := .app "sign" [m15, m2] (by decide)
+private def m17 : Value sourceTheory.sig := .app "pair" [m15, m16] (by decide)
+private def m18 : Value sourceTheory.sig := .pub "Sigma1"
+private def m19 : Value sourceTheory.sig := .fresh 26
+private def m20 : Value sourceTheory.sig := .fresh 27
+private def m21 : Value sourceTheory.sig := .app "pair" [m0, m5] (by decide)
+private def m22 : Value sourceTheory.sig := .app "pair" [m3, m21] (by decide)
+private def m23 : Value sourceTheory.sig := .app "pair" [m19, m22] (by decide)
+private def m24 : Value sourceTheory.sig := .app "hmac" [m1, m23] (by decide)
+private def m25 : Value sourceTheory.sig := .pub "g"
+private def m26 : Value sourceTheory.sig := .fresh 25
+private def m27 : Value sourceTheory.sig := .app "exp" [m25, m26] (by decide)
+private def m28 : Value sourceTheory.sig := .pub "noResumption"
+private def m29 : Value sourceTheory.sig := .app "pair" [m27, m28] (by decide)
+private def m30 : Value sourceTheory.sig := .app "pair" [m24, m29] (by decide)
+private def m31 : Value sourceTheory.sig := .app "pair" [m20, m30] (by decide)
+private def m32 : Value sourceTheory.sig := .app "pair" [m19, m31] (by decide)
+private def m33 : Value sourceTheory.sig := .app "pair" [m18, m32] (by decide)
+private def m34 : Value sourceTheory.sig := .app "h" [m33] (by decide)
+private def m35 : Value sourceTheory.sig := .pub "?rRand"
+private def m36 : Value sourceTheory.sig := .app "pair" [m25, m34] (by decide)
+private def m37 : Value sourceTheory.sig := .app "pair" [m35, m36] (by decide)
+private def m38 : Value sourceTheory.sig := .app "pair" [m1, m37] (by decide)
+private def m39 : Value sourceTheory.sig := .pub "Sigma2"
+private def m40 : Value sourceTheory.sig := .app "pair" [m0, m3] (by decide)
+private def m41 : Value sourceTheory.sig := .app "pair" [m25, m27] (by decide)
+private def m42 : Value sourceTheory.sig := .app "pair" [m10, m41] (by decide)
+private def m43 : Value sourceTheory.sig := .app "sign" [m42, m4] (by decide)
+private def m44 : Value sourceTheory.sig := .pub "?resId"
+private def m45 : Value sourceTheory.sig := .app "pair" [m43, m44] (by decide)
+private def m46 : Value sourceTheory.sig := .app "kdf" [m27, m38, m39] (by decide)
+private def m47 : Value sourceTheory.sig := .app "pair" [m10, m45] (by decide)
+private def m48 : Value sourceTheory.sig := .pub "empty"
+private def m49 : Value sourceTheory.sig := .pub "NCASE_Sigma2N"
+private def m50 : Value sourceTheory.sig := .app "aead_enc" [m46, m47, m48, m49] (by decide)
+private def m51 : Value sourceTheory.sig := .pub "?rSid"
+private def m52 : Value sourceTheory.sig := .app "pair" [m25, m50] (by decide)
+private def m53 : Value sourceTheory.sig := .app "pair" [m51, m52] (by decide)
+private def m54 : Value sourceTheory.sig := .app "pair" [m35, m53] (by decide)
+private def m55 : Value sourceTheory.sig := .app "pair" [m39, m54] (by decide)
+private def m56 : Value sourceTheory.sig := .app "pair" [m35, m34] (by decide)
+private def m57 : Value sourceTheory.sig := .app "pair" [m25, m56] (by decide)
+private def m58 : Value sourceTheory.sig := .app "pair" [m27, m57] (by decide)
+private def m59 : Value sourceTheory.sig := .app "verify" [m9, m8, m3] (by decide)
+private def m60 : Value sourceTheory.sig := .app "true" [] (by decide)
+private def m61 : Value sourceTheory.sig := .app "verify" [m43, m42, m6] (by decide)
+
+private def rep : Representatives sourceTheory.sig.equations :=
+  (RootReducer.powers (GroundAC.extend (RootReducer.sourceRules sourceTheory.sig.rules (by decide +kernel))
+    "mult" (by decide +kernel) (by decide +kernel) 32 GroundAC.ordered) (by decide +kernel)).representatives
+
+private def witness : List (Application sourceTheory) :=
+  [ fresh sourceTheory 0,
+    fresh sourceTheory 1,
+    fresh sourceTheory 2,
+    -- Fabric_Setup
+    GroundBindings.protocolStep sourceTheory 0 (by decide) {
+        fresh := [("fid", 1), ("ipk", 2), ("rootSk", 0)] },
+    -- IPK_Leak
+    GroundBindings.protocolStep sourceTheory 4 (by decide) {
+        messages := [("fid", m0), ("ipk", m1), ("rootPk", m3)] },
+    fresh sourceTheory 9,
+    fresh sourceTheory 10,
+    -- Node_Commission
+    GroundBindings.protocolStep sourceTheory 1 (by decide) {
+        fresh := [("NOsK", 10), ("fid", 1), ("nid", 9)],
+        messages := [("rootSk", m2)] },
+    -- IPK_Leak
+    GroundBindings.protocolStep sourceTheory 4 (by decide) {
+        messages := [("fid", m0), ("ipk", m1), ("rootPk", m3)] },
+    fresh sourceTheory 17,
+    fresh sourceTheory 18,
+    -- Node_Commission
+    GroundBindings.protocolStep sourceTheory 1 (by decide) {
+        fresh := [("NOsK", 18), ("fid", 1), ("nid", 17)],
+        messages := [("rootSk", m2)] },
+    -- NOsK_Leak
+    GroundBindings.protocolStep sourceTheory 3 (by decide) {
+        messages := [("NOsK", m4), ("fid", m0), ("nid", m5), ("noc", m10)] },
+    fresh sourceTheory 25,
+    fresh sourceTheory 26,
+    fresh sourceTheory 27,
+    -- I_Sigma1
+    GroundBindings.protocolStep sourceTheory 7 (by decide) {
+        fresh := [("fid", 1), ("iEphsK", 25), ("iRand", 26), ("iSid", 27)],
+        messages := [("iNOsK", m11), ("iNid", m12), ("ipk", m1), ("nocI", m17), ("rNid", m5), ("rootPk", m3)] },
+    -- NOsK_Leak
+    GroundBindings.protocolStep sourceTheory 3 (by decide) {
+        messages := [("NOsK", m4), ("fid", m0), ("nid", m5), ("noc", m10)] },
+    publicName sourceTheory "Sigma2",
+    publicName sourceTheory "?rRand",
+    publicName sourceTheory "?rSid",
+    publicName sourceTheory "g",
+    observe sourceTheory m33,
+    construct sourceTheory "snd" [m33] (by decide +kernel),
+    construct sourceTheory "snd" [m32] (by decide +kernel),
+    construct sourceTheory "snd" [m31] (by decide +kernel),
+    construct sourceTheory "snd" [m30] (by decide +kernel),
+    construct sourceTheory "fst" [m29] (by decide +kernel),
+    observe sourceTheory m1,
+    construct sourceTheory "h" [m33] (by decide +kernel),
+    construct sourceTheory "pair" [m25, m34] (by decide +kernel),
+    construct sourceTheory "pair" [m35, m36] (by decide +kernel),
+    construct sourceTheory "pair" [m1, m37] (by decide +kernel),
+    construct sourceTheory "kdf" [m27, m38, m39] (by decide +kernel),
+    observe sourceTheory m10,
+    construct sourceTheory "fst" [m10] (by decide +kernel),
+    construct sourceTheory "fst" [m8] (by decide +kernel),
+    observe sourceTheory m40,
+    construct sourceTheory "fst" [m40] (by decide +kernel),
+    construct sourceTheory "snd" [m8] (by decide +kernel),
+    construct sourceTheory "snd" [m7] (by decide +kernel),
+    construct sourceTheory "snd" [m10] (by decide +kernel),
+    construct sourceTheory "pair" [m25, m27] (by decide +kernel),
+    construct sourceTheory "pair" [m10, m41] (by decide +kernel),
+    observe sourceTheory m4,
+    construct sourceTheory "sign" [m42, m4] (by decide +kernel),
+    publicName sourceTheory "?resId",
+    construct sourceTheory "pair" [m43, m44] (by decide +kernel),
+    construct sourceTheory "pair" [m10, m45] (by decide +kernel),
+    publicName sourceTheory "empty",
+    publicName sourceTheory "NCASE_Sigma2N",
+    construct sourceTheory "aead_enc" [m46, m47, m48, m49] (by decide +kernel),
+    construct sourceTheory "pair" [m25, m50] (by decide +kernel),
+    construct sourceTheory "pair" [m51, m52] (by decide +kernel),
+    construct sourceTheory "pair" [m35, m53] (by decide +kernel),
+    construct sourceTheory "pair" [m39, m54] (by decide +kernel),
+    send sourceTheory m55,
+    -- I_Sigma3
+    GroundBindings.protocolStep sourceTheory 9 (by decide) {
+        fresh := [("fid", 1), ("iEphsK", 25)],
+        messages := [("Msg1", m33), ("certSigR", m9), ("iNOsK", m11), ("iNid", m12), ("ipk", m1), ("nocI", m17), ("pkR", m6), ("rEphpK", m25), ("rNid", m5), ("rRand", m35), ("rSid", m51), ("resId", m44), ("rootPk", m3), ("sig2", m43)] } ]
+
+private abbrev cls := Msg.cls (FreshValue := FV) (PublicConstant := PV) sourceTheory.sig.equations
+private def observed (name : String) (xs : List (MsgE FV PV sourceTheory.sig.equations)) (q : Rat) :=
+  (actionsTrace witness).actionOccursAt ⟨name, false, xs⟩ q
+
+private theorem possibilities_Eq {q : Rat} {xs : List (MsgE FV PV sourceTheory.sig.equations)}
+    (h : observed "Eq" xs q) :
+    (q = 58 ∧ xs = [cls m59.term, cls m60.term]) ∨
+    (q = 58 ∧ xs = [cls m61.term, cls m60.term]) := by
+  obtain ⟨row, hr, hq, ha⟩ := row_of_occurs h
+  change row ∈ [(58, [m59.term, m60.term]), (58, [m61.term, m60.term])] at hr
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
+  rcases hr with rfl | rfl
+  · exact Or.inl ⟨hq, ha.symm⟩
+  · exact Or.inr (⟨hq, ha.symm⟩)
+
+private theorem possibilities_Leak_NOsK {q : Rat} {xs : List (MsgE FV PV sourceTheory.sig.equations)}
+    (h : observed "Leak_NOsK" xs q) :
+    (q = 13 ∧ xs = [cls m5.term]) ∨
+    (q = 18 ∧ xs = [cls m5.term]) := by
+  obtain ⟨row, hr, hq, ha⟩ := row_of_occurs h
+  change row ∈ [(13, [m5.term]), (18, [m5.term])] at hr
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
+  rcases hr with rfl | rfl
+  · exact Or.inl ⟨hq, ha.symm⟩
+  · exact Or.inr (⟨hq, ha.symm⟩)
+
+private theorem law_Equality : Models sourceTheory.sig (actionsTrace witness) MatterCASE.Equality.deep := by
+  intro θ _
+  change (∀ (msg_x : Message), InDomain sourceTheory.sig .msg msg_x → (∀ (msg_y : Message), InDomain sourceTheory.sig .msg msg_y → (∀ (time_i : Rat), ((observed "Eq" [cls msg_x, cls msg_y] time_i) → (EqE sourceTheory.sig.equations msg_x msg_y)))))
+  intro msg_x _ msg_y _ time_i
+  rintro h0
+  have rows_h0 := possibilities_Eq h0
+  simp only [List.cons.injEq, and_true] at rows_h0
+  have verified1 : cls m61.term = cls m60.term :=
+    Msg.cls_eq_iff.mpr (EqE.inst (E := sourceTheory.sig.equations)
+      (e := Tamarin.Semantics.Signature.signing.rules[0]) (by decide +kernel)
+      (fun n => if n = 0 then m42.term else m4.term))
+  have verified2 : cls m59.term = cls m60.term :=
+    Msg.cls_eq_iff.mpr (EqE.inst (E := sourceTheory.sig.equations)
+      (e := Tamarin.Semantics.Signature.signing.rules[0]) (by decide +kernel)
+      (fun n => if n = 0 then m8.term else m2.term))
+  try simp only [← Msg.cls_eq_iff] at *
+  grind
+
+private theorem law_OnlyOnce : Models sourceTheory.sig (actionsTrace witness) MatterCASE.OnlyOnce.deep := by
+  intro θ _
+  change (∀ (msg_x : Message), InDomain sourceTheory.sig .msg msg_x → (∀ (time_i : Rat), (∀ (time_j : Rat), (((observed "OnlyOnce" [cls msg_x] time_i) ∧ (observed "OnlyOnce" [cls msg_x] time_j)) → (time_i = time_j)))))
+  intro msg_x _ time_i time_j
+  rintro ⟨h0, h1⟩
+  exact (absent (steps := witness) (f := _) (by rfl) h0).elim
+
+private theorem law_own_not_expired : Models sourceTheory.sig (actionsTrace witness) MatterCASE.own_not_expired.deep := by
+  intro θ _
+  change (∀ (msg_n : Message), InDomain sourceTheory.sig .msg msg_n → (∀ (time_e : Rat), (∀ (time_u : Rat), (((observed "NOC_Expired" [cls msg_n] time_e) ∧ (observed "UseOwn" [cls msg_n] time_u)) → (time_u < time_e)))))
+  intro msg_n _ time_e time_u
+  rintro ⟨h0, h1⟩
+  exact (absent (steps := witness) (f := _) (by rfl) h0).elim
+
+private theorem law_peer_not_expired : Models sourceTheory.sig (actionsTrace witness) MatterCASE.peer_not_expired.deep := by
+  intro θ _
+  change (∀ (msg_v : Message), InDomain sourceTheory.sig .msg msg_v → (∀ (msg_n : Message), InDomain sourceTheory.sig .msg msg_n → (∀ (time_e : Rat), (∀ (time_c : Rat), (((observed "NOC_Expired" [cls msg_n] time_e) ∧ (observed "UseValid" [cls msg_v, cls msg_n] time_c)) → (time_c < time_e))))))
+  intro msg_v _ msg_n _ time_e time_c
+  rintro ⟨h0, h1⟩
+  exact (absent (steps := witness) (f := _) (by rfl) h0).elim
+
+private theorem admissible : sourceTheory.IsAdmissibleTrace (actionsTrace witness) := by
+  refine ⟨scenarioTraceWith rep witness (by decide +kernel) (by decide +kernel), ?_⟩
+  intro r hr
+  change r ∈ [MatterCASE.Equality.deep, MatterCASE.OnlyOnce.deep, MatterCASE.own_not_expired.deep, MatterCASE.peer_not_expired.deep] at hr
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
+  rcases hr with rfl | rfl | rfl | rfl
+  · exact law_Equality
+  · exact law_OnlyOnce
+  · exact law_own_not_expired
+  · exact law_peer_not_expired
+
+theorem proof : MatterCASE.attack_auth_I_R_IPK_peerNOsK := by
+  refine ⟨actionsTrace witness, admissible, ?_⟩
+  intro θ _
+  exact ⟨m12.term, m12.built, m5.term, m5.built, m0.term, m0.built, m27.term, m27.built, m25.term, m25.built, m35.term, m35.built, m34.term, m34.built, 58, 5, 13,
+    ⟨(hasAction_sound (i := 57) (rep := rep) («as» := witness) (name := "Commit_I") (args := [m12.term, m5.term, m0.term, m58.term]) (by decide +kernel)), ⟨(by
+      change (¬ (∃ (time_j : Rat), (observed "Running_R_Sigma2" [cls m5.term, cls m58.term] time_j)))
+      rintro ⟨time_j, h0⟩
+      exact (absent (steps := witness) (f := _) (by rfl) h0).elim), ⟨(hasAction_sound (i := 4) (rep := rep) («as» := witness) (name := "Leak_IPK") (args := [m0.term]) (by decide +kernel)), ⟨(hasAction_sound (i := 12) (rep := rep) («as» := witness) (name := "Leak_NOsK") (args := [m5.term]) (by decide +kernel)), ⟨(by decide : (13 : Rat) < 58), ⟨(by
+      change (¬ (∃ (time_l : Rat), (observed "Leak_NOsK" [cls m12.term] time_l)))
+      rintro ⟨time_l, h0⟩
+      have rows_h0 := possibilities_Leak_NOsK h0
+      simp only [List.cons.injEq, and_true] at rows_h0
+      have apart0 : cls m12.term ≠ cls m5.term :=
+        distinctFreeMessages m12.term m5.term (by decide +kernel) (by decide +kernel) (by decide +kernel)
+      try simp only [← Msg.cls_eq_iff] at *
+      grind), (by
+      change (¬ (∃ (msg_p : Message), InDomain sourceTheory.sig .msg msg_p ∧ (∃ (time_l : Rat), (observed "Leak_Eph" [cls msg_p] time_l))))
+      rintro ⟨msg_p, _, time_l, h0⟩
+      exact (absent (steps := witness) (f := _) (by rfl) h0).elim)⟩⟩⟩⟩⟩⟩⟩
+
+#tamarin_check_axioms proof
+
+end MatterCASE.attack_auth_I_R_IPK_peerNOsK

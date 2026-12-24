@@ -1,0 +1,13 @@
+import External.imessage_pq3.model.KeyOrigin
+
+namespace iMessagePQ3.Auto_KemSSOrigin
+open Tamarin.Semantics SessionIndex SessionEvents KeyOrigin
+
+theorem proof : iMessagePQ3.Auto_KemSSOrigin := by
+  intro tr adm θ _ msg_id _ msg_i _ msg_me _ msg_them _ msg_theirIdPk _ msg_myPk _ msg_theirPk _ msg_ecdhSS _ msg_myKemPk _ msg_maybeTheirKemPk _ msg_maybeNewKemPk _ msg_kemSS _ msg_encapPk _ msg_rk _ msg_ck _ msg_mk _ time_t ⟨session,used,noNew,noDecap⟩
+  rcases secretAt adm.1 session used with created | received
+  · exact Or.inl (created.strict noNew)
+  · exact Or.inr (received.strict noDecap)
+
+#tamarin_check_axioms proof
+end iMessagePQ3.Auto_KemSSOrigin

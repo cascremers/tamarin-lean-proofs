@@ -8,7 +8,7 @@ licence = "none stated"
 [[file]]
 path = "OAuth_proof.spthy"
 sha256 = "c8ba8e6fe1d06fd4139dff3aa7a10c60d4da413d482789df08d3e58b96a56d5a"
-module = "CorpusLarge.OauthWim.Theory"
+module = "External.oauth_wim.OAuth_proof.Theory"
 
 [file.paper]
 reference = "Jérôme Schneider: \"A Mechanized Model of the Web in Tamarin\", master's thesis, ETH Zurich, 2026"

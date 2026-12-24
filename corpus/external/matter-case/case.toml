@@ -15,7 +15,7 @@ file = "case.spthy"
 flags = ["LKGT"]
 doc = "README: LKGT adds the clock model"
 namespace = "MatterCASE"
-module = "CorpusLarge.MatterCase.Theory"
+module = "External.matter_case.case.Variants.LKGT.Theory"
 
 [variant.paper]
 reference = "Matter_Case by Nodoame05; no publication found (README: artefact for the SCIS 2027 presentation \"Matter CASEプロトコルにおける鍵漏洩条件の網羅的検証と安全境界の特定\", authors not stated)"

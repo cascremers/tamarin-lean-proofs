@@ -1,7 +1,0 @@
-import CorpusLarge.Usenix23SpdmKeyExchangeAuth.resp_authentication_before_finish
-import CorpusLarge.Usenix23SpdmKeyExchangeAuthUnrestricted.Admissibility
-
-theorem spdm_kex_unrestricted.resp_authentication_before_finish.proof : spdm_kex_unrestricted.resp_authentication_before_finish :=
-  spdm_kex_unrestricted.of_fast spdm_kex.resp_authentication_before_finish.proof
-
-#tamarin_check_axioms spdm_kex_unrestricted.resp_authentication_before_finish.proof

@@ -8,7 +8,7 @@ licence = "none stated"
 [[file]]
 path = "lbrcppa02.spthy"
 sha256 = "e2b0d9540d8df72d9901ae95fa6a5ed737affc6cdeb5951404c8234d390f115c"
-module = "CorpusLarge.LbRcppa.Theory"
+module = "External.lb_rcppa.lbrcppa02.Theory"
 
 [file.paper]
 reference = "LB-RCPPA-Verification by khsjds; no publication found"

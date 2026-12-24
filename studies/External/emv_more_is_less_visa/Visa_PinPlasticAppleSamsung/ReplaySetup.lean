@@ -1,0 +1,12 @@
+import External.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.Theory
+import TamarinDyLean.Replay.Semantics
+import TamarinDyLean.Replay.Kernel
+
+set_option maxRecDepth 16384
+set_option maxHeartbeats 8000000
+
+#tamarin_dylean Visa_PinPlasticAppleSamsung.deep as Visa_PinPlasticAppleSamsung.Replay
+
+namespace Visa_PinPlasticAppleSamsung.Replay
+#tamarin_model_correspondence
+end Visa_PinPlasticAppleSamsung.Replay

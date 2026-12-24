@@ -7,7 +7,7 @@ licence = "none stated"
 
 [[file]]
 path = "case.spthy"
-module = "CorpusLarge.MatterCaseAccurateClock.Theory"
+module = "External.matter_case_accurate_clock.case.Theory"
 sha256 = "da0e753fd1bbedb897a4f1d8f259e920ae13e2e6391386bc3e19b42cb9cb68ad"
 
 [file.paper]

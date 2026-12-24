@@ -8,7 +8,7 @@ licence = "none stated"
 [[file]]
 path = "Mobile_Visa.spthy"
 sha256 = "6aebf10b656d7d9b2358192d5d575a19a714017fc15f60b0773cdf289b8a9de1"
-module = "CorpusLarge.EmvRelayMobileVisa.Theory"
+module = "External.emv_relay_mobile_visa.Mobile_Visa.Theory"
 
 [file.paper]
 reference = "Andreea-Ina Radu, Tom Chothia, Christopher J. P. Newton, Ioana Boureanu, Liqun Chen: \"Practical EMV Relay Protection\", IEEE S&P 2022"

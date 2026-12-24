@@ -8,7 +8,7 @@ licence = "none stated"
 [[file]]
 path = "IKEv2-PSK_main.spthy"
 sha256 = "d4aa1380f76831125cfafe2ea28fa3745f7e1f5cde188c6df874a675ef0dcfe8"
-module = "CorpusLarge.Ikev2Rfc8784Psk.Theory"
+module = "External.ikev2_rfc8784_psk.IKEv2_PSK_main.Theory"
 
 [file.paper]
 reference = "Sophie Stevens, Paul D. Rowe, Emily Gray: \"Formal verification of the post-quantum security properties of IKEv2 PPK (RFC 8784) using the Tamarin Prover and CPSA\" (venue not found)"

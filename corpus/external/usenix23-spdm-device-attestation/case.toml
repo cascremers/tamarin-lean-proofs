@@ -22,7 +22,7 @@ file = "device_attestation_corpus.spthy"
 flags = ["Sanity", "fast"]
 doc = "the published recipe (case_studies.tamjson): fast adds the restrictions ResUniqueThreadsInit and ResUniqueThreadsResp; Sanity adds the reachability lemmas"
 namespace = "initphase_device_attestation"
-module = "CorpusLarge.Usenix23SpdmDeviceAttestation.Theory"
+module = "External.usenix23_spdm_device_attestation.device_attestation_corpus.Variants.Sanity_fast.Theory"
 
 [variant.paper]
 reference = "Cas Cremers, Alexander Dax, Aurora Naska: \"Formal Analysis of SPDM: Security Protocol and Data Model version 1.2\", USENIX Security 2023"

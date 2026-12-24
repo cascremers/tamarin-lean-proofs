@@ -1,7 +1,0 @@
-import CorpusLarge.Usenix23SpdmKeyExchangeAuth.RCertOrigin
-import CorpusLarge.Usenix23SpdmKeyExchangeAuthUnrestricted.Admissibility
-
-theorem spdm_kex_unrestricted.RCertOrigin.proof : spdm_kex_unrestricted.RCertOrigin :=
-  spdm_kex_unrestricted.of_fast spdm_kex.RCertOrigin.proof
-
-#tamarin_check_axioms spdm_kex_unrestricted.RCertOrigin.proof

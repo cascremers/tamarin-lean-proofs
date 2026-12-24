@@ -8,7 +8,7 @@ licence = "MIT"
 [[file]]
 path = "Executability.spthy"
 sha256 = "03b6139a83685286514f6f1e5b6f7e1683df90fd04c4391cebcefe8c7ba6a26a"
-module = "CorpusLarge.Securedrop.Theory"
+module = "External.securedrop.Executability.Theory"
 
 [file.paper]
 reference = "Giulio Berra et al.: \"The SecureDrop Protocol: End-to-End Encrypted Whistleblowing for All\", IACR ePrint 2026/1484, 2026"

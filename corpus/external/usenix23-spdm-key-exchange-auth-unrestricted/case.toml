@@ -16,7 +16,7 @@ file = "key_exchange_auth.spthy"
 flags = ["Auth", "Sanity", "Secrecy"]
 doc = "the published recipe (case_studies.tamjson): Auth, Secrecy and Sanity without fast, proving UniqueThreadsInit and UniqueThreadsResp from the protocol rules"
 namespace = "spdm_kex_unrestricted"
-module = "CorpusLarge.Usenix23SpdmKeyExchangeAuthUnrestricted.Theory"
+module = "External.usenix23_spdm_key_exchange_auth_unrestricted.key_exchange_auth.Variants.Auth_Sanity_Secrecy.Theory"
 
 [variant.paper]
 reference = "Cas Cremers, Alexander Dax, Aurora Naska: \"Formal Analysis of SPDM: Security Protocol and Data Model version 1.2\", USENIX Security 2023"

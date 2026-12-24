@@ -16,7 +16,7 @@ leanOptions = { autoImplicit = false }
 [[lean_lib]]
 name = "SemanticStudies"
 srcDir = "../studies"
-roots = ["CorpusLarge", "Distribution", "TamarinSemanticsHolds"]
+roots = ["Distribution", "External", "TamarinSemanticsHolds"]
 
 [[lean_lib]]
 name = "TamarinProofs"

@@ -21,7 +21,7 @@ file = "SAML_signed_norelaystate_weakid_corpus.spthy"
 flags = ["INCLUDE_HELPERS"]
 name = "ClientSP"
 doc = "the published runs Helpers (prove_helpers.sh: helper*, https_typing*) and Client–SP (prove_client_sp_properties.sh: sec_Client*, sec_SP_Client*), which read the model with the same flags"
-module = "CorpusLarge.SamlSso.ClientSP"
+module = "External.saml_sso.SAML_signed_norelaystate_weakid_corpus.Variants.ClientSP.Theory"
 lemmas = ["helper*", "https_typing*", "sec_Client*", "sec_SP_Client*"]
 
 [variant.paper]
@@ -202,7 +202,7 @@ file = "SAML_signed_norelaystate_weakid_corpus.spthy"
 flags = ["INCLUDE_EXECUTABLE", "INCLUDE_HELPERS", "ONE_AGENT_PER_TYPE", "ONE_SESSION_PER_AGENT"]
 name = "Executables"
 doc = "the published run Executability (prove_executables.sh): one agent per type, one session per agent"
-module = "CorpusLarge.SamlSso.Executables"
+module = "External.saml_sso.SAML_signed_norelaystate_weakid_corpus.Variants.Executables.Theory"
 lemmas = ["executable*"]
 
 [variant.paper]
@@ -285,7 +285,7 @@ file = "SAML_signed_norelaystate_weakid_corpus.spthy"
 flags = ["INCLUDE_HELPERS", "NO_CLIENTS"]
 name = "SPIdP"
 doc = "the published run SP–IdP (prove_sp_idp_properties.sh): no honest client sessions"
-module = "CorpusLarge.SamlSso.SPIdP"
+module = "External.saml_sso.SAML_signed_norelaystate_weakid_corpus.Variants.SPIdP.Theory"
 lemmas = ["sec_IdP_SP*", "sec_SP_IdP*"]
 
 [variant.paper]

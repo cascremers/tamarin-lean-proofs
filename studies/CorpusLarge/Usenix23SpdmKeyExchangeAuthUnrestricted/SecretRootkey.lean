@@ -1,7 +1,0 @@
-import CorpusLarge.Usenix23SpdmKeyExchangeAuth.SecretRootkey
-import CorpusLarge.Usenix23SpdmKeyExchangeAuthUnrestricted.Admissibility
-
-theorem spdm_kex_unrestricted.SecretRootkey.proof : spdm_kex_unrestricted.SecretRootkey :=
-  spdm_kex_unrestricted.of_fast spdm_kex.SecretRootkey.proof
-
-#tamarin_check_axioms spdm_kex_unrestricted.SecretRootkey.proof

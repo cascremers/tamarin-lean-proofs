@@ -8,7 +8,7 @@ licence = "none stated"
 [[file]]
 path = "Visa_PinPlasticAppleSamsung.spthy"
 sha256 = "27c095e2e85c3439c07ffe9a771c9ac02bef3ec9a7f864ddc4df9858a62537be"
-module = "CorpusLarge.EmvMoreIsLessVisa.Theory"
+module = "External.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.Theory"
 
 [file.paper]
 reference = "George Pavlides, Anna Clee, Ioana Boureanu, Tom Chothia: \"More is Less: Extra Features in Contactless Payments Break Security\", USENIX Security 2025"

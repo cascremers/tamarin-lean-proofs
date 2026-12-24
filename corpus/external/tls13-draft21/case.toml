@@ -8,7 +8,7 @@ licence = "none stated"
 
 [[file]]
 path = "attack/MAA-contradiction.spthy"
-module = "CorpusLarge.Tls13Draft21.MAAContradictionTheory"
+module = "External.tls13_draft21.attack.MAA_contradiction.Theory"
 sha256 = "f4115e4a9717302c57b7d9b39e218a1d889c475d40ed892f6a096e0da22bd81c"
 
 [file.paper]
@@ -18,7 +18,7 @@ notes = "This is a separate theory in the upstream attack directory. The authors
 
 [[file]]
 path = "proofs/auth_helpers.spthy"
-module = "CorpusLarge.Tls13Draft21.AuthHelpersTheory"
+module = "External.tls13_draft21.proofs.auth_helpers.Theory"
 sha256 = "5f3f731dab2ee684597fdd29beceabdd1295b8e44cd9a80d1145420a8d7d8920"
 
 [file.paper]
@@ -55,7 +55,7 @@ url = "https://github.com/tls13tamarin/TLS13Tamarin/blob/67262370672b2cbcc461179
 
 [[file]]
 path = "proofs/auth_psk.spthy"
-module = "CorpusLarge.Tls13Draft21.AuthPskTheory"
+module = "External.tls13_draft21.proofs.auth_psk.Theory"
 sha256 = "2ad103b188e1364258bfeae10b0afb04e03a450d3b74a9a8a0c4de1a3bc02cad"
 
 [file.paper]
@@ -71,7 +71,7 @@ url = "https://github.com/tls13tamarin/TLS13Tamarin/blob/67262370672b2cbcc461179
 
 [[file]]
 path = "proofs/dh_chal.spthy"
-module = "CorpusLarge.Tls13Draft21.DhChalTheory"
+module = "External.tls13_draft21.proofs.dh_chal.Theory"
 sha256 = "f4758eb4a30f584d76f8098599695748dbd8a83b42ac877816d4b020fbdddbb4"
 
 [file.paper]
@@ -87,7 +87,7 @@ url = "https://github.com/tls13tamarin/TLS13Tamarin/blob/67262370672b2cbcc461179
 
 [[file]]
 path = "proofs/handshake_secrets.spthy"
-module = "CorpusLarge.Tls13Draft21.HandshakeSecretsTheory"
+module = "External.tls13_draft21.proofs.handshake_secrets.Theory"
 sha256 = "edf846802cd6434ee2b0c286564fb99e82e50e68723fe572826e0201809c5e0d"
 
 [file.paper]
@@ -110,7 +110,7 @@ url = "https://github.com/tls13tamarin/TLS13Tamarin/blob/67262370672b2cbcc461179
 
 [[file]]
 path = "proofs/injective_auth.spthy"
-module = "CorpusLarge.Tls13Draft21.InjectiveAuthTheory"
+module = "External.tls13_draft21.proofs.injective_auth.Theory"
 sha256 = "247054e369f0af3ce2caff6682e175f77518c61bc4361f639709396f927af2a3"
 
 [file.paper]
@@ -126,7 +126,7 @@ url = "https://github.com/tls13tamarin/TLS13Tamarin/blob/67262370672b2cbcc461179
 
 [[file]]
 path = "proofs/lemmas.1.spthy"
-module = "CorpusLarge.Tls13Draft21.Lemmas1Theory"
+module = "External.tls13_draft21.proofs.lemmas_1.Theory"
 sha256 = "973a445bcd321025b2d2452e906ebb3a0aa77d4655d57a168acf364d6f18ef78"
 
 [file.paper]
@@ -149,7 +149,7 @@ url = "https://github.com/tls13tamarin/TLS13Tamarin/blob/67262370672b2cbcc461179
 
 [[file]]
 path = "proofs/lemmas.2.spthy"
-module = "CorpusLarge.Tls13Draft21.Lemmas2Theory"
+module = "External.tls13_draft21.proofs.lemmas_2.Theory"
 sha256 = "5677ec3cd9002f858b0cb86b8c94d1da28372e8bb33a06760c7658d34ce5a605"
 
 [file.paper]
@@ -165,7 +165,7 @@ url = "https://github.com/tls13tamarin/TLS13Tamarin/blob/67262370672b2cbcc461179
 
 [[file]]
 path = "proofs/lemmas_auth.1.spthy"
-module = "CorpusLarge.Tls13Draft21.LemmasAuth1Theory"
+module = "External.tls13_draft21.proofs.lemmas_auth_1.Theory"
 sha256 = "e5783afcb51ad514f4dda95205fe5de3480539160f402656be65e32b5ecdb148"
 
 [file.paper]
@@ -202,7 +202,7 @@ url = "https://github.com/tls13tamarin/TLS13Tamarin/blob/67262370672b2cbcc461179
 
 [[file]]
 path = "proofs/pfs_handshake_secrets.spthy"
-module = "CorpusLarge.Tls13Draft21.PfsHandshakeSecretsTheory"
+module = "External.tls13_draft21.proofs.pfs_handshake_secrets.Theory"
 sha256 = "db839797ec506c84acaed68dd9ab53d1eb0d5fd218a1eefd61cbcba61478b5bf"
 
 [file.paper]
@@ -218,7 +218,7 @@ url = "https://github.com/tls13tamarin/TLS13Tamarin/blob/67262370672b2cbcc461179
 
 [[file]]
 path = "proofs/secret_helpers.1.spthy"
-module = "CorpusLarge.Tls13Draft21.SecretHelpers1Theory"
+module = "External.tls13_draft21.proofs.secret_helpers_1.Theory"
 sha256 = "872cf3adccccc505c85fc28c81239bd8b8a3cbf571cf51b1fa7fac24dbef4483"
 
 [file.paper]
@@ -297,7 +297,7 @@ url = "https://github.com/tls13tamarin/TLS13Tamarin/blob/67262370672b2cbcc461179
 
 [[file]]
 path = "proofs/secret_helpers.2.spthy"
-module = "CorpusLarge.Tls13Draft21.SecretHelpers2Theory"
+module = "External.tls13_draft21.proofs.secret_helpers_2.Theory"
 sha256 = "6c93386e79f2bf550b80743a4331fa65a39c28e4c9463d2eea6c730cca6405b1"
 
 [file.paper]
@@ -327,7 +327,7 @@ url = "https://github.com/tls13tamarin/TLS13Tamarin/blob/67262370672b2cbcc461179
 
 [[file]]
 path = "proofs/secret_helpers.3.spthy"
-module = "CorpusLarge.Tls13Draft21.SecretHelpers3Theory"
+module = "External.tls13_draft21.proofs.secret_helpers_3.Theory"
 sha256 = "f1c42b7f09ffb0a42c3bf3ef4166ac4cf19002a6334240e2ca2e43dd79c32f41"
 
 [file.paper]
@@ -343,7 +343,7 @@ url = "https://github.com/tls13tamarin/TLS13Tamarin/blob/67262370672b2cbcc461179
 
 [[file]]
 path = "proofs/secret_helpers.misc.spthy"
-module = "CorpusLarge.Tls13Draft21.SecretHelpersMiscTheory"
+module = "External.tls13_draft21.proofs.secret_helpers_misc.Theory"
 sha256 = "8f01ccb91cc3c639079860967336c75e2c96eaa857c8d401885cf8d9b84830c1"
 
 [file.paper]
@@ -366,7 +366,7 @@ url = "https://github.com/tls13tamarin/TLS13Tamarin/blob/67262370672b2cbcc461179
 
 [[file]]
 path = "proofs/session_key_agreement.spthy"
-module = "CorpusLarge.Tls13Draft21.SessionKeyAgreementTheory"
+module = "External.tls13_draft21.proofs.session_key_agreement.Theory"
 sha256 = "c901cd1830a9fd9047a631efc2243222684c2c6baa4b7fb7c4102642aa4ac70f"
 
 [file.paper]
@@ -382,7 +382,7 @@ url = "https://github.com/tls13tamarin/TLS13Tamarin/blob/67262370672b2cbcc461179
 
 [[file]]
 path = "proofs/uniqueness.spthy"
-module = "CorpusLarge.Tls13Draft21.UniquenessTheory"
+module = "External.tls13_draft21.proofs.uniqueness.Theory"
 sha256 = "f468ab6749d93bbe1cd5a88d08663670090d02beafdd1dfd7a4933cb4b080d4c"
 
 [file.paper]

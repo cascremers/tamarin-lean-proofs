@@ -8,7 +8,7 @@ licence = "none stated"
 [[file]]
 path = "rhine-model.spthy"
 sha256 = "1adbaf4713b20e1d65ec767935d7f004a494a13a92bc36bbee0e912f6257fd6f"
-module = "CorpusLarge.Rhine.Theory"
+module = "External.rhine.rhine_model.Theory"
 
 [file.paper]
 reference = "Huayi Duan et al.: \"RHINE: Robust and High-performance Internet Naming with E2E Authenticity\", NSDI 2023"

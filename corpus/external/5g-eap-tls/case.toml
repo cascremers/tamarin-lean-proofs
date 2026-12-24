@@ -8,7 +8,7 @@ licence = "none stated"
 [[file]]
 path = "pk_ausf_source.spthy"
 sha256 = "1f9ea3bf4f7d9878e8d9d45256c5a63cef761c0d5adec6a989c76d9dc0763a87"
-module = "CorpusLarge.Model5gEapTls.Theory"
+module = "External._5g_eap_tls.pk_ausf_source.Theory"
 
 [file.paper]
 reference = "Min Shi et al.: \"A Formal Analysis of 5G EAP-TLS Protocol\", IEEE Transactions on Networking 2025"

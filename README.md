@@ -75,7 +75,7 @@ Rerunning `./setup.sh` verifies the existing `.method` without fetching the libr
 |---|---|---|
 | `direct-build/` | `lake build` | Four examples with just Lean and the base Tamarin package |
 | `studies/` | `lake build Distribution.manual.code.example.ManualExampleProofs` | Historical DyLean proof |
-| `studies/` | `lake build CorpusLarge.Tls13Draft21.UniquenessProofs` | Draft 21 uniqueness proofs, after fetching `tls13-draft21` |
+| `studies/` | `lake build External.tls13_draft21.proofs.uniqueness.Proofs` | Draft 21 uniqueness proofs, after fetching `tls13-draft21` |
 | `certificates/` | `lake build TamarinTests certcheck` then `.lake/build/bin/certcheck theory Artificial` | Certificate examples, JSON fixtures and a small registry, without DyLean |
 | `algebra-replay/` | `lake build` | DyLean replay with algebraic normalization |
 
@@ -89,6 +89,6 @@ xargs -n 100 lake build < .lake/direct-targets
 
 The [proof index](proofs/index.tsv) and [signed statement inventory](results/statements.tsv) cover 10,528 results, including 443 for [TLS 1.3 draft 21](corpus/external/tls13-draft21/README.md).
 
-Only [5G EAP-TLS replay](studies/CorpusLarge/Model5gEapTls/Replay.lean) retains the historical algebra import in the main study package. Both `studies/` and `proofs/` therefore still fetch tamarin-algebra. Of 567 indexed proofs that originally loaded it, 562 have been checked with the import removed. The [five largest certificates](proofs/README.md#large-5g-eap-tls-certificates) still need that check. The full certificate checker is confined to the separate certificate project.
+Only [5G EAP-TLS replay](studies/External/_5g_eap_tls/pk_ausf_source/ReplaySetup.lean) retains the historical algebra import in the main study package. Both `studies/` and `proofs/` therefore still fetch tamarin-algebra. Of 567 indexed proofs that originally loaded it, 562 have been checked with the import removed. The [five largest certificates](proofs/README.md#large-5g-eap-tls-certificates) still need that check. The full certificate checker is confined to the separate certificate project.
 
 Original contributions by Cas Cremers, Kevin Milner, and Théophile Wallez are under [CC BY 4.0](LICENSE). Third-party inputs retain their original terms. Consult the corresponding case descriptors and notices.

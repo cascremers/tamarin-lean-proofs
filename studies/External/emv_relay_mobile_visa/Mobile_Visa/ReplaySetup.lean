@@ -1,0 +1,12 @@
+import External.emv_relay_mobile_visa.Mobile_Visa.Theory
+import TamarinDyLean.Replay.Semantics
+import TamarinDyLean.Replay.Kernel
+
+set_option maxRecDepth 16384
+set_option maxHeartbeats 8000000
+
+#tamarin_dylean Mobile_Visa_EMV_with_MagicBytes.deep as Mobile_Visa_EMV_with_MagicBytes.Replay
+
+namespace Mobile_Visa_EMV_with_MagicBytes.Replay
+#tamarin_model_correspondence
+end Mobile_Visa_EMV_with_MagicBytes.Replay

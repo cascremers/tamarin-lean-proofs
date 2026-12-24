@@ -1,7 +1,0 @@
-import CorpusLarge.Usenix23SpdmKeyExchangeAuth.receiver_finish_without_init
-import CorpusLarge.Usenix23SpdmKeyExchangeAuthUnrestricted.Admissibility
-
-theorem spdm_kex_unrestricted.receiver_finish_without_init.proof : spdm_kex_unrestricted.receiver_finish_without_init :=
-  spdm_kex_unrestricted.of_fast spdm_kex.receiver_finish_without_init.proof
-
-#tamarin_check_axioms spdm_kex_unrestricted.receiver_finish_without_init.proof

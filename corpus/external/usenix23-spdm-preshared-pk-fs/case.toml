@@ -16,7 +16,7 @@ file = "preshared_pk_fs.spthy"
 flags = ["Auth", "Sanity", "fs", "oracle"]
 doc = "the README's forward-secrecy runs (`-D=oracle -D=fs`) with the lemmas of the archived run, which set fs, Auth and Sanity: fs adds six restrictions (one conversation, key update and message per session) and eight helper lemmas; oracle adds the heuristic `o \"oracle.py\"` and the lemmas ForwardSecrecyInitMaster and ForwardSecrecyRespMaster; Auth and Sanity add only lemmas"
 namespace = "spdm_pk_fs"
-module = "CorpusLarge.Usenix23SpdmPresharedPkFs.Theory"
+module = "External.usenix23_spdm_preshared_pk_fs.preshared_pk_fs.Variants.Auth_Sanity_fs_oracle.Theory"
 
 [variant.paper]
 reference = "Cas Cremers, Alexander Dax, Aurora Naska: \"Formal Analysis of SPDM: Security Protocol and Data Model version 1.2\", USENIX Security 2023"

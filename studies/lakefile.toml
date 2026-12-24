@@ -835,12 +835,12 @@ needs = ["ibsProofFiles1", "ibsProofFiles2", "ibsProofFiles3", "ibsProofFiles4",
 
 # Theories may declare the same namespace. Build each module independently.
 [[lean_lib]]
-name = "CorpusLarge"
-globs = ["CorpusLarge.+"]
-
-[[lean_lib]]
 name = "Distribution"
 globs = ["Distribution.+"]
+
+[[lean_lib]]
+name = "External"
+globs = ["External.+"]
 
 [[lean_lib]]
 name = "TamarinCorpus"

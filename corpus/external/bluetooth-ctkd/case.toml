@@ -8,7 +8,7 @@ licence = "none stated"
 [[file]]
 path = "br.tg.spthy"
 sha256 = "709ab7fb4f1e997c79e9a038d0e315be8e237a546eb3807ddd0fbce5ae91c178"
-module = "CorpusLarge.BluetoothCtkd.Theory"
+module = "External.bluetooth_ctkd.br_tg.Theory"
 
 [file.paper]
 reference = "Changling Wang: \"Tamgram-based Formalization of Bluetooth\", course project report (COMP4560 Advanced Computing Project), The Australian National University, 2023; no publication found"

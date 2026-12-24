@@ -1,7 +1,0 @@
-import CorpusLarge.Usenix23SpdmKeyExchangeAuth.can_reach_encap_cert_resp
-import CorpusLarge.Usenix23SpdmKeyExchangeAuthUnrestricted.Admissibility
-
-theorem spdm_kex_unrestricted.can_reach_encap_cert_resp.proof : spdm_kex_unrestricted.can_reach_encap_cert_resp :=
-  spdm_kex_unrestricted.of_fast spdm_kex.can_reach_encap_cert_resp.proof
-
-#tamarin_check_axioms spdm_kex_unrestricted.can_reach_encap_cert_resp.proof

@@ -16,7 +16,7 @@ file = "key_exchange_auth.spthy"
 flags = ["Secrecy", "Sanity", "Auth", "fast"]
 doc = "README: Auth, Secrecy and Sanity switch on the three groups of lemmas (the published recipe, case_studies.tamjson); fast adds two restrictions on thread identifiers, the formulas UniqueThreadsInit and UniqueThreadsResp that the run without it proves"
 namespace = "spdm_kex"
-module = "CorpusLarge.Usenix23SpdmKeyExchangeAuth.Theory"
+module = "External.usenix23_spdm_key_exchange_auth.key_exchange_auth.Variants.Auth_Sanity_Secrecy_fast.Theory"
 
 [variant.paper]
 reference = "Cas Cremers, Alexander Dax, Aurora Naska: \"Formal Analysis of SPDM: Security Protocol and Data Model version 1.2\", USENIX Security 2023"

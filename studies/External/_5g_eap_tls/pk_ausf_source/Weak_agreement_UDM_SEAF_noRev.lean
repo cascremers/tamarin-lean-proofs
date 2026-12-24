@@ -1,0 +1,75 @@
+import External._5g_eap_tls.pk_ausf_source.ProtectedChannel
+import TamarinDyLean.ProtocolProofs.ActionArguments
+
+namespace «5G_EAP_TLS».Weak_agreement_UDM_SEAF_noRev
+open Tamarin.Semantics TupleTags «5G_EAP_TLS».Channel
+
+set_option maxHeartbeats 6000000
+set_option maxRecDepth 8192
+
+theorem proof : «5G_EAP_TLS».Weak_agreement_UDM_SEAF_noRev := by
+  intro tr adm θ _ msg_UDM _ msg_SEAF _ msg_t _ time_i seen
+  apply Or.inl
+  obtain ⟨ep, he, σ1, fire1, args1⟩ := emission adm.1 seen
+    [⟨2, [.left], "UDM"⟩, ⟨2, [.right, .left], "SEAF"⟩]
+    (by
+      intro tag member
+      simp only [List.mem_cons,List.not_mem_nil,or_false] at member
+      rcases member with rfl | rfl
+      · change some (field [.left] (cls (pair (lit "UDM") (pair (lit "SEAF") msg_t)))) = some (cls (lit "UDM"))
+        simp only [field,fstPair,sndPair]
+      · change some (field [.right, .left] (cls (pair (lit "UDM") (pair (lit "SEAF") msg_t)))) = some (cls (lit "SEAF"))
+        simp only [field,fstPair,sndPair])
+  change ep ∈ [(sourceTheory.rules[33], sourceTheory.rules[33].actions[1])] at he
+  simp only [List.mem_cons,List.not_mem_nil,or_false] at he
+  rcases he with rfl
+  obtain ⟨ep,member,σ2,t2,lt2,fire2,fact2⟩ := fire1.origin sourceTheory.rules[33].premises[0] (List.getElem_mem ..)
+  change ep ∈ [(sourceTheory.rules[15], sourceTheory.rules[15].conclusions[0])] at member
+  obtain rfl := List.mem_singleton.mp member
+  have args2 := congrArg (fun f : GFact FV PV E => f.args) fact2
+  obtain ⟨ep, member, σ3, t3, lt3, fire3, args3⟩ := transmission fire2 sourceTheory.rules[15].premises[4] (List.getElem_mem ..) rfl
+    [⟨3, [.left], "agr"⟩]
+    (by
+      intro tag member
+      simp only [List.mem_cons,List.not_mem_nil,or_false] at member
+      rcases member with rfl
+      change some (field [.left] (cls (pair (lit "agr") (pair (.app "aenc" [(pair (σ2 ⟨"supi", .msg⟩) (σ2 ⟨"Rue", .msg⟩)), (.app "pk" [(σ2 ⟨"sk_UDM", .msg⟩)])]) (pair (σ2 ⟨"idUDM", .msg⟩) (pair (lit "5G") (pair (lit "PLMNID") (σ2 ⟨"idSN", .msg⟩)))))))) = some (cls (lit "agr"))
+      simp only [field,fstPair,sndPair])
+  change ep ∈ [(sourceTheory.rules[14], sourceTheory.rules[14].conclusions[1])] at member
+  obtain rfl := List.mem_singleton.mp member
+  obtain ⟨ep, member, σ4, t4, lt4, fire4, args4⟩ := transmission fire3 sourceTheory.rules[14].premises[2] (List.getElem_mem ..) rfl
+    [⟨3, [.left], "air"⟩]
+    (by
+      intro tag member
+      simp only [List.mem_cons,List.not_mem_nil,or_false] at member
+      rcases member with rfl
+      change some (field [.left] (cls (pair (lit "air") (pair (pair (σ3 ⟨"conc_supi", .msg⟩) (σ3 ⟨"idUDM", .msg⟩)) (pair (lit "5G") (pair (lit "PLMNID") (σ3 ⟨"idSN", .msg⟩))))))) = some (cls (lit "air"))
+      simp only [field,fstPair,sndPair])
+  change ep ∈ [(sourceTheory.rules[13], sourceTheory.rules[13].conclusions[1])] at member
+  obtain rfl := List.mem_singleton.mp member
+  have eq0 : cls (σ1 ⟨"idUDM", .msg⟩) = cls msg_UDM := (List.cons.inj args1).1
+  have eq1 : cls (σ1 ⟨"idSN", .msg⟩) = cls msg_SEAF := (List.cons.inj (List.cons.inj args1).2).1
+  have eq6 : cls (σ2 ⟨"idUDM", .msg⟩) = cls (σ1 ⟨"idUDM", .msg⟩) := (List.cons.inj (List.cons.inj args2).2).1
+  have eq11 : cls (σ2 ⟨"idSN", .msg⟩) = cls (σ1 ⟨"idSN", .msg⟩) := (List.cons.inj (List.cons.inj (List.cons.inj (List.cons.inj (List.cons.inj (List.cons.inj (List.cons.inj args2).2).2).2).2).2).2).1
+  have eq13 : cls (σ3 ⟨"idUDM", .msg⟩) = cls (σ2 ⟨"idUDM", .msg⟩) := (List.cons.inj (List.cons.inj (List.cons.inj args3).2).2).1
+  have eq14 : cls (pair (lit "agr") (pair (σ3 ⟨"conc_supi", .msg⟩) (pair (σ3 ⟨"idUDM", .msg⟩) (pair (lit "5G") (pair (lit "PLMNID") (σ3 ⟨"idSN", .msg⟩)))))) = cls (pair (lit "agr") (pair (.app "aenc" [(pair (σ2 ⟨"supi", .msg⟩) (σ2 ⟨"Rue", .msg⟩)), (.app "pk" [(σ2 ⟨"sk_UDM", .msg⟩)])]) (pair (σ2 ⟨"idUDM", .msg⟩) (pair (lit "5G") (pair (lit "PLMNID") (σ2 ⟨"idSN", .msg⟩)))))) := (List.cons.inj (List.cons.inj (List.cons.inj (List.cons.inj args3).2).2).2).1
+  have eq15 : cls (pair (σ3 ⟨"conc_supi", .msg⟩) (pair (σ3 ⟨"idUDM", .msg⟩) (pair (lit "5G") (pair (lit "PLMNID") (σ3 ⟨"idSN", .msg⟩))))) = cls (pair (.app "aenc" [(pair (σ2 ⟨"supi", .msg⟩) (σ2 ⟨"Rue", .msg⟩)), (.app "pk" [(σ2 ⟨"sk_UDM", .msg⟩)])]) (pair (σ2 ⟨"idUDM", .msg⟩) (pair (lit "5G") (pair (lit "PLMNID") (σ2 ⟨"idSN", .msg⟩))))) := (parts eq14).2
+  have eq17 : cls (pair (σ3 ⟨"idUDM", .msg⟩) (pair (lit "5G") (pair (lit "PLMNID") (σ3 ⟨"idSN", .msg⟩)))) = cls (pair (σ2 ⟨"idUDM", .msg⟩) (pair (lit "5G") (pair (lit "PLMNID") (σ2 ⟨"idSN", .msg⟩)))) := (parts eq15).2
+  have eq18 : cls (pair (lit "5G") (pair (lit "PLMNID") (σ3 ⟨"idSN", .msg⟩))) = cls (pair (lit "5G") (pair (lit "PLMNID") (σ2 ⟨"idSN", .msg⟩))) := (parts eq17).2
+  have eq19 : cls (pair (lit "PLMNID") (σ3 ⟨"idSN", .msg⟩)) = cls (pair (lit "PLMNID") (σ2 ⟨"idSN", .msg⟩)) := (parts eq18).2
+  have eq20 : cls (σ3 ⟨"idSN", .msg⟩) = cls (σ2 ⟨"idSN", .msg⟩) := (parts eq19).2
+  have eq21 : cls (σ4 ⟨"idSN", .msg⟩) = cls (σ3 ⟨"idSN", .msg⟩) := (List.cons.inj (List.cons.inj args4).2).1
+  have eq23 : cls (pair (lit "air") (pair (pair (σ4 ⟨"conc_supi", .msg⟩) (σ4 ⟨"idUDM", .msg⟩)) (σ4 ⟨"SNName", .msg⟩))) = cls (pair (lit "air") (pair (pair (σ3 ⟨"conc_supi", .msg⟩) (σ3 ⟨"idUDM", .msg⟩)) (pair (lit "5G") (pair (lit "PLMNID") (σ3 ⟨"idSN", .msg⟩))))) := (List.cons.inj (List.cons.inj (List.cons.inj (List.cons.inj args4).2).2).2).1
+  have eq24 : cls (pair (pair (σ4 ⟨"conc_supi", .msg⟩) (σ4 ⟨"idUDM", .msg⟩)) (σ4 ⟨"SNName", .msg⟩)) = cls (pair (pair (σ3 ⟨"conc_supi", .msg⟩) (σ3 ⟨"idUDM", .msg⟩)) (pair (lit "5G") (pair (lit "PLMNID") (σ3 ⟨"idSN", .msg⟩)))) := (parts eq23).2
+  have eq25 : cls (pair (σ4 ⟨"conc_supi", .msg⟩) (σ4 ⟨"idUDM", .msg⟩)) = cls (pair (σ3 ⟨"conc_supi", .msg⟩) (σ3 ⟨"idUDM", .msg⟩)) := (parts eq24).1
+  have eq27 : cls (σ4 ⟨"idUDM", .msg⟩) = cls (σ3 ⟨"idUDM", .msg⟩) := (parts eq25).2
+  have witness := fire4.action sourceTheory.rules[13].actions[1] (List.getElem_mem ..)
+  change tr.actionOccursAt ⟨"Running",false,[cls (σ4 ⟨"idSN", .msg⟩), cls (σ4 ⟨"idUDM", .msg⟩), cls (pair (lit "UDM") (pair (lit "SEAF") (pair (lit "idSN") (σ4 ⟨"idSN", .msg⟩))))]⟩ t4 at witness
+  have arg0 : cls (σ4 ⟨"idSN", .msg⟩) = cls msg_SEAF := (((eq21.trans eq20).trans eq11).trans eq1)
+  have arg1 : cls (σ4 ⟨"idUDM", .msg⟩) = cls msg_UDM := (((eq27.trans eq13).trans eq6).trans eq0)
+  have argsEq : [cls (σ4 ⟨"idSN", .msg⟩), cls (σ4 ⟨"idUDM", .msg⟩), cls (pair (lit "UDM") (pair (lit "SEAF") (pair (lit "idSN") (σ4 ⟨"idSN", .msg⟩))))] = [cls msg_SEAF, cls msg_UDM, cls (pair (lit "UDM") (pair (lit "SEAF") (pair (lit "idSN") (σ4 ⟨"idSN", .msg⟩))))] := (congr (congrArg List.cons arg0) (congr (congrArg List.cons arg1) (congr (congrArg List.cons rfl) rfl)))
+  rw [argsEq] at witness
+  exact ⟨(pair (lit "idSN") (σ4 ⟨"idSN", .msg⟩)), sourceTheory.built_term (by intro h; contradiction) fire4.sorted (.app "pair" [(.pub "idSN"), (.var ⟨"idSN", .msg⟩)]) (by decide +kernel), t4, witness⟩
+
+#tamarin_check_axioms proof
+end «5G_EAP_TLS».Weak_agreement_UDM_SEAF_noRev

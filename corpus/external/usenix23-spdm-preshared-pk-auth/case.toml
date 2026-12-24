@@ -16,7 +16,7 @@ file = "preshared_pk_auth.spthy"
 flags = ["Auth", "Sanity"]
 doc = "the published recipe (case_studies.tamjson): Auth and Sanity add only lemmas. The restricted reading with fs is the case usenix23-spdm-preshared-pk-fs, whose file is byte-identical"
 namespace = "spdm_pk_auth"
-module = "CorpusLarge.Usenix23SpdmPresharedPkAuth.Theory"
+module = "External.usenix23_spdm_preshared_pk_auth.preshared_pk_auth.Variants.Auth_Sanity.Theory"
 
 [variant.paper]
 reference = "Cas Cremers, Alexander Dax, Aurora Naska: \"Formal Analysis of SPDM: Security Protocol and Data Model version 1.2\", USENIX Security 2023"

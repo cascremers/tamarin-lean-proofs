@@ -8,7 +8,7 @@ licence = "MIT"
 [[file]]
 path = "output_cases_generated.spthy"
 sha256 = "4d0b4d2b3ce0c26e1bff9284a71c5b9fd9ffca77a75ab4d9ca4e5be86c8aab57"
-module = "CorpusLarge.OneForAll.Theory"
+module = "External.one_for_all.output_cases_generated.Theory"
 
 [file.paper]
 reference = "Xenia Hofmeier: \"Formalizing Aggregate Signatures in the Symbolic Model\", master's thesis, ETH Zurich, 2021"

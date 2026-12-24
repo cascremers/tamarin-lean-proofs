@@ -8,7 +8,7 @@ licence = "none stated"
 [[file]]
 path = "5G_ProSe_CP_AKA_fix2.spthy"
 sha256 = "30e803baf2abab6051b9b38632685647061b76975aca4b01fea66d1f591f8027"
-module = "CorpusLarge.Model5gProseCpAkaFix2.Theory"
+module = "External._5g_prose_cp_aka_fix2._5G_ProSe_CP_AKA_fix2.Theory"
 
 [file.paper]
 reference = "Xiongpeng Ren et al.: \"A Formal Analysis of 5G ProSe AKA Protocols for U2N Relay Communication\", IEEE TDSC 2025"

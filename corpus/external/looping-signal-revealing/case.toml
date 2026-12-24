@@ -8,7 +8,7 @@ licence = "GPL-3.0"
 [[file]]
 path = "SignalRevealing.spthy"
 sha256 = "d488b6cebb722cecaff57b32bfbdec366784c377a4ac8cd31b38455d86568b3e"
-module = "CorpusLarge.LoopingSignalRevealing.Theory"
+module = "External.looping_signal_revealing.SignalRevealing.Theory"
 
 [file.paper]
 reference = "Felix Linker, Christoph Sprenger, Cas Cremers, David A. Basin: \"Looping for Good: Cyclic Proofs for Security Protocols\", ACM CCS 2025"

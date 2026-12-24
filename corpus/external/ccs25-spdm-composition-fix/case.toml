@@ -15,7 +15,7 @@ file = "spdm121_composition_fix.spthy"
 flags = ["attestation", "authentication", "secrecy"]
 doc = "case_studies.sh: `-p \"attestation,secrecy,authentication\"`, which tamarin_wrapper.py passes as -D flags; the three flags add only lemmas"
 namespace = "composition_spdm_fix"
-module = "CorpusLarge.Ccs25SpdmCompositionFix.Theory"
+module = "External.ccs25_spdm_composition_fix.spdm121_composition_fix.Variants.attestation_authentication_secrecy.Theory"
 
 [variant.paper]
 reference = "Cas Cremers, Alexander Dax, Aurora Naska: \"Breaking and Provably Restoring Authentication: A Formal Analysis of SPDM 1.2 including Cross-Protocol Attacks\", ACM CCS 2025"
@@ -265,7 +265,7 @@ file = "spdm121_composition_fix.spthy"
 flags = ["Sanity"]
 doc = "the Sanity block, which case_studies.sh does not set: 15 exists-trace lemmas and nothing else (seven more are commented out); the corpus counts only them, since `versiontypes` belongs to the reading above. Some hide RespOptionLoopBreaker, which only attestation defines, or ICertOrigin and RCertOrigin, which no flag defines; Tamarin 1.13 loads the file either way"
 namespace = "composition_spdm_fix_sanity"
-module = "CorpusLarge.Ccs25SpdmCompositionFix.Sanity"
+module = "External.ccs25_spdm_composition_fix.spdm121_composition_fix.Variants.Sanity.Theory"
 lemmas = ["can_*"]
 
 [variant.paper]

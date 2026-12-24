@@ -8,7 +8,7 @@ licence = "none stated"
 [[file]]
 path = "ss_theory.spthy"
 sha256 = "7ec2f526b0d1f3606fc380ebd111e57b45924f83311a00b2fd227396cc868eb1"
-module = "CorpusLarge.SsiReference.Theory"
+module = "External.ssi_reference.ss_theory.Theory"
 
 [file.paper]
 reference = "\"Evaluation of Functional Requirements of Issuers and Verifiers in Decentralized Identity Systems\", master's thesis (author and institution not stated), repository cedric-vr/ma-thesis; no publication found"

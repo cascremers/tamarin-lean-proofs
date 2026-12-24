@@ -8,7 +8,7 @@ licence = "none stated"
 [[file]]
 path = "Visa_DDA_Low_Fix.spthy"
 sha256 = "1fa04b1f962a72599346080a752f8ba9f22638e60436eed51b72b705627e8fdb"
-module = "CorpusLarge.EmverifyVisaDda.Theory"
+module = "External.emverify_visa_dda.Visa_DDA_Low_Fix.Theory"
 
 [file.paper]
 reference = "David A. Basin, Ralf Sasse, Jorge Toro-Pozo: \"The EMV Standard: Break, Fix, Verify\", IEEE S&P 2021"

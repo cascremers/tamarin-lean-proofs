@@ -9,7 +9,7 @@ licence = "CC-BY-4.0"
 [[file]]
 path = "double_ratchet.spthy"
 sha256 = "696669330510a196e78d616852909fa535c7ebc4e808488a3ae93784c82120e5"
-module = "CorpusLarge.DoubleRatchetCloneDetection.Theory"
+module = "External.double_ratchet_clone_detection.double_ratchet.Theory"
 
 [file.paper]
 reference = "Cas Cremers, Jaiden Fairoze, Benjamin Kiesl, Aurora Naska: \"Clone Detection in Secure Messaging: Improving Post-Compromise Security in Practice\", ACM CCS 2020"
