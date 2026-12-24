@@ -17,7 +17,7 @@
   event; the actions `Alive` and `Commit` record a logged check whose truth gives the lemma.
 -/
 import Distribution.examples.sapic.fast.feature_xor.CH07.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 import TamarinDyLean.ProtocolProofs.XorNormal
 
 open DY Tamarin Tamarin.SapicF

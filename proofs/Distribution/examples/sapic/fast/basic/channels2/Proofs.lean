@@ -8,7 +8,7 @@
   occurs in no conclusion), so that step never runs.
 -/
 import Distribution.examples.sapic.fast.basic.channels2.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 open DY Tamarin Tamarin.SapicF
 

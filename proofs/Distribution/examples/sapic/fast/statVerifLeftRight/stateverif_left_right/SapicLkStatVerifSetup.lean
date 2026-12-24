@@ -25,8 +25,8 @@
     overlap, which `locking_0` excludes (`Locking.unlock_between`).
 -/
 import Distribution.examples.sapic.fast.statVerifLeftRight.stateverif_left_right.Theory
-import Distribution.Shared.SapicRKit
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.TraceLemmas
+import Distribution.Shared.SAPIC.FeatureTests
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.ProtocolProofs.Restricted
 import TamarinDyLean.ProtocolProofs.SapicLocks

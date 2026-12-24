@@ -8,7 +8,7 @@
   together with `A()`.
 -/
 import Distribution.examples.sapic.fast.feature_progress.mini7.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 open DY Tamarin Tamarin.SapicF
 

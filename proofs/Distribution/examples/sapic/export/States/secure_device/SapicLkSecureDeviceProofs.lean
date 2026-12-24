@@ -31,7 +31,7 @@
 import Distribution.examples.sapic.export.States.secure_device.Theory
 import Distribution.examples.sapic.export.States.secure_device.SapicXSecureDeviceProofs
 import TamarinDyLean.ProtocolProofs.SapicLocks
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 set_option linter.unusedSimpArgs false
 set_option linter.unusedVariables false

@@ -14,8 +14,8 @@
   same for `Fail('lock')`.
 -/
 import Distribution.examples.regression.trace.soundness_sapic_destructor_generated_binders.Theory
-import Distribution.Shared.SapicRKit
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.TraceLemmas
+import Distribution.Shared.SAPIC.FeatureTests
 
 set_option linter.unusedSimpArgs false
 

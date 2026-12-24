@@ -9,7 +9,7 @@
   logs `IsNotSet(s)` after `insert s,'0'`, which `set_notin` excludes.
 -/
 import Distribution.examples.regression.trace.soundness_sapic_unlocked_lookup.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 
 set_option linter.unusedSimpArgs false
 

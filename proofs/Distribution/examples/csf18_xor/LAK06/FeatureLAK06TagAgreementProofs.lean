@@ -1,5 +1,5 @@
 import Distribution.examples.csf18_xor.LAK06.Theory
-import Distribution.Shared.FeatureLAK06AgreementInvariant
+import Distribution.Shared.LAK06.FeatureAgreementInvariant
 
 open DY Tamarin
 open Tamarin.Notation

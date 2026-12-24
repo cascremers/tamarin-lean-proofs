@@ -3,8 +3,8 @@
   the state facts that the proof follows back, and the theory's terms.
 -/
 import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_fairnessB.Theory
-import Distribution.Shared.SapicRKit
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.TraceLemmas
+import Distribution.Shared.SAPIC.FeatureTests
 
 set_option linter.unusedSimpArgs false
 set_option linter.unusedVariables false

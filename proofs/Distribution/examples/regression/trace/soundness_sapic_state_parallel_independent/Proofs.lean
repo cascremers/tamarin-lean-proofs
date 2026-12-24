@@ -13,7 +13,7 @@
   `insert s,after` comes after the second lookup, so it is `insert s,newvalue`.
 -/
 import Distribution.examples.regression.trace.soundness_sapic_state_parallel_independent.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 
 set_option linter.unusedSimpArgs false
 

@@ -11,7 +11,7 @@
   after which no `Event()` (logged with `A`) happened before the input; so it is between `A` and `B`.
 -/
 import Distribution.examples.sapic.fast.feature_inevent_restriction.inevent_restriction_private_channel.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 open DY Tamarin Tamarin.SapicF
 

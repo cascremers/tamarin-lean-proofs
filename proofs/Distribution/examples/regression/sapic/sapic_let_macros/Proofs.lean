@@ -17,7 +17,7 @@
     `Result` events log equal terms.
 -/
 import Distribution.examples.regression.sapic.sapic_let_macros.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 
 set_option linter.unusedSimpArgs false
 

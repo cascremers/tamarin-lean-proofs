@@ -1,5 +1,5 @@
 import Distribution.examples.asiaccs20_POIDC.OIDC_CodeFlow_no_ClientSecret.ReplayModel
-import Distribution.Shared.CodeFlowInvariant
+import Distribution.Shared.POIDC.CodeFlow.Invariant
 
 namespace OIDC_CodeFlow_no_ClientSecret
 open Tamarin.Semantics Login

@@ -12,7 +12,7 @@
   key `k` needs `k`. So a received `x = senc_u(k, y)` (the `let` matched) has `y = '1'`.
 -/
 import Distribution.examples.sapic.fast.basic.destructors.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 import Distribution.examples.sapic.Shared.SapicXKit
 
 set_option linter.unusedSimpArgs false

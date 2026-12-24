@@ -16,7 +16,7 @@
     same state fact of the one `in(choice)` step, so only one of them runs.
 -/
 import Distribution.examples.regression.trace.soundness_sapic_state_phases.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 
 set_option linter.unusedSimpArgs false
 

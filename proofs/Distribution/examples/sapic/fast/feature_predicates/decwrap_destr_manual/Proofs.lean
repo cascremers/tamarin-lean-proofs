@@ -11,7 +11,7 @@
   over the renamed user `senc_u` (D72) is handled by `TamarinDyLean/ProtocolProofs/RenamedDest.lean` (D208).
 -/
 import Distribution.examples.sapic.fast.feature_predicates.decwrap_destr_manual.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 import TamarinDyLean.ProtocolProofs.RenamedDest
 import TamarinDyLean.ProtocolProofs.Restricted
 

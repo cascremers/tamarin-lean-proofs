@@ -9,7 +9,7 @@
   the restriction of `EncSucc` in `P`.
 -/
 import Distribution.examples.sapic.fast.feature_predicates.decwrap_destr_restrict_variant.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.ProtocolProofs.Restricted
 

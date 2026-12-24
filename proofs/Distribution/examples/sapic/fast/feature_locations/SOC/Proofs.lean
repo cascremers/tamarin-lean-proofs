@@ -23,7 +23,7 @@
   ciphertext is not `V`'s input (`'output' ≠ 'input'`), so it has its `Poutput`.
 -/
 import Distribution.examples.sapic.fast.feature_locations.SOC.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 import Distribution.examples.sapic.Shared.SapicLocKit
 
 set_option linter.unusedSimpArgs false

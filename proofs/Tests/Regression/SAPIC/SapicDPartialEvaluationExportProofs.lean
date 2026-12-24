@@ -16,7 +16,7 @@
     (`restrictions_of_check`) and the actions by `actionAt_iff` on the concrete trace.
 -/
 import Regression.SAPIC.SapicDPartialEvaluationExport
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 
 open DY Tamarin
 open Tamarin.Notation

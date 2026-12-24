@@ -1,5 +1,5 @@
 import Distribution.examples.features.xor.OTYT06.Theory
-import Distribution.Shared.RfidChallengeOrder
+import Distribution.Shared.RFID.ChallengeOrder
 import ProofReuse.OTYT06.Authentication
 import TamarinDyLean.ProtocolProofs.XorNormal
 

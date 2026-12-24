@@ -10,7 +10,7 @@
   `Insert(s, x)`; only `insertsHELLO_0_11` does, with `x = 'HELLO'`, against `predicate_not_eq`.
 -/
 import Distribution.examples.sapic.fast.feature_progress.mini5.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 open DY Tamarin Tamarin.SapicF
 

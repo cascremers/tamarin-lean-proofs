@@ -6,7 +6,7 @@
   Tamarin substitutes the `let` into both processes: both rules that log `E` log `E('1')`.
 -/
 import Distribution.examples.sapic.fast.basic.operator_precedence_4.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 open DY Tamarin Tamarin.SapicF
 

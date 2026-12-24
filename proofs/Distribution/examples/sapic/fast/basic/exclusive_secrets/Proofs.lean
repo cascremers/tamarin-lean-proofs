@@ -17,7 +17,7 @@
   `left() ≠ right()`. And the insert's `x` is the one of `SetStore(x)`.
 -/
 import Distribution.examples.sapic.fast.basic.exclusive_secrets.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 open DY Tamarin Tamarin.SapicF
 

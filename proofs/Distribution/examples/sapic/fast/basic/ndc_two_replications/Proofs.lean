@@ -9,7 +9,7 @@
   linearity they are one step, of one rule.
 -/
 import Distribution.examples.sapic.fast.basic.ndc_two_replications.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 open DY Tamarin Tamarin.SapicF
 

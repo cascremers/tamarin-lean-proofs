@@ -12,7 +12,7 @@
   happened before the input; so it is between `A` and `B`.
 -/
 import Distribution.examples.sapic.fast.feature_ass_immediate.test_all.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 open DY Tamarin Tamarin.SapicF
 

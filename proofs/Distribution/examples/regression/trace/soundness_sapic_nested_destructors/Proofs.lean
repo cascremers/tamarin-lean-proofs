@@ -17,8 +17,8 @@
   are injective and differ from public names (`pub_ne_node`).
 -/
 import Distribution.examples.regression.trace.soundness_sapic_nested_destructors.Theory
-import Distribution.Shared.SapicRKit
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.TraceLemmas
+import Distribution.Shared.SAPIC.FeatureTests
 
 set_option linter.unusedSimpArgs false
 

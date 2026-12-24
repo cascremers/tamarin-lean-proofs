@@ -16,7 +16,7 @@
     read `'oldstate'`. If both locks are one step, `j` is `k`.
 -/
 import Distribution.examples.regression.trace.issue708.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 
 set_option linter.unusedSimpArgs false
 

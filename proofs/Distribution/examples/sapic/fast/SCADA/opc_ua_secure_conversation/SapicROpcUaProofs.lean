@@ -18,7 +18,7 @@
     restriction `predicate_not_eq` excludes, as the MAC is `A`'s.
 -/
 import Distribution.examples.sapic.fast.SCADA.opc_ua_secure_conversation.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 
 set_option linter.unusedSimpArgs false
 

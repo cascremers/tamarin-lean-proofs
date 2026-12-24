@@ -12,7 +12,7 @@
   `Blame` comes after an `Unequal`.
 -/
 import Distribution.examples.accountability.Shared.SapicRWhoDunit
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 open DY Tamarin Tamarin.SapicF
 

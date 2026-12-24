@@ -1,5 +1,5 @@
 import Distribution.examples.jcs19_xor.LAK06_state.Theory
-import Distribution.Shared.StateLAK06AgreementInvariant
+import Distribution.Shared.LAK06.StateAgreementInvariant
 
 open DY Tamarin
 open Tamarin.Notation

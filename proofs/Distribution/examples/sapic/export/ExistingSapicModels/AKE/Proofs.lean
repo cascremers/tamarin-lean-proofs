@@ -10,7 +10,7 @@
   `signed = rep(aenc(k', pk(skV)), <'loc', pk(skV)>)` with `SessionP(pk(skV), k')` before, so `k = k'`.
 -/
 import Distribution.examples.sapic.export.ExistingSapicModels.AKE.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 import Distribution.examples.sapic.Shared.SapicXKit
 
 set_option linter.unusedSimpArgs false

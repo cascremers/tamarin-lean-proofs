@@ -1,5 +1,5 @@
 import Distribution.examples.jcs19_xor.chaum_offline_anonymity.ReplayModel
-import Distribution.Shared.ChaumMinting
+import Distribution.Shared.Chaum.Minting
 import Tamarin.Proofs.Restrictions
 
 namespace Chaum_Offline_Anonymity

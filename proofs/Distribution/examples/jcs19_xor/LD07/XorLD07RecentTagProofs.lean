@@ -1,4 +1,4 @@
-import Distribution.Shared.RfidChallengeOrder
+import Distribution.Shared.RFID.ChallengeOrder
 import Distribution.examples.jcs19_xor.LD07.XorLD07
 import Distribution.examples.jcs19_xor.LD07.XorLD07AliveProofs
 import Distribution.examples.jcs19_xor.LD07.BeyondXorLD07Proofs

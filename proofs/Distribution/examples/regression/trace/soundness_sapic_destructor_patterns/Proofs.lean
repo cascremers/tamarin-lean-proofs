@@ -25,8 +25,8 @@
   (`pnorm`).
 -/
 import Distribution.examples.regression.trace.soundness_sapic_destructor_patterns.Theory
-import Distribution.Shared.SapicRKit
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.TraceLemmas
+import Distribution.Shared.SAPIC.FeatureTests
 
 set_option linter.unusedSimpArgs false
 

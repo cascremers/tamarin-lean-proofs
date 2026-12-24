@@ -11,7 +11,7 @@
   `insert s,'1'` and `v = '1'`.
 -/
 import Distribution.examples.regression.trace.soundness_sapic_state_overwrite.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 
 open DY Tamarin Tamarin.SapicR
 

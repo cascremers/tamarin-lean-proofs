@@ -15,8 +15,8 @@
     stores `Let_211('invalid')`, and a public name is no application of `c1` or `c2`.
 -/
 import Distribution.examples.regression.trace.soundness_sapic_destructor_alternatives.Theory
-import Distribution.Shared.SapicRKit
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.TraceLemmas
+import Distribution.Shared.SAPIC.FeatureTests
 
 set_option linter.unusedSimpArgs false
 

@@ -11,7 +11,7 @@
   delete or after the lookup, and the other process's cell is another fresh value.
 -/
 import Distribution.examples.regression.trace.soundness_sapic_state_equivalent_key.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 
 set_option linter.unusedSimpArgs false
 

@@ -97,6 +97,7 @@ Each replay imports its study’s `ReplayModel.lean`. For example, the [tutorial
 | [`External/`](External/) | Models and proofs for the [external case studies](../corpus/external/). |
 | [`Correspondence.lean`](Distribution/examples/Tutorial/Correspondence.lean) | Per-theory equivalences between the DyLean and trace formulations. |
 | [`SharedResults.lean`](Distribution/examples/ake/bilinear/RYY/SharedResults.lean) | Trace results used by other proofs or published for multiple theories. |
+| [`Distribution/Shared/`](Distribution/Shared/) | Models, lemmas and invariants shared across distribution studies. |
 | [`ProofReuse/`](ProofReuse/) | Source text and commands for rechecking proof fragments across models, grouped by protocol family. |
 | [`Tests/Correspondence`](Tests/Correspondence/) | Separate checks of the correspondence between the two formulations for [selected theories](Tests/Correspondence/Sample/modules.tsv). |
 
@@ -105,6 +106,18 @@ The [`Tests/Inputs/`](Tests/Inputs/) directory contains small Tamarin inputs for
 The default `TamarinProofs` target lists the `Theorems/` directories in [lakefile.toml](lakefile.toml). When adding or moving a theory, update the sorted list of globs and the index together. Run `python3 check.py` from the repository root to verify them.
 
 Use `lake build Distribution Regression Correspondence` for the distribution and focused tests. Use `lake build CorrespondenceSample` for the separate sample after fetching the external models. See [the full build precautions](#large-5g-eap-tls-certificates) before checking the entire index.
+
+### Finding a shared proof
+
+Start in the study directory for the indexed result. A local `Shared/` directory serves related variants. [Distribution/Shared/](Distribution/Shared/) groups material used across studies. Follow imports into [ProofReuse/](ProofReuse/) to see how another model checks a proof fragment in its own environment.
+
+| Family | Shared mathematical material | How other studies use it |
+| --- | --- | --- |
+| Chaum | [Minting model](Distribution/Shared/Chaum/Minting.lean) | [Commands](ProofReuse/Chaum/Commands.lean) read the [model and proof](ProofReuse/Chaum/Minting.lean). |
+| LAK06 | [Agreement proofs](Distribution/Shared/LAK06/) | [Reuse helpers](ProofReuse/LAK06/) select declarations for the stateful and printed variants. |
+| POIDC | [Code flow](Distribution/Shared/POIDC/CodeFlow/), [pairwise login](Distribution/Shared/POIDC/PairwiseLogin/) and [private login](Distribution/Shared/POIDC/PrivateLogin/) | [Login helpers](ProofReuse/POIDC/) adapt the shared proofs to different presentations of the protocol. |
+| RFID | [Challenge ordering](Distribution/Shared/RFID/ChallengeOrder.lean) | Studies import the lemma directly. |
+| SAPIC | [Feature tests](Distribution/Shared/SAPIC/FeatureTests.lean) and [trace lemmas](Distribution/Shared/SAPIC/TraceLemmas.lean) | Studies import the declarations for reasoning about translated processes. |
 
 ### Embedded sources and incremental builds
 

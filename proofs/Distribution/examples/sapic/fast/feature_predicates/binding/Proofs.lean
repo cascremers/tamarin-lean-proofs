@@ -8,7 +8,7 @@
   `A(a)` was logged before.
 -/
 import Distribution.examples.sapic.fast.feature_predicates.binding.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 open DY Tamarin Tamarin.SapicF
 

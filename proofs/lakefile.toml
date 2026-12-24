@@ -661,9 +661,9 @@ needs = ["ProofReuse_KeyWrapping_WrapDecHandleCommon_input1"]
 
 [[input_dir]]
 name = "ProofReuse_LAK06_AC_input1"
-path = "Distribution/Shared"
+path = "Distribution/Shared/LAK06"
 text = true
-filter = { fileName = ["FeatureLAK06AgreementAlgebra.lean", "FeatureLAK06AgreementInvariant.lean"] }
+filter = { fileName = ["FeatureAgreementAlgebra.lean", "FeatureAgreementInvariant.lean"] }
 
 [[lean_lib]]
 name = "ProofReuse_LAK06_AC"
@@ -682,7 +682,7 @@ needs = ["ProofReuse_LAK06_PrintedCopies_input1"]
 
 [[input_file]]
 name = "ProofReuse_LAK06_PrintedInvariant_input1"
-path = "Distribution/Shared/StateLAK06AgreementInvariant.lean"
+path = "Distribution/Shared/LAK06/StateAgreementInvariant.lean"
 text = true
 
 [[lean_lib]]
@@ -692,9 +692,9 @@ needs = ["ProofReuse_LAK06_PrintedInvariant_input1"]
 
 [[input_dir]]
 name = "ProofReuse_LAK06_State_input1"
-path = "Distribution/Shared"
+path = "Distribution/Shared/LAK06"
 text = true
-filter = { fileName = ["FeatureLAK06AgreementAlgebra.lean", "FeatureLAK06AgreementInvariant.lean"] }
+filter = { fileName = ["FeatureAgreementAlgebra.lean", "FeatureAgreementInvariant.lean"] }
 
 [[lean_lib]]
 name = "ProofReuse_LAK06_State"
@@ -703,9 +703,9 @@ needs = ["ProofReuse_LAK06_State_input1"]
 
 [[input_dir]]
 name = "ProofReuse_LAK06_StateAC_input1"
-path = "Distribution/Shared"
+path = "Distribution/Shared/LAK06"
 text = true
-filter = { fileName = ["StateLAK06AgreementAlgebra.lean", "StateLAK06AgreementInvariant.lean"] }
+filter = { fileName = ["StateAgreementAlgebra.lean", "StateAgreementInvariant.lean"] }
 
 [[input_file]]
 name = "ProofReuse_LAK06_StateAC_input2"
@@ -724,9 +724,9 @@ needs = ["ProofReuse_LAK06_StateAC_input1", "ProofReuse_LAK06_StateAC_input2", "
 
 [[input_dir]]
 name = "ProofReuse_LAK06_StateCopies_input1"
-path = "Distribution/Shared"
+path = "Distribution/Shared/LAK06"
 text = true
-filter = { fileName = ["StateLAK06AgreementAlgebra.lean", "StateLAK06AgreementInvariant.lean"] }
+filter = { fileName = ["StateAgreementAlgebra.lean", "StateAgreementInvariant.lean"] }
 
 [[lean_lib]]
 name = "ProofReuse_LAK06_StateCopies"
@@ -934,9 +934,9 @@ needs = ["ProofReuse_POIDC_AsiaCCS_PairwiseSteps_input1"]
 
 [[input_dir]]
 name = "ProofReuse_POIDC_CodeFlow_input1"
-path = "Distribution/Shared"
+path = "Distribution/Shared/POIDC/CodeFlow"
 text = true
-filter = { fileName = ["CodeFlowInvariant.lean", "CodeFlowMessages.lean", "CodeFlowSessions.lean"] }
+filter = { fileName = ["Invariant.lean", "Messages.lean", "Sessions.lean"] }
 
 [[input_file]]
 name = "ProofReuse_POIDC_CodeFlow_input2"
@@ -954,9 +954,9 @@ roots = ["ProofReuse.POIDC.PairwiseEncryption"]
 
 [[input_dir]]
 name = "ProofReuse_POIDC_PairwiseLogin_input1"
-path = "Distribution/Shared"
+path = "Distribution/Shared/POIDC/PairwiseLogin"
 text = true
-filter = { fileName = ["PairwiseLoginEvidence.lean", "PairwiseLoginModel.lean"] }
+filter = { fileName = ["Evidence.lean", "Model.lean"] }
 
 [[input_file]]
 name = "ProofReuse_POIDC_PairwiseLogin_input2"
@@ -970,7 +970,7 @@ needs = ["ProofReuse_POIDC_PairwiseLogin_input1", "ProofReuse_POIDC_PairwiseLogi
 
 [[input_file]]
 name = "ProofReuse_POIDC_PairwiseRules_input1"
-path = "Distribution/Shared/PrivateLoginInvariant.lean"
+path = "Distribution/Shared/POIDC/PrivateLogin/Invariant.lean"
 text = true
 
 [[lean_lib]]
@@ -980,9 +980,9 @@ needs = ["ProofReuse_POIDC_PairwiseRules_input1"]
 
 [[input_dir]]
 name = "ProofReuse_POIDC_PairwiseSources_input1"
-path = "Distribution/Shared"
+path = "Distribution/Shared/POIDC/PrivateLogin"
 text = true
-filter = { fileName = ["PrivateLoginSessions.lean", "PrivateLoginSignatures.lean", "PrivateLoginVerification.lean"] }
+filter = { fileName = ["Sessions.lean", "Signatures.lean", "Verification.lean"] }
 
 [[lean_lib]]
 name = "ProofReuse_POIDC_PairwiseSources"
@@ -995,9 +995,9 @@ roots = ["ProofReuse.POIDC.PrivateEncryption"]
 
 [[input_dir]]
 name = "ProofReuse_POIDC_PrivateLogin_input1"
-path = "Distribution/Shared"
+path = "Distribution/Shared/POIDC/PrivateLogin"
 text = true
-filter = { fileName = ["PrivateLoginEvidence.lean", "PrivateLoginInvariant.lean", "PrivateLoginSessions.lean", "PrivateLoginSignatures.lean", "PrivateLoginVerification.lean"] }
+filter = { fileName = ["Evidence.lean", "Invariant.lean", "Sessions.lean", "Signatures.lean", "Verification.lean"] }
 
 [[input_file]]
 name = "ProofReuse_POIDC_PrivateLogin_input2"

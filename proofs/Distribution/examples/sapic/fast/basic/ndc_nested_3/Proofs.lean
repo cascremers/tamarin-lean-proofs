@@ -6,7 +6,7 @@
   `ProgressTo_111`, `ProgressTo_2111` or `ProgressTo_221`, logged with `A`, `B` or `C`.
 -/
 import Distribution.examples.sapic.fast.basic.ndc_nested_3.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 open DY Tamarin Tamarin.SapicF
 

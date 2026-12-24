@@ -17,7 +17,7 @@
   `Received(skP1)`.
 -/
 import Distribution.examples.sapic.fast.feature_secret_channel.secret_channel.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 open DY Tamarin Tamarin.SapicF
 

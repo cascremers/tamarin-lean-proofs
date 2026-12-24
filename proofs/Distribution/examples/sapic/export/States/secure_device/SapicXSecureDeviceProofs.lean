@@ -12,7 +12,7 @@
   The locks are not needed.
 -/
 import Distribution.examples.sapic.export.States.secure_device.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 
 set_option linter.unusedSimpArgs false
 set_option maxHeartbeats 1000000

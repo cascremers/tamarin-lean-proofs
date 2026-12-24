@@ -10,7 +10,7 @@
   `Restr_…_4__1(x)` that `x` is no `destructor` and `Restr_…_6__1(x)` that `x` is no `z`.
 -/
 import Distribution.examples.regression.sapic.sapic_destructor_auxiliary.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 
 set_option linter.unusedSimpArgs false
 

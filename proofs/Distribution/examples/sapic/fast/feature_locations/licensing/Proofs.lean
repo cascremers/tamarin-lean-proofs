@@ -25,7 +25,7 @@
   `run(prog, inp)` only from `p`'s output, after `Poutput(inp, token)`.
 -/
 import Distribution.examples.sapic.fast.feature_locations.licensing.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 import Distribution.examples.sapic.Shared.SapicLocKit
 
 set_option linter.unusedSimpArgs false

@@ -7,7 +7,7 @@
   with `A`, `B`, `C`, `D` or `E`.
 -/
 import Distribution.examples.sapic.fast.basic.ndc_nested_5.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 open DY Tamarin Tamarin.SapicF
 

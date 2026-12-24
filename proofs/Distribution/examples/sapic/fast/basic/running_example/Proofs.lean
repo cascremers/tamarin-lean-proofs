@@ -27,7 +27,7 @@
   `dec_limits`, which the translation omits (they use `KU`, D15).
 -/
 import Distribution.examples.sapic.fast.basic.running_example.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.ProtocolProofs.Restricted
 

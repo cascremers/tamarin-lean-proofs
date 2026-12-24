@@ -1,4 +1,4 @@
-import Distribution.Shared.PrivateLoginSessions
+import Distribution.Shared.POIDC.PrivateLogin.Sessions
 import TamarinDyLean.ProtocolProofs.ActionArguments
 
 namespace POIDC.Login

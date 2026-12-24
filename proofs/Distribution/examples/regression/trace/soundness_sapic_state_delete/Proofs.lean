@@ -11,7 +11,7 @@
   the other process's cell is another fresh value (`fresh_ne'`).
 -/
 import Distribution.examples.regression.trace.soundness_sapic_state_delete.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 
 set_option linter.unusedSimpArgs false
 

@@ -9,7 +9,7 @@
   value's; `State_1111` records it), so `K(a)` is never logged.
 -/
 import Distribution.examples.sapic.fast.basic.channels4.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 open DY Tamarin Tamarin.SapicF
 

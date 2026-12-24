@@ -17,7 +17,7 @@
   (linearity), which runs after it, or a step of another rule, which consumes the same fact.
 -/
 import Distribution.examples.sapic.fast.basic.channels1.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 open DY Tamarin Tamarin.SapicF
 

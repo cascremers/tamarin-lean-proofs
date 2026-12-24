@@ -22,7 +22,7 @@
 -/
 import Distribution.examples.sapic.fast.Yubikey.Yubikey.SapicRYubikey
 import Distribution.examples.sapic.fast.Yubikey.Yubikey.SapicRYubikeyProofs
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.ProtocolProofs.Restricted
 

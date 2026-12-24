@@ -9,7 +9,7 @@
   `Recv(<a, b>)` earlier.
 -/
 import Distribution.examples.regression.trace.soundness_sapic_progress_let.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 import TamarinDyLean.ProtocolProofs.ProofSetup
 
 open DY Tamarin Tamarin.SapicR

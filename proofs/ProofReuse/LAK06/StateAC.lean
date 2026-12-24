@@ -8,8 +8,8 @@ inductive Source | algebra | invariant | printed | named
 /-- Recheck the stateful chain and tag agreement arguments with named XOR. -/
 def reuse (part : Source) (start stop : String) : CommandElabM Unit := do
   let src := match part with
-    | .algebra => include_str "../../Distribution/Shared/StateLAK06AgreementAlgebra.lean"
-    | .invariant => include_str "../../Distribution/Shared/StateLAK06AgreementInvariant.lean"
+    | .algebra => include_str "../../Distribution/Shared/LAK06/StateAgreementAlgebra.lean"
+    | .invariant => include_str "../../Distribution/Shared/LAK06/StateAgreementInvariant.lean"
     | .printed => include_str "../../Distribution/examples/csf18_xor/LAK06_state_proof_executability/PrintedStateLAK06TagAgreementProofs.lean"
     | .named => include_str "../../Distribution/examples/csf26_ac/jcs19_xor_UD/Shared/AcLAK06Agreement.lean"
   let _ :: tail :: rest := src.splitOn ("\n" ++ start) | throwError "expected {start}"

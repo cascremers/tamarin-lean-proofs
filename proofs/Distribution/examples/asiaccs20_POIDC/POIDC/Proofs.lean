@@ -1,5 +1,5 @@
 import Distribution.examples.asiaccs20_POIDC.POIDC.ReplayModel
-import Distribution.Shared.PrivateLoginInvariant
+import Distribution.Shared.POIDC.PrivateLogin.Invariant
 
 namespace POIDC.Login
 open Tamarin.Semantics

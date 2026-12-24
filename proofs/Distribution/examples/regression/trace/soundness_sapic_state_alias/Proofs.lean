@@ -10,7 +10,7 @@
   `insert t,v`, follows the (one) lookup step, so it is not before it.
 -/
 import Distribution.examples.regression.trace.soundness_sapic_state_alias.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 import TamarinDyLean.ProtocolProofs.ProofSetup
 
 open DY Tamarin Tamarin.SapicR

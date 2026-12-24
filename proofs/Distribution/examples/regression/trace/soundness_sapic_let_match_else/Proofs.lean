@@ -9,7 +9,7 @@
   `m = <a, b>` and `y = b`, `<a, b>` is one.
 -/
 import Distribution.examples.regression.trace.soundness_sapic_let_match_else.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 
 set_option linter.unusedSimpArgs false
 

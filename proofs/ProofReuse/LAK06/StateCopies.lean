@@ -11,7 +11,7 @@ def body (src : String) : CommandElabM Unit := do
     | throwError "expected the end of the LAK06 proof namespace"
   SharedProofCommands.check "stateful LAK06 tag agreement" code
 
-def algebra : CommandElabM Unit := body (include_str "../../Distribution/Shared/StateLAK06AgreementAlgebra.lean")
-def invariant : CommandElabM Unit := body (include_str "../../Distribution/Shared/StateLAK06AgreementInvariant.lean")
+def algebra : CommandElabM Unit := body (include_str "../../Distribution/Shared/LAK06/StateAgreementAlgebra.lean")
+def invariant : CommandElabM Unit := body (include_str "../../Distribution/Shared/LAK06/StateAgreementInvariant.lean")
 
 end StateLAK06Copies

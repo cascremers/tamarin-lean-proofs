@@ -26,19 +26,19 @@ def check (printed thesis : Bool) (mode : PrivateLoginEncryption.Mode := .hash) 
       |>.replace "end POIDC\n" ("end " ++ mode.theory ++ "\n") |>.replace "\"rp_nonce\"" "\"nonce\""
       |>.replace "\"user_nonce\"" "\"rnd\"" |>.replace "Intent_Consent_and_Correct_Browser" "User_Authentication"
     else source)
-  let sessions := include_str "../../Distribution/Shared/PrivateLoginSessions.lean"
+  let sessions := include_str "../../Distribution/Shared/POIDC/PrivateLogin/Sessions.lean"
   let sessions := if encrypted then PrivateLoginEncryption.sessions sessions else sessions
   let count := (if printed then 8 else 6) + (if encrypted then 1 else 0)
   let eqs := (List.range count).map fun i => s!"E[{i}]"
   let sessions := sessions.replace "E[0],E[1],E[2],E[3],E[4],E[5]" (String.intercalate "," eqs)
     |>.replace "rcases he with rfl | rfl | rfl | rfl | rfl | rfl" ("rcases he with " ++ String.intercalate " | " (List.replicate count "rfl"))
   checkHere "session origins" sessions
-  let signatures := include_str "../../Distribution/Shared/PrivateLoginSignatures.lean"
+  let signatures := include_str "../../Distribution/Shared/POIDC/PrivateLogin/Signatures.lean"
   checkHere "signatures and registration" (if encrypted then PrivateLoginEncryption.signatures mode signatures else signatures)
-  let verify := include_str "../../Distribution/Shared/PrivateLoginVerification.lean"
+  let verify := include_str "../../Distribution/Shared/POIDC/PrivateLogin/Verification.lean"
   checkHere "signature verification" (if encrypted then PrivateLoginEncryption.verification mode verify else verify)
-  checkHere "browser consent" (include_str "../../Distribution/Shared/PrivateLoginEvidence.lean")
-  let invariant := include_str "../../Distribution/Shared/PrivateLoginInvariant.lean"
+  checkHere "browser consent" (include_str "../../Distribution/Shared/POIDC/PrivateLogin/Evidence.lean")
+  let invariant := include_str "../../Distribution/Shared/POIDC/PrivateLogin/Invariant.lean"
   let invariant ← if encrypted then PrivateLoginEncryption.invariant mode invariant else pure invariant
   checkHere "rule preservation" (← deductionRules printed encrypted invariant)
   let proof := (include_str "../../Distribution/examples/asiaccs20_POIDC/POIDC/Proofs.lean").replace "Intent_Consent_and_Correct_Browser_proof" "privateLogin"

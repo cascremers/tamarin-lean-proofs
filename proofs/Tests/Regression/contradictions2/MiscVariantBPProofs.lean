@@ -17,7 +17,7 @@
   the replay's trace (the attacker sends a public name `'?x'`, then `R___VARIANT_1` fires).
 -/
 import Regression.contradictions2.MiscVariantBP
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 
 open DY Tamarin
 open Tamarin.Notation

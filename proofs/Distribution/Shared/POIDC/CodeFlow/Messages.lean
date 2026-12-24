@@ -1,4 +1,4 @@
-import Distribution.Shared.CodeFlowSessions
+import Distribution.Shared.POIDC.CodeFlow.Sessions
 
 namespace OIDC_CodeFlow_no_ClientSecret.Login
 open Tamarin.Semantics

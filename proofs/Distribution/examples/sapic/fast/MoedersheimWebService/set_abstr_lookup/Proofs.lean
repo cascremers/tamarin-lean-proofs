@@ -19,7 +19,7 @@
   `pki` and the users are public: the lemma does not need them secret.
 -/
 import Distribution.examples.sapic.fast.MoedersheimWebService.set_abstr_lookup.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.ProtocolProofs.Restricted
 

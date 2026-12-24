@@ -14,7 +14,7 @@
   So `check_rep(r, 'loc')` reduces: `r = rep(x, 'loc')`, which has its `Remote(x, 'loc')`.
 -/
 import Distribution.examples.sapic.fast.feature_locations.report_condition.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 import Distribution.examples.sapic.Shared.SapicXKit
 
 set_option linter.unusedSimpArgs false

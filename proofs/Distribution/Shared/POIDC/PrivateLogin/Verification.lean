@@ -1,4 +1,4 @@
-import Distribution.Shared.PrivateLoginSignatures
+import Distribution.Shared.POIDC.PrivateLogin.Signatures
 
 namespace POIDC.Login
 open Tamarin.Semantics

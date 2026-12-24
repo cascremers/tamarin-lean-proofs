@@ -12,7 +12,7 @@
   on the position in the trace (`knows_store_induction`).
 -/
 import Distribution.examples.sapic.fast.feature_locations.AC.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 import Distribution.examples.sapic.Shared.SapicXKit
 
 set_option linter.unusedSimpArgs false

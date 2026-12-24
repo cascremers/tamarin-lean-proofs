@@ -16,7 +16,7 @@
   is logged after that check (the origin lemmas), so the check holds.
 -/
 import Distribution.examples.sapic.fast.feature_xor.CRxor.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 import TamarinDyLean.ProtocolProofs.XorNormal
 
 open DY Tamarin Tamarin.SapicF

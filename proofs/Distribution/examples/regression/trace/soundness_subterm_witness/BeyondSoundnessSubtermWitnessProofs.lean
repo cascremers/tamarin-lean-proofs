@@ -20,7 +20,7 @@
 -/
 import Distribution.examples.regression.trace.soundness_subterm_witness.Theory
 import Distribution.examples.regression.trace.soundness_subterm_witness.RegSoundnessSubtermWitnessProofs
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 import TamarinDyLean.ProtocolProofs.Secrecy
 
 open DY Tamarin

@@ -10,7 +10,7 @@
   are one step, with one counter.
 -/
 import Distribution.examples.sapic.fast.Yubikey.Yubikey.SapicRYubikey
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 import TamarinDyLean.ProtocolProofs.Multiset
 
 set_option linter.unusedSimpArgs false

@@ -1,11 +1,11 @@
-import Distribution.Shared.PrivateLoginVerification
+import Distribution.Shared.POIDC.PairwiseLogin.Setup
 
-namespace POIDC.Login
+namespace Pairwise_POIDC_H.Login
 open Tamarin.Semantics
 set_option maxHeartbeats 6000000
 set_option maxRecDepth 8192
 
-abbrev Account (ctx : Context) (uid u d : V) := ∃ k, event ctx.ex "UserID_belongs_To" [uid,u,d] k
+abbrev Account (ctx : Context) (uid u d : V) := ∃ k, ctx.ex.trace.actionOccursAt ⟨"UserID_belongs_To",false,[Q (message uid),Q (raw u),Q (raw d)]⟩ k
 abbrev Browser (ctx : Context) (b u : V) := ∃ t, event ctx.ex "BrowserUser" [b,u] t
 abbrev Start (ctx : Context) (u rp d : V) (before : Nat) :=
   ∃ t, event ctx.ex "UserStartsSession" [u,rp,d] t ∧ t < tick before
@@ -29,12 +29,12 @@ theorem separateTLS {ctx b d s} (real : Session ctx b d s) (adv : AdversarySessi
 
 abbrev enter (d m : V) := V.pair (lit "userAction") (.pair d m)
 abbrev given (rp d : V) := V.pair (lit "consentGiven") (.pair rp d)
-abbrev auth (uid cred aud : V) := V.pair (.pair (lit "userAuthenticate") (.pair uid cred)) (.pair (lit "maskedAuthRequest") aud)
+abbrev auth (uid cred sub aud : V) := V.pair (.pair (lit "userAuthenticate") (.pair uid cred)) (.pair (lit "maskedAuthRequest") (.pair sub (.pair aud (.proof sub))))
 abbrev response (m sig n : V) := V.pair (lit "AuthResponse") (.pair m (.pair sig n))
 abbrev deliver (m sig : V) := V.pair (lit "sendToRedirectURIFromBinding") (.pair m sig)
 abbrev offer (bind sig n d : V) := V.pair (lit "authRequestForBrowser")
   (.pair (.pair (lit "client_id_binding") bind) (.pair (.pair (lit "binding_sig") sig)
-    (.pair (.pair (lit "rp_nonce") n) (.pair (lit "IdP") d))))
+    (.pair (.pair (lit "nonce") n) (.pair (lit "IdP") d))))
 
 inductive Input (ctx : Context) (u : V) : V → Prop
   | action {d m} : Safe ctx m → Input ctx u (enter d m)
@@ -42,14 +42,14 @@ inductive Input (ctx : Context) (u : V) : V → Prop
 
 inductive Client (ctx : Context) (s d : V) : V → Prop
   | safe {m} : Safe ctx m → Client ctx s d m
-  | authentication {b cred aud} : d = ctx.idp → Session ctx b d s → Safe ctx aud →
-      (TargetMask ctx aud → Done ctx b) → Client ctx s d (auth ctx.uid cred aud)
+  | authentication {b cred sub aud} : d = ctx.idp → Session ctx b d s → Safe ctx sub → Safe ctx aud →
+      (TargetMask ctx aud → Done ctx b) → Client ctx s d (auth ctx.uid cred sub aud)
   | accepted {b m sig n} : d = ctx.rp → Session ctx b d s → Done ctx b → Client ctx s d (response m sig n)
 
 inductive Server (ctx : Context) (d s : V) : V → Prop
   | safe {m} : Safe ctx m → Server ctx d s m
-  | delivery {b fields aud sig} : d = ctx.idp → Session ctx b d s → Done ctx b → TailOf fields aud → TargetMask ctx aud →
-      Server ctx d s (deliver (token ctx.idp ctx.uid fields) sig)
+  | delivery {b fields aud sub sig} : d = ctx.idp → Session ctx b d s → Done ctx b → TailOf fields aud → TargetMask ctx aud →
+      Server ctx d s (deliver (token ctx.idp sub fields) sig)
 
 abbrev Credential (ctx : Context) (u d cred uid : V) :=
   (Safe ctx cred ↔ ¬ (d = ctx.idp ∧ uid = ctx.uid)) ∧ Account ctx uid u d
@@ -75,19 +75,19 @@ theorem bound {ctx rp d cl red n u} (checked : CheckedBinding ctx d (binding rp 
   cases eq
   exact registeredTarget checked de target ▸ registeredOwner (checked _ _ _ rfl de)
 
-theorem authenticate {ctx b s d u uid cred rp cl red n un}
+theorem authenticate {ctx b s d u uid cred sub rp cl red n un}
     (input : Input ctx u (given rp d)) (user : Browser ctx b u) (ses : Session ctx b d s)
     (account : Credential ctx u d cred uid) (checked : CheckedBinding ctx d (binding rp cl red))
-    (uidOk : Safe ctx uid) (audOk : Safe ctx (mask cl n un)) :
-    Client ctx s d (auth uid cred (mask cl n un)) := by
+    (uidOk : Safe ctx uid) (subOk : Safe ctx sub) (audOk : Safe ctx (mask cl n un)) :
+    Client ctx s d (auth uid cred sub (mask cl n un)) := by
   by_cases h : d = ctx.idp ∧ uid = ctx.uid
   · rw [h.2]
-    apply Client.authentication h.1 ses audOk
+    apply Client.authentication h.1 ses subOk audOk
     intro target
     have e := registeredTarget checked h.1 target
     cases input with
     | consent given => exact ⟨u,e ▸ h.1 ▸ given,h.2 ▸ h.1 ▸ account.2,user⟩
-  · exact .safe ⟨⟨True.intro,uidOk,account.1.mpr h⟩,True.intro,audOk⟩
+  · exact .safe ⟨⟨True.intro,uidOk,account.1.mpr h⟩,True.intro,subOk,audOk,subOk⟩
 
 theorem allowedOffer {ctx s d bind sig n idp} (h : Server ctx d s (offer bind sig n idp)) :
     Safe ctx bind ∧ Safe ctx sig ∧ Safe ctx n := by
@@ -101,26 +101,53 @@ theorem checked {ctx s d bind sig n idp r k} (h : Server ctx d s (offer bind sig
   intro rp cl red e de
   exact (ok.2.2 (de ▸ origin)).1 rp cl red e
 
-theorem issue {ctx s d uid cred aud fields u k} (request : Client ctx s d (auth uid cred aud))
-    (account : Credential ctx u d cred uid) (shape : TailOf fields aud)
-    (fieldsOk : Safe ctx aud → Safe ctx fields) (dOk : Safe ctx d) (uidOk : Safe ctx uid) :
-    Server ctx d s (deliver (token d uid fields) (.signed (token d uid fields) (lit "0") k)) := by
-  have audOk : Safe ctx aud := by
+theorem checkSafe {ctx : Context} (p d : V) : Safe ctx (checkSubject p d) := by
+  classical
+  unfold checkSubject
+  split <;> exact True.intro
+
+theorem messageP {ex i r σ} (f : Fired ex i r σ) (x : String) : message (P σ x) = pub σ x := by
+  obtain ⟨a,h⟩ := f.sorted ⟨x,.pub⟩
+  unfold P pub
+  rw [h]
+  rfl
+
+theorem subjectOwner {a c n u cl r : V} (h : maskedSubject a c n = maskedSubject u cl r) : a = u :=
+  (V.pair.inj (V.digest.inj (V.pair.inj (V.digest.inj h)).1)).1
+
+/-- The IdP logs the zero-knowledge verification as an Eq action. Equality in the
+trace restriction binds the masked subject to the identifier of the credential. -/
+theorem certifiedAt {ctx : Context} {i σ} (f : Fired ctx.ex i R[22] σ) :
+    certified (.proof (v (msg σ "masked_pairwise_sub"))) (P σ "userID") := by
+  let a := R[22].actions[0].args[0]
+  let b := R[22].actions[0].args[1]
+  have ok := ctx.adm.2 deep.restrictions[4] (List.getElem_mem ..) ctx.θ ctx.ht
+    (a.inst σ) (deep.built_term (by intro h; contradiction) f.sorted a (by decide +kernel))
+    (b.inst σ) (deep.built_term (by intro h; contradiction) f.sorted b (by decide +kernel))
+    (tick i) ((f.firingAt ctx.valid).action R[22].actions[0] (.head _))
+  exact subjectOfCheck (model.sound respects ok)
+
+theorem issue {ctx s d uid cred sub aud fields u k} (request : Client ctx s d (auth uid cred sub aud))
+    (account : Credential ctx u d cred uid) (cert : certified (.proof sub) uid) (shape : TailOf fields aud)
+    (fieldsOk : Safe ctx aud → Safe ctx fields) (dOk : Safe ctx d) :
+    Server ctx d s (deliver (token d sub fields) (.signed (token d sub fields) (lit "0") k)) := by
+  have observed : Safe ctx sub ∧ Safe ctx aud := by
     cases request with
-    | safe ok => exact ok.2.2
-    | authentication _ _ ok _ => exact ok
-  have tok : Safe ctx (token d uid fields) := ⟨True.intro,⟨True.intro,dOk⟩,⟨True.intro,uidOk⟩,fieldsOk audOk⟩
-  by_cases target : TargetToken ctx (token d uid fields)
-  · obtain ⟨_,other,eq,otherShape,maskOk⟩ := target
-    obtain ⟨de,ue,fe⟩ : d = ctx.idp ∧ uid = ctx.uid ∧ fields = _ :=
-      ⟨(V.pair.inj (V.pair.inj (V.pair.inj eq).2).1).2,
-       (V.pair.inj (V.pair.inj (V.pair.inj (V.pair.inj eq).2).2).1).2,
-       (V.pair.inj (V.pair.inj (V.pair.inj eq).2).2).2⟩
+    | safe ok => exact ⟨ok.2.2.1,ok.2.2.2.1⟩
+    | authentication _ _ subOk audOk _ => exact ⟨subOk,audOk⟩
+  have tok : Safe ctx (token d sub fields) := ⟨True.intro,⟨True.intro,dOk⟩,⟨True.intro,observed.1⟩,fieldsOk observed.2⟩
+  by_cases target : TargetToken ctx (token d sub fields)
+  · obtain ⟨_,_,_,eq,⟨c,n,masked⟩,otherShape,maskOk⟩ := target
+    have de := (V.pair.inj (V.pair.inj (V.pair.inj eq).2).1).2
+    have se := (V.pair.inj (V.pair.inj (V.pair.inj (V.pair.inj eq).2).2).1).2
+    have fe := (V.pair.inj (V.pair.inj (V.pair.inj eq).2).2).2
+    obtain ⟨cl,r,proof⟩ := cert
+    have ue := subjectOwner ((V.proof.inj proof).symm.trans (se.trans masked))
     have targetMask := sameAudience (fe ▸ shape) otherShape ▸ maskOk
     have secret := fun safe => account.1.mp safe ⟨de,ue⟩
     cases request with
     | safe ok => exact (secret ok.1.2.2).elim
-    | authentication _ ses _ done =>
+    | authentication _ ses _ _ done =>
       rw [de] at *
       exact .delivery rfl ses (done targetMask) shape targetMask
   · apply Server.safe
@@ -152,7 +179,7 @@ theorem registerSignature {ctx rp d cl red k} (reg : Registration ctx rp d cl re
   · intro _ _ _ eq
     cases eq
     exact keyDomain origin key ▸ reg
-  · rintro ⟨_,_,eq,_⟩
+  · rintro ⟨_,_,_,eq,_⟩
     exact (by decide +kernel : "client_id_binding".toUTF8 ≠ "private_id_token".toUTF8) (V.name.inj (V.pair.inj eq).1)
 
 theorem perform {ctx u d m s} (h : Input ctx u (enter d m)) : Client ctx s d m := by
@@ -167,7 +194,7 @@ theorem redirect {ctx d s uri m rs dest}
 theorem leak {ctx d s m} (h : Client ctx s d m) (comp : ∃ t, event ctx.ex "Is_Compromised" [d] t) : Safe ctx m := by
   cases h with
   | safe ok => exact ok
-  | authentication e _ _ _ => exact (ctx.idpOK (e ▸ comp)).elim
+  | authentication e _ _ _ _ => exact (ctx.idpOK (e ▸ comp)).elim
   | accepted e _ _ => exact (ctx.rpOK (e ▸ comp)).elim
 
 theorem adversaryReceives {ctx d s m} (h : Server ctx d s m) (adv : AdversarySession ctx s) : Safe ctx m := by
@@ -175,4 +202,4 @@ theorem adversaryReceives {ctx d s m} (h : Server ctx d s m) (adv : AdversarySes
   | safe ok => exact ok
   | delivery _ ses _ _ _ => exact (separateTLS ses adv).elim
 
-end POIDC.Login
+end Pairwise_POIDC_H.Login

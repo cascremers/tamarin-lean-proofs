@@ -7,7 +7,7 @@
   facts; the restriction `in_event` gives a `K(x')` before the input.
 -/
 import Distribution.examples.sapic.fast.feature_ass_immediate.test_channelin.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 open DY Tamarin Tamarin.SapicF
 

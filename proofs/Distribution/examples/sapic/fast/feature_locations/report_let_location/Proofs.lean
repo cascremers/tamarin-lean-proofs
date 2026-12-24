@@ -10,7 +10,7 @@
   location), and no `check_rep(…)` is stuck.
 -/
 import Distribution.examples.sapic.fast.feature_locations.report_let_location.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 import Distribution.examples.sapic.Shared.SapicXKit
 
 set_option linter.unusedSimpArgs false

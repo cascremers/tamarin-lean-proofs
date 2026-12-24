@@ -19,8 +19,8 @@ def port (body : String) (extra : List (String × String) := []) : String := Id.
 normalizer, public-component lemmas and tuple kit use the named AC symbol. -/
 def reuse (part : Source) (start stop : String) (extra : List (String × String) := []) : CommandElabM Unit := do
   let src := match part with
-    | .algebra => include_str "../../Distribution/Shared/FeatureLAK06AgreementAlgebra.lean"
-    | .invariant => include_str "../../Distribution/Shared/FeatureLAK06AgreementInvariant.lean"
+    | .algebra => include_str "../../Distribution/Shared/LAK06/FeatureAgreementAlgebra.lean"
+    | .invariant => include_str "../../Distribution/Shared/LAK06/FeatureAgreementInvariant.lean"
   let [_,tail] := src.splitOn ("\n" ++ start) | throwError "expected one {start}"
   let [body,_] := tail.splitOn ("\n" ++ stop) | throwError "expected one {stop} after {start}"
   SharedProofCommands.check "LAK06 named XOR" (port (start ++ body) extra)

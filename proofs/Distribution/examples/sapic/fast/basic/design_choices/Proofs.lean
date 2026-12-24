@@ -15,7 +15,7 @@
   same `State_11` and are one step.
 -/
 import Distribution.examples.sapic.fast.basic.design_choices.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 open DY Tamarin Tamarin.SapicF
 

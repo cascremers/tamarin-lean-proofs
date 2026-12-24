@@ -11,7 +11,7 @@
   other branch only forwards a received message (`State_121` records that it is publishable).
 -/
 import Distribution.examples.sapic.fast.feature_progress.mini2.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 open DY Tamarin Tamarin.SapicF
 

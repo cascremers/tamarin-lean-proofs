@@ -15,7 +15,7 @@
   verifier received it, and `adec(cypher, skV) = k`.
 -/
 import Distribution.examples.sapic.fast.feature_locations.AKE.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 import Distribution.examples.sapic.Shared.SapicXKit
 
 set_option linter.unusedSimpArgs false

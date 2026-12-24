@@ -8,7 +8,7 @@
   fresh value is the secret of both.
 -/
 import Distribution.examples.sapic.fast.basic.no_replication.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 open DY Tamarin Tamarin.SapicF
 

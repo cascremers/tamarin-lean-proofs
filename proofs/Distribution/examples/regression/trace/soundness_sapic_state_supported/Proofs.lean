@@ -16,7 +16,7 @@
     `insert s,w` comes after the second lookup, so it is `insert s,'1'`.
 -/
 import Distribution.examples.regression.trace.soundness_sapic_state_supported.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 
 set_option linter.unusedSimpArgs false
 

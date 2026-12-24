@@ -12,7 +12,7 @@
   back to the same step of `new fr`, and forwards from it each linear fact is consumed once.
 -/
 import Distribution.examples.sapic.export.ExistingSapicModels.OTP.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 import Distribution.examples.sapic.Shared.SapicXKit
 
 set_option linter.unusedSimpArgs false

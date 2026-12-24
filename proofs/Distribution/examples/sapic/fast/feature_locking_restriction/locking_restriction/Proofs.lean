@@ -9,7 +9,7 @@
   first lock, which was never unlocked.
 -/
 import Distribution.examples.sapic.fast.feature_locking_restriction.locking_restriction.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 open DY Tamarin Tamarin.SapicF
 

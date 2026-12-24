@@ -10,7 +10,7 @@
   never runs; its state `State_11111` has the invariant `False`, and so has `AcceptP`.
 -/
 import Distribution.examples.sapic.fast.basic.match_new.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 open DY Tamarin Tamarin.SapicF
 open Tamarin.Notation

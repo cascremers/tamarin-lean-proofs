@@ -10,7 +10,7 @@
   restriction says that no `x`, `y` have `<x, y> = <'1', '2'>`: false for `x = '1'`, `y = '2'`.
 -/
 import Distribution.examples.sapic.fast.basic.let_pattern.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 open DY Tamarin Tamarin.SapicF
 

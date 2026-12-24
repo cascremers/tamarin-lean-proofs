@@ -1,4 +1,4 @@
-import Distribution.Shared.PairwiseLoginModel
+import Distribution.Shared.POIDC.PairwiseLogin.Model
 import ProofReuse.POIDC.PairwiseSources
 
 run_cmd do

@@ -12,7 +12,7 @@
   so `w = '2'`.
 -/
 import Distribution.examples.regression.trace.soundness_sapic_state_double_insert.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 
 set_option linter.unusedSimpArgs false
 

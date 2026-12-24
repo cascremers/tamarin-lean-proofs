@@ -31,9 +31,9 @@ private def printedFormula (source : String) : String :=
       "⟨⟨⟨⟨⟨⟨⟨⟨consent,start⟩,account⟩,gotCode⟩,browser⟩,linked⟩,lt⟩,finishAfter⟩,earlier⟩"
 
 def check (printed thesis : Bool) (clientSecret := false) : CommandElabM Unit := do
-  let sessions := include_str "../../Distribution/Shared/CodeFlowSessions.lean"
-  let messages := include_str "../../Distribution/Shared/CodeFlowMessages.lean"
-  let invariant := include_str "../../Distribution/Shared/CodeFlowInvariant.lean"
+  let sessions := include_str "../../Distribution/Shared/POIDC/CodeFlow/Sessions.lean"
+  let messages := include_str "../../Distribution/Shared/POIDC/CodeFlow/Messages.lean"
+  let invariant := include_str "../../Distribution/Shared/POIDC/CodeFlow/Invariant.lean"
   let conclusion := include_str "../../Distribution/examples/asiaccs20_POIDC/OIDC_CodeFlow_no_ClientSecret/Proofs.lean"
   let inModel := fun (source : String) => if clientSecret then
     source.replace "OIDC_CodeFlow_no_ClientSecret" "OIDC_CodeFlow_with_ClientSecret" else source

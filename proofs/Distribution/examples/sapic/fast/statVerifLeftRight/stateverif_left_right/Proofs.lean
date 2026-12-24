@@ -26,7 +26,7 @@
 -/
 import Distribution.examples.sapic.fast.statVerifLeftRight.stateverif_left_right.Theory
 import Distribution.examples.sapic.fast.statVerifLeftRight.stateverif_left_right.SapicLkStatVerifSetup
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 import TamarinDyLean.ProtocolProofs.SapicLocks
 
 set_option linter.unusedSimpArgs false

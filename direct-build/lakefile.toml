@@ -42,9 +42,9 @@ roots = ["ProofReuse.POIDC.PrivateEncryption"]
 
 [[input_dir]]
 name = "ProofReuse_POIDC_PrivateLogin_input1"
-path = "../proofs/Distribution/Shared"
+path = "../proofs/Distribution/Shared/POIDC/PrivateLogin"
 text = true
-filter = { fileName = ["PrivateLoginEvidence.lean", "PrivateLoginInvariant.lean", "PrivateLoginSessions.lean", "PrivateLoginSignatures.lean", "PrivateLoginVerification.lean"] }
+filter = { fileName = ["Evidence.lean", "Invariant.lean", "Sessions.lean", "Signatures.lean", "Verification.lean"] }
 
 [[input_file]]
 name = "ProofReuse_POIDC_PrivateLogin_input2"

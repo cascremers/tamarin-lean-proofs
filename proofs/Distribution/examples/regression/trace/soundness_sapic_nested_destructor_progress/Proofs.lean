@@ -23,7 +23,7 @@
     `unique_prog_1111` makes that step ours.
 -/
 import Distribution.examples.regression.trace.soundness_sapic_nested_destructor_progress.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 
 set_option linter.unusedSimpArgs false
 

@@ -1,4 +1,4 @@
-import Distribution.Shared.RfidChallengeOrder
+import Distribution.Shared.RFID.ChallengeOrder
 import Distribution.examples.jcs19_xor.LD07_proof_WA_attack.XorLD07WAAttack
 import Distribution.examples.jcs19_xor.LD07_proof_WA_attack.XorLD07WAAttackAliveProofs
 import Distribution.examples.jcs19_xor.LD07_proof_WA_attack.BeyondXorLD07WAAttackProofs

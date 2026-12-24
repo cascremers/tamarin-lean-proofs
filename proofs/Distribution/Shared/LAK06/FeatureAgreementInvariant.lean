@@ -1,4 +1,4 @@
-import Distribution.Shared.FeatureLAK06AgreementAlgebra
+import Distribution.Shared.LAK06.FeatureAgreementAlgebra
 import TamarinDyLean.ProtocolProofs.TraceInvP
 
 open DY Tamarin

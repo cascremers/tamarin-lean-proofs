@@ -1,4 +1,4 @@
-import Distribution.Shared.RfidChallengeOrder
+import Distribution.Shared.RFID.ChallengeOrder
 import Distribution.examples.csf26_ac.jcs19_xor_UD.OTYT06.BeyondACXorOTYT06
 import Distribution.examples.csf26_ac.jcs19_xor_UD.OTYT06.AcOTYT06Authentication
 import Distribution.examples.csf26_ac.jcs19_xor_UD.OTYT06.BeyondACXorOTYT06Proofs

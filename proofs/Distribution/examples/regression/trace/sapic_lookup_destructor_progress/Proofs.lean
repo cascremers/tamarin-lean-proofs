@@ -11,8 +11,8 @@
   `'value'`. So `a = b = v = 'value'`.
 -/
 import Distribution.examples.regression.trace.sapic_lookup_destructor_progress.Theory
-import Distribution.Shared.SapicRKit
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.TraceLemmas
+import Distribution.Shared.SAPIC.FeatureTests
 
 set_option linter.unusedSimpArgs false
 

@@ -10,7 +10,7 @@
   `C`.
 -/
 import Distribution.examples.sapic.fast.basic.ndc_nested.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 open DY Tamarin Tamarin.SapicF
 

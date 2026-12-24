@@ -28,8 +28,8 @@
     `predicate_eq`: the `if` steps record their equations in the state facts.
 -/
 import Distribution.examples.sapic.fast.GJM_contract.contract.Theory
-import Distribution.Shared.SapicRKit
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.TraceLemmas
+import Distribution.Shared.SAPIC.FeatureTests
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.ProtocolProofs.Restricted
 import TamarinDyLean.ProtocolProofs.SapicLocks

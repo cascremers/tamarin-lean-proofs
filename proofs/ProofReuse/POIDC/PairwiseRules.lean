@@ -12,7 +12,7 @@ private def freshOk (name : String) (index : Nat) :=
 private def block (name body : String) := "  · -- " ++ name ++ "\n    " ++ body ++ "\n"
 
 def invariant : CommandElabM String := do
-  let s := include_str "../../Distribution/Shared/PrivateLoginInvariant.lean"
+  let s := include_str "../../Distribution/Shared/POIDC/PrivateLogin/Invariant.lean"
   let s := s.replace ", R[37], freshRule" ", R[37], R[38], R[39], freshRule" |>.replace
     " | rfl\n  all_goals repeat'" " | rfl | rfl | rfl\n  all_goals repeat'"
   let s := s.replace "\"St_Browser_2\",[_,m,d,n,a] => Safe ctx n" "\"St_Browser_2\",[_,m,d,n,r,subject,_,a] => Safe ctx (.pair n (.pair r subject))"

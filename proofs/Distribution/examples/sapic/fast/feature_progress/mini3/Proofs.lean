@@ -9,7 +9,7 @@
   so to the same `State_11` and the same `A` step.
 -/
 import Distribution.examples.sapic.fast.feature_progress.mini3.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 open DY Tamarin Tamarin.SapicF
 

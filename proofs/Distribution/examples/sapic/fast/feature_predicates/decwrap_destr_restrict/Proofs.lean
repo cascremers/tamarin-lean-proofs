@@ -17,7 +17,7 @@
   the proof setup is `#tamarin_proof_invariant_dest` and `#tamarin_proof_kit_dest`.
 -/
 import Distribution.examples.sapic.fast.feature_predicates.decwrap_destr_restrict.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 import TamarinDyLean.ProtocolProofs.RenamedDest
 import TamarinDyLean.ProtocolProofs.Restricted
 

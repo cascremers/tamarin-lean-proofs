@@ -7,7 +7,7 @@
   stored; that step logs `Pred_Not_Eq(a, a)`, which the restriction `predicate_not_eq` forbids.
 -/
 import Distribution.examples.sapic.fast.feature_progress.mini6.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 
 open DY Tamarin Tamarin.SapicF
 

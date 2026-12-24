@@ -9,7 +9,7 @@
   and `Init` runs once (`single_session`): both consume the same fact, which linearity forbids.
 -/
 import Distribution.examples.sapic.fast.feature_progress.mini1.Theory
-import Distribution.Shared.SapicFKit
+import Distribution.Shared.SAPIC.FeatureTests
 import TamarinDyLean.ProtocolProofs.ProofSetup
 
 open DY Tamarin Tamarin.SapicF

@@ -24,7 +24,7 @@
     `Recv`'s message is an `In` fact, which the attacker sent and so knew (`in_origin`).
 -/
 import Distribution.examples.regression.trace.subterm_witness_public.Theory
-import Distribution.Shared.SapicRKit
+import Distribution.Shared.SAPIC.TraceLemmas
 import TamarinDyLean.ProtocolProofs.ProofSetup
 import TamarinDyLean.ProtocolProofs.Secrecy
 
