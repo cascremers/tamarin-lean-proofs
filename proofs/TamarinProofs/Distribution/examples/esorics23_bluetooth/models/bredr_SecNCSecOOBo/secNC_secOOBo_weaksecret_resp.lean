@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.BluetoothBredrSecNCSecOOBoRespChannelSafetyProofs
-
-theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_SecNCSecOOBo.secNC_secOOBo_weaksecret_resp.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothClassicPairing_SecNCSecOOBo.deep _root_.BluetoothClassicPairing_SecNCSecOOBo.secNC_secOOBo_weaksecret_resp.deep :=
-  _root_.BluetoothClassicPairing_SecNCSecOOBo.secNC_secOOBo_weaksecret_resp.holds

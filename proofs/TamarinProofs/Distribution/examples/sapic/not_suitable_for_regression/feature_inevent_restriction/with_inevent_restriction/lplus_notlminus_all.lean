@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.sapic.not_suitable_for_regression.feature_inevent_restriction.with_inevent_restriction.lplus_notlminus_all
-
-theorem TamarinProofs.Distribution.examples.sapic.not_suitable_for_regression.feature_inevent_restriction.with_inevent_restriction.lplus_notlminus_all.fails :
-    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.WithInEventRestriction.deep _root_.WithInEventRestriction.lplus_notlminus_all.deep :=
-  _root_.WithInEventRestriction.lplus_notlminus_all.fails

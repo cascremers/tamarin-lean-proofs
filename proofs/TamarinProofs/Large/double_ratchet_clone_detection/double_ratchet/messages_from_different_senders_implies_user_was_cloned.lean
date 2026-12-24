@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.CorpusLarge.DoubleRatchetCloneDetection.messages_from_different_senders_implies_user_was_cloned
-
-theorem TamarinProofs.Large.double_ratchet_clone_detection.double_ratchet.messages_from_different_senders_implies_user_was_cloned.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.double_ratchet.deep _root_.double_ratchet.messages_from_different_senders_implies_user_was_cloned.deep :=
-  _root_.double_ratchet.messages_from_different_senders_implies_user_was_cloned.holds

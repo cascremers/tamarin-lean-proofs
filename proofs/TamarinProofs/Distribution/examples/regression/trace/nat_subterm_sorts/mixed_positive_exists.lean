@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTests.NatSubtermSortsProofs
-
-theorem TamarinProofs.Distribution.examples.regression.trace.nat_subterm_sorts.mixed_positive_exists.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.NatSubtermSorts.deep _root_.NatSubtermSorts.mixed_positive_exists.deep :=
-  _root_.NatSubtermSorts.mixed_positive_exists.holds

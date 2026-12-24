@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.AletheaDVotHEShHhUntrainedProofs
-
-theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_ShHh_untrained.Tall_As_Rec_D.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.aletheaD_vot_HE_ShHh_untrained.deep _root_.aletheaD_vot_HE_ShHh_untrained.Tall_As_Rec_D.deep :=
-  _root_.aletheaD_vot_HE_ShHh_untrained.Tall_As_Rec_D.holds

@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.DaaSignBsnTwoSameCredentialsDifferentBasenameProofs
-
-theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_BSN.oracle_correctness_two_sigs_same_credentials_different_bsn.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinSign_withFix_BSN.deep _root_.TPM_DAA_JoinSign_withFix_BSN.oracle_correctness_two_sigs_same_credentials_different_bsn.deep :=
-  _root_.TPM_DAA_JoinSign_withFix_BSN.oracle_correctness_two_sigs_same_credentials_different_bsn.holds

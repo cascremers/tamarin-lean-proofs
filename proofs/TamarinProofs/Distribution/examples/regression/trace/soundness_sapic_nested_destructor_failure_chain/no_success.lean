@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTests.SapicDNestedDestructorFailureChainProofs
-
-theorem TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_nested_destructor_failure_chain.no_success.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessSapicNestedDestructorFailureChain.deep _root_.SoundnessSapicNestedDestructorFailureChain.no_success.deep :=
-  _root_.SoundnessSapicNestedDestructorFailureChain.no_success.holds

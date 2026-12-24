@@ -1,0 +1,379 @@
+# See ../../README.md for the case descriptor fields.
+title = "SPDM 1.2 composition of all modes, with the fix (ACM CCS 2025)"
+
+[source]
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/spdm121_composition_fix.spthy"
+licence = "CC-BY-4.0 (Zenodo record 10.5281/zenodo.15497060 of release v1.0.0, whose models are identical; the repository has no licence file)"
+
+[[file]]
+path = "spdm121_composition_fix.spthy"
+sha256 = "27c24be0aa8fefa890cb9d869c1a61f0152850fb30564beb33aa0e29b6702dd4"
+plain = false
+
+[[variant]]
+file = "spdm121_composition_fix.spthy"
+flags = ["attestation", "authentication", "secrecy"]
+doc = "case_studies.sh: `-p \"attestation,secrecy,authentication\"`, which tamarin_wrapper.py passes as -D flags; the three flags add only lemmas"
+namespace = "composition_spdm_fix"
+module = "External.ccs25_spdm_composition_fix.spdm121_composition_fix.Variants.attestation_authentication_secrecy.Theory"
+
+[variant.paper]
+reference = "Cas Cremers, Alexander Dax, Aurora Naska: \"Breaking and Provably Restoring Authentication: A Formal Analysis of SPDM 1.2 including Cross-Protocol Attacks\", ACM CCS 2025"
+url = "https://doi.org/10.1145/3719027.3744865"
+notes = "The artifact ([v1.0.1](https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/README.md), the de-anonymized repository of Zenodo record 10.5281/zenodo.15497060; the paper cites the anonymous copy github.com/ComprehensiveSPDM/TamarinSPDMAnalysis, whose model files are byte-identical) reproduces the results with case_studies.sh and gives the expected verdicts as CSV files in baseline/. The README states that both attack lemmas are verified in spdm121_mode_switch_attack.spthy and falsified in spdm121_composition_fix.spthy."
+
+[[variant.claim]]
+lemma = "versiontypes"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 1 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L1"
+
+[[variant.claim]]
+lemma = "secret_major_init_side"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 2 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L2"
+
+[[variant.claim]]
+lemma = "secret_major_resp_side"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 3 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L3"
+
+[[variant.claim]]
+lemma = "secret_major_init_sidePSK"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 4 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L4"
+
+[[variant.claim]]
+lemma = "secret_major_resp_sidePSK"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 5 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L5"
+
+[[variant.claim]]
+lemma = "secret_major_init_sidePK"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 6 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L6"
+
+[[variant.claim]]
+lemma = "secret_major_resp_sidePK"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 7 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L7"
+
+[[variant.claim]]
+lemma = "ResponderAuth"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 8 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L8"
+
+[[variant.claim]]
+lemma = "SendCertifcateOrigin"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 9 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L9"
+
+[[variant.claim]]
+lemma = "IoptionsTranscriptType"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 10 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L10"
+
+[[variant.claim]]
+lemma = "InitOptionLoopBreaker"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 11 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L11"
+
+[[variant.claim]]
+lemma = "KeyExchangeLoopBreaker"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 12 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L12"
+
+[[variant.claim]]
+lemma = "CertMeasOrdering"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 13 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L13"
+
+[[variant.claim]]
+lemma = "CertOrigin"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 14 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L14"
+
+[[variant.claim]]
+lemma = "NoArtificialLTKMeasure"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 15 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L15"
+
+[[variant.claim]]
+lemma = "MeasurementAuthSharedPK"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 16 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L16"
+
+[[variant.claim]]
+lemma = "MeasurementAuthCert"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 17 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L17"
+
+[[variant.claim]]
+lemma = "MeasurementAuth"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 18 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L18"
+
+[[variant.claim]]
+lemma = "MeasurementSanityCheck"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 19 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L19"
+
+[[variant.claim]]
+lemma = "resp_authentication_before_finish"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 20 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L20"
+
+[[variant.claim]]
+lemma = "resp_authentication_at_finish"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 21 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L21"
+
+[[variant.claim]]
+lemma = "mutual_authentication_weak"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 22 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L22"
+
+[[variant.claim]]
+lemma = "cert_create_resp"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 23 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L23"
+
+[[variant.claim]]
+lemma = "rootCert_before_Rcert"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 24 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L24"
+
+[[variant.claim]]
+lemma = "resp_stored_cert"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 25 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L25"
+
+[[variant.claim]]
+lemma = "cert_create_init"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 26 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L26"
+
+[[variant.claim]]
+lemma = "rootCert_before_Icert"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 27 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L27"
+
+[[variant.claim]]
+lemma = "init_stored_cert"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 28 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L28"
+
+[[variant.claim]]
+lemma = "mutual_authentication"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 29 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L29"
+
+[[variant.claim]]
+lemma = "mutual_authentication_weakPSK"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 30 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L30"
+
+[[variant.claim]]
+lemma = "mutual_authenticationPSK"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 31 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L31"
+
+[[variant.claim]]
+lemma = "mutual_authentication_PK"
+result = "verified"
+kind = "published run summary"
+evidence = "Baseline CSV row 32 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L32"
+
+[[variant.claim]]
+lemma = "Attack_Responder_Requester_Mode_Switch"
+result = "falsified"
+kind = "published run summary"
+evidence = "Baseline CSV row 33 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L33"
+
+[[variant.claim]]
+lemma = "Attack_Session_Mode_Switch"
+result = "falsified"
+kind = "published run summary"
+evidence = "Baseline CSV row 34 (release v1.0.1), with attestation, secrecy and authentication."
+url = "https://github.com/CompositionSPDM/FormalSPDM/blob/b831613952071f354372317e8fdb40122b1db0ea/baseline/recent_results_spdm121_composition_fix.spthy.csv#L34"
+
+[[variant]]
+file = "spdm121_composition_fix.spthy"
+flags = ["Sanity"]
+doc = "the Sanity block, which case_studies.sh does not set: 15 exists-trace lemmas and nothing else (seven more are commented out); the corpus counts only them, since `versiontypes` belongs to the reading above. Some hide RespOptionLoopBreaker, which only attestation defines, or ICertOrigin and RCertOrigin, which no flag defines; Tamarin 1.13 loads the file either way"
+namespace = "composition_spdm_fix_sanity"
+module = "External.ccs25_spdm_composition_fix.spdm121_composition_fix.Variants.Sanity.Theory"
+lemmas = ["can_*"]
+
+[variant.paper]
+reference = "Cas Cremers, Alexander Dax, Aurora Naska: \"Breaking and Provably Restoring Authentication: A Formal Analysis of SPDM 1.2 including Cross-Protocol Attacks\", ACM CCS 2025"
+url = "https://doi.org/10.1145/3719027.3744865"
+notes = "Read from the full version ([PDF](https://www.alexanderdax.org/assets/SPDM2/SPDM-long.pdf), Version 1.0 of December 18, 2024, the day [ePrint 2024/2047](https://eprint.iacr.org/2024/2047) received it). Its Section 5.3 states that the authors verified \"15 sanity traces to verify the correctness of our model\" (the model with the fix), and the sanity column of its Table 1 counts 15 for that model; the table's secrecy and authentication counts, 6 and 15, are those of the file's secrecy and authentication blocks. The Sanity block holds 15 active lemmas, so each carries that group claim. case_studies.sh does not set the flag and baseline/ has no row for these lemmas."
+
+[[variant.claim]]
+lemma = "can_reach_VCA_init"
+result = "verified"
+kind = "author group claim"
+evidence = "Section 5.3 of the full version: \"15 sanity traces to verify the correctness of our model\"; Table 1 counts 15 sanity lemmas, as many as the Sanity block holds."
+url = "https://www.alexanderdax.org/assets/SPDM2/SPDM-long.pdf#page=15"
+
+[[variant.claim]]
+lemma = "can_reach_VCA_resp"
+result = "verified"
+kind = "author group claim"
+evidence = "Section 5.3 of the full version: \"15 sanity traces to verify the correctness of our model\"; Table 1 counts 15 sanity lemmas, as many as the Sanity block holds."
+url = "https://www.alexanderdax.org/assets/SPDM2/SPDM-long.pdf#page=15"
+
+[[variant.claim]]
+lemma = "can_reach_ke_req_init"
+result = "verified"
+kind = "author group claim"
+evidence = "Section 5.3 of the full version: \"15 sanity traces to verify the correctness of our model\"; Table 1 counts 15 sanity lemmas, as many as the Sanity block holds."
+url = "https://www.alexanderdax.org/assets/SPDM2/SPDM-long.pdf#page=15"
+
+[[variant.claim]]
+lemma = "can_reach_ke_resp"
+result = "verified"
+kind = "author group claim"
+evidence = "Section 5.3 of the full version: \"15 sanity traces to verify the correctness of our model\"; Table 1 counts 15 sanity lemmas, as many as the Sanity block holds."
+url = "https://www.alexanderdax.org/assets/SPDM2/SPDM-long.pdf#page=15"
+
+[[variant.claim]]
+lemma = "can_reach_fin_resp"
+result = "verified"
+kind = "author group claim"
+evidence = "Section 5.3 of the full version: \"15 sanity traces to verify the correctness of our model\"; Table 1 counts 15 sanity lemmas, as many as the Sanity block holds."
+url = "https://www.alexanderdax.org/assets/SPDM2/SPDM-long.pdf#page=15"
+
+[[variant.claim]]
+lemma = "can_reach_fin_req_init"
+result = "verified"
+kind = "author group claim"
+evidence = "Section 5.3 of the full version: \"15 sanity traces to verify the correctness of our model\"; Table 1 counts 15 sanity lemmas, as many as the Sanity block holds."
+url = "https://www.alexanderdax.org/assets/SPDM2/SPDM-long.pdf#page=15"
+
+[[variant.claim]]
+lemma = "can_reach_ke_rec_init"
+result = "verified"
+kind = "author group claim"
+evidence = "Section 5.3 of the full version: \"15 sanity traces to verify the correctness of our model\"; Table 1 counts 15 sanity lemmas, as many as the Sanity block holds."
+url = "https://www.alexanderdax.org/assets/SPDM2/SPDM-long.pdf#page=15"
+
+[[variant.claim]]
+lemma = "can_reach_fin_rec_init"
+result = "verified"
+kind = "author group claim"
+evidence = "Section 5.3 of the full version: \"15 sanity traces to verify the correctness of our model\"; Table 1 counts 15 sanity lemmas, as many as the Sanity block holds."
+url = "https://www.alexanderdax.org/assets/SPDM2/SPDM-long.pdf#page=15"
+
+[[variant.claim]]
+lemma = "can_reach_encap_digest_init"
+result = "verified"
+kind = "author group claim"
+evidence = "Section 5.3 of the full version: \"15 sanity traces to verify the correctness of our model\"; Table 1 counts 15 sanity lemmas, as many as the Sanity block holds."
+url = "https://www.alexanderdax.org/assets/SPDM2/SPDM-long.pdf#page=15"
+
+[[variant.claim]]
+lemma = "can_reach_encap_digest_resp"
+result = "verified"
+kind = "author group claim"
+evidence = "Section 5.3 of the full version: \"15 sanity traces to verify the correctness of our model\"; Table 1 counts 15 sanity lemmas, as many as the Sanity block holds."
+url = "https://www.alexanderdax.org/assets/SPDM2/SPDM-long.pdf#page=15"
+
+[[variant.claim]]
+lemma = "can_reach_encap_cert_init"
+result = "verified"
+kind = "author group claim"
+evidence = "Section 5.3 of the full version: \"15 sanity traces to verify the correctness of our model\"; Table 1 counts 15 sanity lemmas, as many as the Sanity block holds."
+url = "https://www.alexanderdax.org/assets/SPDM2/SPDM-long.pdf#page=15"
+
+[[variant.claim]]
+lemma = "can_reach_encap_cert_resp"
+result = "verified"
+kind = "author group claim"
+evidence = "Section 5.3 of the full version: \"15 sanity traces to verify the correctness of our model\"; Table 1 counts 15 sanity lemmas, as many as the Sanity block holds."
+url = "https://www.alexanderdax.org/assets/SPDM2/SPDM-long.pdf#page=15"
+
+[[variant.claim]]
+lemma = "can_reach_encap_ack_init"
+result = "verified"
+kind = "author group claim"
+evidence = "Section 5.3 of the full version: \"15 sanity traces to verify the correctness of our model\"; Table 1 counts 15 sanity lemmas, as many as the Sanity block holds."
+url = "https://www.alexanderdax.org/assets/SPDM2/SPDM-long.pdf#page=15"
+
+[[variant.claim]]
+lemma = "can_reach_end_mutualAuth_resp"
+result = "verified"
+kind = "author group claim"
+evidence = "Section 5.3 of the full version: \"15 sanity traces to verify the correctness of our model\"; Table 1 counts 15 sanity lemmas, as many as the Sanity block holds."
+url = "https://www.alexanderdax.org/assets/SPDM2/SPDM-long.pdf#page=15"
+
+[[variant.claim]]
+lemma = "can_reach_end_mutualAuth_init"
+result = "verified"
+kind = "author group claim"
+evidence = "Section 5.3 of the full version: \"15 sanity traces to verify the correctness of our model\"; Table 1 counts 15 sanity lemmas, as many as the Sanity block holds."
+url = "https://www.alexanderdax.org/assets/SPDM2/SPDM-long.pdf#page=15"

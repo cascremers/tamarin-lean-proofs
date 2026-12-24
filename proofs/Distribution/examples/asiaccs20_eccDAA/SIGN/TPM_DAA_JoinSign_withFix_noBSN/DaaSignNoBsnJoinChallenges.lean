@@ -1,0 +1,12 @@
+import Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.DaaSignNoBsnJoinPlatform
+import Distribution.examples.asiaccs20_eccDAA.Shared.DaaJoinRuleCommands
+
+namespace TPM_DAA_JoinSign_withFix_NoBSN.JoinSecurity
+open Tamarin.Semantics JoinBase
+set_option maxHeartbeats 15000000
+set_option maxRecDepth 8192
+
+run_cmd DaaJoinAgreementCommands.signingDomain .sign
+run_cmd DaaJoinAgreementCommands.preservationProof .sign true
+
+end TPM_DAA_JoinSign_withFix_NoBSN.JoinSecurity

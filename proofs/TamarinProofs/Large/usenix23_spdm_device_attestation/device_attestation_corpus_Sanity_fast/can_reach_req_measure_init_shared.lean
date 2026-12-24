@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinReplay.corpus_large.usenix23_spdm_device_attestation.device_attestation_corpus_Sanity_fast.can_reach_req_measure_init_shared
-
-theorem TamarinProofs.Large.usenix23_spdm_device_attestation.device_attestation_corpus_Sanity_fast.can_reach_req_measure_init_shared.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.initphase_device_attestation.deep _root_.initphase_device_attestation.can_reach_req_measure_init_shared.deep :=
-  _root_.initphase_device_attestation.can_reach_req_measure_init_shared.holds

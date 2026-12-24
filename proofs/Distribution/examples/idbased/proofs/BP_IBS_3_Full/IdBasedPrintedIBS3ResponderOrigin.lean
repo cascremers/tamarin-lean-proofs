@@ -1,0 +1,3 @@
+import Distribution.examples.idbased.proofs.BP_IBS_3_Full.IdBasedPrintedIBS3Origin
+
+run_cmd IdBasedProofCommands.check "IdBasedIBS3ResponderOrigin.lean" IBSProofInputs.ibs3ResponderOrigin

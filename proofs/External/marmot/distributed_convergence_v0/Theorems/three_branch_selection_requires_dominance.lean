@@ -1,0 +1,10 @@
+import External.marmot.distributed_convergence_v0.three_branch_selection_requires_dominance
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `distributed_convergence_v0.three_branch_selection_requires_dominance` of `corpus-large/marmot/distributed_convergence_v0.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Large.marmot.distributed_convergence_v0.three_branch_selection_requires_dominance.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.three_branch_selection_requires_dominance.deep :=
+  distributed_convergence_v0.three_branch_selection_requires_dominance.proof
+#semantics_holds_axioms TamarinProofs.Large.marmot.distributed_convergence_v0.three_branch_selection_requires_dominance.holds via distributed_convergence_v0.three_branch_selection_requires_dominance.proof

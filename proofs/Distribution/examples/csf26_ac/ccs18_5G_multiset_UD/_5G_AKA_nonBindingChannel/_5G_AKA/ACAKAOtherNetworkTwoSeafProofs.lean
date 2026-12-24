@@ -1,0 +1,14 @@
+import Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_nonBindingChannel._5G_AKA.Correspondence
+import Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_nonBindingChannel._5G_AKA.ACAKAOtherNetworkTwoHssProofs
+
+namespace «5G_aka».Replay
+open DY Tamarin
+
+theorem refute_cleanAttack_secrecy_seaf_supi_noRev : ¬ cleanAttack_secrecy_seaf_supi_noRev := by
+  intro valid
+  have holds := (semantics_iff cleanAttack_secrecy_seaf_supi_noRev.deep
+    (by repeat (first | exact List.Mem.head _ | apply List.Mem.tail)) (by decide +kernel)).1
+    (cleanAttack_secrecy_seaf_supi_noRev.semantics_iff.2 valid) sOther21 rOther21 linearOther21 restrictionsOther21
+  exact TamarinDyLean.ev_false (actionAt_iff sOther21) (by native_decide) holds
+
+end «5G_aka».Replay

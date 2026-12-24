@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTests.ThAletheaDVotHESmHhBallotProofs
-
-theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh.EligVerif.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.aletheaD_vot_HE_SmHh.deep _root_.aletheaD_vot_HE_SmHh.EligVerif.deep :=
-  _root_.aletheaD_vot_HE_SmHh.EligVerif.holds

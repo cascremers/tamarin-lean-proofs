@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.regression.trace.soundness_sapic_state_equivalent_key.deletion_reaches_else
-
-theorem TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_state_equivalent_key.deletion_reaches_else.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessSapicStateEquivalentKey.deep _root_.SoundnessSapicStateEquivalentKey.deletion_reaches_else.deep :=
-  _root_.SoundnessSapicStateEquivalentKey.deletion_reaches_else.holds

@@ -1,0 +1,343 @@
+# See ../../README.md for the case descriptor fields.
+title = "Matter CASE session establishment (accurate-clock baseline)"
+
+[source]
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/models/case.spthy"
+licence = "none stated"
+
+[[file]]
+path = "case.spthy"
+module = "External.matter_case_accurate_clock.case.Theory"
+sha256 = "da0e753fd1bbedb897a4f1d8f259e920ae13e2e6391386bc3e19b42cb9cb68ad"
+
+[file.paper]
+reference = "Matter_Case by Nodoame05; no publication found (README: artefact for the SCIS 2027 presentation \"Matter CASE\u30d7\u30ed\u30c8\u30b3\u30eb\u306b\u304a\u3051\u308b\u9375\u6f0f\u6d29\u6761\u4ef6\u306e\u7db2\u7f85\u7684\u691c\u8a3c\u3068\u5b89\u5168\u5883\u754c\u306e\u7279\u5b9a\", authors not stated)"
+url = "https://github.com/Nodoame05/Matter_Case/tree/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f"
+notes = "Plain reading of models/case.spthy without -D=LKGT (the accurate-clock baseline used by scripts/run.sh for 34 lemmas in results/case_out.txt; the LKGT clock-model variant is read separately in external/matter-case). Individual accurate-clock verdicts from results/case_out.txt have not yet been transcribed into this descriptor."
+
+[[file.claim]]
+lemma = "case_finished"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L2"
+
+[[file.claim]]
+lemma = "case_finished_sigmafinished"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L3"
+
+[[file.claim]]
+lemma = "boundary_eph_I"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L4"
+
+[[file.claim]]
+lemma = "boundary_eph_R"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L5"
+
+[[file.claim]]
+lemma = "boundary_destId"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L6"
+
+[[file.claim]]
+lemma = "attack_destId_IPK"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L7"
+
+[[file.claim]]
+lemma = "boundary_SS_I"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L8"
+
+[[file.claim]]
+lemma = "boundary_SS_R"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L9"
+
+[[file.claim]]
+lemma = "attack_SS_I_iEph"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L10"
+
+[[file.claim]]
+lemma = "attack_SS_I_rEph"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L11"
+
+[[file.claim]]
+lemma = "attack_SS_I_IPK_peerNOsK"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L12"
+
+[[file.claim]]
+lemma = "attack_SS_R_iEph"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L13"
+
+[[file.claim]]
+lemma = "attack_SS_R_rEph"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L14"
+
+[[file.claim]]
+lemma = "attack_SS_R_IPK_peerNOsK"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L15"
+
+[[file.claim]]
+lemma = "boundary_sk_I"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L16"
+
+[[file.claim]]
+lemma = "boundary_sk_R"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L17"
+
+[[file.claim]]
+lemma = "attack_sk_I_IPK_peerNOsK"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L18"
+
+[[file.claim]]
+lemma = "attack_sk_I_IPK_iEph"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L19"
+
+[[file.claim]]
+lemma = "attack_sk_I_IPK_rEph"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L20"
+
+[[file.claim]]
+lemma = "attack_sk_R_IPK_peerNOsK"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L21"
+
+[[file.claim]]
+lemma = "attack_sk_R_IPK_iEph"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L22"
+
+[[file.claim]]
+lemma = "attack_sk_R_IPK_rEph"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L23"
+
+[[file.claim]]
+lemma = "forward_secrecy_sk_I"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L24"
+
+[[file.claim]]
+lemma = "forward_secrecy_sk_R"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L25"
+
+[[file.claim]]
+lemma = "forward_secrecy_SS_I"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L26"
+
+[[file.claim]]
+lemma = "forward_secrecy_SS_R"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L27"
+
+[[file.claim]]
+lemma = "boundary_auth_I_R"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L28"
+
+[[file.claim]]
+lemma = "boundary_auth_R_I"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L29"
+
+[[file.claim]]
+lemma = "attack_auth_I_R_IPK_peerNOsK"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L30"
+
+[[file.claim]]
+lemma = "attack_auth_I_R_IPK_iEph"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L31"
+
+[[file.claim]]
+lemma = "attack_auth_I_R_IPK_rEph"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L32"
+
+[[file.claim]]
+lemma = "attack_auth_R_I_IPK_peerNOsK"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L33"
+
+[[file.claim]]
+lemma = "attack_auth_R_I_IPK_iEph"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L34"
+
+[[file.claim]]
+lemma = "attack_auth_R_I_IPK_rEph"
+result = "undetermined"
+kind = "untranscribed upstream result"
+evidence = "Upstream results/case_out.txt reports the accurate-clock variant; verdict not yet transcribed."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L35"
+
+[[file.claim]]
+lemma = "expiry_executable"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Upstream results/case_out.txt ran this lemma with LKGT (and/or SEARCH_EXP); this reading is the accurate-clock baseline without LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L48"
+
+[[file.claim]]
+lemma = "no_commit_after_peer_expiry_I"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Upstream results/case_out.txt ran this lemma with LKGT (and/or SEARCH_EXP); this reading is the accurate-clock baseline without LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L49"
+
+[[file.claim]]
+lemma = "no_commit_after_peer_expiry_R"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Upstream results/case_out.txt ran this lemma with LKGT (and/or SEARCH_EXP); this reading is the accurate-clock baseline without LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L50"
+
+[[file.claim]]
+lemma = "no_commit_after_own_expiry_I"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Upstream results/case_out.txt ran this lemma with LKGT (and/or SEARCH_EXP); this reading is the accurate-clock baseline without LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L51"
+
+[[file.claim]]
+lemma = "auth_I_R_leak_after_expiry_harmless"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Upstream results/case_out.txt ran this lemma with LKGT (and/or SEARCH_EXP); this reading is the accurate-clock baseline without LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L52"
+
+[[file.claim]]
+lemma = "auth_R_I_leak_after_expiry_harmless"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Upstream results/case_out.txt ran this lemma with LKGT (and/or SEARCH_EXP); this reading is the accurate-clock baseline without LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L53"
+
+[[file.claim]]
+lemma = "sk_I_leak_after_expiry_harmless"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Upstream results/case_out.txt ran this lemma with LKGT (and/or SEARCH_EXP); this reading is the accurate-clock baseline without LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L54"
+
+[[file.claim]]
+lemma = "sk_R_leak_after_expiry_harmless"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Upstream results/case_out.txt ran this lemma with LKGT (and/or SEARCH_EXP); this reading is the accurate-clock baseline without LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L55"
+
+[[file.claim]]
+lemma = "attack_expired_key_I_R"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Upstream results/case_out.txt ran this lemma with LKGT (and/or SEARCH_EXP); this reading is the accurate-clock baseline without LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L56"
+
+[[file.claim]]
+lemma = "attack_expired_key_R_I"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Upstream results/case_out.txt ran this lemma with LKGT (and/or SEARCH_EXP); this reading is the accurate-clock baseline without LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L57"
+
+[[file.claim]]
+lemma = "attack_expired_key_sk_I"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Upstream results/case_out.txt ran this lemma with LKGT (and/or SEARCH_EXP); this reading is the accurate-clock baseline without LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L58"
+
+[[file.claim]]
+lemma = "attack_expired_key_sk_R"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Upstream results/case_out.txt ran this lemma with LKGT (and/or SEARCH_EXP); this reading is the accurate-clock baseline without LKGT."
+url = "https://github.com/Nodoame05/Matter_Case/blob/2cc6d33155e46c8bdcfe2e8faff10796a9a3222f/results/case_out.txt#L59"
+
+[[skip]]
+file = "case.spthy"
+flags = ["LKGT", "SEARCH", "SEARCH_EXP"]
+reason = "LKGT is read separately in external/matter-case; SEARCH and SEARCH_EXP add witness-search restrictions reserved for exists-trace lemmas"

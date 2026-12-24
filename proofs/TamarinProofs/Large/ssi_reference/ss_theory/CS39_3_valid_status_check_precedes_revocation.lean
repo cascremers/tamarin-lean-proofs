@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.CorpusLarge.SsiReference.CS39_3_valid_status_check_precedes_revocation
-
-theorem TamarinProofs.Large.ssi_reference.ss_theory.CS39_3_valid_status_check_precedes_revocation.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.CS39_3_valid_status_check_precedes_revocation.deep :=
-  _root_.Reference_SSI.CS39_3_valid_status_check_precedes_revocation.holds

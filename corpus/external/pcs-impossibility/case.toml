@@ -1,0 +1,213 @@
+# See ../../README.md for the case descriptor fields.
+title = "Impossibility results for post-compromise security in real-world communication systems"
+
+[source]
+url = "https://github.com/pcsanalysiseprint/pcsanalysiseprint/blob/af3973f5a4d6e8b604f7ed8116ee9f53e66f3423/proofs/Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.spthy"
+# The accompanying LICENSE states the terms for the models distributed here.
+licence = "CC-BY-4.0"
+
+[[file]]
+path = "Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.spthy"
+sha256 = "5bc61c52e4d048877e0a2e7ac4382a3015878b82709cc72a5684c3934e7826fb"
+module = "External.pcs_impossibility.Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.Theory"
+
+[file.paper]
+reference = "Cas Cremers, Niklas Medinger, Aurora Naska: \"Impossibility Results for Post-Compromise Security in Real-World Communication Systems\", IEEE S&P 2025"
+url = "https://doi.org/10.1109/SP61157.2025.00229"
+notes = "The archived Definition 5 file covers one branch of a partitioned proof and contains open branches and a derivation-check timeout. The README reports the joint result. The reusable session-PCS premise is explicitly assumed. For the automatic helpers, the table matches formula text across the PROVE and AUTOMATIC naming conventions, accounting for Tamarin’s printed notation. [Supporting source](https://github.com/pcsanalysiseprint/pcsanalysiseprint/blob/af3973f5a4d6e8b604f7ed8116ee9f53e66f3423/README.md#L140-L143)."
+
+[[file.claim]]
+lemma = "SANITY_OOO_ReceiveA"
+result = "undetermined"
+kind = "unfinished proof"
+evidence = "Saved proof tree has an open branch."
+url = "Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.spthy#L839"
+
+[[file.claim]]
+lemma = "SANITY_OOO_ReceiveB"
+result = "undetermined"
+kind = "unfinished proof"
+evidence = "Saved proof tree has an open branch."
+url = "Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.spthy#L854"
+
+[[file.claim]]
+lemma = "SANITY_RatchetASender"
+result = "undetermined"
+kind = "unfinished proof"
+evidence = "Saved proof tree has an open branch."
+url = "Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.spthy#L869"
+
+[[file.claim]]
+lemma = "SANITY_RatchetBSender"
+result = "undetermined"
+kind = "unfinished proof"
+evidence = "Saved proof tree has an open branch."
+url = "Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.spthy#L888"
+
+[[file.claim]]
+lemma = "SANITY_RatchetContinued"
+result = "undetermined"
+kind = "unfinished proof"
+evidence = "Saved proof tree has an open branch."
+url = "Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.spthy#L907"
+
+[[file.claim]]
+lemma = "SANITY_RatchetCompromisedASender"
+result = "undetermined"
+kind = "unfinished proof"
+evidence = "Saved proof tree has an open branch."
+url = "Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.spthy#L944"
+
+[[file.claim]]
+lemma = "SANITY_RatchetCompromisedBSender"
+result = "undetermined"
+kind = "unfinished proof"
+evidence = "Saved proof tree has an open branch."
+url = "Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.spthy#L965"
+
+[[file.claim]]
+lemma = "SANITY_RatchetCompromisedContinued"
+result = "undetermined"
+kind = "unfinished proof"
+evidence = "Saved proof tree has an open branch."
+url = "Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.spthy#L986"
+
+[[file.claim]]
+lemma = "SANITY_AttackerCreateDynamicStateRatchetCompromisedContinued"
+result = "undetermined"
+kind = "unfinished proof"
+evidence = "Saved proof tree has an open branch."
+url = "Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.spthy#L1018"
+
+[[file.claim]]
+lemma = "SANITY_DynamicStateLossAPossible"
+result = "undetermined"
+kind = "unfinished proof"
+evidence = "Saved proof tree has an open branch."
+url = "Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.spthy#L1053"
+
+[[file.claim]]
+lemma = "SANITY_DynamicStateLossBPossible"
+result = "undetermined"
+kind = "unfinished proof"
+evidence = "Saved proof tree has an open branch."
+url = "Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.spthy#L1087"
+
+[[file.claim]]
+lemma = "PROVE_StepCreateDynamicStateOrdered"
+result = "verified"
+kind = "author group claim"
+evidence = "Matching AUTOMATIC helper in the authors’ reported Proposal run."
+url = "https://github.com/pcsanalysiseprint/pcsanalysiseprint/blob/af3973f5a4d6e8b604f7ed8116ee9f53e66f3423/AbstractModel.m4#L657"
+
+[[file.claim]]
+lemma = "PROVE_CreateDynamicStateUniqueForSid"
+result = "verified"
+kind = "author group claim"
+evidence = "Matching AUTOMATIC helper in the authors’ reported Proposal run."
+url = "https://github.com/pcsanalysiseprint/pcsanalysiseprint/blob/af3973f5a4d6e8b604f7ed8116ee9f53e66f3423/AbstractModel.m4#L664"
+
+[[file.claim]]
+lemma = "PROVE_HonestStepAExcludesAttackerStartedA"
+result = "verified"
+kind = "author group claim"
+evidence = "Matching AUTOMATIC helper in the authors’ reported Proposal run."
+url = "https://github.com/pcsanalysiseprint/pcsanalysiseprint/blob/af3973f5a4d6e8b604f7ed8116ee9f53e66f3423/AbstractModel.m4#L670"
+
+[[file.claim]]
+lemma = "PROVE_HonestStepBExcludesAttackerStartedB"
+result = "verified"
+kind = "author group claim"
+evidence = "Matching AUTOMATIC helper in the authors’ reported Proposal run."
+url = "https://github.com/pcsanalysiseprint/pcsanalysiseprint/blob/af3973f5a4d6e8b604f7ed8116ee9f53e66f3423/AbstractModel.m4#L676"
+
+[[file.claim]]
+lemma = "PROVE_HonestStepAWellfounded"
+result = "verified"
+kind = "author group claim"
+evidence = "Matching AUTOMATIC helper in the authors’ reported Proposal run."
+url = "https://github.com/pcsanalysiseprint/pcsanalysiseprint/blob/af3973f5a4d6e8b604f7ed8116ee9f53e66f3423/AbstractModel.m4#L682"
+
+[[file.claim]]
+lemma = "PROVE_HonestStepBWellfounded"
+result = "verified"
+kind = "author group claim"
+evidence = "Matching AUTOMATIC helper in the authors’ reported Proposal run."
+url = "https://github.com/pcsanalysiseprint/pcsanalysiseprint/blob/af3973f5a4d6e8b604f7ed8116ee9f53e66f3423/AbstractModel.m4#L687"
+
+[[file.claim]]
+lemma = "PROVE_AttackerStepAWellfounded"
+result = "verified"
+kind = "author group claim"
+evidence = "Matching AUTOMATIC helper in the authors’ reported Proposal run."
+url = "https://github.com/pcsanalysiseprint/pcsanalysiseprint/blob/af3973f5a4d6e8b604f7ed8116ee9f53e66f3423/AbstractModel.m4#L692"
+
+[[file.claim]]
+lemma = "PROVE_AttackerStepBWellfounded"
+result = "verified"
+kind = "author group claim"
+evidence = "Matching AUTOMATIC helper in the authors’ reported Proposal run."
+url = "https://github.com/pcsanalysiseprint/pcsanalysiseprint/blob/af3973f5a4d6e8b604f7ed8116ee9f53e66f3423/AbstractModel.m4#L700"
+
+[[file.claim]]
+lemma = "PROVE_StepATotallyOrdered"
+result = "verified"
+kind = "author group claim"
+evidence = "Matching AUTOMATIC helper in the authors’ reported Proposal run."
+url = "https://github.com/pcsanalysiseprint/pcsanalysiseprint/blob/af3973f5a4d6e8b604f7ed8116ee9f53e66f3423/AbstractModel.m4#L708"
+
+[[file.claim]]
+lemma = "PROVE_StepBTotallyOrdered"
+result = "verified"
+kind = "author group claim"
+evidence = "Matching AUTOMATIC helper in the authors’ reported Proposal run."
+url = "https://github.com/pcsanalysiseprint/pcsanalysiseprint/blob/af3973f5a4d6e8b604f7ed8116ee9f53e66f3423/AbstractModel.m4#L714"
+
+[[file.claim]]
+lemma = "PROVE_HonestStepABeforeDynamicStateLossA"
+result = "verified"
+kind = "author group claim"
+evidence = "Matching AUTOMATIC helper in the authors’ reported Proposal run."
+url = "https://github.com/pcsanalysiseprint/pcsanalysiseprint/blob/af3973f5a4d6e8b604f7ed8116ee9f53e66f3423/AbstractModel.m4#L722"
+
+[[file.claim]]
+lemma = "PROVE_HonestStepBBeforeDynamicStateLossB"
+result = "verified"
+kind = "author group claim"
+evidence = "Matching AUTOMATIC helper in the authors’ reported Proposal run."
+url = "https://github.com/pcsanalysiseprint/pcsanalysiseprint/blob/af3973f5a4d6e8b604f7ed8116ee9f53e66f3423/AbstractModel.m4#L728"
+
+[[file.claim]]
+lemma = "PROVE_HonestStepWithSameRKImpliesSameSid"
+result = "verified"
+kind = "author group claim"
+evidence = "Matching AUTOMATIC helper in the authors’ reported Proposal run."
+url = "https://github.com/pcsanalysiseprint/pcsanalysiseprint/blob/af3973f5a4d6e8b604f7ed8116ee9f53e66f3423/AbstractModel.m4#L742"
+
+[[file.claim]]
+lemma = "PROVE_AttackerStepWithSameRKImpliesSameSid"
+result = "verified"
+kind = "author group claim"
+evidence = "Matching AUTOMATIC helper in the authors’ reported Proposal run."
+url = "https://github.com/pcsanalysiseprint/pcsanalysiseprint/blob/af3973f5a4d6e8b604f7ed8116ee9f53e66f3423/AbstractModel.m4#L754"
+
+[[file.claim]]
+lemma = "NOPROVE_SessionPCS_FullCompromise"
+result = "undetermined"
+kind = "assumed by authors"
+evidence = "Explicitly assumed as a reusable lemma in the source."
+url = "https://github.com/pcsanalysiseprint/pcsanalysiseprint/blob/af3973f5a4d6e8b604f7ed8116ee9f53e66f3423/AbstractModel.m4#L823-L828"
+
+[[file.claim]]
+lemma = "PROVE_ConversationPCS_SessionCompromise"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Authors claim a partitioned Proposal proof of Definition 5 under their reusable session-PCS premise."
+url = "https://github.com/pcsanalysiseprint/pcsanalysiseprint/blob/af3973f5a4d6e8b604f7ed8116ee9f53e66f3423/README.md#L140-L143"
+
+[[file.claim]]
+lemma = "PROVE_OutOfOrderFrom2SessionsAgo"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Published automatic helper differs from the archived formula."
+url = "https://github.com/pcsanalysiseprint/pcsanalysiseprint/blob/af3973f5a4d6e8b604f7ed8116ee9f53e66f3423/AbstractModel.m4#L899"

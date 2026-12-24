@@ -1,0 +1,128 @@
+# See ../../README.md for the case descriptor fields.
+title = "EMV relay protection, Visa on mobile phones (IEEE S&P 2022)"
+
+[source]
+url = "https://gitlab.com/practical_emv/tamarin-models/-/blob/fad95e62ad4bf55071862fd39ddf17dedec83190/Mobile_Visa.spthy"
+licence = "none stated"
+
+[[file]]
+path = "Mobile_Visa.spthy"
+sha256 = "6aebf10b656d7d9b2358192d5d575a19a714017fc15f60b0773cdf289b8a9de1"
+module = "External.emv_relay_mobile_visa.Mobile_Visa.Theory"
+
+[file.paper]
+reference = "Andreea-Ina Radu, Tom Chothia, Christopher J. P. Newton, Ioana Boureanu, Liqun Chen: \"Practical EMV Relay Protection\", IEEE S&P 2022"
+url = "https://doi.org/10.1109/SP46214.2022.9833642"
+notes = "The authors list their Mobile_Visa_EMV analysis inside this model, including the existential query for which they found no trace. The paper Practical EMV Relay Protection also identifies Mobile_Visa.spthy as its mobile Visa model."
+
+[[file.claim]]
+lemma = "correctness_general"
+result = "verified"
+kind = "published run summary"
+evidence = "Authors’ embedded Mobile_Visa_EMV summary for the mobile model. Published paper identifies Mobile_Visa.spthy."
+url = "https://gitlab.com/practical_emv/tamarin-models/-/blob/fad95e62ad4bf55071862fd39ddf17dedec83190/Mobile_Visa.spthy#L85"
+
+[[file.claim]]
+lemma = "correctness_samsung_high_nontransport"
+result = "verified"
+kind = "published run summary"
+evidence = "Authors’ embedded Mobile_Visa_EMV summary for the mobile model. Published paper identifies Mobile_Visa.spthy."
+url = "https://gitlab.com/practical_emv/tamarin-models/-/blob/fad95e62ad4bf55071862fd39ddf17dedec83190/Mobile_Visa.spthy#L86"
+
+[[file.claim]]
+lemma = "correctness_samsung_high_transport_anyAuth"
+result = "falsified"
+kind = "published run summary"
+evidence = "Authors’ embedded Mobile_Visa_EMV summary for the mobile model. Published paper identifies Mobile_Visa.spthy."
+url = "https://gitlab.com/practical_emv/tamarin-models/-/blob/fad95e62ad4bf55071862fd39ddf17dedec83190/Mobile_Visa.spthy#L87"
+
+[[file.claim]]
+lemma = "correctness_apple_high_nontransport"
+result = "verified"
+kind = "published run summary"
+evidence = "Authors’ embedded Mobile_Visa_EMV summary for the mobile model. Published paper identifies Mobile_Visa.spthy."
+url = "https://gitlab.com/practical_emv/tamarin-models/-/blob/fad95e62ad4bf55071862fd39ddf17dedec83190/Mobile_Visa.spthy#L88"
+
+[[file.claim]]
+lemma = "correctness_apple_high_transport_noAuth"
+result = "verified"
+kind = "published run summary"
+evidence = "Authors’ embedded Mobile_Visa_EMV summary for the mobile model. Published paper identifies Mobile_Visa.spthy."
+url = "https://gitlab.com/practical_emv/tamarin-models/-/blob/fad95e62ad4bf55071862fd39ddf17dedec83190/Mobile_Visa.spthy#L89"
+
+[[file.claim]]
+lemma = "applePay_attack"
+result = "verified"
+kind = "published run summary"
+evidence = "Authors’ embedded Mobile_Visa_EMV summary for the mobile model. Published paper identifies Mobile_Visa.spthy."
+url = "https://gitlab.com/practical_emv/tamarin-models/-/blob/fad95e62ad4bf55071862fd39ddf17dedec83190/Mobile_Visa.spthy#L70"
+
+[[file.claim]]
+lemma = "terminalModes_CDCVM_aligned_at_bankEnd"
+result = "falsified"
+kind = "published run summary"
+evidence = "Authors’ embedded Mobile_Visa_EMV summary for the mobile model. Published paper identifies Mobile_Visa.spthy."
+url = "https://gitlab.com/practical_emv/tamarin-models/-/blob/fad95e62ad4bf55071862fd39ddf17dedec83190/Mobile_Visa.spthy#L69"
+
+[[file.claim]]
+lemma = "transportMode_onlyForZero_onApp_stops_ModeChange"
+result = "verified"
+kind = "published run summary"
+evidence = "Authors’ embedded Mobile_Visa_EMV summary for the mobile model. Published paper identifies Mobile_Visa.spthy."
+url = "https://gitlab.com/practical_emv/tamarin-models/-/blob/fad95e62ad4bf55071862fd39ddf17dedec83190/Mobile_Visa.spthy#L71"
+
+[[file.claim]]
+lemma = "bank_checking_CVR_stops_ModeChange"
+result = "verified"
+kind = "published run summary"
+evidence = "Authors’ embedded Mobile_Visa_EMV summary for the mobile model. Published paper identifies Mobile_Visa.spthy."
+url = "https://gitlab.com/practical_emv/tamarin-models/-/blob/fad95e62ad4bf55071862fd39ddf17dedec83190/Mobile_Visa.spthy#L72"
+
+[[file.claim]]
+lemma = "bank_checking_MCC_stops_ModeChange"
+result = "verified"
+kind = "published run summary"
+evidence = "Authors’ embedded Mobile_Visa_EMV summary for the mobile model. Published paper identifies Mobile_Visa.spthy."
+url = "https://gitlab.com/practical_emv/tamarin-models/-/blob/fad95e62ad4bf55071862fd39ddf17dedec83190/Mobile_Visa.spthy#L73"
+
+[[file.claim]]
+lemma = "bank_checking_MCC_allows_RelayToSameMCC"
+result = "verified"
+kind = "published run summary"
+evidence = "Authors’ embedded Mobile_Visa_EMV summary for the mobile model. Published paper identifies Mobile_Visa.spthy."
+url = "https://gitlab.com/practical_emv/tamarin-models/-/blob/fad95e62ad4bf55071862fd39ddf17dedec83190/Mobile_Visa.spthy#L74"
+
+[[file.claim]]
+lemma = "value_transp_zero"
+result = "verified"
+kind = "published run summary"
+evidence = "Authors’ embedded Mobile_Visa_EMV summary for the mobile model. Published paper identifies Mobile_Visa.spthy."
+url = "https://gitlab.com/practical_emv/tamarin-models/-/blob/fad95e62ad4bf55071862fd39ddf17dedec83190/Mobile_Visa.spthy#L77"
+
+[[file.claim]]
+lemma = "value_transp_low"
+result = "verified"
+kind = "published run summary"
+evidence = "Authors’ embedded Mobile_Visa_EMV summary for the mobile model. Published paper identifies Mobile_Visa.spthy."
+url = "https://gitlab.com/practical_emv/tamarin-models/-/blob/fad95e62ad4bf55071862fd39ddf17dedec83190/Mobile_Visa.spthy#L78"
+
+[[file.claim]]
+lemma = "value_nontransp_low"
+result = "verified"
+kind = "published run summary"
+evidence = "Authors’ embedded Mobile_Visa_EMV summary for the mobile model. Published paper identifies Mobile_Visa.spthy."
+url = "https://gitlab.com/practical_emv/tamarin-models/-/blob/fad95e62ad4bf55071862fd39ddf17dedec83190/Mobile_Visa.spthy#L79"
+
+[[file.claim]]
+lemma = "value_transp_high"
+result = "verified"
+kind = "published run summary"
+evidence = "Authors’ embedded Mobile_Visa_EMV summary for the mobile model. Published paper identifies Mobile_Visa.spthy."
+url = "https://gitlab.com/practical_emv/tamarin-models/-/blob/fad95e62ad4bf55071862fd39ddf17dedec83190/Mobile_Visa.spthy#L80"
+
+[[file.claim]]
+lemma = "value_nontransp_high"
+result = "verified"
+kind = "published run summary"
+evidence = "Authors’ embedded Mobile_Visa_EMV summary for the mobile model. Published paper identifies Mobile_Visa.spthy."
+url = "https://gitlab.com/practical_emv/tamarin-models/-/blob/fad95e62ad4bf55071862fd39ddf17dedec83190/Mobile_Visa.spthy#L81"

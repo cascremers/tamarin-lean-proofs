@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.CorpusLarge.Marmot.opponent_ineligible_selection_requires_stale_opponent
-
-theorem TamarinProofs.Large.marmot.distributed_convergence_v0.opponent_ineligible_selection_requires_stale_opponent.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.opponent_ineligible_selection_requires_stale_opponent.deep :=
-  _root_.distributed_convergence_v0.opponent_ineligible_selection_requires_stale_opponent.holds

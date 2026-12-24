@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.CorpusLarge.Marmot.released_queued_outbound_requires_prior_queue
-
-theorem TamarinProofs.Large.marmot.distributed_convergence_v0.released_queued_outbound_requires_prior_queue.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.released_queued_outbound_requires_prior_queue.deep :=
-  _root_.distributed_convergence_v0.released_queued_outbound_requires_prior_queue.holds

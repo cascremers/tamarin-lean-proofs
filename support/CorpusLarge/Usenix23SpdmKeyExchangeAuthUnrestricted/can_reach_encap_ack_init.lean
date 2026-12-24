@@ -1,7 +1,0 @@
-import CorpusLarge.Usenix23SpdmKeyExchangeAuth.can_reach_encap_ack_init
-import CorpusLarge.Usenix23SpdmKeyExchangeAuthUnrestricted.Admissibility
-
-theorem spdm_kex_unrestricted.can_reach_encap_ack_init.proof : spdm_kex_unrestricted.can_reach_encap_ack_init :=
-  spdm_kex_unrestricted.of_fast spdm_kex.can_reach_encap_ack_init.proof
-
-#tamarin_check_axioms spdm_kex_unrestricted.can_reach_encap_ack_init.proof

@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.Dnp3AmoahUniqueAttackProofs
-
-theorem TamarinProofs.Distribution.examples.jcs18.dnp3_amoah_attack.authed_sessions_unique.fails :
-    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.DNP3_incorrect.deep _root_.DNP3_incorrect.authed_sessions_unique.deep :=
-  _root_.DNP3_incorrect.authed_sessions_unique.fails

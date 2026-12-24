@@ -1,0 +1,10 @@
+import External.usenix23_spdm_key_exchange_auth_unrestricted.key_exchange_auth.Variants.Auth_Sanity_Secrecy.mutual_authentication_TLS
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `spdm_kex_unrestricted.mutual_authentication_TLS` of `corpus-large/usenix23-spdm-key-exchange-auth-unrestricted/key_exchange_auth+Auth+Sanity+Secrecy.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Large.usenix23_spdm_key_exchange_auth_unrestricted.key_exchange_auth_Auth_Sanity_Secrecy.mutual_authentication_TLS.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.spdm_kex_unrestricted.deep _root_.spdm_kex_unrestricted.mutual_authentication_TLS.deep :=
+  spdm_kex_unrestricted.mutual_authentication_TLS.proof
+#semantics_holds_axioms TamarinProofs.Large.usenix23_spdm_key_exchange_auth_unrestricted.key_exchange_auth_Auth_Sanity_Secrecy.mutual_authentication_TLS.holds via spdm_kex_unrestricted.mutual_authentication_TLS.proof

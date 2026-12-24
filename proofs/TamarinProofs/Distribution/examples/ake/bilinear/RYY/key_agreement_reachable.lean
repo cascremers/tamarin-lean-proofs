@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.ake.bilinear.RYY.key_agreement_reachable
-
-theorem TamarinProofs.Distribution.examples.ake.bilinear.RYY.key_agreement_reachable.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.RYY.deep _root_.RYY.key_agreement_reachable.deep :=
-  _root_.RYY.key_agreement_reachable.holds

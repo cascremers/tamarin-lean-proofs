@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_ShHh.indivVerif_HE
-
-theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_ShHh.indivVerif_HE.fails :
-    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.aletheaD_vot_HE_ShHh.deep _root_.aletheaD_vot_HE_ShHh.indivVerif_HE.deep :=
-  _root_.aletheaD_vot_HE_ShHh.indivVerif_HE.fails

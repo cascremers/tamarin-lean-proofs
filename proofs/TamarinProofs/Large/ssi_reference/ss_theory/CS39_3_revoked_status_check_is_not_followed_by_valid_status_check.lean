@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.CorpusLarge.SsiReference.CS39_3_revoked_status_check_is_not_followed_by_valid_status_check
-
-theorem TamarinProofs.Large.ssi_reference.ss_theory.CS39_3_revoked_status_check_is_not_followed_by_valid_status_check.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.CS39_3_revoked_status_check_is_not_followed_by_valid_status_check.deep :=
-  _root_.Reference_SSI.CS39_3_revoked_status_check_is_not_followed_by_valid_status_check.holds

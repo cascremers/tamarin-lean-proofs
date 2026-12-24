@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.BluetoothBleLegJWLegPEoFunctionalProofs
-
-theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.ble_LegJWLegPEo.legJW_legPEo_functional.fails :
-    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothLowEnergyPairing_LegJWLegPEo.deep _root_.BluetoothLowEnergyPairing_LegJWLegPEo.legJW_legPEo_functional.deep :=
-  _root_.BluetoothLowEnergyPairing_LegJWLegPEo.legJW_legPEo_functional.fails

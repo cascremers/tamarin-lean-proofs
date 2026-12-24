@@ -1,0 +1,65 @@
+-- The theory of `examples/features/xor/CR.spthy` for the modules of its replayed lemmas in `Replay/`
+-- (spthy2lean replay, D398). Regenerate instead of editing.
+/- The spthy file from `CR.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+import TamarinDyLean.Replay.Semantics
+
+open Tamarin.DSL
+set_option tamarin.corpusLemmas true
+
+theory CR
+begin
+
+/*
+A&B:
+A->B: na
+B->A: <h(na, k,nb), nb>
+achieves recent aliveness
+*/
+
+builtins: hashing
+
+rule Setup:
+  [ Fr(~k) ]
+--[ OnlyOnce() ]->
+  [ !InitLTK(~k), !RespLTK(~k) ]
+
+rule initiator:
+  [ Fr(~na) ]
+--[ Challenge(~na) ]->
+  [ Out(~na), Initiated(~na) ]
+
+rule responder:
+  [ In(na), Fr(~nb), !RespLTK(~k) ]
+--[ Response(na)]->
+  [Out(<h(na,~k,~nb), ~nb>) ]
+
+rule initiator2:
+  [ Initiated(~na), !InitLTK(~k), In(<m,nb>) ]
+--[ Alive(~na) , Eq(h(~na,~k,nb),m) ]->
+  []
+
+restriction equality:
+  "All x y #i. Eq(x,y)@i ==> x=y"
+
+/*
+restriction unique:
+  "All #i #j. OnlyOnce() @i & OnlyOnce() @j ==> #i = #j"
+*/
+
+// FINDS PROOF AUTOMATICALLY (2017-11-03, e17bd87c47ebfdef2aef8c8ab36b5ce8ad6ebc5d)
+lemma alive:
+  "All x #i. Alive(x) @i ==> Ex #j. Response(x)@j"
+
+// FINDS PROOF AUTOMATICALLY (2017-11-03, e17bd87c47ebfdef2aef8c8ab36b5ce8ad6ebc5d)
+lemma recentalive:
+  "All x #i #k. Challenge(x)@i & Alive(x)@k ==> Ex #j. Response(x)@j & i < j & j < k"
+  
+// SHOWS CORRECT EXECUTION (2017-11-03, e17bd87c47ebfdef2aef8c8ab36b5ce8ad6ebc5d)
+lemma executable:
+  exists-trace
+  "Ex x #i #j. Alive(x)@i & Response(x)@j"
+
+end
+#end_spthy
+
+#tamarin_dylean CR.deep as CR.Replay

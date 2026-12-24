@@ -1,0 +1,12 @@
+-- The theory of `corpus-large/emv-more-is-less-visa/Visa_PinPlasticAppleSamsung.spthy` for the modules of its replayed lemmas in `Replay/`
+-- (spthy2lean replay, D398). Regenerate instead of editing.
+/- The spthy file from `Visa_PinPlasticAppleSamsung.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+import TamarinDyLean.Replay.Semantics
+
+open Tamarin.DSL
+set_option tamarin.corpusLemmas true
+
+@@SPTHY@@
+#end_spthy
+
+#tamarin_dylean Visa_PinPlasticAppleSamsung.deep as Visa_PinPlasticAppleSamsung.Replay

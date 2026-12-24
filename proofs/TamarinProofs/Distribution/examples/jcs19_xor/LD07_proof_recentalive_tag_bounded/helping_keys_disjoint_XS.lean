@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTests.XorLD07RecentaliveTagBoundedProofs
-
-theorem TamarinProofs.Distribution.examples.jcs19_xor.LD07_proof_recentalive_tag_bounded.helping_keys_disjoint_XS.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.LD07_proof_recentalive_tag_bounded.deep _root_.LD07_proof_recentalive_tag_bounded.helping_keys_disjoint_XS.deep :=
-  _root_.LD07_proof_recentalive_tag_bounded.helping_keys_disjoint_XS.holds

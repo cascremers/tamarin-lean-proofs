@@ -1,0 +1,17 @@
+import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_fullfairnessA.ReplayModel
+import ProofReuse.GJM.CleanupCommands
+import TamarinDyLean.ProtocolProofs.EquationModel
+import TamarinDyLean.ProtocolProofs.AllocationSlots
+import TamarinDyLean.ProtocolProofs.ActionArguments
+import TamarinDyLean.ProtocolProofs.IndexedBudget
+
+run_cmd GjmCleanupCommands.algebra
+run_cmd GjmCleanupCommands.budgeting
+run_cmd GjmCleanupCommands.history
+run_cmd GjmCleanupCommands.conclude
+
+namespace GJMLocks
+
+theorem cleanup_proof : cleanup := cleanupChecked
+
+end GJMLocks

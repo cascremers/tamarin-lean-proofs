@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.CardBothC8NoLocalAuthNoCopyIADOnlinePINHighIssuerAcceptsMinimalProofs
-
-theorem TamarinProofs.Distribution.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_NoLocalAuth_NoCopyIAD_OnlinePIN_High.issuer_accepts_minimal.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.C8_NoLocalAuth_NoCopyIAD_OnlinePIN_High.deep _root_.C8_NoLocalAuth_NoCopyIAD_OnlinePIN_High.issuer_accepts_minimal.deep :=
-  _root_.C8_NoLocalAuth_NoCopyIAD_OnlinePIN_High.issuer_accepts_minimal.holds

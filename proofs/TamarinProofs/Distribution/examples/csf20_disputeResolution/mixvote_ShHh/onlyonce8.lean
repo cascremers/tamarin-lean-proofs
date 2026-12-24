@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTests.MixvoteShHhProofs
-
-theorem TamarinProofs.Distribution.examples.csf20_disputeResolution.mixvote_ShHh.onlyonce8.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.mixvote_ShHh.deep _root_.mixvote_ShHh.onlyonce8.deep :=
-  _root_.mixvote_ShHh.onlyonce8.holds

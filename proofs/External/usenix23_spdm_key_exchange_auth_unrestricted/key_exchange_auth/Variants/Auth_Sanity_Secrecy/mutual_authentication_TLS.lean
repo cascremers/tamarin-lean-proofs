@@ -1,0 +1,7 @@
+import External.usenix23_spdm_key_exchange_auth.key_exchange_auth.Variants.Auth_Sanity_Secrecy_fast.mutual_authentication_TLS
+import External.usenix23_spdm_key_exchange_auth_unrestricted.key_exchange_auth.Variants.Auth_Sanity_Secrecy.Admissibility
+
+theorem spdm_kex_unrestricted.mutual_authentication_TLS.proof : spdm_kex_unrestricted.mutual_authentication_TLS :=
+  spdm_kex_unrestricted.of_fast spdm_kex.mutual_authentication_TLS.proof
+
+#tamarin_check_axioms spdm_kex_unrestricted.mutual_authentication_TLS.proof

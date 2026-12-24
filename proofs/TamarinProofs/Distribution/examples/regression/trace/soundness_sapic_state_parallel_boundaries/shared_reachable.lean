@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.regression.trace.soundness_sapic_state_parallel_boundaries.shared_reachable
-
-theorem TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_state_parallel_boundaries.shared_reachable.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessSapicStateParallelBoundaries.deep _root_.SoundnessSapicStateParallelBoundaries.shared_reachable.deep :=
-  _root_.SoundnessSapicStateParallelBoundaries.shared_reachable.holds

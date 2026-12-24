@@ -1,0 +1,387 @@
+# See ../../README.md for the case descriptor fields.
+title = "Reference model of a self-sovereign identity system (master's thesis)"
+
+[source]
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss_theory.spthy"
+licence = "none stated"
+
+[[file]]
+path = "ss_theory.spthy"
+sha256 = "7ec2f526b0d1f3606fc380ebd111e57b45924f83311a00b2fd227396cc868eb1"
+module = "External.ssi_reference.ss_theory.Theory"
+
+[file.paper]
+reference = "\"Evaluation of Functional Requirements of Issuers and Verifiers in Decentralized Identity Systems\", master's thesis (author and institution not stated), repository cedric-vr/ma-thesis; no publication found"
+url = "https://github.com/cedric-vr/ma-thesis/tree/04b36d42599d328453a9d89fe581f9abf35278ff"
+notes = "The ss-results.txt summary names ss_theory.spthy. It reports a derivation-check timeout as a well-formedness warning, then gives the individual lemma outcomes. [Warning](https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L13955-L13964). Reference: from the upstream README only. Thesis not found on dblp or the web; author, institution and year unverified."
+
+[[file.claim]]
+lemma = "presentation_origin"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L13986"
+
+[[file.claim]]
+lemma = "helper_received_presentation_was_sent"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L13987"
+
+[[file.claim]]
+lemma = "helper_acceptance_has_atomic_valid_status_recheck"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L13988"
+
+[[file.claim]]
+lemma = "helper_issued_credential_has_standard_shape"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L13989"
+
+[[file.claim]]
+lemma = "helper_issuance_implies_registration"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L13990"
+
+[[file.claim]]
+lemma = "helper_presentation_implies_stored_credential"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L13991"
+
+[[file.claim]]
+lemma = "helper_stored_credential_implies_signed_origin"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L13992"
+
+[[file.claim]]
+lemma = "helper_stored_credential_implies_issuance"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L13993"
+
+[[file.claim]]
+lemma = "helper_item_verification_implies_presentation"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L13994"
+
+[[file.claim]]
+lemma = "helper_signature_check_implies_item_verification"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L13995"
+
+[[file.claim]]
+lemma = "executable_P1_present_personal_data"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L13996"
+
+[[file.claim]]
+lemma = "executable_P1_receive_personal_data"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L13997"
+
+[[file.claim]]
+lemma = "executable_P2_send_presentation"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L13998"
+
+[[file.claim]]
+lemma = "executable_P2_send_two_credential_presentation"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L13999"
+
+[[file.claim]]
+lemma = "executable_P5_request_based_issuance"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14000"
+
+[[file.claim]]
+lemma = "executable_P5_accept_credential_offer"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14001"
+
+[[file.claim]]
+lemma = "executable_P3_accept_credential"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14002"
+
+[[file.claim]]
+lemma = "executable_P3_accept_complete_presentation"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14003"
+
+[[file.claim]]
+lemma = "executable_P4_verify_issuer_signature"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14004"
+
+[[file.claim]]
+lemma = "executable_P5_issue_credential"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14005"
+
+[[file.claim]]
+lemma = "executable_P5_store_credential"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14006"
+
+[[file.claim]]
+lemma = "executable_P6_retrieve_registry_entry"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14007"
+
+[[file.claim]]
+lemma = "executable_P7_register_issuer"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14008"
+
+[[file.claim]]
+lemma = "executable_Aux_revoke_credential"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14009"
+
+[[file.claim]]
+lemma = "CS24_4_credential_result_is_signed_by_registered_issuer"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14010"
+
+[[file.claim]]
+lemma = "CS25_1_presentation_requires_consent"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14011"
+
+[[file.claim]]
+lemma = "CS25_2_each_credential_item_requires_matching_consent"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14012"
+
+[[file.claim]]
+lemma = "CS25_3_presentation_request_is_triggered_by_holder"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14013"
+
+[[file.claim]]
+lemma = "CS25_4_attributes_are_selected_before_item_is_added"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14014"
+
+[[file.claim]]
+lemma = "CS25_5_presented_credential_contains_issued_metadata"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14015"
+
+[[file.claim]]
+lemma = "CS25_5_accepted_presentation_requires_checked_request_binding"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14016"
+
+[[file.claim]]
+lemma = "CS39_2_acceptance_requires_issuer_signature"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14017"
+
+[[file.claim]]
+lemma = "CS39_3_acceptance_requires_registry_and_valid_status_checks"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14018"
+
+[[file.claim]]
+lemma = "CS39_3_valid_status_check_precedes_revocation"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14019"
+
+[[file.claim]]
+lemma = "CS39_3_acceptance_rests_on_pre_revocation_status_check"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14020"
+
+[[file.claim]]
+lemma = "CS39_3_credential_acceptance_precedes_revocation"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14021"
+
+[[file.claim]]
+lemma = "CS39_3_revoked_status_check_is_not_followed_by_valid_status_check"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14022"
+
+[[file.claim]]
+lemma = "CS39_5_accepted_credential_is_cryptographically_valid"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14023"
+
+[[file.claim]]
+lemma = "CS38_1_signature_key_is_registered_for_credential_type"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14024"
+
+[[file.claim]]
+lemma = "CS38_2_issuer_signature_verification_is_cryptographically_valid"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14025"
+
+[[file.claim]]
+lemma = "CS36_1_issuer_is_authorized_before_credential_issuance"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14026"
+
+[[file.claim]]
+lemma = "helper_acceptance_implies_authorization_check"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14027"
+
+[[file.claim]]
+lemma = "helper_authorization_check_implies_resolution"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14028"
+
+[[file.claim]]
+lemma = "CS39_1_acceptance_requires_resolved_assertion_method"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14029"
+
+[[file.claim]]
+lemma = "CS39_4_acceptance_requires_complete_chain_with_consistent_key"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14030"
+
+[[file.claim]]
+lemma = "ST1_issued_credential_binds_issuer_holder_and_type"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14031"
+
+[[file.claim]]
+lemma = "ST2_issuer_signature_covers_the_bound_payload"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14032"
+
+[[file.claim]]
+lemma = "ST3_presentation_is_bound_to_current_request"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14033"
+
+[[file.claim]]
+lemma = "witness_credential_added_to_presentation"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14034"
+
+[[file.claim]]
+lemma = "witness_presentation_requested"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14035"
+
+[[file.claim]]
+lemma = "witness_revoked_status_checked"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14036"
+
+[[file.claim]]
+lemma = "witness_valid_status_check_and_revocation"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14037"
+
+[[file.claim]]
+lemma = "witness_acceptance_and_revocation"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "https://github.com/cedric-vr/ma-thesis/blob/04b36d42599d328453a9d89fe581f9abf35278ff/ss-results.txt#L14038"

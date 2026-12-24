@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.CorpusLarge.DoubleRatchetCloneDetection.initialize_precedes_other_chain_step_for_epoch_key
-
-theorem TamarinProofs.Large.double_ratchet_clone_detection.double_ratchet.initialize_precedes_other_chain_step_for_epoch_key.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.double_ratchet.deep _root_.double_ratchet.initialize_precedes_other_chain_step_for_epoch_key.deep :=
-  _root_.double_ratchet.initialize_precedes_other_chain_step_for_epoch_key.holds

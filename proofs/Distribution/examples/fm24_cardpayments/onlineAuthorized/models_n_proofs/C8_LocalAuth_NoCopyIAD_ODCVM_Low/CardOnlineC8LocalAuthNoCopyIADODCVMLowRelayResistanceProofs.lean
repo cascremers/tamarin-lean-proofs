@@ -1,0 +1,17 @@
+import Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_LocalAuth_NoCopyIAD_ODCVM_Low.ReplayModel
+import ProofReuse.CardPayments.LocalRelayCommands
+
+set_option linter.unusedSimpArgs false in
+run_cmd CardLocalProofCommands.check "C8_LocalAuth_NoCopyIAD_ODCVM_Low"
+
+set_option linter.unusedSimpArgs false in
+run_cmd CardLocalRelayProofCommands.check "C8_LocalAuth_NoCopyIAD_ODCVM_Low"
+
+namespace C8_LocalAuth_NoCopyIAD_ODCVM_Low
+
+theorem relay_resistance_proof : relay_resistance := by
+  intro tr adm θ ht pan _ challenge _ response _ u check
+  obtain ⟨ex,ok,rfl⟩ := adm.1
+  exact LocalPayment.CardAuthentication.localRelayPhases ok adm θ ht check
+
+end C8_LocalAuth_NoCopyIAD_ODCVM_Low

@@ -1,0 +1,663 @@
+# Settings for examples/features/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[file]]
+path = "features/auto-sources/running-example/running.spthy"
+
+[file.paper]
+reference = "Véronique Cortier, Stéphanie Delaune, Jannik Dreier, Elise Klein, \"Automatic generation of sources lemmas in Tamarin: Towards automatic proofs of security protocols\", Journal of Computer Security, 2022"
+url = "https://doi.org/10.3233/JCS-210053"
+notes = "Extended version of the ESORICS 2020 paper by Cortier, Delaune and Dreier (https://doi.org/10.1007/978-3-030-59013-0_1, dblp conf/esorics/CortierDD20). Its Tables 1 and 2 (pp. 21-22) give per protocol whether the generated sources lemma works and whether \"all other lemmas are automatically proven or disproven\", so they give no per-lemma verdicts. Claims are the running-example statement on p. 13 and the authors' \"status\" comments in three SPORE files of auto-sources/spore."
+
+[[file.claim]]
+lemma = "nonce_secrecy"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "For the running example the paper says the generated sources lemma removes the partial deconstructions and the secrecy lemma is then proved automatically; Appendix A (p. 25) lists this file's lemma."
+url = "https://hal.science/hal-03767104/file/Tamarin-JCS2022.pdf#page=13"
+
+[[file]]
+path = "features/auto-sources/spore/Denning-Sacco-SK-Lowe.spthy"
+
+[file.paper]
+reference = "Véronique Cortier, Stéphanie Delaune, Jannik Dreier, Elise Klein, \"Automatic generation of sources lemmas in Tamarin: Towards automatic proofs of security protocols\", Journal of Computer Security, 2022"
+url = "https://doi.org/10.3233/JCS-210053"
+notes = "Extended version of the ESORICS 2020 paper by Cortier, Delaune and Dreier (https://doi.org/10.1007/978-3-030-59013-0_1, dblp conf/esorics/CortierDD20). Its Tables 1 and 2 (pp. 21-22) give per protocol whether the generated sources lemma works and whether \"all other lemmas are automatically proven or disproven\", so they give no per-lemma verdicts. Claims are the running-example statement on p. 13 and the authors' \"status\" comments in three SPORE files of auto-sources/spore."
+
+[[file.claim]]
+lemma = "injectiveagreement_A"
+result = "falsified"
+kind = "author result annotation"
+evidence = "The comment above the lemma says \"status: attack since A did not generate any fresh data\"."
+url = "features/auto-sources/spore/Denning-Sacco-SK-Lowe.spthy#L159"
+
+[[file]]
+path = "features/auto-sources/spore/Denning-Sacco-SK.spthy"
+
+[file.paper]
+reference = "Véronique Cortier, Stéphanie Delaune, Jannik Dreier, Elise Klein, \"Automatic generation of sources lemmas in Tamarin: Towards automatic proofs of security protocols\", Journal of Computer Security, 2022"
+url = "https://doi.org/10.3233/JCS-210053"
+notes = "Extended version of the ESORICS 2020 paper by Cortier, Delaune and Dreier (https://doi.org/10.1007/978-3-030-59013-0_1, dblp conf/esorics/CortierDD20). Its Tables 1 and 2 (pp. 21-22) give per protocol whether the generated sources lemma works and whether \"all other lemmas are automatically proven or disproven\", so they give no per-lemma verdicts. Claims are the running-example statement on p. 13 and the authors' \"status\" comments in three SPORE files of auto-sources/spore."
+
+[[file.claim]]
+lemma = "injectiveagreement_B"
+result = "falsified"
+kind = "author result annotation"
+evidence = "The comment above the lemma says \"status: false due to multiplicity attack\"."
+url = "features/auto-sources/spore/Denning-Sacco-SK.spthy#L129"
+
+[[file]]
+path = "features/auto-sources/spore/Yahalom_BAN.spthy"
+
+[file.paper]
+reference = "Véronique Cortier, Stéphanie Delaune, Jannik Dreier, Elise Klein, \"Automatic generation of sources lemmas in Tamarin: Towards automatic proofs of security protocols\", Journal of Computer Security, 2022"
+url = "https://doi.org/10.3233/JCS-210053"
+notes = "Extended version of the ESORICS 2020 paper by Cortier, Delaune and Dreier (https://doi.org/10.1007/978-3-030-59013-0_1, dblp conf/esorics/CortierDD20). Its Tables 1 and 2 (pp. 21-22) give per protocol whether the generated sources lemma works and whether \"all other lemmas are automatically proven or disproven\", so they give no per-lemma verdicts. Claims are the running-example statement on p. 13 and the authors' \"status\" comments in three SPORE files of auto-sources/spore."
+
+[[file.claim]]
+lemma = "noninjectiveagreement_B"
+result = "falsified"
+kind = "author result annotation"
+evidence = "The comment above the lemma says \"status: false\"."
+url = "features/auto-sources/spore/Yahalom_BAN.spthy#L133"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_A"
+result = "falsified"
+kind = "author result annotation"
+evidence = "The comment above the lemma says \"status false\"."
+url = "features/auto-sources/spore/Yahalom_BAN.spthy#L144"
+
+[[file]]
+path = "features/auto-sources/tamarin-repo/loops/Minimal_Typing_Example-without-SL.spthy"
+
+[file.paper]
+reference = "Simon Meier, \"Advancing automated security protocol verification\", PhD thesis, ETH Zurich, 2013"
+url = "https://doi.org/10.3929/ethz-a-009790675"
+notes = "Used only for files in auto-sources/tamarin-repo that are copies of examples/loops and examples/related_work models from the thesis (Table 9.2, pp. 161-163, and Example 34/35, p. 145). The plain copies are identical to the originals; the -without-SL copies only comment out the sources lemma, which does not change what the other lemmas state."
+
+[[file.claim]]
+lemma = "Responder_secrecy"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Example 34/35 proves the responder secrecy claim of this artificial protocol using a type assertion; this file is a copy of examples/loops/Minimal_Typing_Example.spthy with the sources lemma commented out."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=145"
+
+[[file]]
+path = "features/auto-sources/tamarin-repo/loops/Minimal_Typing_Example.spthy"
+
+[file.paper]
+reference = "Simon Meier, \"Advancing automated security protocol verification\", PhD thesis, ETH Zurich, 2013"
+url = "https://doi.org/10.3929/ethz-a-009790675"
+notes = "Used only for files in auto-sources/tamarin-repo that are copies of examples/loops and examples/related_work models from the thesis (Table 9.2, pp. 161-163, and Example 34/35, p. 145). The plain copies are identical to the originals; the -without-SL copies only comment out the sources lemma, which does not change what the other lemmas state."
+
+[[file.claim]]
+lemma = "Responder_secrecy"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Example 34/35 proves the responder secrecy claim of this artificial protocol using a type assertion; this file is a copy of examples/loops/Minimal_Typing_Example.spthy."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=145"
+
+[[file]]
+path = "features/auto-sources/tamarin-repo/related_work/StatVerif_ARR_CSF11/StatVerif_Security_Device-without-SL.spthy"
+
+[file.paper]
+reference = "Simon Meier, \"Advancing automated security protocol verification\", PhD thesis, ETH Zurich, 2013"
+url = "https://doi.org/10.3929/ethz-a-009790675"
+notes = "Used only for files in auto-sources/tamarin-repo that are copies of examples/loops and examples/related_work models from the thesis (Table 9.2, pp. 161-163, and Example 34/35, p. 145). The plain copies are identical to the originals; the -without-SL copies only comment out the sources lemma, which does not change what the other lemmas state."
+
+[[file.claim]]
+lemma = "secrecy"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Problem 4 verifies the exclusivity property of the security device; this file is a copy of examples/related_work/StatVerif_ARR_CSF11/StatVerif_Security_Device.spthy with the sources lemma commented out."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=162"
+
+[[file.claim]]
+lemma = "reachability_left"
+result = "verified"
+kind = "author group claim"
+evidence = "The thesis states that all verification problems include sanity checks proving an honest execution exists; this file is a copy of examples/related_work/StatVerif_ARR_CSF11/StatVerif_Security_Device.spthy with the sources lemma commented out."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=161"
+
+[[file.claim]]
+lemma = "reachability_right"
+result = "verified"
+kind = "author group claim"
+evidence = "The thesis states that all verification problems include sanity checks proving an honest execution exists; this file is a copy of examples/related_work/StatVerif_ARR_CSF11/StatVerif_Security_Device.spthy with the sources lemma commented out."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=161"
+
+[[file]]
+path = "features/auto-sources/tamarin-repo/related_work/StatVerif_ARR_CSF11/StatVerif_Security_Device.spthy"
+
+[file.paper]
+reference = "Simon Meier, \"Advancing automated security protocol verification\", PhD thesis, ETH Zurich, 2013"
+url = "https://doi.org/10.3929/ethz-a-009790675"
+notes = "Used only for files in auto-sources/tamarin-repo that are copies of examples/loops and examples/related_work models from the thesis (Table 9.2, pp. 161-163, and Example 34/35, p. 145). The plain copies are identical to the originals; the -without-SL copies only comment out the sources lemma, which does not change what the other lemmas state."
+
+[[file.claim]]
+lemma = "secrecy"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Problem 4 verifies the exclusivity property of the security device; this file is a copy of examples/related_work/StatVerif_ARR_CSF11/StatVerif_Security_Device.spthy."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=162"
+
+[[file.claim]]
+lemma = "reachability_left"
+result = "verified"
+kind = "author group claim"
+evidence = "The thesis states that all verification problems include sanity checks proving an honest execution exists; this file is a copy of examples/related_work/StatVerif_ARR_CSF11/StatVerif_Security_Device.spthy."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=161"
+
+[[file.claim]]
+lemma = "reachability_right"
+result = "verified"
+kind = "author group claim"
+evidence = "The thesis states that all verification problems include sanity checks proving an honest execution exists; this file is a copy of examples/related_work/StatVerif_ARR_CSF11/StatVerif_Security_Device.spthy."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=161"
+
+[[file]]
+path = "features/auto-sources/tamarin-repo/related_work/TPM_DKRS_CSF11/Envelope-without-SL.spthy"
+
+[file.paper]
+reference = "Simon Meier, \"Advancing automated security protocol verification\", PhD thesis, ETH Zurich, 2013"
+url = "https://doi.org/10.3929/ethz-a-009790675"
+notes = "Used only for files in auto-sources/tamarin-repo that are copies of examples/loops and examples/related_work models from the thesis (Table 9.2, pp. 161-163, and Example 34/35, p. 145). The plain copies are identical to the originals; the -without-SL copies only comment out the sources lemma, which does not change what the other lemmas state."
+
+[[file.claim]]
+lemma = "Secret_and_Denied_exclusive"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Problem 9 (Envelope without reboot): Tamarin verifies the property using two invariants; this file is a copy of examples/related_work/TPM_DKRS_CSF11/Envelope.spthy with the sources lemma commented out."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=163"
+
+[[file.claim]]
+lemma = "PCR_Write_charn"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Problems 8 and 9 are verified using two invariants; this is the PCR-write invariant; this file is a copy of examples/related_work/TPM_DKRS_CSF11/Envelope.spthy with the sources lemma commented out."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=163"
+
+[[file]]
+path = "features/auto-sources/tamarin-repo/related_work/TPM_DKRS_CSF11/Envelope.spthy"
+
+[file.paper]
+reference = "Simon Meier, \"Advancing automated security protocol verification\", PhD thesis, ETH Zurich, 2013"
+url = "https://doi.org/10.3929/ethz-a-009790675"
+notes = "Used only for files in auto-sources/tamarin-repo that are copies of examples/loops and examples/related_work models from the thesis (Table 9.2, pp. 161-163, and Example 34/35, p. 145). The plain copies are identical to the originals; the -without-SL copies only comment out the sources lemma, which does not change what the other lemmas state."
+
+[[file.claim]]
+lemma = "Secret_and_Denied_exclusive"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Problem 9 (Envelope without reboot): Tamarin verifies the property using two invariants; this file is a copy of examples/related_work/TPM_DKRS_CSF11/Envelope.spthy."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=163"
+
+[[file.claim]]
+lemma = "PCR_Write_charn"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Problems 8 and 9 are verified using two invariants; this is the PCR-write invariant; this file is a copy of examples/related_work/TPM_DKRS_CSF11/Envelope.spthy."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=163"
+
+[[file]]
+path = "features/auto-sources/tamarin-repo/related_work/TPM_DKRS_CSF11/TPM_Exclusive_Secrets-without-SL.spthy"
+
+[file.paper]
+reference = "Simon Meier, \"Advancing automated security protocol verification\", PhD thesis, ETH Zurich, 2013"
+url = "https://doi.org/10.3929/ethz-a-009790675"
+notes = "Used only for files in auto-sources/tamarin-repo that are copies of examples/loops and examples/related_work models from the thesis (Table 9.2, pp. 161-163, and Example 34/35, p. 145). The plain copies are identical to the originals; the -without-SL copies only comment out the sources lemma, which does not change what the other lemmas state."
+
+[[file.claim]]
+lemma = "exclusive_secrets"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Problem 7: Tamarin verifies the exclusivity property and its two invariants; this file is a copy of examples/related_work/TPM_DKRS_CSF11/TPM_Exclusive_Secrets.spthy with the sources lemma commented out."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=163"
+
+[[file.claim]]
+lemma = "Unbind_PCR_charn"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Problem 7: the second proven invariant characterizes the TPM state changes during unbinding; this file is a copy of examples/related_work/TPM_DKRS_CSF11/TPM_Exclusive_Secrets.spthy with the sources lemma commented out."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=163"
+
+[[file.claim]]
+lemma = "left_reachable"
+result = "verified"
+kind = "author group claim"
+evidence = "The thesis states that all verification problems include sanity checks proving an honest execution exists; this file is a copy of examples/related_work/TPM_DKRS_CSF11/TPM_Exclusive_Secrets.spthy with the sources lemma commented out."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=161"
+
+[[file.claim]]
+lemma = "right_reachable"
+result = "verified"
+kind = "author group claim"
+evidence = "The thesis states that all verification problems include sanity checks proving an honest execution exists; this file is a copy of examples/related_work/TPM_DKRS_CSF11/TPM_Exclusive_Secrets.spthy with the sources lemma commented out."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=161"
+
+[[file]]
+path = "features/auto-sources/tamarin-repo/related_work/TPM_DKRS_CSF11/TPM_Exclusive_Secrets.spthy"
+
+[file.paper]
+reference = "Simon Meier, \"Advancing automated security protocol verification\", PhD thesis, ETH Zurich, 2013"
+url = "https://doi.org/10.3929/ethz-a-009790675"
+notes = "Used only for files in auto-sources/tamarin-repo that are copies of examples/loops and examples/related_work models from the thesis (Table 9.2, pp. 161-163, and Example 34/35, p. 145). The plain copies are identical to the originals; the -without-SL copies only comment out the sources lemma, which does not change what the other lemmas state."
+
+[[file.claim]]
+lemma = "exclusive_secrets"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Problem 7: Tamarin verifies the exclusivity property and its two invariants; this file is a copy of examples/related_work/TPM_DKRS_CSF11/TPM_Exclusive_Secrets.spthy."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=163"
+
+[[file.claim]]
+lemma = "Unbind_PCR_charn"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Problem 7: the second proven invariant characterizes the TPM state changes during unbinding; this file is a copy of examples/related_work/TPM_DKRS_CSF11/TPM_Exclusive_Secrets.spthy."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=163"
+
+[[file.claim]]
+lemma = "left_reachable"
+result = "verified"
+kind = "author group claim"
+evidence = "The thesis states that all verification problems include sanity checks proving an honest execution exists; this file is a copy of examples/related_work/TPM_DKRS_CSF11/TPM_Exclusive_Secrets.spthy."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=161"
+
+[[file.claim]]
+lemma = "right_reachable"
+result = "verified"
+kind = "author group claim"
+evidence = "The thesis states that all verification problems include sanity checks proving an honest execution exists; this file is a copy of examples/related_work/TPM_DKRS_CSF11/TPM_Exclusive_Secrets.spthy."
+url = "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d5464567-69a3-4535-9e71-593423ba5fdc/content#page=161"
+
+[[file]]
+path = "features/xor/CH07.spthy"
+
+[file.paper]
+reference = "Jannik Dreier, Lucca Hirschi, Sasa Radomirovic, Ralf Sasse, \"Automated Unbounded Verification of Stateful Cryptographic Protocols with Exclusive OR\", IEEE Computer Security Foundations Symposium (CSF) 2018"
+url = "https://doi.org/10.1109/CSF.2018.00033"
+notes = "features/xor holds the 2017 development versions of the paper's models; its README says the folder is obsolete and points to examples/csf18-xor. The files used here differ from their csf18-xor counterparts only in comments, theory names or proof guidance (tactics vs oracle), so Fig. 12 (PDF p. 14) applies by protocol and property; Section IV-G (PDF p. 13) says all executability lemmas are verified. CR.spthy, OTYT06*.spthy and obsolete/ are not in the paper and get no claims."
+
+[[file.claim]]
+lemma = "recentalive_tag"
+result = "falsified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"recent aliveness tag\" for CH07 as an attack; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "recentalive_reader"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"recent aliveness reader\" for CH07 as verified; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_tag"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"non-inj. agree. tag (k xor r1 xor r2)\" for CH07 as verified, the variant whose Running/Commit facts are active in this file; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_reader"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"non-inj. agree. reader (k xor r1 xor r2)\" for CH07 as verified, the variant whose Running/Commit facts are active in this file; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "executable"
+result = "verified"
+kind = "author group claim"
+evidence = "Section IV-G says every theory has an executability lemma and all are verified; this is the CH07 executability lemma (older copy of the csf18-xor file)."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=13"
+
+[[file]]
+path = "features/xor/CRxor.spthy"
+
+[file.paper]
+reference = "Jannik Dreier, Lucca Hirschi, Sasa Radomirovic, Ralf Sasse, \"Automated Unbounded Verification of Stateful Cryptographic Protocols with Exclusive OR\", IEEE Computer Security Foundations Symposium (CSF) 2018"
+url = "https://doi.org/10.1109/CSF.2018.00033"
+notes = "features/xor holds the 2017 development versions of the paper's models; its README says the folder is obsolete and points to examples/csf18-xor. The files used here differ from their csf18-xor counterparts only in comments, theory names or proof guidance (tactics vs oracle), so Fig. 12 (PDF p. 14) applies by protocol and property; Section IV-G (PDF p. 13) says all executability lemmas are verified. CR.spthy, OTYT06*.spthy and obsolete/ are not in the paper and get no claims."
+
+[[file.claim]]
+lemma = "alive"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"aliveness tag\" for CR-xor as verified, and the file comment says \"FINDS PROOF AUTOMATICALLY\"; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "recentalive_tag"
+result = "falsified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"recent aliveness tag\" for CR-xor as an attack, and the file comment says \"FINDS ATTACK AUTOMATICALLY\"; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "executable"
+result = "verified"
+kind = "author group claim"
+evidence = "Section IV-G says every theory has an executability lemma and all are verified; this is the CRxor executability lemma (older copy of the csf18-xor file)."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=13"
+
+[[file]]
+path = "features/xor/KCL07.spthy"
+
+[file.paper]
+reference = "Jannik Dreier, Lucca Hirschi, Sasa Radomirovic, Ralf Sasse, \"Automated Unbounded Verification of Stateful Cryptographic Protocols with Exclusive OR\", IEEE Computer Security Foundations Symposium (CSF) 2018"
+url = "https://doi.org/10.1109/CSF.2018.00033"
+notes = "features/xor holds the 2017 development versions of the paper's models; its README says the folder is obsolete and points to examples/csf18-xor. The files used here differ from their csf18-xor counterparts only in comments, theory names or proof guidance (tactics vs oracle), so Fig. 12 (PDF p. 14) applies by protocol and property; Section IV-G (PDF p. 13) says all executability lemmas are verified. CR.spthy, OTYT06*.spthy and obsolete/ are not in the paper and get no claims."
+
+[[file.claim]]
+lemma = "recentalive_tag"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"recent aliveness tag\" for KCL07 (XORed pair) as verified; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "executable"
+result = "verified"
+kind = "author group claim"
+evidence = "Section IV-G says every theory has an executability lemma and all are verified; this is the KCL07 executability lemma (older copy of the csf18-xor file)."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=13"
+
+[[file]]
+path = "features/xor/LAK06.spthy"
+
+[file.paper]
+reference = "Jannik Dreier, Lucca Hirschi, Sasa Radomirovic, Ralf Sasse, \"Automated Unbounded Verification of Stateful Cryptographic Protocols with Exclusive OR\", IEEE Computer Security Foundations Symposium (CSF) 2018"
+url = "https://doi.org/10.1109/CSF.2018.00033"
+notes = "features/xor holds the 2017 development versions of the paper's models; its README says the folder is obsolete and points to examples/csf18-xor. The files used here differ from their csf18-xor counterparts only in comments, theory names or proof guidance (tactics vs oracle), so Fig. 12 (PDF p. 14) applies by protocol and property; Section IV-G (PDF p. 13) says all executability lemmas are verified. CR.spthy, OTYT06*.spthy and obsolete/ are not in the paper and get no claims."
+
+[[file.claim]]
+lemma = "helpingSecrecy"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"*helpingSecrecy\" for LAK06 as verified, and the file's saved 2017 run summary agrees; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "noninjectiveagreementTAG"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"non-injective agreement tag\" for LAK06 as verified, and the file's saved 2017 run summary agrees; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "noninjectiveagreementREADER"
+result = "falsified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"non-injective agreement reader\" for LAK06 as an attack, and the file's saved 2017 run summary agrees; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "executable"
+result = "verified"
+kind = "author group claim"
+evidence = "Section IV-G says every theory has an executability lemma and all are verified; this is the LAK06 executability lemma (older copy of the csf18-xor file)."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=13"
+
+[[file]]
+path = "features/xor/LAK06_state.spthy"
+
+[file.paper]
+reference = "Jannik Dreier, Lucca Hirschi, Sasa Radomirovic, Ralf Sasse, \"Automated Unbounded Verification of Stateful Cryptographic Protocols with Exclusive OR\", IEEE Computer Security Foundations Symposium (CSF) 2018"
+url = "https://doi.org/10.1109/CSF.2018.00033"
+notes = "features/xor holds the 2017 development versions of the paper's models; its README says the folder is obsolete and points to examples/csf18-xor. The files used here differ from their csf18-xor counterparts only in comments, theory names or proof guidance (tactics vs oracle), so Fig. 12 (PDF p. 14) applies by protocol and property; Section IV-G (PDF p. 13) says all executability lemmas are verified. CR.spthy, OTYT06*.spthy and obsolete/ are not in the paper and get no claims."
+
+[[file.claim]]
+lemma = "helpingUpdateKey"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"*helpingUpdateKey\" for LAK06-state as verified; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "helpingStackHash"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"*helpingStackHash\" for LAK06-state as verified; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "noninjectiveagreementTAG"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"non-injective agreement tag\" for LAK06-state as verified; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "noninjectiveagreementREADER"
+result = "falsified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"non-injective agreement reader\" for LAK06-state as an attack; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "executable"
+result = "verified"
+kind = "author group claim"
+evidence = "Section IV-G says every theory has an executability lemma and all are verified; this is the LAK06_state executability lemma (older copy of the csf18-xor file)."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=13"
+
+[[file]]
+path = "features/xor/LAK06_state_attack-nonInjectiveAgreementReader.spthy"
+
+[file.paper]
+reference = "Jannik Dreier, Lucca Hirschi, Sasa Radomirovic, Ralf Sasse, \"Automated Unbounded Verification of Stateful Cryptographic Protocols with Exclusive OR\", IEEE Computer Security Foundations Symposium (CSF) 2018"
+url = "https://doi.org/10.1109/CSF.2018.00033"
+notes = "features/xor holds the 2017 development versions of the paper's models; its README says the folder is obsolete and points to examples/csf18-xor. The files used here differ from their csf18-xor counterparts only in comments, theory names or proof guidance (tactics vs oracle), so Fig. 12 (PDF p. 14) applies by protocol and property; Section IV-G (PDF p. 13) says all executability lemmas are verified. CR.spthy, OTYT06*.spthy and obsolete/ are not in the paper and get no claims."
+
+[[file.claim]]
+lemma = "helpingUpdateKey"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"*helpingUpdateKey\" for LAK06-state as verified; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "helpingStackHash"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"*helpingStackHash\" for LAK06-state as verified; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "noninjectiveagreementTAG"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"non-injective agreement tag\" for LAK06-state as verified; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "noninjectiveagreementREADER"
+result = "falsified"
+kind = "saved proof"
+evidence = "The file's saved attack ends in \"SOLVED // trace found\"; Fig. 12 also reports an attack."
+url = "features/xor/LAK06_state_attack-nonInjectiveAgreementReader.spthy#L1146"
+
+[[file.claim]]
+lemma = "executable"
+result = "verified"
+kind = "author group claim"
+evidence = "Section IV-G says every theory has an executability lemma and all are verified; this is the LAK06_state_attack-nonInjectiveAgreementReader executability lemma (older copy of the csf18-xor file)."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=13"
+
+[[file]]
+path = "features/xor/LAK06_state_proof-executability.spthy"
+
+[file.paper]
+reference = "Jannik Dreier, Lucca Hirschi, Sasa Radomirovic, Ralf Sasse, \"Automated Unbounded Verification of Stateful Cryptographic Protocols with Exclusive OR\", IEEE Computer Security Foundations Symposium (CSF) 2018"
+url = "https://doi.org/10.1109/CSF.2018.00033"
+notes = "features/xor holds the 2017 development versions of the paper's models; its README says the folder is obsolete and points to examples/csf18-xor. The files used here differ from their csf18-xor counterparts only in comments, theory names or proof guidance (tactics vs oracle), so Fig. 12 (PDF p. 14) applies by protocol and property; Section IV-G (PDF p. 13) says all executability lemmas are verified. CR.spthy, OTYT06*.spthy and obsolete/ are not in the paper and get no claims."
+
+[[file.claim]]
+lemma = "helpingUpdateKey"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"*helpingUpdateKey\" for LAK06-state as verified; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "helpingStackHash"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"*helpingStackHash\" for LAK06-state as verified; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "noninjectiveagreementTAG"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"non-injective agreement tag\" for LAK06-state as verified; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "noninjectiveagreementREADER"
+result = "falsified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"non-injective agreement reader\" for LAK06-state as an attack; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "executable"
+result = "verified"
+kind = "saved proof"
+evidence = "The file's saved proof of this exists-trace lemma reaches \"SOLVED // trace found\" (other branches are sorry, which does not matter for a trace)."
+url = "features/xor/LAK06_state_proof-executability.spthy#L1119"
+
+[[file]]
+path = "features/xor/LAK06_state_proof-nonInjectiveAgreementTag.spthy"
+
+[file.paper]
+reference = "Jannik Dreier, Lucca Hirschi, Sasa Radomirovic, Ralf Sasse, \"Automated Unbounded Verification of Stateful Cryptographic Protocols with Exclusive OR\", IEEE Computer Security Foundations Symposium (CSF) 2018"
+url = "https://doi.org/10.1109/CSF.2018.00033"
+notes = "features/xor holds the 2017 development versions of the paper's models; its README says the folder is obsolete and points to examples/csf18-xor. The files used here differ from their csf18-xor counterparts only in comments, theory names or proof guidance (tactics vs oracle), so Fig. 12 (PDF p. 14) applies by protocol and property; Section IV-G (PDF p. 13) says all executability lemmas are verified. CR.spthy, OTYT06*.spthy and obsolete/ are not in the paper and get no claims."
+
+[[file.claim]]
+lemma = "helpingUpdateKey"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"*helpingUpdateKey\" for LAK06-state as verified; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "helpingStackHash"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"*helpingStackHash\" for LAK06-state as verified; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "noninjectiveagreementTAG"
+result = "verified"
+kind = "saved proof"
+evidence = "The file has a complete saved proof (no sorry); it may use the [reuse] helping lemmas, which are closed by sorry here and proven in LAK06_state_proof-secrecy.spthy."
+url = "features/xor/LAK06_state_proof-nonInjectiveAgreementTag.spthy#L1132"
+
+[[file.claim]]
+lemma = "noninjectiveagreementREADER"
+result = "falsified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"non-injective agreement reader\" for LAK06-state as an attack; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "executable"
+result = "verified"
+kind = "author group claim"
+evidence = "Section IV-G says every theory has an executability lemma and all are verified; this is the LAK06_state_proof-nonInjectiveAgreementTag executability lemma (older copy of the csf18-xor file)."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=13"
+
+[[file]]
+path = "features/xor/LAK06_state_proof-secrecy.spthy"
+
+[file.paper]
+reference = "Jannik Dreier, Lucca Hirschi, Sasa Radomirovic, Ralf Sasse, \"Automated Unbounded Verification of Stateful Cryptographic Protocols with Exclusive OR\", IEEE Computer Security Foundations Symposium (CSF) 2018"
+url = "https://doi.org/10.1109/CSF.2018.00033"
+notes = "features/xor holds the 2017 development versions of the paper's models; its README says the folder is obsolete and points to examples/csf18-xor. The files used here differ from their csf18-xor counterparts only in comments, theory names or proof guidance (tactics vs oracle), so Fig. 12 (PDF p. 14) applies by protocol and property; Section IV-G (PDF p. 13) says all executability lemmas are verified. CR.spthy, OTYT06*.spthy and obsolete/ are not in the paper and get no claims."
+
+[[file.claim]]
+lemma = "helpingUpdateKey"
+result = "verified"
+kind = "saved proof"
+evidence = "The file has a complete saved proof (no sorry) of this helping lemma."
+url = "features/xor/LAK06_state_proof-secrecy.spthy#L1088"
+
+[[file.claim]]
+lemma = "helpingStackHash"
+result = "verified"
+kind = "saved proof"
+evidence = "The file has a complete saved proof (no sorry) of this helping lemma."
+url = "features/xor/LAK06_state_proof-secrecy.spthy#L1185"
+
+[[file.claim]]
+lemma = "noninjectiveagreementTAG"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"non-injective agreement tag\" for LAK06-state as verified; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "noninjectiveagreementREADER"
+result = "falsified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"non-injective agreement reader\" for LAK06-state as an attack; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "executable"
+result = "verified"
+kind = "author group claim"
+evidence = "Section IV-G says every theory has an executability lemma and all are verified; this is the LAK06_state_proof-secrecy executability lemma (older copy of the csf18-xor file)."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=13"
+
+[[file]]
+path = "features/xor/NSLPK3xor.spthy"
+
+[file.paper]
+reference = "Jannik Dreier, Lucca Hirschi, Sasa Radomirovic, Ralf Sasse, \"Automated Unbounded Verification of Stateful Cryptographic Protocols with Exclusive OR\", IEEE Computer Security Foundations Symposium (CSF) 2018"
+url = "https://doi.org/10.1109/CSF.2018.00033"
+notes = "features/xor holds the 2017 development versions of the paper's models; its README says the folder is obsolete and points to examples/csf18-xor. The files used here differ from their csf18-xor counterparts only in comments, theory names or proof guidance (tactics vs oracle), so Fig. 12 (PDF p. 14) applies by protocol and property; Section IV-G (PDF p. 13) says all executability lemmas are verified. CR.spthy, OTYT06*.spthy and obsolete/ are not in the paper and get no claims."
+
+[[file.claim]]
+lemma = "nonce_secrecy"
+result = "falsified"
+kind = "published run summary"
+evidence = "Fig. 12 reports \"nonce secrecy\" for NSL-xor as an attack; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "injective_agree"
+result = "falsified"
+kind = "published run summary"
+evidence = "Fig. 12 reports injective agreement for both initiator and responder of NSL-xor as an attack, and this lemma covers both roles; this file is an older copy of the csf18-xor model."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=14"
+
+[[file.claim]]
+lemma = "session_key_setup_possible"
+result = "verified"
+kind = "author group claim"
+evidence = "Section IV-G says every theory has an executability lemma and all are verified; this is the NSLPK3xor executability lemma (older copy of the csf18-xor file)."
+url = "https://hal.science/hal-01780603/file/paper-final.pdf#page=13"
+
+[[file]]
+path = "features/noise/secrecy_2_IK_proof.spthy"
+module = "Distribution.examples.features.noise.secrecy_2_IK_proof.Theory"
+
+[[file]]
+path = "features/xor/obsolete/KCL07desired.spthy"
+module = "Distribution.examples.features.xor.obsolete.KCL07desired.KCL07Desired"
+
+[[file]]
+path = "features/predicates/functionappl.spthy"
+module = "Distribution.examples.features.predicates.functionappl.Theory"
+
+[[file]]
+path = "features/multiset/NumberSubtermTests.spthy"
+module = "Distribution.examples.features.multiset.NumberSubtermTests.Theory"

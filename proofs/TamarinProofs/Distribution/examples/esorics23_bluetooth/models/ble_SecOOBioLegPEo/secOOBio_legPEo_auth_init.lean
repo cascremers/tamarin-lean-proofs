@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.BluetoothBleSecOOBioLegPEoSafetyProofs
-
-theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.ble_SecOOBioLegPEo.secOOBio_legPEo_auth_init.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothLowEnergyPairing_SecOOBioLegPEo.deep _root_.BluetoothLowEnergyPairing_SecOOBioLegPEo.secOOBio_legPEo_auth_init.deep :=
-  _root_.BluetoothLowEnergyPairing_SecOOBioLegPEo.secOOBio_legPEo_auth_init.holds

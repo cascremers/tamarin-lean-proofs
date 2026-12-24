@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.Dnp3PrintedUpdateKeySecrecyProofs
-
-theorem TamarinProofs.Distribution.examples.jcs18.dnp3_proven.update_key_secrecy.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.DNP3AsymmProven.deep _root_.DNP3AsymmProven.update_key_secrecy.deep :=
-  _root_.DNP3AsymmProven.update_key_secrecy.holds

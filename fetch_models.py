@@ -69,7 +69,7 @@ def materialize(path, source):
         if not body.endswith(b"\n"):
             body += b"\n"
         # This replay predates the restoration of spaces in quoted tactic arguments.
-        if "TamarinCorpus" in path.parts and "/5g-eap-tls/" in source:
+        if path.name == "ReplayModel.lean" and "/5g-eap-tls/" in source:
             body = body.replace(rb"!KU\( ", rb"!KU\(")
         return path.with_suffix(".lean.in").read_bytes().replace(b"@@SPTHY@@\n", body)
 

@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTests.RegExportRefactoringProofs
-
-theorem TamarinProofs.Distribution.examples.regression.trace.export_refactoring_regressions.generated_query_id_avoids_source_variable.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.export_refactoring_regressions.deep _root_.export_refactoring_regressions.generated_query_id_avoids_source_variable.deep :=
-  _root_.export_refactoring_regressions.generated_query_id_avoids_source_variable.holds

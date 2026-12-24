@@ -1,0 +1,10 @@
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Phoolproof_MA.Variants.ruleBased.ReplayModel
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.Phoolproof_MA.Shared.PhoolproofSentMessage
+import Tamarin.Proofs.Restrictions
+
+namespace Phoolproof_MA_ruleBased
+
+theorem message_authentication_proof : message_authentication :=
+  PhoolMessage.human_message.of_restrictions_sublist rfl rfl (by restrictions_sublist) rfl
+
+end Phoolproof_MA_ruleBased

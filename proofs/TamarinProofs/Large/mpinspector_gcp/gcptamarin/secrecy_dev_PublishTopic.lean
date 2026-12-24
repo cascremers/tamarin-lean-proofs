@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.CorpusLarge.MpinspectorGcp.secrecy_dev_PublishTopic
-
-theorem TamarinProofs.Large.mpinspector_gcp.gcptamarin.secrecy_dev_PublishTopic.fails :
-    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.GCPIOT.deep _root_.GCPIOT.secrecy_dev_PublishTopic.deep :=
-  _root_.GCPIOT.secrecy_dev_PublishTopic.fails

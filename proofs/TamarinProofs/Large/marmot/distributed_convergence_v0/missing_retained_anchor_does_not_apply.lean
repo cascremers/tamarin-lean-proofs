@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.CorpusLarge.Marmot.missing_retained_anchor_does_not_apply
-
-theorem TamarinProofs.Large.marmot.distributed_convergence_v0.missing_retained_anchor_does_not_apply.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.missing_retained_anchor_does_not_apply.deep :=
-  _root_.distributed_convergence_v0.missing_retained_anchor_does_not_apply.holds

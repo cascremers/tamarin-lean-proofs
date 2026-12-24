@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.AletheaDVotHESmHhInfallibleProofs
-
-theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_SmHh_infallible.onlyonce4.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.aletheaD_vot_HE_SmHh_infallible.deep _root_.aletheaD_vot_HE_SmHh_infallible.onlyonce4.deep :=
-  _root_.aletheaD_vot_HE_SmHh_infallible.onlyonce4.holds

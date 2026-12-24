@@ -1,0 +1,13 @@
+-- The theory of `corpus-large/matter-case/case+LKGT.spthy` for the modules of its replayed lemmas in `Replay/`
+-- (spthy2lean replay, D398). Regenerate instead of editing.
+/- The spthy file from `case.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+import TamarinDyLean.Replay.Semantics
+
+open Tamarin.DSL
+set_option tamarin.corpusLemmas true
+set_option tamarin.flags "LKGT"
+
+@@SPTHY@@
+#end_spthy
+
+#tamarin_dylean MatterCASE.deep as MatterCASE.Replay

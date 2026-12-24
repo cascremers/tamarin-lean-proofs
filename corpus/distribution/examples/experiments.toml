@@ -1,0 +1,36 @@
+# Settings for examples/experiments/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[file]]
+path = "experiments/JKL_TS1_2004-KI.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt, Simon Meier, Cas Cremers, David A. Basin: \"Automated Analysis of Diffie-Hellman Protocols and Advanced Security Properties\", CSF 2012"
+url = "https://doi.org/10.1109/CSF.2012.25"
+notes = "The directory holds unpublished experiments. Only JKL_TS1_2004-KI.spthy is the same model as a published one: apart from the theory name it is identical to examples/csf12/JKL_TS1_2004_KI.spthy, row 14 of Table I (p. 15), which reports a UKS attack for TS1-2004 under KI. The table gives one result for the KI model, which this file splits into an initiator and a responder lemma, so both are undetermined. The other JKL files pair the protocols with different security models than Table I (TS1-2008 with wPFS, TS2 with KI only), and MTI/C0 and the other experiments are not in the paper."
+
+[[file.claim]]
+lemma = "JKL2008_1_initiator_key"
+result = "undetermined"
+kind = "published run summary"
+evidence = "Table I (row 14) reports a UKS attack on TS1-2004 in the KI model, but does not say whether it violates the initiator or the responder key lemma."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file.claim]]
+lemma = "JKL2008_1_responder_key"
+result = "undetermined"
+kind = "published run summary"
+evidence = "Table I (row 14) reports a UKS attack on TS1-2004 in the KI model, but does not say whether it violates the initiator or the responder key lemma."
+url = "https://people.cispa.io/cas.cremers/downloads/papers/ScMeCrBa2012-tamarin.pdf#page=15"
+
+[[file]]
+path = "experiments/DJB.spthy"
+module = "Distribution.examples.experiments.DJB.Theory"
+
+[[file]]
+path = "experiments/A-GDH2.spthy"
+module = "Distribution.examples.experiments.A_GDH2.Theory"
+
+[[file]]
+path = "experiments/Partial_Eval_RoleScript.spthy"
+module = "Distribution.examples.experiments.Partial_Eval_RoleScript.Theory"

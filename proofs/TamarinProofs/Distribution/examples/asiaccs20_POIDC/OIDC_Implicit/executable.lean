@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.asiaccs20_POIDC.OIDC_Implicit.executable
-
-theorem TamarinProofs.Distribution.examples.asiaccs20_POIDC.OIDC_Implicit.executable.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.OIDC_Implicit.deep _root_.OIDC_Implicit.executable.deep :=
-  _root_.OIDC_Implicit.executable.holds

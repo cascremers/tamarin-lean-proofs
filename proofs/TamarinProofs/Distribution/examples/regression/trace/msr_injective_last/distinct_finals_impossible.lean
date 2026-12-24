@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTests.RegMsrInjectiveLastProofs
-
-theorem TamarinProofs.Distribution.examples.regression.trace.msr_injective_last.distinct_finals_impossible.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.InjectiveLast.deep _root_.InjectiveLast.distinct_finals_impossible.deep :=
-  _root_.InjectiveLast.distinct_finals_impossible.holds

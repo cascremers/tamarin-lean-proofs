@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.csf26_ac.fast.TAK1_eCK_like.Session_Key_Secrecy
-
-theorem TamarinProofs.Distribution.examples.csf26_ac.fast.TAK1_eCK_like.Session_Key_Secrecy.fails :
-    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TAK1_eCK_like.deep _root_.TAK1_eCK_like.Session_Key_Secrecy.deep :=
-  _root_.TAK1_eCK_like.Session_Key_Secrecy.fails

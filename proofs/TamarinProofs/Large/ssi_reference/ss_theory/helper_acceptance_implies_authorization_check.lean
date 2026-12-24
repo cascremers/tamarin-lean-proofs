@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.CorpusLarge.SsiReference.helper_acceptance_implies_authorization_check
-
-theorem TamarinProofs.Large.ssi_reference.ss_theory.helper_acceptance_implies_authorization_check.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.helper_acceptance_implies_authorization_check.deep :=
-  _root_.Reference_SSI.helper_acceptance_implies_authorization_check.holds

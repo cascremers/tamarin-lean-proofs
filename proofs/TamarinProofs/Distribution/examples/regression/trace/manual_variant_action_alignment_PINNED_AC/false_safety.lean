@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.ManualVariantActionAlignmentPINNED_ACProofs
-
-theorem TamarinProofs.Distribution.examples.regression.trace.manual_variant_action_alignment_PINNED_AC.false_safety.fails :
-    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ManualVariantActionAlignment_PINNED_AC.deep _root_.ManualVariantActionAlignment_PINNED_AC.false_safety.deep :=
-  _root_.ManualVariantActionAlignment_PINNED_AC.false_safety.fails

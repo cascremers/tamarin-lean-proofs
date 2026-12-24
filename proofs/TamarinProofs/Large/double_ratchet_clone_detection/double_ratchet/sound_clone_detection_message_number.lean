@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.CorpusLarge.DoubleRatchetCloneDetection.sound_clone_detection_message_number
-
-theorem TamarinProofs.Large.double_ratchet_clone_detection.double_ratchet.sound_clone_detection_message_number.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.double_ratchet.deep _root_.double_ratchet.sound_clone_detection_message_number.deep :=
-  _root_.double_ratchet.sound_clone_detection_message_number.holds

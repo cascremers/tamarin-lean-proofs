@@ -1,0 +1,5 @@
+import Distribution.examples.features.auto_sources.spore.Denning_Sacco_SK_Lowe.DenningSaccoLoweAuthentication
+
+namespace DenningSaccoLoweAuth
+#tamarin_semantics_iff
+end DenningSaccoLoweAuth

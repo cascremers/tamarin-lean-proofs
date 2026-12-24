@@ -1,0 +1,432 @@
+# Settings for examples/wisec21-5G-handover/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[file]]
+path = "wisec21-5G-handover/inter-5G/5GS_to_EPS_over_N26/5G_handover.spthy"
+
+[file.paper]
+reference = "Aleksi Peltonen, Ralf Sasse, David Basin: \"A comprehensive formal analysis of 5G handover\". WiSec 2021, pp. 1-12, 2021."
+url = "https://doi.org/10.1145/3448300.3467823"
+notes = "The paper's PDF could not be retrieved (publisher and repository copies are behind bot checks), so no claim cites its text. The README of the artifact says that results and times per lemma are in the model comments; every lemma carries a 'Proof: Automatic (~time (N steps))' annotation, used here as the claim. The four three-handover executability lemmas of the Xn model exist only with the -D flags listed in the README and carry their own annotations. Reference: dblp key conf/wisec/PeltonenSB21 confirmed through the Semantic Scholar record and a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "executability"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~5 s (16 steps))'."
+url = "wisec21-5G-handover/inter-5G/5GS_to_EPS_over_N26/5G_handover.spthy#L554"
+
+[[file.claim]]
+lemma = "injectiveagreement_enb_ue_k_enb"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~10 s (133 steps))'."
+url = "wisec21-5G-handover/inter-5G/5GS_to_EPS_over_N26/5G_handover.spthy#L611"
+
+[[file.claim]]
+lemma = "injectiveagreement_ue_enb_k_enb"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~3 s (37 steps))'."
+url = "wisec21-5G-handover/inter-5G/5GS_to_EPS_over_N26/5G_handover.spthy#L589"
+
+[[file.claim]]
+lemma = "secret_k_amf"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~2 s (128 steps))'."
+url = "wisec21-5G-handover/inter-5G/5GS_to_EPS_over_N26/5G_handover.spthy#L635"
+
+[[file.claim]]
+lemma = "secret_k_asme"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~2 s (15 steps))'."
+url = "wisec21-5G-handover/inter-5G/5GS_to_EPS_over_N26/5G_handover.spthy#L654"
+
+[[file.claim]]
+lemma = "secret_k_enb_star"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~40 s (315 steps))'."
+url = "wisec21-5G-handover/inter-5G/5GS_to_EPS_over_N26/5G_handover.spthy#L703"
+
+[[file.claim]]
+lemma = "secret_k_gnb"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~3 s (24 steps))'."
+url = "wisec21-5G-handover/inter-5G/5GS_to_EPS_over_N26/5G_handover.spthy#L677"
+
+[[file]]
+path = "wisec21-5G-handover/inter-5G/EPS_to_5GS_over_N26/5G_handover.spthy"
+
+[file.paper]
+reference = "Aleksi Peltonen, Ralf Sasse, David Basin: \"A comprehensive formal analysis of 5G handover\". WiSec 2021, pp. 1-12, 2021."
+url = "https://doi.org/10.1145/3448300.3467823"
+notes = "The paper's PDF could not be retrieved (publisher and repository copies are behind bot checks), so no claim cites its text. The README of the artifact says that results and times per lemma are in the model comments; every lemma carries a 'Proof: Automatic (~time (N steps))' annotation, used here as the claim. The four three-handover executability lemmas of the Xn model exist only with the -D flags listed in the README and carry their own annotations. Reference: dblp key conf/wisec/PeltonenSB21 confirmed through the Semantic Scholar record and a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "executability"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~5 s (16 steps))'."
+url = "wisec21-5G-handover/inter-5G/EPS_to_5GS_over_N26/5G_handover.spthy#L563"
+
+[[file.claim]]
+lemma = "injectiveagreement_gnb_ue_k_gnb"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~10 s (101 steps))'."
+url = "wisec21-5G-handover/inter-5G/EPS_to_5GS_over_N26/5G_handover.spthy#L620"
+
+[[file.claim]]
+lemma = "injectiveagreement_ue_gnb_k_gnb"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~5 s (53 steps))'."
+url = "wisec21-5G-handover/inter-5G/EPS_to_5GS_over_N26/5G_handover.spthy#L598"
+
+[[file.claim]]
+lemma = "secret_k_amf"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~4 s (21 steps))'."
+url = "wisec21-5G-handover/inter-5G/EPS_to_5GS_over_N26/5G_handover.spthy#L667"
+
+[[file.claim]]
+lemma = "secret_k_asme"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~10 s (78 steps))'."
+url = "wisec21-5G-handover/inter-5G/EPS_to_5GS_over_N26/5G_handover.spthy#L646"
+
+[[file.claim]]
+lemma = "secret_k_enb"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~4 s (21 steps))'."
+url = "wisec21-5G-handover/inter-5G/EPS_to_5GS_over_N26/5G_handover.spthy#L692"
+
+[[file.claim]]
+lemma = "secret_k_gnb_star"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~20 s (166 steps))'."
+url = "wisec21-5G-handover/inter-5G/EPS_to_5GS_over_N26/5G_handover.spthy#L719"
+
+[[file]]
+path = "wisec21-5G-handover/intra-5G/n2/5G_handover.spthy"
+module = "Distribution.examples.wisec21_5G_handover.intra_5G.n2._5G_handover.TraceTheory"
+
+[file.paper]
+reference = "Aleksi Peltonen, Ralf Sasse, David Basin: \"A comprehensive formal analysis of 5G handover\". WiSec 2021, pp. 1-12, 2021."
+url = "https://doi.org/10.1145/3448300.3467823"
+notes = "The paper's PDF could not be retrieved (publisher and repository copies are behind bot checks), so no claim cites its text. The README of the artifact says that results and times per lemma are in the model comments; every lemma carries a 'Proof: Automatic (~time (N steps))' annotation, used here as the claim. The four three-handover executability lemmas of the Xn model exist only with the -D flags listed in the README and carry their own annotations. Reference: dblp key conf/wisec/PeltonenSB21 confirmed through the Semantic Scholar record and a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "PDUargsconstant"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~38 s (10 steps))'."
+url = "wisec21-5G-handover/intra-5G/n2/5G_handover.spthy#L1222"
+
+[[file.claim]]
+lemma = "PDUidunique"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~41 s (10 steps))'."
+url = "wisec21-5G-handover/intra-5G/n2/5G_handover.spthy#L1228"
+
+[[file.claim]]
+lemma = "PDUorigin"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~40 s (278 steps))'."
+url = "wisec21-5G-handover/intra-5G/n2/5G_handover.spthy#L1216"
+
+[[file.claim]]
+lemma = "ValueOrigin"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~46 s (82 steps))'."
+url = "wisec21-5G-handover/intra-5G/n2/5G_handover.spthy#L1234"
+
+[[file.claim]]
+lemma = "ValueReset"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~46 s (78 steps))'."
+url = "wisec21-5G-handover/intra-5G/n2/5G_handover.spthy#L1240"
+
+[[file.claim]]
+lemma = "executability_new_kamf_id_req"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~4 min (107 steps))'."
+url = "wisec21-5G-handover/intra-5G/n2/5G_handover.spthy#L1460"
+
+[[file.claim]]
+lemma = "executability_new_kamf_new_kamf_no_id_req"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~110 min (518 steps))'."
+url = "wisec21-5G-handover/intra-5G/n2/5G_handover.spthy#L1731"
+
+[[file.claim]]
+lemma = "executability_new_kamf_no_id_req"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~3 min (89 steps))'."
+url = "wisec21-5G-handover/intra-5G/n2/5G_handover.spthy#L1390"
+
+[[file.claim]]
+lemma = "executability_new_kamf_old_kamf_no_id_req"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~67 min (278 steps))'."
+url = "wisec21-5G-handover/intra-5G/n2/5G_handover.spthy#L1827"
+
+[[file.claim]]
+lemma = "executability_old_kamf_id_req"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~4 min (105 steps))'."
+url = "wisec21-5G-handover/intra-5G/n2/5G_handover.spthy#L1320"
+
+[[file.claim]]
+lemma = "executability_old_kamf_new_kamf_no_id_req"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~70 min (275 steps))'."
+url = "wisec21-5G-handover/intra-5G/n2/5G_handover.spthy#L1633"
+
+[[file.claim]]
+lemma = "executability_old_kamf_no_id_req"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~3.5 min (87 steps))'."
+url = "wisec21-5G-handover/intra-5G/n2/5G_handover.spthy#L1254"
+
+[[file.claim]]
+lemma = "executability_old_kamf_old_kamf_no_id_req"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~110 min (501 steps))'."
+url = "wisec21-5G-handover/intra-5G/n2/5G_handover.spthy#L1535"
+
+[[file.claim]]
+lemma = "injectiveagreement_cn_ue_k_amf"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~24 min (2753 steps))'."
+url = "wisec21-5G-handover/intra-5G/n2/5G_handover.spthy#L1952"
+
+[[file.claim]]
+lemma = "injectiveagreement_tran_ue_k_gnb_star"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~10 min (1520 steps))'."
+url = "wisec21-5G-handover/intra-5G/n2/5G_handover.spthy#L1996"
+
+[[file.claim]]
+lemma = "injectiveagreement_ue_cn_k_amf"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~12.5 min (1007 steps))'."
+url = "wisec21-5G-handover/intra-5G/n2/5G_handover.spthy#L1930"
+
+[[file.claim]]
+lemma = "injectiveagreement_ue_tran_k_gnb_star"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~15 min (1492 steps))'."
+url = "wisec21-5G-handover/intra-5G/n2/5G_handover.spthy#L1974"
+
+[[file.claim]]
+lemma = "secret_k_amf"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~65 min (7581 steps))'."
+url = "wisec21-5G-handover/intra-5G/n2/5G_handover.spthy#L2060"
+
+[[file.claim]]
+lemma = "secret_k_gnb"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~19 min (2898 steps))'."
+url = "wisec21-5G-handover/intra-5G/n2/5G_handover.spthy#L2089"
+
+[[file.claim]]
+lemma = "secret_k_gnb_star"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~78 min (9201 steps))'."
+url = "wisec21-5G-handover/intra-5G/n2/5G_handover.spthy#L2124"
+
+[[file.claim]]
+lemma = "secret_k_seaf"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~6 min (959 steps))'."
+url = "wisec21-5G-handover/intra-5G/n2/5G_handover.spthy#L2041"
+
+[[file.claim]]
+lemma = "secret_supi"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~17 min (3543 steps))'."
+url = "wisec21-5G-handover/intra-5G/n2/5G_handover.spthy#L2022"
+
+[[file]]
+path = "wisec21-5G-handover/intra-5G/xn/5G_handover.spthy"
+module = "Distribution.examples.wisec21_5G_handover.intra_5G.xn._5G_handover.TraceTheory"
+
+[file.paper]
+reference = "Aleksi Peltonen, Ralf Sasse, David Basin: \"A comprehensive formal analysis of 5G handover\". WiSec 2021, pp. 1-12, 2021."
+url = "https://doi.org/10.1145/3448300.3467823"
+notes = "The paper's PDF could not be retrieved (publisher and repository copies are behind bot checks), so no claim cites its text. The README of the artifact says that results and times per lemma are in the model comments; every lemma carries a 'Proof: Automatic (~time (N steps))' annotation, used here as the claim. The four three-handover executability lemmas of the Xn model exist only with the -D flags listed in the README and carry their own annotations. Reference: dblp key conf/wisec/PeltonenSB21 confirmed through the Semantic Scholar record and a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[file.claim]]
+lemma = "PDUargsconstant"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~25 s (8 steps))'."
+url = "wisec21-5G-handover/intra-5G/xn/5G_handover.spthy#L889"
+
+[[file.claim]]
+lemma = "PDUidunique"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~25 s (8 steps))'."
+url = "wisec21-5G-handover/intra-5G/xn/5G_handover.spthy#L895"
+
+[[file.claim]]
+lemma = "PDUorigin"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~25 s (66 steps))'."
+url = "wisec21-5G-handover/intra-5G/xn/5G_handover.spthy#L883"
+
+[[file.claim]]
+lemma = "ValueOrigin"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~25 s (19 steps))'."
+url = "wisec21-5G-handover/intra-5G/xn/5G_handover.spthy#L901"
+
+[[file.claim]]
+lemma = "ValueReset"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~25 s (18 steps))'."
+url = "wisec21-5G-handover/intra-5G/xn/5G_handover.spthy#L907"
+
+[[file.claim]]
+lemma = "executability_hkd"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~2 min (55 steps))'."
+url = "wisec21-5G-handover/intra-5G/xn/5G_handover.spthy#L918"
+
+[[file.claim]]
+lemma = "executability_hkd_hkd"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~12 min (257 steps))'."
+url = "wisec21-5G-handover/intra-5G/xn/5G_handover.spthy#L1050"
+
+[[file.claim]]
+lemma = "executability_hkd_vkd"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~12 min (253 steps))'."
+url = "wisec21-5G-handover/intra-5G/xn/5G_handover.spthy#L971"
+
+[[file.claim]]
+lemma = "injectiveagreement_tran_ue_k_gnb"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~14 min (4309 steps))'."
+url = "wisec21-5G-handover/intra-5G/xn/5G_handover.spthy#L1597"
+
+[[file.claim]]
+lemma = "injectiveagreement_ue_tran_k_gnb"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~3 min (884 steps))'."
+url = "wisec21-5G-handover/intra-5G/xn/5G_handover.spthy#L1575"
+
+[[file.claim]]
+lemma = "secret_k_amf"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~2.5 min (1161 steps))'."
+url = "wisec21-5G-handover/intra-5G/xn/5G_handover.spthy#L1655"
+
+[[file.claim]]
+lemma = "secret_k_gnb"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~12 min (3864 steps))'."
+url = "wisec21-5G-handover/intra-5G/xn/5G_handover.spthy#L1681"
+
+[[file.claim]]
+lemma = "secret_k_gnb_star"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~10 min (3287 steps))'."
+url = "wisec21-5G-handover/intra-5G/xn/5G_handover.spthy#L1710"
+
+[[file.claim]]
+lemma = "secret_k_seaf"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~1.5 min (606 steps))'."
+url = "wisec21-5G-handover/intra-5G/xn/5G_handover.spthy#L1637"
+
+[[file.claim]]
+lemma = "secret_supi"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate the lemma with 'Proof: Automatic (~45 s (132 steps))'."
+url = "wisec21-5G-handover/intra-5G/xn/5G_handover.spthy#L1621"
+
+[[variant]]
+file = "wisec21-5G-handover/intra-5G/xn/5G_handover.spthy"
+flags = ["exec_hkd_hkd_hkd", "exec_hkd_hkd_vkd", "exec_hkd_vkd_hkd", "exec_hkd_vkd_vkd"]
+module = "Distribution.examples.wisec21_5G_handover.intra_5G.xn._5G_handover.Variants.exec_hkd_hkd_hkd_exec_hkd_hkd_vkd_exec_hkd_vkd_hkd_exec_hkd_vkd_vkd.Theory"
+lemma_only = true
+
+[variant.paper]
+reference = "Aleksi Peltonen, Ralf Sasse, David Basin: \"A comprehensive formal analysis of 5G handover\". WiSec 2021, pp. 1-12, 2021."
+url = "https://doi.org/10.1145/3448300.3467823"
+notes = "The paper's PDF could not be retrieved (publisher and repository copies are behind bot checks), so no claim cites its text. The README of the artifact says that results and times per lemma are in the model comments; every lemma carries a 'Proof: Automatic (~time (N steps))' annotation, used here as the claim. The four three-handover executability lemmas of the Xn model exist only with the -D flags listed in the README and carry their own annotations. Reference: dblp key conf/wisec/PeltonenSB21 confirmed through the Semantic Scholar record and a web search (the dblp API is behind a bot check); DOI and pages from Crossref.."
+
+[[variant.claim]]
+lemma = "executability_hkd_hkd_hkd"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate this flag-enabled lemma (README table of -D flags for the Xn model) with 'Proof: Automatic (~60 min (564 steps))'."
+url = "wisec21-5G-handover/intra-5G/xn/5G_handover.spthy#L1131"
+
+[[variant.claim]]
+lemma = "executability_hkd_hkd_vkd"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate this flag-enabled lemma (README table of -D flags for the Xn model) with 'Proof: Automatic (~40 min (560 steps))'."
+url = "wisec21-5G-handover/intra-5G/xn/5G_handover.spthy#L1239"
+
+[[variant.claim]]
+lemma = "executability_hkd_vkd_hkd"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate this flag-enabled lemma (README table of -D flags for the Xn model) with 'Proof: Automatic (~45 min (557 steps))'."
+url = "wisec21-5G-handover/intra-5G/xn/5G_handover.spthy#L1348"
+
+[[variant.claim]]
+lemma = "executability_hkd_vkd_vkd"
+result = "verified"
+kind = "author result annotation"
+evidence = "The authors annotate this flag-enabled lemma (README table of -D flags for the Xn model) with 'Proof: Automatic (~50 min (561 steps))'."
+url = "wisec21-5G-handover/intra-5G/xn/5G_handover.spthy#L1457"

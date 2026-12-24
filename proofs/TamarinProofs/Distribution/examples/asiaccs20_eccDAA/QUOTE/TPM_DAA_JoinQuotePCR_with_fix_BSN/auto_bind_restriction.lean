@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.DaaQuoteBsnBindProofs
-
-theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN.auto_bind_restriction.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinQuote_with_fix_BSN.deep _root_.TPM_DAA_JoinQuote_with_fix_BSN.auto_bind_restriction.deep :=
-  _root_.TPM_DAA_JoinQuote_with_fix_BSN.auto_bind_restriction.holds

@@ -1,0 +1,7 @@
+import External.usenix23_spdm_key_exchange_auth.key_exchange_auth.Variants.Auth_Sanity_Secrecy_fast.can_reach_encap_cert_resp
+import External.usenix23_spdm_key_exchange_auth_unrestricted.key_exchange_auth.Variants.Auth_Sanity_Secrecy.Admissibility
+
+theorem spdm_kex_unrestricted.can_reach_encap_cert_resp.proof : spdm_kex_unrestricted.can_reach_encap_cert_resp :=
+  spdm_kex_unrestricted.of_fast spdm_kex.can_reach_encap_cert_resp.proof
+
+#tamarin_check_axioms spdm_kex_unrestricted.can_reach_encap_cert_resp.proof

@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.CorpusLarge.Marmot.delivery_pending_input_requires_delivery_observation
-
-theorem TamarinProofs.Large.marmot.distributed_convergence_v0.delivery_pending_input_requires_delivery_observation.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.delivery_pending_input_requires_delivery_observation.deep :=
-  _root_.distributed_convergence_v0.delivery_pending_input_requires_delivery_observation.holds

@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.CorpusLarge.Marmot.invalidated_apps_are_never_application_visible
-
-theorem TamarinProofs.Large.marmot.distributed_convergence_v0.invalidated_apps_are_never_application_visible.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.invalidated_apps_are_never_application_visible.deep :=
-  _root_.distributed_convergence_v0.invalidated_apps_are_never_application_visible.holds

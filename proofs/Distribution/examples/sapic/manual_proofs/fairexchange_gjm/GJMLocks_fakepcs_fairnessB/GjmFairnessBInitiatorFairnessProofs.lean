@@ -1,0 +1,15 @@
+import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_fairnessB.Theory
+import Distribution.examples.sapic.manual_proofs.fairexchange_gjm.GJMLocks_fakepcs_fairnessB.SharedResults.SapicGjmFairnessBProofs
+import ProofReuse.GJM.FairnessCommands
+import TamarinDyLean.ProtocolProofs.EquationModel
+import TamarinDyLean.ProtocolProofs.AllocationSlots
+import TamarinDyLean.ProtocolProofs.ActionArguments
+import TamarinDyLean.ProtocolProofs.IndexedBudget
+
+run_cmd GjmFairnessCommands.initiator
+
+namespace GJMLocks
+
+theorem fullfairnessA_proof : fullfairnessA := initiatorFairness
+
+end GJMLocks

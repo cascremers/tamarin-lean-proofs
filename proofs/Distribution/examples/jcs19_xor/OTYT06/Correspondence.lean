@@ -1,0 +1,8 @@
+import Distribution.examples.jcs19_xor.OTYT06.Theory
+import TamarinDyLean.SemanticsIff
+
+/-! `L.semantics_iff` for the lemmas of `theory OTYT06` (`Distribution.examples.jcs19_xor.OTYT06.Theory`). -/
+
+namespace OTYT06
+#tamarin_semantics_iff
+end OTYT06

@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.DHProductsProofs
-
-theorem TamarinProofs.Distribution.examples.regression.trace.soundness_dh_products_outside_exponents.power_neutral_exists.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessDHProductsOutsideExponents.deep _root_.SoundnessDHProductsOutsideExponents.power_neutral_exists.deep :=
-  _root_.SoundnessDHProductsOutsideExponents.power_neutral_exists.holds

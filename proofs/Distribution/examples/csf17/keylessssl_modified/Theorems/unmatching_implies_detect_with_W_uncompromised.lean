@@ -1,0 +1,11 @@
+import Distribution.examples.csf17.keylessssl_modified.Csf17KeylessDetectProofs
+import Distribution.examples.csf17.keylessssl_modified.Correspondence.LaterMisuseTheory
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `Keyless_SSL_Modified.unmatching_implies_detect_with_W_uncompromised` of `examples/csf17/keylessssl-modified.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.csf17.keylessssl_modified.unmatching_implies_detect_with_W_uncompromised.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Keyless_SSL_Modified.deep _root_.Keyless_SSL_Modified.unmatching_implies_detect_with_W_uncompromised.deep :=
+  Keyless_SSL_Modified.unmatching_implies_detect_with_W_uncompromised.semantics_iff.2 Keyless_SSL_Modified.unmatching_implies_detect_with_W_uncompromised_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.csf17.keylessssl_modified.unmatching_implies_detect_with_W_uncompromised.holds via Keyless_SSL_Modified.unmatching_implies_detect_with_W_uncompromised_proof

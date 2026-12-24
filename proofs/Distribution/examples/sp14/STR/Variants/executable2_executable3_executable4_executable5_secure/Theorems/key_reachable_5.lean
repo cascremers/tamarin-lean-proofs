@@ -1,0 +1,10 @@
+import Distribution.examples.sp14.STR.Variants.executable2_executable3_executable4_executable5_secure.StrReachable5Proofs
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `STR_executable2_executable3_executable4_executable5_secure.key_reachable_5` of `examples/sp14/STR+executable2+executable3+executable4+executable5+secure.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.sp14.STR_executable2_executable3_executable4_executable5_secure.key_reachable_5.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.STR_executable2_executable3_executable4_executable5_secure.deep _root_.STR_executable2_executable3_executable4_executable5_secure.key_reachable_5.deep :=
+  STR_executable2_executable3_executable4_executable5_secure.Replay.key_reachable_5_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.sp14.STR_executable2_executable3_executable4_executable5_secure.key_reachable_5.holds via STR_executable2_executable3_executable4_executable5_secure.Replay.key_reachable_5_proof

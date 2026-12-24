@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.DaaSignNoBsnUnforgeableProofs
-
-theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.oracle_SP3_Unforgeability.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinSign_withFix_NoBSN.deep _root_.TPM_DAA_JoinSign_withFix_NoBSN.oracle_SP3_Unforgeability.deep :=
-  _root_.TPM_DAA_JoinSign_withFix_NoBSN.oracle_SP3_Unforgeability.holds

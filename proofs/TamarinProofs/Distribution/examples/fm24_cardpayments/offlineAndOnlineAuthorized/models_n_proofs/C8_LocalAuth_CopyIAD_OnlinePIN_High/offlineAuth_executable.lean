@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.CardBothC8LocalAuthCopyIADOnlinePINHighOfflineProofs
-
-theorem TamarinProofs.Distribution.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_LocalAuth_CopyIAD_OnlinePIN_High.offlineAuth_executable.fails :
-    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.C8_LocalAuth_CopyIAD_OnlinePIN_High.deep _root_.C8_LocalAuth_CopyIAD_OnlinePIN_High.offlineAuth_executable.deep :=
-  _root_.C8_LocalAuth_CopyIAD_OnlinePIN_High.offlineAuth_executable.fails

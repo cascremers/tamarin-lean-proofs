@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinReplay.corpus_large.emv_relay_mobile_visa.Mobile_Visa.bank_checking_MCC_allows_RelayToSameMCC
-
-theorem TamarinProofs.Large.emv_relay_mobile_visa.Mobile_Visa.bank_checking_MCC_allows_RelayToSameMCC.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Mobile_Visa_EMV_with_MagicBytes.deep _root_.Mobile_Visa_EMV_with_MagicBytes.bank_checking_MCC_allows_RelayToSameMCC.deep :=
-  _root_.Mobile_Visa_EMV_with_MagicBytes.bank_checking_MCC_allows_RelayToSameMCC.holds

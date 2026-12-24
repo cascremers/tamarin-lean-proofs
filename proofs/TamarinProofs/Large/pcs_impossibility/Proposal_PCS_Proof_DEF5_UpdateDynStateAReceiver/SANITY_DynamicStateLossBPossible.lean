@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinReplay.corpus_large.pcs_impossibility.Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.SANITY_DynamicStateLossBPossible
-
-theorem TamarinProofs.Large.pcs_impossibility.Proposal_PCS_Proof_DEF5_UpdateDynStateAReceiver.SANITY_DynamicStateLossBPossible.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Proposal.deep _root_.Proposal.SANITY_DynamicStateLossBPossible.deep :=
-  _root_.Proposal.SANITY_DynamicStateLossBPossible.holds

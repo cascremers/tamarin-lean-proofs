@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsAlt.ACCounterDYProofs
-
-theorem TamarinProofs.Distribution.examples.csf26_ac.fast.counter.lesser_senc_secret.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.counter.deep _root_.counter.lesser_senc_secret.deep :=
-  _root_.counter.lesser_senc_secret.holds

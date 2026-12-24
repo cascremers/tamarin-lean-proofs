@@ -1,0 +1,401 @@
+-- The theory of `examples/sapic/fast/basic/running-example.spthy` for the modules of its replayed lemmas in `Replay/`
+-- (spthy2lean replay, D398). Regenerate instead of editing.
+/- The spthy file from `running-example.msr.spthy`, verbatim (spthy2lean). Regenerate instead of editing. -/
+import TamarinDyLean.Replay.Semantics
+
+open Tamarin.DSL
+set_option tamarin.corpusLemmas true
+
+theory RunningExample
+
+begin
+
+// Function signature and definition of the equational theory E
+
+functions: fst/1, pair/2, sdec/2, senc/2, snd/1
+equations:
+    fst(<x.1, x.2>) = x.1,
+    sdec(senc(x.1, x.2), x.2) = x.1,
+    snd(<x.1, x.2>) = x.2
+
+heuristic: p
+
+predicate: SencSucc( c, k )<=>∃ m. senc(m, k) = c
+
+lemma can_create_key:
+  exists-trace "∃ #t h k. NewKey( h, k ) @ #t"
+/*
+guarded formula characterizing all satisfying traces:
+"∃ #t h k. (NewKey( h, k ) @ #t)"
+*/
+by sorry
+
+lemma can_obtain_wrapping:
+  exists-trace "∃ #t k1 k2. Wrap( k1, k2 ) @ #t"
+/*
+guarded formula characterizing all satisfying traces:
+"∃ #t k1 k2. (Wrap( k1, k2 ) @ #t)"
+*/
+by sorry
+
+lemma dec_limits [reuse, sources]:
+  all-traces
+  "∀ k m #t1.
+    (DecUsing( k, m ) @ #t1) ⇒
+    (∃ h k2 #t2 #t3.
+      (((NewKey( h, k2 ) @ #t2) ∧ (!KU( k2 ) @ #t3)) ∧ (#t2 < #t1)) ∧
+      (#t3 < #t1))"
+/*
+guarded formula characterizing all counter-examples:
+"∃ k m #t1.
+  (DecUsing( k, m ) @ #t1)
+ ∧
+  ∀ h k2 #t2 #t3.
+   (NewKey( h, k2 ) @ #t2) ∧ (!KU( k2 ) @ #t3)
+  ⇒
+   ((¬(#t2 < #t1)) ∨ (¬(#t3 < #t1)))"
+*/
+by sorry
+
+lemma cannot_obtain_key_ind [reuse, use_induction]:
+  all-traces "¬(∃ #i #j h k. (NewKey( h, k ) @ #i) ∧ (!KU( k ) @ #j))"
+/*
+guarded formula characterizing all counter-examples:
+"∃ #i #j h k. (NewKey( h, k ) @ #i) ∧ (!KU( k ) @ #j)"
+*/
+by sorry
+
+lemma cannot_obtain_key:
+  all-traces "¬(∃ #i #j h k. (NewKey( h, k ) @ #i) ∧ (K( k ) @ #j))"
+/*
+guarded formula characterizing all counter-examples:
+"∃ #i #j h k. (NewKey( h, k ) @ #i) ∧ (K( k ) @ #j)"
+*/
+by sorry
+
+// process: !
+rule (modulo E) Init[color=#ffffff, issapicrule,
+                     role='Process']:
+   [ ] --[ Init( ) ]-> [ State_( ) ]
+
+// process: !
+rule (modulo E) p_0_[color=#ffffff, issapicrule,
+                     role='Process']:
+   [ State_( ) ] --> [ !Semistate_1( ) ]
+
+// process: !
+rule (modulo E) p_1_[color=#ffffff, issapicrule,
+                     role='Process']:
+   [ !Semistate_1( ) ] --> [ State_1( ) ]
+
+// process: |
+rule (modulo E) p_0_1[color=#ffffff, issapicrule,
+                      role='Process']:
+   [ State_1( ) ] --> [ State_11( ), State_12( ) ]
+
+// process: |
+rule (modulo E) p_0_11[color=#ffffff, issapicrule,
+                       role='Process']:
+   [ State_11( ) ] --> [ State_111( ), State_112( ) ]
+
+// process: |
+rule (modulo E) p_0_111[color=#ffffff, issapicrule,
+                        role='Process']:
+   [ State_111( ) ] --> [ State_1111( ), State_1112( ) ]
+
+// process: new h.1;
+rule (modulo E) newh_0_1111[color=#ffffff,
+                            issapicrule, role='Process']:
+   [ State_1111( ), Fr( h.1 ) ] --> [ State_11111( h.1 ) ]
+
+// process: new k.1;
+rule (modulo E) newk_0_11111[color=#ffffff,
+                             issapicrule, role='Process']:
+   [ State_11111( h.1 ), Fr( k.1 ) ] --> [ State_111111( h.1, k.1 ) ]
+
+// process: event NewKey( h.1, k.1 );
+rule (modulo E) eventNewKeyhk_0_111111[color=#ffffff, issapicrule, role='Process']:
+   [ State_111111( h.1, k.1 ) ]
+  --[ NewKey( h.1, k.1 ) ]->
+   [ State_1111111( h.1, k.1 ) ]
+
+// process: insert <'key', h.1>,k.1;
+rule (modulo E) insertkeyhk_0_1111111[color=#ffffff, issapicrule, role='Process']:
+   [ State_1111111( h.1, k.1 ) ]
+  --[ Insert( <'key', h.1>, k.1 ) ]->
+   [ State_11111111( h.1, k.1 ) ]
+
+// process: insert <'att', h.1>,'dec';
+rule (modulo E) insertatthdec_0_11111111[color=#ffffff, issapicrule, role='Process']:
+   [ State_11111111( h.1, k.1 ) ]
+  --[ Insert( <'att', h.1>, 'dec' ) ]->
+   [ State_111111111( h.1, k.1 ) ]
+
+// process: out(h.1);
+rule (modulo E) outh_0_111111111[color=#ffffff,
+                                 issapicrule, role='Process']:
+   [ State_111111111( h.1, k.1 ) ]
+  -->
+   [ State_1111111111( h.1, k.1 ), Out( h.1 ) ]
+
+// process: 0
+rule (modulo E) p_0_1111111111[color=#ffffff, issapicrule,
+                               role='Process']:
+   [ State_1111111111( h.1, k.1 ) ] --> [ ]
+
+// process: in(h.2);
+rule (modulo E) inh_0_1112[color=#ffffff,
+                           issapicrule, role='Process']:
+   [ State_1112( ), In( h.2 ) ] --> [ State_11121( h.2 ) ]
+
+// process: insert <'att', h.2>,'wrap';
+rule (modulo E) insertatthwrap_0_11121[color=#ffffff, issapicrule, role='Process']:
+   [ State_11121( h.2 ) ]
+  --[ Insert( <'att', h.2>, 'wrap' ) ]->
+   [ State_111211( h.2 ) ]
+
+// process: 0
+rule (modulo E) p_0_111211[color=#ffffff, issapicrule,
+                           role='Process']:
+   [ State_111211( h.2 ) ] --> [ ]
+
+// process: in(<h.3, c.1>);
+rule (modulo E) inhc_0_112[color=#ffffff,
+                           issapicrule, role='Process']:
+   [ State_112( ), In( <h.3, c.1> ) ] --> [ State_1121( c.1, h.3 ) ]
+
+// process: lookup <'att', h.3> as a.1
+rule (modulo E) lookupatthasa_0_1121[color=#ffffff, no_derivcheck, issapicrule,
+                                     role='Process']:
+   [ State_1121( c.1, h.3 ) ]
+  --[ IsIn( <'att', h.3>, a.1 ) ]->
+   [ State_11211( a.1, c.1, h.3 ) ]
+
+// process: lookup <'att', h.3> as a.1
+rule (modulo E) lookupatthasa_1_1121[color=#ffffff, no_derivcheck, issapicrule,
+                                     role='Process']:
+   [ State_1121( c.1, h.3 ) ]
+  --[ IsNotSet( <'att', h.3> ) ]->
+   [ State_11212( c.1, h.3 ) ]
+
+// process: if a.1='dec'
+rule (modulo E) ifadec_0_11211[color=#ffffff,
+                               issapicrule, role='Process']:
+   [ State_11211( a.1, c.1, h.3 ) ]
+  --[ Pred_Eq( a.1, 'dec' ) ]->
+   [ State_112111( a.1, c.1, h.3 ) ]
+
+// process: if a.1='dec'
+rule (modulo E) ifadec_1_11211[color=#ffffff,
+                               issapicrule, role='Process']:
+   [ State_11211( a.1, c.1, h.3 ) ]
+  --[ Pred_Not_Eq( a.1, 'dec' ) ]->
+   [ State_112112( a.1, c.1, h.3 ) ]
+
+// process: lookup <'key', h.3> as k.2
+rule (modulo E) lookupkeyhask_0_112111[color=#ffffff, no_derivcheck, issapicrule,
+                                       role='Process']:
+   [ State_112111( a.1, c.1, h.3 ) ]
+  --[ IsIn( <'key', h.3>, k.2 ) ]->
+   [ State_1121111( a.1, c.1, k.2, h.3 ) ]
+
+// process: lookup <'key', h.3> as k.2
+rule (modulo E) lookupkeyhask_1_112111[color=#ffffff, no_derivcheck, issapicrule,
+                                       role='Process']:
+   [ State_112111( a.1, c.1, h.3 ) ]
+  --[ IsNotSet( <'key', h.3> ) ]->
+   [ State_1121112( a.1, c.1, h.3 ) ]
+
+restriction Restr_ifSencSuccck_0_1121111_1:
+  "∀ x #NOW x.1.
+    (Restr_ifSencSuccck_0_1121111_1( x, x.1 ) @ #NOW) ⇒
+    (∃ m. senc(m, x) = x.1)"
+
+// process: if SencSucc( c.1, k.2 )
+rule (modulo E) ifSencSuccck_0_1121111[color=#ffffff, issapicrule, role='Process']:
+   [ State_1121111( a.1, c.1, k.2, h.3 ) ]
+  --[ Restr_ifSencSuccck_0_1121111_1( k.2, c.1 ) ]->
+   [ State_11211111( a.1, c.1, k.2, h.3 ) ]
+
+restriction Restr_ifSencSuccck_1_1121111_1:
+  "∀ x #NOW x.1.
+    (Restr_ifSencSuccck_1_1121111_1( x, x.1 ) @ #NOW) ⇒
+    (¬(∃ m. senc(m, x) = x.1))"
+  // safety formula
+
+// process: if SencSucc( c.1, k.2 )
+rule (modulo E) ifSencSuccck_1_1121111[color=#ffffff, issapicrule, role='Process']:
+   [ State_1121111( a.1, c.1, k.2, h.3 ) ]
+  --[ Restr_ifSencSuccck_1_1121111_1( k.2, c.1 ) ]->
+   [ State_11211112( a.1, c.1, k.2, h.3 ) ]
+
+// process: event DecUsing( k.2, sdec(c.1, k.2) );
+rule (modulo E) eventDecUsingksdecck_0_11211111[color=#ffffff, issapicrule,
+                                                role='Process']:
+   [ State_11211111( a.1, c.1, k.2, h.3 ) ]
+  --[ DecUsing( k.2, sdec(c.1, k.2) ) ]->
+   [ State_112111111( a.1, c.1, k.2, h.3 ) ]
+
+// process: out(sdec(c.1, k.2));
+rule (modulo E) outsdecck_0_112111111[color=#ffffff, issapicrule, role='Process']:
+   [ State_112111111( a.1, c.1, k.2, h.3 ) ]
+  -->
+   [ State_1121111111( a.1, c.1, k.2, h.3 ), Out( sdec(c.1, k.2) ) ]
+
+// process: 0
+rule (modulo E) p_0_1121111111[color=#ffffff, issapicrule,
+                               role='Process']:
+   [ State_1121111111( a.1, c.1, k.2, h.3 ) ] --> [ ]
+
+// process: 0
+rule (modulo E) p_0_11211112[color=#ffffff, issapicrule,
+                             role='Process']:
+   [ State_11211112( a.1, c.1, k.2, h.3 ) ] --> [ ]
+
+// process: 0
+rule (modulo E) p_0_1121112[color=#ffffff, issapicrule,
+                            role='Process']:
+   [ State_1121112( a.1, c.1, h.3 ) ] --> [ ]
+
+// process: 0
+rule (modulo E) p_0_112112[color=#ffffff, issapicrule,
+                           role='Process']:
+   [ State_112112( a.1, c.1, h.3 ) ] --> [ ]
+
+// process: 0
+rule (modulo E) p_0_11212[color=#ffffff, issapicrule,
+                          role='Process']:
+   [ State_11212( c.1, h.3 ) ] --> [ ]
+
+// process: in(<h1.1, h2.1>);
+rule (modulo E) inhh_0_12[color=#ffffff,
+                          issapicrule, role='Process']:
+   [ State_12( ), In( <h1.1, h2.1> ) ] --> [ State_121( h1.1, h2.1 ) ]
+
+// process: lookup <'att', h1.1> as a1.1
+rule (modulo E) lookupatthasa_0_121[color=#ffffff, no_derivcheck, issapicrule,
+                                    role='Process']:
+   [ State_121( h1.1, h2.1 ) ]
+  --[ IsIn( <'att', h1.1>, a1.1 ) ]->
+   [ State_1211( a1.1, h1.1, h2.1 ) ]
+
+// process: lookup <'att', h1.1> as a1.1
+rule (modulo E) lookupatthasa_1_121[color=#ffffff, no_derivcheck, issapicrule,
+                                    role='Process']:
+   [ State_121( h1.1, h2.1 ) ]
+  --[ IsNotSet( <'att', h1.1> ) ]->
+   [ State_1212( h1.1, h2.1 ) ]
+
+// process: if a1.1='wrap'
+rule (modulo E) ifawrap_0_1211[color=#ffffff,
+                               issapicrule, role='Process']:
+   [ State_1211( a1.1, h1.1, h2.1 ) ]
+  --[ Pred_Eq( a1.1, 'wrap' ) ]->
+   [ State_12111( a1.1, h1.1, h2.1 ) ]
+
+// process: if a1.1='wrap'
+rule (modulo E) ifawrap_1_1211[color=#ffffff,
+                               issapicrule, role='Process']:
+   [ State_1211( a1.1, h1.1, h2.1 ) ]
+  --[ Pred_Not_Eq( a1.1, 'wrap' ) ]->
+   [ State_12112( a1.1, h1.1, h2.1 ) ]
+
+// process: lookup <'key', h1.1> as k1.1
+rule (modulo E) lookupkeyhask_0_12111[color=#ffffff, no_derivcheck, issapicrule,
+                                      role='Process']:
+   [ State_12111( a1.1, h1.1, h2.1 ) ]
+  --[ IsIn( <'key', h1.1>, k1.1 ) ]->
+   [ State_121111( a1.1, h1.1, h2.1, k1.1 ) ]
+
+// process: lookup <'key', h1.1> as k1.1
+rule (modulo E) lookupkeyhask_1_12111[color=#ffffff, no_derivcheck, issapicrule,
+                                      role='Process']:
+   [ State_12111( a1.1, h1.1, h2.1 ) ]
+  --[ IsNotSet( <'key', h1.1> ) ]->
+   [ State_121112( a1.1, h1.1, h2.1 ) ]
+
+// process: lookup <'key', h2.1> as k2.1
+rule (modulo E) lookupkeyhask_0_121111[color=#ffffff, no_derivcheck, issapicrule,
+                                       role='Process']:
+   [ State_121111( a1.1, h1.1, h2.1, k1.1 ) ]
+  --[ IsIn( <'key', h2.1>, k2.1 ) ]->
+   [ State_1211111( a1.1, h1.1, h2.1, k1.1, k2.1 ) ]
+
+// process: lookup <'key', h2.1> as k2.1
+rule (modulo E) lookupkeyhask_1_121111[color=#ffffff, no_derivcheck, issapicrule,
+                                       role='Process']:
+   [ State_121111( a1.1, h1.1, h2.1, k1.1 ) ]
+  --[ IsNotSet( <'key', h2.1> ) ]->
+   [ State_1211112( a1.1, h1.1, h2.1, k1.1 ) ]
+
+// process: event Wrap( k1.1, k2.1 );
+rule (modulo E) eventWrapkk_0_1211111[color=#ffffff, issapicrule, role='Process']:
+   [ State_1211111( a1.1, h1.1, h2.1, k1.1, k2.1 ) ]
+  --[ Wrap( k1.1, k2.1 ) ]->
+   [ State_12111111( a1.1, h1.1, h2.1, k1.1, k2.1 ) ]
+
+// process: out(senc(k2.1, k1.1));
+rule (modulo E) outsenckk_0_12111111[color=#ffffff, issapicrule, role='Process']:
+   [ State_12111111( a1.1, h1.1, h2.1, k1.1, k2.1 ) ]
+  -->
+   [
+   State_121111111( a1.1, h1.1, h2.1, k1.1, k2.1 ), Out( senc(k2.1, k1.1) )
+   ]
+
+// process: 0
+rule (modulo E) p_0_121111111[color=#ffffff, issapicrule,
+                              role='Process']:
+   [ State_121111111( a1.1, h1.1, h2.1, k1.1, k2.1 ) ] --> [ ]
+
+// process: 0
+rule (modulo E) p_0_1211112[color=#ffffff, issapicrule,
+                            role='Process']:
+   [ State_1211112( a1.1, h1.1, h2.1, k1.1 ) ] --> [ ]
+
+// process: 0
+rule (modulo E) p_0_121112[color=#ffffff, issapicrule,
+                           role='Process']:
+   [ State_121112( a1.1, h1.1, h2.1 ) ] --> [ ]
+
+// process: 0
+rule (modulo E) p_0_12112[color=#ffffff, issapicrule,
+                          role='Process']:
+   [ State_12112( a1.1, h1.1, h2.1 ) ] --> [ ]
+
+// process: 0
+rule (modulo E) p_0_1212[color=#ffffff, issapicrule,
+                         role='Process']:
+   [ State_1212( h1.1, h2.1 ) ] --> [ ]
+
+restriction set_in:
+  "∀ x y #t3.
+    (IsIn( x, y ) @ #t3) ⇒
+    (∃ #t2.
+      ((Insert( x, y ) @ #t2) ∧ (#t2 < #t3)) ∧
+      (∀ #t1 yp.
+        (Insert( x, yp ) @ #t1) ⇒ (((#t1 < #t2) ∨ (#t1 = #t2)) ∨ (#t3 < #t1))))"
+
+restriction set_notin:
+  "∀ x #t3.
+    (IsNotSet( x ) @ #t3) ⇒ (∀ #t1 y. (Insert( x, y ) @ #t1) ⇒ (#t3 < #t1))"
+  // safety formula
+
+restriction predicate_eq:
+  "∀ #i a b. (Pred_Eq( a, b ) @ #i) ⇒ (a = b)"
+  // safety formula
+
+restriction predicate_not_eq:
+  "∀ #i a b. (Pred_Not_Eq( a, b ) @ #i) ⇒ (¬(a = b))"
+  // safety formula
+
+restriction single_session:
+  "∀ #i #j. ((Init( ) @ #i) ∧ (Init( ) @ #j)) ⇒ (#i = #j)"
+  // safety formula
+
+/* All wellformedness checks were successful. */
+
+
+end
+#end_spthy
+
+#tamarin_dylean RunningExample.deep as RunningExample.Replay

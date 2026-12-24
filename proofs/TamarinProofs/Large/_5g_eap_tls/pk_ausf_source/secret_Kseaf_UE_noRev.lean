@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.CorpusLarge.Model5gEapTls.secret_Kseaf_UE_noRev
-
-theorem TamarinProofs.Large._5g_eap_tls.pk_ausf_source.secret_Kseaf_UE_noRev.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.«5G_EAP_TLS».deep _root_.«5G_EAP_TLS».secret_Kseaf_UE_noRev.deep :=
-  _root_.«5G_EAP_TLS».secret_Kseaf_UE_noRev.holds

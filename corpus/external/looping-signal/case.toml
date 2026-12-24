@@ -1,0 +1,51 @@
+# See ../../README.md for the case descriptor fields.
+title = "Signal 1 of \"Looping for Good\" (ACM CCS 2025): X3DH and the double ratchet, long-term key reveal"
+
+[source]
+url = "https://github.com/felixlinker/tamarin-prover/blob/87a573516fa4b1bf52e014dc9034d1be2e18df7c/examples/features/cyclic/Signal.spthy"
+licence = "GPL-3.0"
+
+[[file]]
+path = "Signal.spthy"
+sha256 = "27ac6b11347bef827d0b282c0e9fbe6c97dc2d228535ead233e6911e9e66c42f"
+module = "External.looping_signal.Signal.Theory"
+
+[file.paper]
+reference = "Felix Linker, Christoph Sprenger, Cas Cremers, David A. Basin: \"Looping for Good: Cyclic Proofs for Security Protocols\", ACM CCS 2025"
+url = "https://doi.org/10.1145/3719027.3765131"
+notes = "Table 1 of the paper lists the four `Auto_` lemmas of Signal 1 as provable with cyclic induction. The authors proved them with their Tamarin fork, which adds cyclic induction. The artifact proves only `Auto_*` for this theory because not all of its proofs terminate. `Exec` is not in Table 1; its stored proof ends in `sorry`. [Supporting source](https://github.com/felixlinker/tamarin-prover/blob/87a573516fa4b1bf52e014dc9034d1be2e18df7c/examples/features/cyclic/README.md#L15-L17)."
+
+[[file.claim]]
+lemma = "Exec"
+result = "undetermined"
+kind = "unfinished proof"
+evidence = "Not in Table 1. The stored proof ends in sorry, and the artifact proves only Auto_* lemmas."
+url = "Signal.spthy#L122"
+
+[[file.claim]]
+lemma = "Auto_OuterLoopStep"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Table 1, Signal 1, (1) Outer Loop: provable with cyclic induction."
+url = "https://doi.org/10.1145/3719027.3765131"
+
+[[file.claim]]
+lemma = "Auto_RkSecrecy"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Table 1, Signal 1, (2) Rk Secrecy: provable with cyclic induction."
+url = "https://doi.org/10.1145/3719027.3765131"
+
+[[file.claim]]
+lemma = "Auto_CkSecrecy"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Table 1, Signal 1, (3) Ck Secrecy: provable with cyclic induction."
+url = "https://doi.org/10.1145/3719027.3765131"
+
+[[file.claim]]
+lemma = "Auto_Secrecy"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Table 1, Signal 1, (4) Secrecy: provable with cyclic induction."
+url = "https://doi.org/10.1145/3719027.3765131"

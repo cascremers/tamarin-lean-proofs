@@ -1,0 +1,10 @@
+import Distribution.examples.idbased.proofs.BP_IBS_1_full_without_secrecy.IdBasedPrintedIBS1RedirectProofs
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `BP_IBS_1__BPIBS_1_ORACLE_auth_4004.weakagreementResponderNoSignReveal` of `examples/idbased/proofs/BP_IBS_1_full-without-secrecy.spthy` does not hold in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.idbased.proofs.BP_IBS_1_full_without_secrecy.weakagreementResponderNoSignReveal.fails :
+    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BP_IBS_1__BPIBS_1_ORACLE_auth_4004.deep _root_.BP_IBS_1__BPIBS_1_ORACLE_auth_4004.weakagreementResponderNoSignReveal.deep :=
+  BP_IBS_1__BPIBS_1_ORACLE_auth_4004.Redirect.weakagreementResponderNoSignReveal_refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.idbased.proofs.BP_IBS_1_full_without_secrecy.weakagreementResponderNoSignReveal.fails via BP_IBS_1__BPIBS_1_ORACLE_auth_4004.Redirect.weakagreementResponderNoSignReveal_refutation

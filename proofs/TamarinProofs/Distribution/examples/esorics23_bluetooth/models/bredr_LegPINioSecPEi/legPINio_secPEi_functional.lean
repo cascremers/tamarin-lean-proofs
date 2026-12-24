@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.BluetoothBredrLegPINioSecPEiFunctionalProofs
-
-theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_LegPINioSecPEi.legPINio_secPEi_functional.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothClassicPairing_LegPINioSecPEi.deep _root_.BluetoothClassicPairing_LegPINioSecPEi.legPINio_secPEi_functional.deep :=
-  _root_.BluetoothClassicPairing_LegPINioSecPEi.legPINio_secPEi_functional.holds

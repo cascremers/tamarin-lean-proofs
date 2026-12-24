@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.DaaQuoteBsnTwoValidUnlinkedProofs
-
-theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_BSN.oracle_correctness_two_valid_unlinked_quotes.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinQuote_with_fix_BSN.deep _root_.TPM_DAA_JoinQuote_with_fix_BSN.oracle_correctness_two_valid_unlinked_quotes.deep :=
-  _root_.TPM_DAA_JoinQuote_with_fix_BSN.oracle_correctness_two_valid_unlinked_quotes.holds

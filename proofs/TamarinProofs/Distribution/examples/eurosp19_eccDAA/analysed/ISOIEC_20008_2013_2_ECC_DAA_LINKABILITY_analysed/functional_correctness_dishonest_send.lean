@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY_analysed.functional_correctness_dishonest_send
-
-theorem TamarinProofs.Distribution.examples.eurosp19_eccDAA.analysed.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY_analysed.functional_correctness_dishonest_send.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.deep _root_.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.functional_correctness_dishonest_send.deep :=
-  _root_.ISOIEC_20008_2013_2_ECC_DAA_LINKABILITY.functional_correctness_dishonest_send.holds

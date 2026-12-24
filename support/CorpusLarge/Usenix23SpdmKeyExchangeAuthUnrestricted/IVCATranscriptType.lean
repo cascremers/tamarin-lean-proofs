@@ -1,7 +1,0 @@
-import CorpusLarge.Usenix23SpdmKeyExchangeAuth.IVCATranscriptType
-import CorpusLarge.Usenix23SpdmKeyExchangeAuthUnrestricted.Admissibility
-
-theorem spdm_kex_unrestricted.IVCATranscriptType.proof : spdm_kex_unrestricted.IVCATranscriptType :=
-  spdm_kex_unrestricted.of_fast spdm_kex.IVCATranscriptType.proof
-
-#tamarin_check_axioms spdm_kex_unrestricted.IVCATranscriptType.proof

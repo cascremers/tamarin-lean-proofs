@@ -1,0 +1,11 @@
+import Distribution.examples.related_work.StatVerif_ARR_CSF11.StatVerif_GM_Contract_Signing.Proofs
+import Distribution.examples.related_work.StatVerif_ARR_CSF11.StatVerif_GM_Contract_Signing.Correspondence
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `StatVerif_GM_Contract_Signing.aborted_and_resolved_exclusive` of `examples/related_work/StatVerif_ARR_CSF11/StatVerif_GM_Contract_Signing.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.related_work.StatVerif_ARR_CSF11.StatVerif_GM_Contract_Signing.aborted_and_resolved_exclusive.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.StatVerif_GM_Contract_Signing.deep _root_.StatVerif_GM_Contract_Signing.aborted_and_resolved_exclusive.deep :=
+  StatVerif_GM_Contract_Signing.aborted_and_resolved_exclusive.semantics_iff.2 StatVerif_GM_Contract_Signing.Excl.aborted_and_resolved_exclusive_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.related_work.StatVerif_ARR_CSF11.StatVerif_GM_Contract_Signing.aborted_and_resolved_exclusive.holds via StatVerif_GM_Contract_Signing.Excl.aborted_and_resolved_exclusive_proof

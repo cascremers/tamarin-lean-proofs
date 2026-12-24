@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTests.SapicDGeneratedBindersProofs
-
-theorem TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_destructor_generated_binders.lock_failure_unreachable.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessSapicDestructorGeneratedBinders.deep _root_.SoundnessSapicDestructorGeneratedBinders.lock_failure_unreachable.deep :=
-  _root_.SoundnessSapicDestructorGeneratedBinders.lock_failure_unreachable.holds

@@ -1,0 +1,17 @@
+import Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_LocalAuth_CopyIAD_OnlinePIN_High.ReplayModel
+import Distribution.examples.fm24_cardpayments.Shared.Authentication.CardAuthenticationProofCommands
+
+set_option linter.unusedSimpArgs false in
+run_cmd CardAuthenticationProofCommands.check "C8_LocalAuth_CopyIAD_OnlinePIN_High"
+
+namespace C8_LocalAuth_CopyIAD_OnlinePIN_High
+open Tamarin.Semantics
+
+theorem auth_to_issuer_proof : auth_to_issuer := by
+  intro tr adm θ ht bank _ peer _ role _ t _ u commit
+  obtain ⟨ex,ok,rfl⟩ := adm.1
+  rcases CardReplay.CardAuthentication.commitCorrespondence ok adm θ ht commit with run | leaked
+  · exact Or.inl ⟨run,fun ⟨b,_,p,_,v,other,ne⟩ => ne (CardReplay.CardAuthentication.commitTime ok adm θ ht other commit)⟩
+  · exact Or.inr leaked
+
+end C8_LocalAuth_CopyIAD_OnlinePIN_High

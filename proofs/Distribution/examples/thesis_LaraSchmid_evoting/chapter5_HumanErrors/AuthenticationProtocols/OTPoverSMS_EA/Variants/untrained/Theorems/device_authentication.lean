@@ -1,0 +1,10 @@
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.OTPoverSMS_EA.Variants.untrained.Proofs
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `OTPoverSMS_EA_untrained.device_authentication` of `examples/thesis-LaraSchmid-evoting/chapter5_HumanErrors/AuthenticationProtocols/OTPoverSMS_EA+untrained.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.OTPoverSMS_EA_untrained.device_authentication.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.OTPoverSMS_EA_untrained.deep _root_.OTPoverSMS_EA_untrained.device_authentication.deep :=
+  OTPoverSMS_EA_untrained.device_authentication_of_file
+#semantics_holds_axioms TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.AuthenticationProtocols.OTPoverSMS_EA_untrained.device_authentication.holds via OTPoverSMS_EA_untrained.device_authentication_of_file

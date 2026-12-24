@@ -1,0 +1,10 @@
+import Distribution.examples.asiaccs20_eccDAA.CERTIFY.TPM_DAA_JoinCertify_with_fix_noBSN.DaaCertifyNoBsnTPMUniqueProofs
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `TPM_DAA_JoinCertify_with_fix_noBSN.auto_restriction_one_tpm_per_host` of `examples/asiaccs20-eccDAA/CERTIFY/TPM_DAA_JoinCertify_with_fix_noBSN.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.CERTIFY.TPM_DAA_JoinCertify_with_fix_noBSN.auto_restriction_one_tpm_per_host.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinCertify_with_fix_noBSN.deep _root_.TPM_DAA_JoinCertify_with_fix_noBSN.auto_restriction_one_tpm_per_host.deep :=
+  TPM_DAA_JoinCertify_with_fix_noBSN.auto_restriction_one_tpm_per_host_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.asiaccs20_eccDAA.CERTIFY.TPM_DAA_JoinCertify_with_fix_noBSN.auto_restriction_one_tpm_per_host.holds via TPM_DAA_JoinCertify_with_fix_noBSN.auto_restriction_one_tpm_per_host_proof

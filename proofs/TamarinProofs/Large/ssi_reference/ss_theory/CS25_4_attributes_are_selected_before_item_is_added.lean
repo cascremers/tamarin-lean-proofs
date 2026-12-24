@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.CorpusLarge.SsiReference.CS25_4_attributes_are_selected_before_item_is_added
-
-theorem TamarinProofs.Large.ssi_reference.ss_theory.CS25_4_attributes_are_selected_before_item_is_added.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.CS25_4_attributes_are_selected_before_item_is_added.deep :=
-  _root_.Reference_SSI.CS25_4_attributes_are_selected_before_item_is_added.holds

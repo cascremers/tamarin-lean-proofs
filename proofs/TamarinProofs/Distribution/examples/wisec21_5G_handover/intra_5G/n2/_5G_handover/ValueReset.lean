@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTests.HandoverN2Proofs
-
-theorem TamarinProofs.Distribution.examples.wisec21_5G_handover.intra_5G.n2._5G_handover.ValueReset.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.«5G_n2_handover».deep _root_.«5G_n2_handover».ValueReset.deep :=
-  _root_.«5G_n2_handover».ValueReset.holds

@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.BluetoothBleLegPEoSecNCSafetyProofs
-
-theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.ble_LegPEoSecNC.legPEo_secNC_weaksecret_init.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothLowEnergyPairing_LegPEoSecNC.deep _root_.BluetoothLowEnergyPairing_LegPEoSecNC.legPEo_secNC_weaksecret_init.deep :=
-  _root_.BluetoothLowEnergyPairing_LegPEoSecNC.legPEo_secNC_weaksecret_init.holds

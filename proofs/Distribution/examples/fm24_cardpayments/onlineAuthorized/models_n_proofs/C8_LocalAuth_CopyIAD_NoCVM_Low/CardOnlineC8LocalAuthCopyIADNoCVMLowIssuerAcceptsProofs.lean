@@ -1,0 +1,12 @@
+import Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_LocalAuth_CopyIAD_NoCVM_Low.ReplayModel
+import Distribution.examples.fm24_cardpayments.Shared.Issuer.CardOnlineIssuerFlow
+
+namespace C8_LocalAuth_CopyIAD_NoCVM_Low
+open Tamarin.Semantics
+
+theorem issuer_accepts_proof : issuer_accepts := by
+  intro tr adm θ ht tx built i accept
+  obtain ⟨ex,ok,rfl⟩ := adm.1
+  exact Or.inl (fun ⟨j,decline⟩ => IssuerSafety.neverDeclines ok adm θ ht accept decline)
+
+end C8_LocalAuth_CopyIAD_NoCVM_Low

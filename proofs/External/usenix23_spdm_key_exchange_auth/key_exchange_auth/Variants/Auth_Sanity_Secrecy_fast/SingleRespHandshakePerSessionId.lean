@@ -1,0 +1,21 @@
+import External.usenix23_spdm_key_exchange_auth.key_exchange_auth.Variants.Auth_Sanity_Secrecy_fast.Trace
+import TamarinDyLean.ProtocolProofs.PrefixBudget
+
+namespace spdm_kex.SingleRespHandshakePerSessionId
+open Tamarin.Semantics GroundExecution
+private abbrev T := spdm_kex.deep
+private abbrev cls := Msg.cls (FreshValue := FV) (PublicConstant := PV) T.sig.equations
+
+theorem proof : spdm_kex.SingleRespHandshakePerSessionId := by
+  intro tr adm θ _ msg_sid _ msg_tidR1 _ msg_tidR2 _ msg_oidI1 _ msg_oidI2 _ msg_oidR1 _ msg_oidR2 _ msg_ltkR1 _ msg_ltkR2 _ msg_secret1 _ msg_secret2 _ time_i time_j ⟨first,second⟩
+  let flow : PrefixBudget.Flow := ⟨["KeyExchangeResp"],"SesssionMajorSecretResp",1,⟨"sid",.fresh⟩⟩
+  apply flow.uniqueTime (T := T) (by decide +kernel) (by decide +kernel) _ adm.1
+    (cls msg_sid) [] rfl rfl rfl rfl first second
+  intro a b same
+  apply String.toByteArray_inj.mp
+  apply Classical.byContradiction
+  intro different
+  exact distinctFreeMessages _ _ rfl rfl (fun eq => different (Term.pub.inj eq)) same
+
+#tamarin_check_axioms proof
+end spdm_kex.SingleRespHandshakePerSessionId

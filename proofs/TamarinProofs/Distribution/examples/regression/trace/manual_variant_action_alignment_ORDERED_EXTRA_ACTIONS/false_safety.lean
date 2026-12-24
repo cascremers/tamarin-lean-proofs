@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.ManualVariantActionAlignmentORDERED_EXTRA_ACTIONSProofs
-
-theorem TamarinProofs.Distribution.examples.regression.trace.manual_variant_action_alignment_ORDERED_EXTRA_ACTIONS.false_safety.fails :
-    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ManualVariantActionAlignment_ORDERED_EXTRA_ACTIONS.deep _root_.ManualVariantActionAlignment_ORDERED_EXTRA_ACTIONS.false_safety.deep :=
-  _root_.ManualVariantActionAlignment_ORDERED_EXTRA_ACTIONS.false_safety.fails

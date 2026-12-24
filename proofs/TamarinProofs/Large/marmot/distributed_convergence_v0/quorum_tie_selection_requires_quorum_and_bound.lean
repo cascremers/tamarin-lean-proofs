@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.CorpusLarge.Marmot.quorum_tie_selection_requires_quorum_and_bound
-
-theorem TamarinProofs.Large.marmot.distributed_convergence_v0.quorum_tie_selection_requires_quorum_and_bound.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.quorum_tie_selection_requires_quorum_and_bound.deep :=
-  _root_.distributed_convergence_v0.quorum_tie_selection_requires_quorum_and_bound.holds

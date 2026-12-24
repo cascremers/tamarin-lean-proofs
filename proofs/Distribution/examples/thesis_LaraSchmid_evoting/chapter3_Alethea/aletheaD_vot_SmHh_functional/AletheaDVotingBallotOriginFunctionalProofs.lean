@@ -1,0 +1,10 @@
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.aletheaD_vot_SmHh_functional.ThAletheaDVotSmHhF
+import Distribution.examples.thesis_LaraSchmid_evoting.chapter3_Alethea.Shared.AletheaBallotProofCommands
+
+run_cmd AletheaBallotProofCommands.functional
+
+namespace aletheaD_vot_SmHh_functional.BallotOrigin
+
+theorem ballotsFromVoters_proof : ballotsFromVoters := checked_ballotsFromVoters
+
+end aletheaD_vot_SmHh_functional.BallotOrigin

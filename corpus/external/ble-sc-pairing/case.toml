@@ -1,0 +1,72 @@
+# See ../../README.md for the case descriptor fields.
+title = "Bluetooth Low Energy Secure Connections pairing, numeric comparison, fixed model"
+
+[source]
+url = "https://github.com/luojiazhishu/BLE-SC-Pairing-Model/blob/11fb572019f25e6e3ea02be01a00953041f92d4d/BLE/BLEResults/Fixed/NC/BLE_SC-KeyboardDisplay_KeyboardDisplay.spthy"
+licence = "none stated"
+
+[[file]]
+path = "BLE_SC-KeyboardDisplay_KeyboardDisplay.spthy"
+sha256 = "738ca03df9f63dd3564e0e16b34533f0b0175c7f7d6734b1249b83786e3908cb"
+module = "External.ble_sc_pairing.BLE_SC_KeyboardDisplay_KeyboardDisplay.Theory"
+
+[file.paper]
+reference = "Min Shi et al.: \"Formal Analysis and Patching of BLE-SC Pairing\", USENIX Security 2023"
+url = "https://www.usenix.org/conference/usenixsecurity23/presentation/shi-min"
+notes = "All eight outcomes come from the Fixed → NC → KeyboardDisplay_KeyboardDisplay row. The HTML report labels all eight columns individually."
+
+[[file.claim]]
+lemma = "executability"
+result = "verified"
+kind = "published run summary"
+evidence = "Fixed NC, KeyboardDisplay on both devices, named report column."
+url = "https://github.com/luojiazhishu/BLE-SC-Pairing-Model/blob/11fb572019f25e6e3ea02be01a00953041f92d4d/BLE/BLEResults/Fixed/results.html#L162"
+
+[[file.claim]]
+lemma = "IAuthRwithDHKey"
+result = "falsified"
+kind = "published run summary"
+evidence = "Fixed NC, KeyboardDisplay on both devices, named report column."
+url = "https://github.com/luojiazhishu/BLE-SC-Pairing-Model/blob/11fb572019f25e6e3ea02be01a00953041f92d4d/BLE/BLEResults/Fixed/results.html#L169"
+
+[[file.claim]]
+lemma = "RAuthIwithDHKey"
+result = "falsified"
+kind = "published run summary"
+evidence = "Fixed NC, KeyboardDisplay on both devices, named report column."
+url = "https://github.com/luojiazhishu/BLE-SC-Pairing-Model/blob/11fb572019f25e6e3ea02be01a00953041f92d4d/BLE/BLEResults/Fixed/results.html#L176"
+
+[[file.claim]]
+lemma = "IAuthRwithLTK"
+result = "falsified"
+kind = "published run summary"
+evidence = "Fixed NC, KeyboardDisplay on both devices, named report column."
+url = "https://github.com/luojiazhishu/BLE-SC-Pairing-Model/blob/11fb572019f25e6e3ea02be01a00953041f92d4d/BLE/BLEResults/Fixed/results.html#L183"
+
+[[file.claim]]
+lemma = "RAuthIwithLTK"
+result = "falsified"
+kind = "published run summary"
+evidence = "Fixed NC, KeyboardDisplay on both devices, named report column."
+url = "https://github.com/luojiazhishu/BLE-SC-Pairing-Model/blob/11fb572019f25e6e3ea02be01a00953041f92d4d/BLE/BLEResults/Fixed/results.html#L190"
+
+[[file.claim]]
+lemma = "MITMP"
+result = "verified"
+kind = "published run summary"
+evidence = "Fixed NC, KeyboardDisplay on both devices, named report column."
+url = "https://github.com/luojiazhishu/BLE-SC-Pairing-Model/blob/11fb572019f25e6e3ea02be01a00953041f92d4d/BLE/BLEResults/Fixed/results.html#L196"
+
+[[file.claim]]
+lemma = "LTKCP"
+result = "verified"
+kind = "published run summary"
+evidence = "Fixed NC, KeyboardDisplay on both devices, named report column."
+url = "https://github.com/luojiazhishu/BLE-SC-Pairing-Model/blob/11fb572019f25e6e3ea02be01a00953041f92d4d/BLE/BLEResults/Fixed/results.html#L200"
+
+[[file.claim]]
+lemma = "SecAuthLTK"
+result = "verified"
+kind = "published run summary"
+evidence = "Fixed NC, KeyboardDisplay on both devices, named report column."
+url = "https://github.com/luojiazhishu/BLE-SC-Pairing-Model/blob/11fb572019f25e6e3ea02be01a00953041f92d4d/BLE/BLEResults/Fixed/results.html#L204"

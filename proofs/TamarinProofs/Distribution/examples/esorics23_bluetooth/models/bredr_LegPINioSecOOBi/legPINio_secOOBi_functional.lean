@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.BluetoothBredrLegPINioSecOOBiFunctionalProofs
-
-theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_LegPINioSecOOBi.legPINio_secOOBi_functional.fails :
-    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothClassicPairing_LegPINioSecOOBi.deep _root_.BluetoothClassicPairing_LegPINioSecOOBi.legPINio_secOOBi_functional.deep :=
-  _root_.BluetoothClassicPairing_LegPINioSecOOBi.legPINio_secOOBi_functional.fails

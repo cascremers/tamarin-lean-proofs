@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.regression.trace.soundness_sapic_destructor_generated_binders.lock_success_reachable
-
-theorem TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_destructor_generated_binders.lock_success_reachable.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessSapicDestructorGeneratedBinders.deep _root_.SoundnessSapicDestructorGeneratedBinders.lock_success_reachable.deep :=
-  _root_.SoundnessSapicDestructorGeneratedBinders.lock_success_reachable.holds

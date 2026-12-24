@@ -1,0 +1,5 @@
+import Distribution.examples.features.auto_sources.spore.WooLam_Pi_f.WooLamPiInvariant
+
+namespace WooLamChecked
+#tamarin_semantics_iff
+end WooLamChecked

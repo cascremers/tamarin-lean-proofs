@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.BluetoothBredrLegPINioSecPEoAttackProofs
-
-theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_LegPINioSecPEo.legPINio_secPEo_weaksecret_resp.fails :
-    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothClassicPairing_LegPINioSecPEo.deep _root_.BluetoothClassicPairing_LegPINioSecPEo.legPINio_secPEo_weaksecret_resp.deep :=
-  _root_.BluetoothClassicPairing_LegPINioSecPEo.legPINio_secPEo_weaksecret_resp.fails

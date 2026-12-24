@@ -1,0 +1,10 @@
+import Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_noBSN.DaaQuoteNoBsnIssuerParticipationProofs
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `TPM_DAA_JoinQuote_with_fix_noBSN.oracle_auth_aliveness_host` of `examples/asiaccs20-eccDAA/QUOTE/TPM_DAA_JoinQuotePCR_with_fix_noBSN.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_noBSN.oracle_auth_aliveness_host.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinQuote_with_fix_noBSN.deep _root_.TPM_DAA_JoinQuote_with_fix_noBSN.oracle_auth_aliveness_host.deep :=
+  TPM_DAA_JoinQuote_with_fix_noBSN.oracle_auth_aliveness_host_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_noBSN.oracle_auth_aliveness_host.holds via TPM_DAA_JoinQuote_with_fix_noBSN.oracle_auth_aliveness_host_proof

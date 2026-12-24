@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.BluetoothBredrLegPINioLegPINioAttackProofs
-
-theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.bredr_LegPINioLegPINio.legPINio_legPINio_auth_resp.fails :
-    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothClassicPairing_LegPINioLegPINio.deep _root_.BluetoothClassicPairing_LegPINioLegPINio.legPINio_legPINio_auth_resp.deep :=
-  _root_.BluetoothClassicPairing_LegPINioLegPINio.legPINio_legPINio_auth_resp.fails

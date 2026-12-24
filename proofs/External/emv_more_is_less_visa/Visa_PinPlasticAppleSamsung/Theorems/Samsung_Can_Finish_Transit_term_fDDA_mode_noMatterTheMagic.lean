@@ -1,0 +1,10 @@
+import External.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.Samsung_Can_Finish_Transit_term_fDDA_mode_noMatterTheMagic
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `Visa_PinPlasticAppleSamsung.Samsung_Can_Finish_Transit_term_fDDA_mode_noMatterTheMagic` of `corpus-large/emv-more-is-less-visa/Visa_PinPlasticAppleSamsung.spthy` does not hold in Tamarin's trace semantics. -/
+theorem TamarinProofs.Large.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.Samsung_Can_Finish_Transit_term_fDDA_mode_noMatterTheMagic.fails :
+    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Visa_PinPlasticAppleSamsung.deep _root_.Visa_PinPlasticAppleSamsung.Samsung_Can_Finish_Transit_term_fDDA_mode_noMatterTheMagic.deep :=
+  Visa_PinPlasticAppleSamsung.Samsung_Can_Finish_Transit_term_fDDA_mode_noMatterTheMagic.refutation
+#semantics_holds_axioms TamarinProofs.Large.emv_more_is_less_visa.Visa_PinPlasticAppleSamsung.Samsung_Can_Finish_Transit_term_fDDA_mode_noMatterTheMagic.fails via Visa_PinPlasticAppleSamsung.Samsung_Can_Finish_Transit_term_fDDA_mode_noMatterTheMagic.refutation

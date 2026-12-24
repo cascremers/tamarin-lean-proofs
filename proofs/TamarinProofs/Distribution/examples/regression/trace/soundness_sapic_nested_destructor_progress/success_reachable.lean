@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.regression.trace.soundness_sapic_nested_destructor_progress.success_reachable
-
-theorem TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_nested_destructor_progress.success_reachable.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessSapicNestedDestructorProgress.deep _root_.SoundnessSapicNestedDestructorProgress.success_reachable.deep :=
-  _root_.SoundnessSapicNestedDestructorProgress.success_reachable.holds

@@ -1,0 +1,10 @@
+import Distribution.examples.regression.trace.manual_variant_action_alignment.Variants.ORDERED_EXTRA_ACTIONS.Proofs
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `ManualVariantActionAlignment_ORDERED_EXTRA_ACTIONS.ac_choice` of `examples/regression/trace/manual-variant-action-alignment+ORDERED_EXTRA_ACTIONS.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.regression.trace.manual_variant_action_alignment_ORDERED_EXTRA_ACTIONS.ac_choice.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ManualVariantActionAlignment_ORDERED_EXTRA_ACTIONS.deep _root_.ManualVariantActionAlignment_ORDERED_EXTRA_ACTIONS.ac_choice.deep :=
+  ManualVariantActionAlignment_ORDERED_EXTRA_ACTIONS.ac_choice_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.regression.trace.manual_variant_action_alignment_ORDERED_EXTRA_ACTIONS.ac_choice.holds via ManualVariantActionAlignment_ORDERED_EXTRA_ACTIONS.ac_choice_proof

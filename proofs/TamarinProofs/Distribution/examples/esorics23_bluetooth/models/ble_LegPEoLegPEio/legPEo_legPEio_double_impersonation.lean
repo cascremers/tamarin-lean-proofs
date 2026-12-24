@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.BluetoothBleLegPEoLegPEioAttackProofs
-
-theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.ble_LegPEoLegPEio.legPEo_legPEio_double_impersonation.fails :
-    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothLowEnergyPairing_LegPEoLegPEio.deep _root_.BluetoothLowEnergyPairing_LegPEoLegPEio.legPEo_legPEio_double_impersonation.deep :=
-  _root_.BluetoothLowEnergyPairing_LegPEoLegPEio.legPEo_legPEio_double_impersonation.fails

@@ -1,7 +1,0 @@
-import CorpusLarge.Usenix23SpdmKeyExchangeAuth.mutual_authentication_weak
-import CorpusLarge.Usenix23SpdmKeyExchangeAuthUnrestricted.Admissibility
-
-theorem spdm_kex_unrestricted.mutual_authentication_weak.proof : spdm_kex_unrestricted.mutual_authentication_weak :=
-  spdm_kex_unrestricted.of_fast spdm_kex.mutual_authentication_weak.proof
-
-#tamarin_check_axioms spdm_kex_unrestricted.mutual_authentication_weak.proof

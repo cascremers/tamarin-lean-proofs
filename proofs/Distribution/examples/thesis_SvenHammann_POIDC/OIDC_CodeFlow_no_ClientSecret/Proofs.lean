@@ -1,0 +1,10 @@
+import Distribution.examples.thesis_SvenHammann_POIDC.OIDC_CodeFlow_no_ClientSecret.ReplayModel
+import ProofReuse.POIDC.CodeFlow
+
+run_cmd CodeFlowProofCommands.check false true
+
+namespace OIDC_CodeFlow_no_ClientSecret
+
+theorem User_Authentication_proof : User_Authentication := authorizationCodeLogin
+
+end OIDC_CodeFlow_no_ClientSecret

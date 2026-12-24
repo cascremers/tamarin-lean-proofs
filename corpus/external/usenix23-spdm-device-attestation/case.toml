@@ -1,0 +1,245 @@
+# See ../../README.md for the case descriptor fields.
+title = "SPDM 1.2 device attestation (USENIX Security 2023)"
+
+[source]
+url = "https://github.com/AnalysisSPDM/FormalModel/blob/f7da86820ab23d6e04695fac54b71e761158646e/device_attestation.spthy"
+# The accompanying LICENSE states the terms for the models distributed here.
+licence = "CC-BY-4.0"
+
+[[file]]
+path = "device_attestation.spthy"
+sha256 = "077cccdf80794ebb82cecaa7ab07a68c3b7929ef9b9cdc625edc7b5a371cce89"
+plain = false
+
+[[file]]
+path = "device_attestation_corpus.spthy"
+sha256 = "dd07925f3ede816b21082da8aaff91d397c084e9351f304acb1b40cfd8f874d5"
+plain = false
+derived_from = "device_attestation.spthy, with line 1088 `/*` replaced by `*/`: the upstream file opens a comment there instead of closing the one opened at line 1073, so Tamarin stops at the end of the file (`unexpected end of input`); the authors' archived copy has `*/` on that line"
+
+[[variant]]
+file = "device_attestation_corpus.spthy"
+flags = ["Sanity", "fast"]
+doc = "the published recipe (case_studies.tamjson): fast adds the restrictions ResUniqueThreadsInit and ResUniqueThreadsResp; Sanity adds the reachability lemmas"
+namespace = "initphase_device_attestation"
+module = "External.usenix23_spdm_device_attestation.device_attestation_corpus.Variants.Sanity_fast.Theory"
+
+[variant.paper]
+reference = "Cas Cremers, Alexander Dax, Aurora Naska: \"Formal Analysis of SPDM: Security Protocol and Data Model version 1.2\", USENIX Security 2023"
+url = "https://www.usenix.org/conference/usenixsecurity23/presentation/cremers-spdm"
+notes = "The authors' USENIX submission archive records one result per lemma in a CSV under `TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/` at commit 99bccedf of the companion SPDM-analysis repository, which requires repository access. Its copy of the model file has the same SHA-256 as the public artifact's, unless stated otherwise. The public paper summarizes the analysis in [Table 1](https://www.usenix.org/system/files/usenixsecurity23-cremers-spdm.pdf#page=15). The published recipe is [case_studies.tamjson](https://github.com/AnalysisSPDM/FormalModel/blob/f7da86820ab23d6e04695fac54b71e761158646e/case_studies.tamjson), which lacks a comma after `\"preshared_pk_fs.spthy\"` and is therefore not valid JSON; the archive's copy has the comma. The archived model of this file differs from the public one in three lines: the public file adds `& j<i` to the conclusions of ResponderAuth and MeasurementAuth and has the comment error at line 1088. The archived verdicts of these two lemmas therefore concern weaker statements; their claims cite Table 1, for whose properties Definitions 1 and 2 require the ordering t < i. The archive ran the file with fast and Sanity, as the recipe says."
+
+[[variant.claim]]
+lemma = "versiontypes"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 1, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L1"
+
+[[variant.claim]]
+lemma = "IoptionsTranscriptType"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 2, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L2"
+
+[[variant.claim]]
+lemma = "RoptionsTranscriptType"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 3, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L3"
+
+[[variant.claim]]
+lemma = "UniqueThreadsInit"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 4, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L4"
+
+[[variant.claim]]
+lemma = "UniqueThreadsResp"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 5, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L5"
+
+[[variant.claim]]
+lemma = "SecretLtk"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 6, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L6"
+
+[[variant.claim]]
+lemma = "SecretRootkey"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 7, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L7"
+
+[[variant.claim]]
+lemma = "UniqueRootkey"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 8, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L8"
+
+[[variant.claim]]
+lemma = "CertOrigin"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 9, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L9"
+
+[[variant.claim]]
+lemma = "CertMeasOrdering"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 10, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L10"
+
+[[variant.claim]]
+lemma = "ChallengeAfterCertificate"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 11, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L11"
+
+[[variant.claim]]
+lemma = "ResponderAuth"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Table 1, Device Attestation, Responder Authentication 1 (Definition 1): proven. The archived run (CSV row 12) verified an earlier statement without the ordering j<i."
+url = "https://www.usenix.org/system/files/usenixsecurity23-cremers-spdm.pdf#page=15"
+
+[[variant.claim]]
+lemma = "MeasureAfterCert"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 13, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L13"
+
+[[variant.claim]]
+lemma = "NoArtificialLTKMeasure"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 14, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L14"
+
+[[variant.claim]]
+lemma = "RespOptionLoopBreaker"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 15, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L15"
+
+[[variant.claim]]
+lemma = "Aliveness"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 16, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L16"
+
+[[variant.claim]]
+lemma = "MeasurementAuth"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Table 1, Device Attestation, Measurement Authentication (Definition 2): proven. The archived run (CSV row 17) verified an earlier statement without the ordering j<i."
+url = "https://www.usenix.org/system/files/usenixsecurity23-cremers-spdm.pdf#page=15"
+
+[[variant.claim]]
+lemma = "MeasurementSanityCheck"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 18, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L18"
+
+[[variant.claim]]
+lemma = "can_reach_VCA_init"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 19, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L19"
+
+[[variant.claim]]
+lemma = "can_reach_VCA_resp"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 20, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L20"
+
+[[variant.claim]]
+lemma = "can_reach_req_digest_init"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 21, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L21"
+
+[[variant.claim]]
+lemma = "can_reach_rec_digest_init"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 22, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L22"
+
+[[variant.claim]]
+lemma = "can_reach_digest_resp"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 23, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L23"
+
+[[variant.claim]]
+lemma = "can_reach_req_cert_init"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 24, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L24"
+
+[[variant.claim]]
+lemma = "can_reach_rec_cert_init"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 25, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L25"
+
+[[variant.claim]]
+lemma = "can_reach_cert_resp"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 26, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L26"
+
+[[variant.claim]]
+lemma = "can_reach_req_chall_init"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 27, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L27"
+
+[[variant.claim]]
+lemma = "can_reach_rec_chall_init"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 28, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L28"
+
+[[variant.claim]]
+lemma = "can_reach_rec_measure_init"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 29, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L29"
+
+[[variant.claim]]
+lemma = "can_reach_req_measure_init_shared"
+result = "verified"
+kind = "archived run"
+evidence = "Submission results CSV row 30, with the flags fast and Sanity."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_device_attestation.spthy.csv#L30"
+
+[[skip]]
+file = "device_attestation.spthy"
+flags = ["*"]
+reason = "Tamarin cannot parse the upstream file (line 1088 opens a comment that never closes); the corpus reads the copy device_attestation_corpus.spthy, which differs in that line only"

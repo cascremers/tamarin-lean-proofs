@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.features.auto_sources.spore.AS_Concrete_RPC.Session_key_honest_setup
-
-theorem TamarinProofs.Distribution.examples.features.auto_sources.spore.AS_Concrete_RPC.Session_key_honest_setup.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BanConcreteAndrewSecureRPC.deep _root_.BanConcreteAndrewSecureRPC.Session_key_honest_setup.deep :=
-  _root_.BanConcreteAndrewSecureRPC.Session_key_honest_setup.holds

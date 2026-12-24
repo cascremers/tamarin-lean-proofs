@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.ManualVariantActionAlignmentPROPAGATIONProofs
-
-theorem TamarinProofs.Distribution.examples.regression.trace.manual_variant_action_alignment_PROPAGATION.late.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ManualVariantActionAlignment_PROPAGATION.deep _root_.ManualVariantActionAlignment_PROPAGATION.late.deep :=
-  _root_.ManualVariantActionAlignment_PROPAGATION.late.holds

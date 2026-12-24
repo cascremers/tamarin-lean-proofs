@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.CorpusLarge.Tls13Draft21.SessionKeyAgreementProofs
-
-theorem TamarinProofs.Large.tls13_draft21.proofs.session_key_agreement.matching_rms_posths.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TLS_13_lemmas.deep _root_.TLS_13_lemmas.matching_rms_posths.deep :=
-  _root_.TLS_13_lemmas.matching_rms_posths.holds

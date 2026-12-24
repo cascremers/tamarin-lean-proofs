@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.csf17.iso_iec9798_modified.exists_session
-
-theorem TamarinProofs.Distribution.examples.csf17.iso_iec9798_modified.exists_session.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.ISO_IEC9798_3_3_Modified.deep _root_.ISO_IEC9798_3_3_Modified.exists_session.deep :=
-  _root_.ISO_IEC9798_3_3_Modified.exists_session.holds

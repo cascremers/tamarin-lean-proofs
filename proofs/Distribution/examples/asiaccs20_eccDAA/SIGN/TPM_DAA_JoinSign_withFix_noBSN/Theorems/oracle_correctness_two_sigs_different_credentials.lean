@@ -1,0 +1,10 @@
+import Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.Replay.oracle_correctness_two_sigs_different_credentials
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `TPM_DAA_JoinSign_withFix_NoBSN.oracle_correctness_two_sigs_different_credentials` of `examples/asiaccs20-eccDAA/SIGN/TPM_DAA_JoinSign_withFix_noBSN.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.oracle_correctness_two_sigs_different_credentials.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinSign_withFix_NoBSN.deep _root_.TPM_DAA_JoinSign_withFix_NoBSN.oracle_correctness_two_sigs_different_credentials.deep :=
+  TPM_DAA_JoinSign_withFix_NoBSN.Replay.proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.oracle_correctness_two_sigs_different_credentials.holds via TPM_DAA_JoinSign_withFix_NoBSN.Replay.proof

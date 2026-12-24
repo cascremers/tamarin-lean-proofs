@@ -1,0 +1,7 @@
+import External.usenix23_spdm_key_exchange_auth.key_exchange_auth.Variants.Auth_Sanity_Secrecy_fast.RCertOrigin
+import External.usenix23_spdm_key_exchange_auth_unrestricted.key_exchange_auth.Variants.Auth_Sanity_Secrecy.Admissibility
+
+theorem spdm_kex_unrestricted.RCertOrigin.proof : spdm_kex_unrestricted.RCertOrigin :=
+  spdm_kex_unrestricted.of_fast spdm_kex.RCertOrigin.proof
+
+#tamarin_check_axioms spdm_kex_unrestricted.RCertOrigin.proof

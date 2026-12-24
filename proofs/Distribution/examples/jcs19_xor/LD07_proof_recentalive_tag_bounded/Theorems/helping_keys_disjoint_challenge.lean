@@ -1,0 +1,11 @@
+import Distribution.examples.jcs19_xor.LD07_proof_recentalive_tag_bounded.BeyondXorLD07RecentaliveTagBoundedProofs
+import Distribution.examples.jcs19_xor.LD07_proof_recentalive_tag_bounded.Correspondence
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `LD07_proof_recentalive_tag_bounded.helping_keys_disjoint_challenge` of `examples/jcs19-xor/LD07_proof-recentalive-tag-bounded.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.jcs19_xor.LD07_proof_recentalive_tag_bounded.helping_keys_disjoint_challenge.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.LD07_proof_recentalive_tag_bounded.deep _root_.LD07_proof_recentalive_tag_bounded.helping_keys_disjoint_challenge.deep :=
+  LD07_proof_recentalive_tag_bounded.helping_keys_disjoint_challenge.semantics_iff.2 LD07_proof_recentalive_tag_bounded.helping_keys_disjoint_challenge_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.jcs19_xor.LD07_proof_recentalive_tag_bounded.helping_keys_disjoint_challenge.holds via LD07_proof_recentalive_tag_bounded.helping_keys_disjoint_challenge_proof

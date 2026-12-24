@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.AletheaDVotHEShHhRuleBasedProofs
-
-theorem TamarinProofs.Distribution.examples.thesis_LaraSchmid_evoting.chapter5_HumanErrors.aletheaD_vot_HE_ShHh_ruleBased.ballotsFromVoters_HE.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.aletheaD_vot_HE_ShHh_ruleBased.deep _root_.aletheaD_vot_HE_ShHh_ruleBased.ballotsFromVoters_HE.deep :=
-  _root_.aletheaD_vot_HE_ShHh_ruleBased.ballotsFromVoters_HE.holds

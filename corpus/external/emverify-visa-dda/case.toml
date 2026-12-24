@@ -1,0 +1,86 @@
+# See ../../README.md for the case descriptor fields.
+title = "EMVerify: Visa contactless, DDA, low value, with fix (IEEE S&P 2021)"
+
+[source]
+url = "https://github.com/EMVrace/EMVerify/blob/592200990f6738f41c540f9c619e11e932b0c6d5/models-n-proofs/contactless/Visa_DDA_Low_Fix.spthy"
+licence = "none stated"
+
+[[file]]
+path = "Visa_DDA_Low_Fix.spthy"
+sha256 = "1fa04b1f962a72599346080a752f8ba9f22638e60436eed51b72b705627e8fdb"
+module = "External.emverify_visa_dda.Visa_DDA_Low_Fix.Theory"
+
+[file.paper]
+reference = "David A. Basin, Ralf Sasse, Jorge Toro-Pozo: \"The EMV Standard: Break, Fix, Verify\", IEEE S&P 2021"
+url = "https://doi.org/10.1109/SP40001.2021.00037"
+notes = "The sibling .proof file contains a Tamarin summary for the matching Visa DDA low-value fixed configuration."
+
+[[file.claim]]
+lemma = "executable"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, exists-trace."
+url = "https://github.com/EMVrace/EMVerify/blob/592200990f6738f41c540f9c619e11e932b0c6d5/models-n-proofs/contactless/Visa_DDA_Low_Fix.proof#L28988"
+
+[[file.claim]]
+lemma = "bank_accepts"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/EMVrace/EMVerify/blob/592200990f6738f41c540f9c619e11e932b0c6d5/models-n-proofs/contactless/Visa_DDA_Low_Fix.proof#L28989"
+
+[[file.claim]]
+lemma = "auth_to_terminal_minimal"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/EMVrace/EMVerify/blob/592200990f6738f41c540f9c619e11e932b0c6d5/models-n-proofs/contactless/Visa_DDA_Low_Fix.proof#L28990"
+
+[[file.claim]]
+lemma = "auth_to_terminal"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/EMVrace/EMVerify/blob/592200990f6738f41c540f9c619e11e932b0c6d5/models-n-proofs/contactless/Visa_DDA_Low_Fix.proof#L28991"
+
+[[file.claim]]
+lemma = "auth_to_bank_minimal"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/EMVrace/EMVerify/blob/592200990f6738f41c540f9c619e11e932b0c6d5/models-n-proofs/contactless/Visa_DDA_Low_Fix.proof#L28992"
+
+[[file.claim]]
+lemma = "auth_to_bank"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/EMVrace/EMVerify/blob/592200990f6738f41c540f9c619e11e932b0c6d5/models-n-proofs/contactless/Visa_DDA_Low_Fix.proof#L28993"
+
+[[file.claim]]
+lemma = "secrecy_MK"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/EMVrace/EMVerify/blob/592200990f6738f41c540f9c619e11e932b0c6d5/models-n-proofs/contactless/Visa_DDA_Low_Fix.proof#L28994"
+
+[[file.claim]]
+lemma = "secrecy_privkCard"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/EMVrace/EMVerify/blob/592200990f6738f41c540f9c619e11e932b0c6d5/models-n-proofs/contactless/Visa_DDA_Low_Fix.proof#L28995"
+
+[[file.claim]]
+lemma = "secrecy_PIN"
+result = "verified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/EMVrace/EMVerify/blob/592200990f6738f41c540f9c619e11e932b0c6d5/models-n-proofs/contactless/Visa_DDA_Low_Fix.proof#L28996"
+
+[[file.claim]]
+lemma = "secrecy_PAN"
+result = "falsified"
+kind = "published run summary"
+evidence = "Tamarin summary, all-traces."
+url = "https://github.com/EMVrace/EMVerify/blob/592200990f6738f41c540f9c619e11e932b0c6d5/models-n-proofs/contactless/Visa_DDA_Low_Fix.proof#L28997"

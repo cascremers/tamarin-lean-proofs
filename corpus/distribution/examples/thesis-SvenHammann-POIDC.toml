@@ -1,0 +1,31 @@
+[[file]]
+path = "thesis-SvenHammann-POIDC/proofs/PROOF_OIDC_CodeFlow_no_ClientSecret.spthy"
+module = "Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_OIDC_CodeFlow_no_ClientSecret.Theory"
+
+[[file]]
+path = "thesis-SvenHammann-POIDC/proofs/PROOF_OIDC_CodeFlow_with_ClientSecret.spthy"
+module = "Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_OIDC_CodeFlow_with_ClientSecret.Theory"
+
+[[file]]
+path = "thesis-SvenHammann-POIDC/proofs/PROOF_POIDC_CMB.spthy"
+module = "Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_POIDC_CMB.Theory"
+
+[[file]]
+path = "thesis-SvenHammann-POIDC/proofs/PROOF_POIDC_H.spthy"
+module = "Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_POIDC_H.Theory"
+
+[[file]]
+path = "thesis-SvenHammann-POIDC/proofs/PROOF_POIDC_enc_A.spthy"
+module = "Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_POIDC_enc_A.Theory"
+
+[[file]]
+path = "thesis-SvenHammann-POIDC/proofs/PROOF_POIDC_enc_U.spthy"
+module = "Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_POIDC_enc_U.Theory"
+
+[[file]]
+path = "thesis-SvenHammann-POIDC/proofs/PROOF_Pairwise_POIDC_H.spthy"
+module = "Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_Pairwise_POIDC_H.Theory"
+
+[[file]]
+path = "thesis-SvenHammann-POIDC/proofs/PROOF_Pairwise_POIDC_enc_A.spthy"
+module = "Distribution.examples.thesis_SvenHammann_POIDC.proofs.PROOF_Pairwise_POIDC_enc_A.Theory"

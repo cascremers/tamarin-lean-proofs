@@ -1,0 +1,10 @@
+import Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.DaaSignNoBsnIssuerAliveProofs
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `TPM_DAA_JoinSign_withFix_NoBSN.oracle_auth_aliveness_issuer` of `examples/asiaccs20-eccDAA/SIGN/TPM_DAA_JoinSign_withFix_noBSN.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.oracle_auth_aliveness_issuer.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinSign_withFix_NoBSN.deep _root_.TPM_DAA_JoinSign_withFix_NoBSN.oracle_auth_aliveness_issuer.deep :=
+  TPM_DAA_JoinSign_withFix_NoBSN.oracle_auth_aliveness_issuer_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.asiaccs20_eccDAA.SIGN.TPM_DAA_JoinSign_withFix_noBSN.oracle_auth_aliveness_issuer.holds via TPM_DAA_JoinSign_withFix_NoBSN.oracle_auth_aliveness_issuer_proof

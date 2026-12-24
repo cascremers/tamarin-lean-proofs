@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTests.PR6SmHhProofs
-
-theorem TamarinProofs.Distribution.examples.csf20_disputeResolution.PR6_SmHh.TimelyP.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.PR6_SmHh.deep _root_.PR6_SmHh.TimelyP.deep :=
-  _root_.PR6_SmHh.TimelyP.holds

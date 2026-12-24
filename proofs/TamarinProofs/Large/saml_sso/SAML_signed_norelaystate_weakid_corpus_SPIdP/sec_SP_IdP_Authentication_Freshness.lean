@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.CorpusLarge.SamlSso.sec_SP_IdP_Authentication_Freshness
-
-theorem TamarinProofs.Large.saml_sso.SAML_signed_norelaystate_weakid_corpus_SPIdP.sec_SP_IdP_Authentication_Freshness.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SAML_signed_norelaystate_weakid_SPIdP.deep _root_.SAML_signed_norelaystate_weakid_SPIdP.sec_SP_IdP_Authentication_Freshness.deep :=
-  _root_.SAML_signed_norelaystate_weakid_SPIdP.sec_SP_IdP_Authentication_Freshness.holds

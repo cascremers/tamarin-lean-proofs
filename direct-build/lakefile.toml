@@ -1,0 +1,59 @@
+name = "tamarin-direct-studies"
+version = "0.1.0"
+defaultTargets = ["DirectExamples"]
+
+[[require]]
+name = "tamarin"
+path = "../.method/tamarin"
+
+# Only follow the compatibility imports reached by the selected proofs.
+# The package containing the DyLean model is deliberately absent.
+[[lean_lib]]
+name = "TamarinDyLean"
+srcDir = "../.method/tamarindylean"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "SemanticStudies"
+srcDir = "../proofs"
+roots = ["Distribution", "External"]
+globs = ["Distribution.+", "External.+"]
+
+# Only the four examples build by default. Targets.lean selects the full subset.
+[[lean_lib]]
+name = "DirectExamples"
+srcDir = "../proofs"
+globs = [
+  "Distribution.examples.regression.trace.issue326.Theorems.+",
+  "External.looping_signal.Signal.Theorems.Auto_OuterLoopStep",
+  "External.looping_signal_revealing.SignalRevealing.Theorems.Auto_OuterLoopStep",
+]
+
+# BEGIN embedded sources (python3 proof_inputs.py --write)
+[[lean_lib]]
+name = "ProofReuse_Commands"
+srcDir = "../proofs"
+roots = ["ProofReuse.Commands"]
+
+[[lean_lib]]
+name = "ProofReuse_POIDC_PrivateEncryption"
+srcDir = "../proofs"
+roots = ["ProofReuse.POIDC.PrivateEncryption"]
+
+[[input_dir]]
+name = "ProofReuse_POIDC_PrivateLogin_input1"
+path = "../proofs/Distribution/Shared/POIDC/PrivateLogin"
+text = true
+filter = { fileName = ["Evidence.lean", "Invariant.lean", "Sessions.lean", "Signatures.lean", "Verification.lean"] }
+
+[[input_file]]
+name = "ProofReuse_POIDC_PrivateLogin_input2"
+path = "../proofs/Distribution/examples/asiaccs20_POIDC/POIDC/Proofs.lean"
+text = true
+
+[[lean_lib]]
+name = "ProofReuse_POIDC_PrivateLogin"
+srcDir = "../proofs"
+roots = ["ProofReuse.POIDC.PrivateLogin"]
+needs = ["ProofReuse_POIDC_PrivateLogin_input1", "ProofReuse_POIDC_PrivateLogin_input2"]
+# END embedded sources

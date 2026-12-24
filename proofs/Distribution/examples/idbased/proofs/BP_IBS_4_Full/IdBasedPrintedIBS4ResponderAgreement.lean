@@ -1,0 +1,4 @@
+import Distribution.examples.idbased.proofs.BP_IBS_4_Full.IdBasedPrintedIBS4SessionAgreement
+
+run_cmd IdBasedProofCommands.check "IdBasedIBS4ResponseShare.lean" IBSProofInputs.ibs4ResponseShare
+run_cmd IdBasedProofCommands.check "IdBasedIBS4ResponderAgreement.lean" IBSProofInputs.ibs4ResponderAgreement

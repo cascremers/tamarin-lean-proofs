@@ -1,0 +1,8 @@
+import External.usenix23_spdm_preshared_pk_auth.preshared_pk_auth.Variants.Auth_Sanity.resp_authentication_before_finish
+import External.usenix23_spdm_preshared_pk_fs.preshared_pk_fs.Variants.Auth_Sanity_fs_oracle.Unrestricted
+
+theorem spdm_pk_fs.resp_authentication_before_finish.proof : spdm_pk_fs.resp_authentication_before_finish := by
+  intro tr adm
+  exact spdm_pk_auth.resp_authentication_before_finish.proof tr (spdm_pk_fs.unrestricted adm)
+
+#tamarin_check_axioms spdm_pk_fs.resp_authentication_before_finish.proof

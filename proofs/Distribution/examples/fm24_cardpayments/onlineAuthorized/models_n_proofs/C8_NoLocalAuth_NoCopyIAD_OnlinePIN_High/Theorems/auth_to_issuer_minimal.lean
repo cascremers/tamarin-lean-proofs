@@ -1,0 +1,10 @@
+import Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_NoLocalAuth_NoCopyIAD_OnlinePIN_High.CardOnlineC8NoLocalAuthNoCopyIADOnlinePINHighAttackProofs
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `C8_NoLocalAuth_NoCopyIAD_OnlinePIN_High.auth_to_issuer_minimal` of `examples/fm24-cardpayments/onlineAuthorized/models-n-proofs/C8_NoLocalAuth_NoCopyIAD_OnlinePIN_High.spthy` does not hold in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_NoLocalAuth_NoCopyIAD_OnlinePIN_High.auth_to_issuer_minimal.fails :
+    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.C8_NoLocalAuth_NoCopyIAD_OnlinePIN_High.deep _root_.C8_NoLocalAuth_NoCopyIAD_OnlinePIN_High.auth_to_issuer_minimal.deep :=
+  C8_NoLocalAuth_NoCopyIAD_OnlinePIN_High.Replay.auth_to_issuer_minimal_refutation
+#semantics_holds_axioms TamarinProofs.Distribution.examples.fm24_cardpayments.onlineAuthorized.models_n_proofs.C8_NoLocalAuth_NoCopyIAD_OnlinePIN_High.auth_to_issuer_minimal.fails via C8_NoLocalAuth_NoCopyIAD_OnlinePIN_High.Replay.auth_to_issuer_minimal_refutation

@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.BluetoothBleSecJWSecPEioAttackProofs
-
-theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.ble_SecJWSecPEio.secJW_secPEio_weaksecret_init.fails :
-    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothLowEnergyPairing_SecJWSecPEio.deep _root_.BluetoothLowEnergyPairing_SecJWSecPEio.secJW_secPEio_weaksecret_init.deep :=
-  _root_.BluetoothLowEnergyPairing_SecJWSecPEio.secJW_secPEio_weaksecret_init.fails

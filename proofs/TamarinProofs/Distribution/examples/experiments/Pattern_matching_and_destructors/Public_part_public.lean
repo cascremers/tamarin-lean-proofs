@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.experiments.Pattern_matching_and_destructors.Public_part_public
-
-theorem TamarinProofs.Distribution.examples.experiments.Pattern_matching_and_destructors.Public_part_public.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Pattern_matching_and_Destructors.deep _root_.Pattern_matching_and_Destructors.Public_part_public.deep :=
-  _root_.Pattern_matching_and_Destructors.Public_part_public.holds

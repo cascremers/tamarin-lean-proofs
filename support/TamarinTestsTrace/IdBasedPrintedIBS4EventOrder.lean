@@ -1,9 +1,0 @@
-import TamarinTestsTrace.IdBasedPrintedIBS4ResponderAgreement
-import TamarinDyLean.ProtocolProofs.LinearStages
-import TamarinDyLean.ProtocolProofs.TracePrefix
-
-run_cmd IdBasedProofCommands.check "IdBasedIBS4Exponent.lean" IBSProofInputs.ibs4Exponent
-run_cmd IdBasedProofCommands.check "IdBasedIBS4ExponentFlow.lean" IBSProofInputs.ibs4ExponentFlow
-run_cmd IdBasedProofCommands.check "IdBasedIBS4KeyIndices.lean" IBSProofInputs.ibs4KeyIndices
-run_cmd IdBasedProofCommands.check "IdBasedIBS4CommitUniqueness.lean" IBSProofInputs.ibs4CommitUniqueness
-run_cmd IdBasedProofCommands.check "IdBasedIBS4EventOrder.lean" IBSProofInputs.ibs4EventOrder

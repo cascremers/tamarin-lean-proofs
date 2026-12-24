@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.DaaQuoteNoBsnTwoDifferentCredentialsProofs
-
-theorem TamarinProofs.Distribution.examples.asiaccs20_eccDAA.QUOTE.TPM_DAA_JoinQuotePCR_with_fix_noBSN.oracle_correctness_two_pcr_quotes_different_credentials.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.TPM_DAA_JoinQuote_with_fix_noBSN.deep _root_.TPM_DAA_JoinQuote_with_fix_noBSN.oracle_correctness_two_pcr_quotes_different_credentials.deep :=
-  _root_.TPM_DAA_JoinQuote_with_fix_noBSN.oracle_correctness_two_pcr_quotes_different_credentials.holds

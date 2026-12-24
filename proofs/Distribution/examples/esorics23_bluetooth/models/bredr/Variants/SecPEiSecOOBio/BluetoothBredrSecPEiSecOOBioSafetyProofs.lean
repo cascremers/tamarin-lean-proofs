@@ -1,0 +1,45 @@
+import Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEiSecOOBio.Theory
+import Distribution.examples.esorics23_bluetooth.models.Shared.BluetoothSafetyProofs
+
+namespace BluetoothClassicPairing_SecPEiSecOOBio
+
+/-- Each rule producing one of these names requires another name in the list. -/
+private def missing : List String :=
+  [ "InitiatorFinishedSecPairing",
+    "ResponderFinishedSecPairing",
+    "InitEndedDHKeyCheck",
+    "RespEndedDHKeyCheck",
+    "InitSendDHKeyCheck",
+    "RespEndedStep2",
+    "InitEndedStep2",
+    "RespDoneSecOOBexchange",
+    "InitSecPESendRandom2",
+    "RespWaitOOBOutput",
+    "RespWaitOOBInput",
+    "InitOOBchannel",
+    "InitSecPESendConfirm2",
+    "InitSecPEEndPart1",
+    "InitSecPESendRandom1",
+    "InitSecPESendConfirm1",
+    "InitUserProceed",
+    "RespTriggerUserInteraction" ]
+
+private theorem closedMissing : Bluetooth.Functionality.closed deep missing = true := by
+  decide +kernel
+
+theorem secPEi_secOOBio_auth_init_proof : secPEi_secOOBio_auth_init :=
+  Bluetooth.Safety.of_closed deep missing closedMissing secPEi_secOOBio_auth_init.deep rfl (by decide +kernel)
+
+theorem secPEi_secOOBio_auth_resp_proof : secPEi_secOOBio_auth_resp :=
+  Bluetooth.Safety.of_closed deep missing closedMissing secPEi_secOOBio_auth_resp.deep rfl (by decide +kernel)
+
+theorem secPEi_secOOBio_weaksecret_init_proof : secPEi_secOOBio_weaksecret_init :=
+  Bluetooth.Safety.of_closed deep missing closedMissing secPEi_secOOBio_weaksecret_init.deep rfl (by decide +kernel)
+
+theorem secPEi_secOOBio_weaksecret_resp_proof : secPEi_secOOBio_weaksecret_resp :=
+  Bluetooth.Safety.of_closed deep missing closedMissing secPEi_secOOBio_weaksecret_resp.deep rfl (by decide +kernel)
+
+theorem secPEi_secOOBio_double_impersonation_proof : secPEi_secOOBio_double_impersonation :=
+  Bluetooth.Safety.of_closed deep missing closedMissing secPEi_secOOBio_double_impersonation.deep rfl (by decide +kernel)
+
+end BluetoothClassicPairing_SecPEiSecOOBio

@@ -1,0 +1,534 @@
+# See ../../README.md for the case descriptor fields.
+title = "Marmot (MLS over Nostr), distributed convergence; no cryptography, only pairs and constants"
+
+[source]
+url = "https://github.com/marmot-protocol/mdk/blob/348cc95534c27c95f1cccea679652b2c2d8aebb1/formal/tamarin/distributed_convergence_v0.spthy"
+licence = "MIT"
+
+[[file]]
+path = "distributed_convergence_v0.spthy"
+sha256 = "485e3e97a68c4b7d56eb19c0ef4b448bec505eedcaeb1e2b2dec543d64bc58c3"
+module = "External.marmot.distributed_convergence_v0.Theory"
+
+[file.paper]
+reference = "mdk (Marmot Development Kit), formal/tamarin, by marmot-protocol; no publication found"
+url = "https://github.com/marmot-protocol/mdk/tree/348cc95534c27c95f1cccea679652b2c2d8aebb1/formal/tamarin"
+notes = "The upstream CI job ran the Tamarin proof step successfully. Its verifier requires a verdict for every declared lemma and fails if any result is unverified. The model in that job has the corpus SHA-256. [Supporting source](https://github.com/marmot-protocol/mdk/blob/7b35a52118dcadbd31ffecbe9f5afb9f33858e73/formal/tamarin/prove_tamarin.py#L104-L132). Reference: not found. Verdicts come from the upstream CI run, not a paper; dblp has no paper on the Marmot protocol."
+
+[[file.claim]]
+lemma = "same_input_set_converges"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "selected_branches_are_eligible"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "selected_branches_require_loaded_policy"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "applied_branch_requires_prior_selection"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "accepted_app_output_requires_applied_branch"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "losing_app_invalidation_requires_applied_different_branch"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "invalidated_apps_are_never_application_visible"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "app_invalidation_disposition_requires_invalidation"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "invalidated_dispositions_are_never_application_visible"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "accepted_app_output_once_per_client_app"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "app_invalidation_disposition_once_per_app"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "released_delayed_input_requires_prior_delay"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "delivery_pending_input_requires_delivery_observation"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "delivery_pending_input_is_deduplicated"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "duplicate_delivery_requires_prior_pending_input"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "delivery_reordered_clients_select_same_branch"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "delivery_selection_requires_normalized_pending_inputs"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "delivery_losing_app_never_application_visible"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "welcome_acceptance_requires_matching_commit_context"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "commit_after_welcome_requires_prior_welcome"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "welcome_replayed_commit_does_not_select_branch"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "welcome_replayed_commit_does_not_detect_fork"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "fork_detection_requires_prior_local_commit"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "accepted_proposal_requires_applied_consuming_branch"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "deferred_proposal_requires_applied_different_branch"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "dropped_proposal_requires_applied_ineligible_branch"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "dropped_proposals_are_never_accepted"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "effective_depth_selection_requires_score_order"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "quorum_tie_selection_requires_quorum_and_bound"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "witness_score_selection_requires_score_order"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "priority_tie_selection_requires_preceding_equality_and_lower_priority"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "committer_tie_selection_requires_preceding_equality_and_lower_committer"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "digest_tie_selection_requires_lower_digest"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "retained_anchor_replay_requires_available_anchor_and_policy"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "missing_retained_anchor_requires_missing_snapshot_and_policy"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "missing_retained_anchor_does_not_apply"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "beyond_anchor_invalidation_requires_source_before_anchor"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "beyond_anchor_invalidated_commits_are_never_selected"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "beyond_anchor_invalidated_commits_are_never_applied"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "stale_rewind_is_derived_from_anchor_and_distance"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "stale_branches_are_never_selected"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "opponent_ineligible_selection_requires_stale_opponent"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "queued_outbound_requires_syncing"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "released_queued_outbound_requires_prior_queue"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "syncing_outbound_is_never_published_directly"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "settled_publish_requires_lifecycle_stable_state"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "three_branch_selection_requires_dominance"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "late_withheld_rejection_requires_publish_after_anchor_and_stale"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "generated_bounded_case_selection_matches_expected_reason"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "no_conflicting_better_for_same_run"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "quorum_override_executable"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "raw_depth_lead_executable"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "witness_score_tie_executable"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "digest_tie_executable"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "stale_rewind_executable"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "outbound_queue_release_executable"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "outbound_settled_publish_executable"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "three_branch_permutation_executable"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "withheld_published_after_anchor_executable"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "retained_anchor_within_horizon_executable"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "missing_retained_anchor_executable"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "beyond_anchor_invalidated_executable"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "commit_application_app_output_executable"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "welcome_before_commit_handoff_executable"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "own_commit_fork_handoff_executable"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "proposal_canonical_consumption_executable"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "delivery_order_robustness_executable"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "generated_quorum_override_executable"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "generated_quorum_capped_by_depth_executable"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "generated_depth_priority_executable"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "generated_witness_priority_executable"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "generated_priority_tie_executable"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "generated_committer_tie_executable"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"
+
+[[file.claim]]
+lemma = "generated_digest_priority_executable"
+result = "verified"
+kind = "complete CI run"
+evidence = "Upstream CI passed the complete 74-lemma verification gate."
+url = "https://github.com/marmot-protocol/mdk/actions/runs/47169350550/job/144478725738"

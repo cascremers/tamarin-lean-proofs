@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.CorpusLarge.Usenix23SpdmKeyExchangeAuthUnrestricted.can_reach_encap_ack_init
-
-theorem TamarinProofs.Large.usenix23_spdm_key_exchange_auth_unrestricted.key_exchange_auth_Auth_Sanity_Secrecy.can_reach_encap_ack_init.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.spdm_kex_unrestricted.deep _root_.spdm_kex_unrestricted.can_reach_encap_ack_init.deep :=
-  _root_.spdm_kex_unrestricted.can_reach_encap_ack_init.holds

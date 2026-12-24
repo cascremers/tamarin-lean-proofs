@@ -1,0 +1,200 @@
+# Settings for examples/sp14/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[file]]
+path = "sp14/Joux.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt, Ralf Sasse, Cas Cremers, David A. Basin: \"Automated Verification of Group Key Agreement Protocols\". IEEE Symposium on Security and Privacy (S&P) 2014"
+url = "https://doi.org/10.1109/SP.2014.19"
+notes = "Table I (PDF page 15) gives one result per protocol and adversary model; rows were matched to files by protocol name and the model named in the file header, and for -D configurations by the #ifdef blocks and the runs in examples/sp14/run.sh. The group-protocol rows (STR, STR with signatures, Group-Joux, GDH: proof) concern the secrecy lemmas key_secret, key_secrecy_with_corruption and key_secrecy, which are not in the lemma list; the listed key_reachable_* and create_*_participants executability lemmas, and the session_key_establish/key_agreement_reachable lemmas, have no reported result. The tripartite and identity-based rows repeat Table 3.3 of Schmidt's PhD thesis (ETH Zurich 2012)."
+
+[[file.claim]]
+lemma = "Session_Key_Secrecy_PFS"
+result = "verified"
+kind = "published run summary"
+evidence = "Table I (Overview of case studies) reports \"SIGJOUX, PFS: proof\"; the file models signed Joux with PFS and this is its secrecy lemma."
+url = "https://www.ieee-security.org/TC/SP2014/papers/AutomatedVerificationofGroupKeyAgreementProtocols.pdf#page=15"
+
+[[file]]
+path = "sp14/Joux_EphkRev.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt, Ralf Sasse, Cas Cremers, David A. Basin: \"Automated Verification of Group Key Agreement Protocols\". IEEE Symposium on Security and Privacy (S&P) 2014"
+url = "https://doi.org/10.1109/SP.2014.19"
+notes = "Table I (PDF page 15) gives one result per protocol and adversary model; rows were matched to files by protocol name and the model named in the file header, and for -D configurations by the #ifdef blocks and the runs in examples/sp14/run.sh. The group-protocol rows (STR, STR with signatures, Group-Joux, GDH: proof) concern the secrecy lemmas key_secret, key_secrecy_with_corruption and key_secrecy, which are not in the lemma list; the listed key_reachable_* and create_*_participants executability lemmas, and the session_key_establish/key_agreement_reachable lemmas, have no reported result. The tripartite and identity-based rows repeat Table 3.3 of Schmidt's PhD thesis (ETH Zurich 2012)."
+
+[[file.claim]]
+lemma = "Session_Key_Secrecy_PFS"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table I (Overview of case studies) reports \"SIGJOUX, PFS, eph-reveal: attack\"; the file adds ephemeral key reveals to the PFS model."
+url = "https://www.ieee-security.org/TC/SP2014/papers/AutomatedVerificationofGroupKeyAgreementProtocols.pdf#page=15"
+
+[[file]]
+path = "sp14/Scott.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt, Ralf Sasse, Cas Cremers, David A. Basin: \"Automated Verification of Group Key Agreement Protocols\". IEEE Symposium on Security and Privacy (S&P) 2014"
+url = "https://doi.org/10.1109/SP.2014.19"
+notes = "Table I (PDF page 15) gives one result per protocol and adversary model; rows were matched to files by protocol name and the model named in the file header, and for -D configurations by the #ifdef blocks and the runs in examples/sp14/run.sh. The group-protocol rows (STR, STR with signatures, Group-Joux, GDH: proof) concern the secrecy lemmas key_secret, key_secrecy_with_corruption and key_secrecy, which are not in the lemma list; the listed key_reachable_* and create_*_participants executability lemmas, and the session_key_establish/key_agreement_reachable lemmas, have no reported result. The tripartite and identity-based rows repeat Table 3.3 of Schmidt's PhD thesis (ETH Zurich 2012)."
+
+[[file.claim]]
+lemma = "key_secrecy"
+result = "verified"
+kind = "published run summary"
+evidence = "Table I (Overview of case studies) reports \"Scott, wPFS: proof\"; the file has no ephemeral key reveals and this is its secrecy lemma."
+url = "https://www.ieee-security.org/TC/SP2014/papers/AutomatedVerificationofGroupKeyAgreementProtocols.pdf#page=15"
+
+[[file]]
+path = "sp14/Scott_EphkRev.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt, Ralf Sasse, Cas Cremers, David A. Basin: \"Automated Verification of Group Key Agreement Protocols\". IEEE Symposium on Security and Privacy (S&P) 2014"
+url = "https://doi.org/10.1109/SP.2014.19"
+notes = "Table I (PDF page 15) gives one result per protocol and adversary model; rows were matched to files by protocol name and the model named in the file header, and for -D configurations by the #ifdef blocks and the runs in examples/sp14/run.sh. The group-protocol rows (STR, STR with signatures, Group-Joux, GDH: proof) concern the secrecy lemmas key_secret, key_secrecy_with_corruption and key_secrecy, which are not in the lemma list; the listed key_reachable_* and create_*_participants executability lemmas, and the session_key_establish/key_agreement_reachable lemmas, have no reported result. The tripartite and identity-based rows repeat Table 3.3 of Schmidt's PhD thesis (ETH Zurich 2012)."
+
+[[file.claim]]
+lemma = "key_secrecy"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table I (Overview of case studies) reports \"Scott, wPFS, eph-reveal: attack\"; the file adds ephemeral key reveals."
+url = "https://www.ieee-security.org/TC/SP2014/papers/AutomatedVerificationofGroupKeyAgreementProtocols.pdf#page=15"
+
+[[file]]
+path = "sp14/TAK1.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt, Ralf Sasse, Cas Cremers, David A. Basin: \"Automated Verification of Group Key Agreement Protocols\". IEEE Symposium on Security and Privacy (S&P) 2014"
+url = "https://doi.org/10.1109/SP.2014.19"
+notes = "Table I (PDF page 15) gives one result per protocol and adversary model; rows were matched to files by protocol name and the model named in the file header, and for -D configurations by the #ifdef blocks and the runs in examples/sp14/run.sh. The group-protocol rows (STR, STR with signatures, Group-Joux, GDH: proof) concern the secrecy lemmas key_secret, key_secrecy_with_corruption and key_secrecy, which are not in the lemma list; the listed key_reachable_* and create_*_participants executability lemmas, and the session_key_establish/key_agreement_reachable lemmas, have no reported result. The tripartite and identity-based rows repeat Table 3.3 of Schmidt's PhD thesis (ETH Zurich 2012)."
+
+[[file.claim]]
+lemma = "Session_Key_Secrecy"
+result = "verified"
+kind = "published run summary"
+evidence = "Table I (Overview of case studies) reports \"TAK1, weakened eCK-like: proof\"; this file has the weakened property."
+url = "https://www.ieee-security.org/TC/SP2014/papers/AutomatedVerificationofGroupKeyAgreementProtocols.pdf#page=15"
+
+[[file]]
+path = "sp14/TAK1_eCK_like.spthy"
+
+[file.paper]
+reference = "Benedikt Schmidt, Ralf Sasse, Cas Cremers, David A. Basin: \"Automated Verification of Group Key Agreement Protocols\". IEEE Symposium on Security and Privacy (S&P) 2014"
+url = "https://doi.org/10.1109/SP.2014.19"
+notes = "Table I (PDF page 15) gives one result per protocol and adversary model; rows were matched to files by protocol name and the model named in the file header, and for -D configurations by the #ifdef blocks and the runs in examples/sp14/run.sh. The group-protocol rows (STR, STR with signatures, Group-Joux, GDH: proof) concern the secrecy lemmas key_secret, key_secrecy_with_corruption and key_secrecy, which are not in the lemma list; the listed key_reachable_* and create_*_participants executability lemmas, and the session_key_establish/key_agreement_reachable lemmas, have no reported result. The tripartite and identity-based rows repeat Table 3.3 of Schmidt's PhD thesis (ETH Zurich 2012)."
+
+[[file.claim]]
+lemma = "Session_Key_Secrecy"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table I (Overview of case studies) reports \"TAK1, eCK-like: attack\"; this file has the eCK-like property."
+url = "https://www.ieee-security.org/TC/SP2014/papers/AutomatedVerificationofGroupKeyAgreementProtocols.pdf#page=15"
+
+[[variant]]
+file = "sp14/Chen_Kudla.spthy"
+flags = ["attack", "executable", "secure"]
+lemma_only = true
+module = "Distribution.examples.sp14.Chen_Kudla.Variants.attack_executable_secure.Theory"
+
+[variant.paper]
+reference = "Benedikt Schmidt, Ralf Sasse, Cas Cremers, David A. Basin: \"Automated Verification of Group Key Agreement Protocols\". IEEE Symposium on Security and Privacy (S&P) 2014"
+url = "https://doi.org/10.1109/SP.2014.19"
+notes = "Table I (PDF page 15) gives one result per protocol and adversary model; rows were matched to files by protocol name and the model named in the file header, and for -D configurations by the #ifdef blocks and the runs in examples/sp14/run.sh. The group-protocol rows (STR, STR with signatures, Group-Joux, GDH: proof) concern the secrecy lemmas key_secret, key_secrecy_with_corruption and key_secrecy, which are not in the lemma list; the listed key_reachable_* and create_*_participants executability lemmas, and the session_key_establish/key_agreement_reachable lemmas, have no reported result. The tripartite and identity-based rows repeat Table 3.3 of Schmidt's PhD thesis (ETH Zurich 2012)."
+
+[[variant.claim]]
+lemma = "key_secrecy_ephemeral_no_WPFS"
+result = "verified"
+kind = "published run summary"
+evidence = "Table I (Overview of case studies) reports \"Chen-Kudla, eCK-like: proof\"; this lemma is the one enabled by -Dsecure (run.sh run \"Chen_Kudla1\"), and the flags only switch lemmas on."
+url = "https://www.ieee-security.org/TC/SP2014/papers/AutomatedVerificationofGroupKeyAgreementProtocols.pdf#page=15"
+
+[[variant.claim]]
+lemma = "key_secrecy_eCK_like"
+result = "falsified"
+kind = "published run summary"
+evidence = "Table I (Overview of case studies) reports \"Chen-Kudla, eCK: attack\"; this lemma is the one enabled by -Dattack (run.sh run \"Chen_Kudla2\"), and the file comments \"For this property, there is an attack where both ephemeral keys are revealed\"."
+url = "https://www.ieee-security.org/TC/SP2014/papers/AutomatedVerificationofGroupKeyAgreementProtocols.pdf#page=15"
+
+[[variant]]
+file = "sp14/GDH.spthy"
+flags = ["executable2", "executable3", "executable4", "executable5", "secure"]
+lemma_only = true
+module = "Distribution.examples.sp14.GDH.Variants.executable2_executable3_executable4_executable5_secure.Theory"
+
+[[variant]]
+file = "sp14/Joux.spthy"
+flags = ["executable"]
+lemma_only = true
+
+[[variant]]
+file = "sp14/Joux_EphkRev.spthy"
+flags = ["executable"]
+lemma_only = true
+
+[[variant]]
+file = "sp14/RYY.spthy"
+flags = ["attack", "executable", "secure"]
+lemma_only = true
+module = "Distribution.examples.sp14.RYY.Variants.attack_executable_secure.Theory"
+
+[variant.paper]
+reference = "Benedikt Schmidt, Ralf Sasse, Cas Cremers, David A. Basin: \"Automated Verification of Group Key Agreement Protocols\". IEEE Symposium on Security and Privacy (S&P) 2014"
+url = "https://doi.org/10.1109/SP.2014.19"
+notes = "Table I (PDF page 15) gives one result per protocol and adversary model; rows were matched to files by protocol name and the model named in the file header, and for -D configurations by the #ifdef blocks and the runs in examples/sp14/run.sh. The group-protocol rows (STR, STR with signatures, Group-Joux, GDH: proof) concern the secrecy lemmas key_secret, key_secrecy_with_corruption and key_secrecy, which are not in the lemma list; the listed key_reachable_* and create_*_participants executability lemmas, and the session_key_establish/key_agreement_reachable lemmas, have no reported result. The tripartite and identity-based rows repeat Table 3.3 of Schmidt's PhD thesis (ETH Zurich 2012)."
+
+[[variant.claim]]
+lemma = "key_secrecy_WPFS"
+result = "verified"
+kind = "published run summary"
+evidence = "Table I (Overview of case studies) reports \"RYY, wPFS: proof\"; this lemma is the one enabled by -Dsecure (run.sh run \"RYY1\"), and the flags only switch lemmas on."
+url = "https://www.ieee-security.org/TC/SP2014/papers/AutomatedVerificationofGroupKeyAgreementProtocols.pdf#page=15"
+
+[[variant.claim]]
+lemma = "key_secrecy_PFS"
+result = "falsified"
+kind = "author result annotation"
+evidence = "The authors put this lemma in the file's \"#ifdef attack\" block, run as \"RYY2\" by run.sh; Table I's second RYY row (\"wPFS, eph-reveal: attack\") does not match this PFS lemma, whose model has no ephemeral key reveals."
+url = "sp14/RYY.spthy#L155"
+
+[[variant]]
+file = "sp14/STR.spthy"
+flags = ["corrupt"]
+doc = "comment in the file, line 161: \"run tamarin with -Dcorrupt to include this lemma\""
+
+[[variant]]
+file = "sp14/STR.spthy"
+flags = ["executable2", "executable3", "executable4", "executable5", "secure"]
+lemma_only = true
+
+[[variant]]
+file = "sp14/STR_signed.spthy"
+flags = ["executable", "secure"]
+lemma_only = true
+
+[[variant]]
+file = "sp14/Scott.spthy"
+flags = ["executable"]
+lemma_only = true
+
+[[variant]]
+file = "sp14/Scott_EphkRev.spthy"
+flags = ["executable"]
+lemma_only = true
+namespace = "Scott_EphkRev_executable"
+
+[[variant]]
+file = "sp14/TAK1.spthy"
+flags = ["executable"]
+lemma_only = true
+
+[[variant]]
+file = "sp14/TAK1_eCK_like.spthy"
+flags = ["executable"]
+lemma_only = true
+namespace = "TAK1_eCK_like_executable"
+
+[[variant]]
+file = "sp14/group_joux.spthy"
+flags = ["executable", "generationtest"]
+lemma_only = true

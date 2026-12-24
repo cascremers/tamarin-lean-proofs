@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.CorpusLarge.SsiReference.helper_item_verification_implies_presentation
-
-theorem TamarinProofs.Large.ssi_reference.ss_theory.helper_item_verification_implies_presentation.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.helper_item_verification_implies_presentation.deep :=
-  _root_.Reference_SSI.helper_item_verification_implies_presentation.holds

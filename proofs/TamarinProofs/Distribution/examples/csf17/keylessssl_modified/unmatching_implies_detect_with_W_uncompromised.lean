@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsAlt2.Csf17KeylessDetectProofs
-
-theorem TamarinProofs.Distribution.examples.csf17.keylessssl_modified.unmatching_implies_detect_with_W_uncompromised.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Keyless_SSL_Modified.deep _root_.Keyless_SSL_Modified.unmatching_implies_detect_with_W_uncompromised.deep :=
-  _root_.Keyless_SSL_Modified.unmatching_implies_detect_with_W_uncompromised.holds

@@ -4,7 +4,19 @@ This repository contains the protocol models and Lean proofs for the Tamarin cas
 
 The upstream sources for 19 case studies specify no licence, so this repository omits their Tamarin models and the Lean files that embed them. Run [`python3 fetch_models.py`](fetch_models.py) from the repository root to retrieve all external models and generate the corresponding Lean files. To download individual studies, see [Fetch external models](#fetch-external-models).
 
-The [proof index](proofs/index.tsv) records one theorem per lemma and configuration. Paths in the index start in this directory. [How the proofs are organised](support/README.md) shows how to find the implementation behind each theorem. The [corpus guide](corpus/README.md) explains how to identify variants. [The summary](results/summary.tsv) groups current results by validation, trust and conclusion.
+The [proof index](proofs/index.tsv) records one theorem per lemma and configuration. Paths in the index start in this directory. [How the proofs are organised](proofs/README.md#how-the-proofs-are-organised) shows how to find the implementation behind each theorem. The [corpus guide](corpus/README.md) explains how to identify variants. [The summary](results/summary.tsv) groups current results by validation, trust and conclusion.
+
+For models developed in this repository, see [new-models/](new-models/), their [Lean proofs](proofs/NewModels/) and [results](results/new-models/). The optional `NewModels` target checks these studies separately from the frozen proof index.
+
+For the Diffie–Hellman version of NAXOS, start with the source model or open the [NAXOS proof directory](proofs/Distribution/examples/ake/dh/NAXOS_eCK/).
+
+| Purpose | File |
+|---|---|
+| Read the protocol and its security property | [Tamarin model](corpus/distribution/examples/ake/dh/NAXOS_eCK.spthy) |
+| Check how the model is represented in Lean | [Theory](proofs/Distribution/examples/ake/dh/NAXOS_eCK/Theory.lean) |
+| Follow the Lean argument | [Proof implementation](proofs/Distribution/examples/ake/dh/NAXOS_eCK/Proofs.lean) |
+| Relate the proof to trace semantics | [Correspondence](proofs/Distribution/examples/ake/dh/NAXOS_eCK/Correspondence.lean) |
+| Recheck the individual result | [Public theorem](proofs/Distribution/examples/ake/dh/NAXOS_eCK/Theorems/eCK_key_secrecy.lean) |
 
 ## Citing the paper
 
@@ -28,7 +40,9 @@ If you have the archive, unpack it and enter `tamarin-lean-proofs/` instead. Run
 
 ## Verify the archived files offline
 
-Run `python3 check.py` with Python 3.10 or later. This checks paths and statement hashes in the index against the frozen [statement manifest](results/statements.tsv), verifies the [replay digests](results/replay.tsv), and hashes the [archived fixtures](results/proof-fixtures.tsv) and [input files](results/fixture-sources.tsv). It works before setup using the standard library. For external models it checks every file present and reports missing files. For an absent replay input it uses the recorded model hash. To verify the model itself, fetch it as described below.
+Run `python3 check.py` with Python 3.10 or later. It checks the paths and frozen [statement hashes](results/statements.tsv) in the index, compares the default Lake targets with the index and verifies the [summary counts](results/summary.tsv). It verifies the [embedded source registrations](proofs/README.md#embedded-sources-and-incremental-builds) and follows each public theorem to its implementation and checks the names used in the axiom check. Finally it verifies the [replay digests](results/replay.tsv) and hashes the [archived fixtures](results/proof-fixtures.tsv) and [input files](results/fixture-sources.tsv).
+
+This offline check uses the standard library and runs before setup. It checks every external file present and reports missing files. For an absent replay input it uses the recorded model hash. To verify the model itself, fetch it as described below. To check a proof in Lean, follow [Recheck a result](#recheck-a-result).
 
 ## Fetch external models
 
@@ -39,9 +53,9 @@ python3 fetch_models.py --list
 python3 fetch_models.py ble-sc-pairing
 ```
 
-The [optimized iMessage PQ3 model](corpus/corpus-large/imessage-pq3-optimized/README.md) for the certificate experiment is also available through this script. It carries an MIT licence. Run `python3 fetch_models.py imessage-pq3-optimized` to retrieve it separately from the original PQ3 model.
+The [optimized iMessage PQ3 model](corpus/external/imessage-pq3-optimized/README.md) for the certificate experiment is also available through this script. It carries an MIT licence. Run `python3 fetch_models.py imessage-pq3-optimized` to retrieve it separately from the original PQ3 model.
 
-Use the directory name under `corpus/corpus-large/`. You can give several names. Before a full build, run `python3 fetch_models.py` without arguments. The tutorial below needs no external models.
+Use the directory name under `corpus/external/`. You can give several names. Before a full build, run `python3 fetch_models.py` without arguments. The tutorial below needs no external models.
 
 The [manifest](external-models.tsv) pins each download to an upstream commit. The script checks SHA-256 hashes before writing inputs and generated Lean modules. It reuses matching files and stops on a mismatch. Move any modified file aside before retrying. Run `python3 fetch_models.py --check` to verify all outputs offline. The files are ignored by Git and remain subject to the upstream terms.
 
@@ -54,10 +68,10 @@ For example, to check the `Client_auth` lemma of the tutorial theory, run
 ```sh
 ./setup.sh
 cd proofs
-lake build TamarinProofs/Distribution/examples/Tutorial/Client_auth.lean
+lake build Distribution/examples/Tutorial/Theorems/Client_auth.lean
 ```
 
-[Check the exact theorem and axioms](proofs/README.md) before relying on a result. A bare `lake build` in `proofs/` requests the entire collection. Several 5G proofs need tens of GB of RAM and can take over an hour each.
+[Check the exact theorem and axioms](proofs/README.md) before relying on a result. In `proofs/`, a bare `lake build` runs the default `TamarinProofs` target, which checks all indexed proofs. Several 5G proofs need tens of GB of RAM and can take over an hour each. The [original models](new-models/) and [test libraries](proofs/README.md#directory-guide) have separate build targets.
 
 ## Use independent checkouts
 
@@ -73,13 +87,14 @@ Rerunning `./setup.sh` verifies the existing `.method` without fetching the libr
 
 | Directory | Command | Coverage |
 |---|---|---|
-| `direct/` | `lake build` | Four examples with just Lean and the base Tamarin package |
-| `support/` | `lake build TamarinTestsAlt.ManualExampleProofs` | Historical DyLean proof |
-| `support/` | `lake build CorpusLarge.Tls13Draft21.UniquenessProofs` | Draft 21 uniqueness proofs, after fetching `tls13-draft21` |
+| `direct-build/` | `lake build` | Four examples with just Lean and the base Tamarin package |
+| `proofs/` | `lake build Distribution.manual.code.example.ManualExampleProofs` | Historical DyLean proof |
+| `proofs/` | `lake build External.tls13_draft21.proofs.uniqueness.Proofs` | Draft 21 uniqueness proofs, after fetching `tls13-draft21` |
 | `certificates/` | `lake build TamarinTests certcheck` then `.lake/build/bin/certcheck theory Artificial` | Certificate examples, JSON fixtures and a small registry, without DyLean |
-| `algebra-tests/` | `lake build` | DyLean replay with algebraic normalization |
+| `algebra-replay/` | `lake build` | DyLean replay with algebraic normalization |
+| `proofs/` | `lake build NewModels` | All [original models](new-models/), including [AES-GCM GHASH](new-models/AES-GCM-GHASH/README.md#recheck) |
 
-To check the whole direct subset, run the following in `direct/` after setup and fetching all external models. [Targets.lean](direct/Targets.lean) scans the actual imports of indexed wrappers and their implementations. It currently selects 830. Lake reads the original sources and compatibility imports in place. The build does not fetch DyLean or tamarin-algebra.
+To check the whole direct subset, run the following in `direct-build/` after setup and fetching all external models. [Targets.lean](direct-build/Targets.lean) scans the actual imports of indexed theorems and their implementations. It currently selects 830. Lake reads the original sources and compatibility imports in place. The build does not fetch DyLean or tamarin-algebra.
 
 ```sh
 lake build
@@ -87,8 +102,8 @@ lean --run Targets.lean > .lake/direct-targets
 xargs -n 100 lake build < .lake/direct-targets
 ```
 
-The [proof index](proofs/index.tsv) and [signed statement inventory](results/statements.tsv) cover 10,528 results, including 443 for [TLS 1.3 draft 21](corpus/corpus-large/tls13-draft21/README.md).
+The [proof index](proofs/index.tsv) and [signed statement inventory](results/statements.tsv) cover 10,528 results, including 443 for [TLS 1.3 draft 21](corpus/external/tls13-draft21/README.md).
 
-Only [5G EAP-TLS replay](support/CorpusLarge/Model5gEapTls/Replay.lean) retains the historical algebra import in the main study package. Both `support/` and `proofs/` therefore still fetch tamarin-algebra. Of 567 indexed proofs that originally loaded it, 562 have been checked with the import removed. The [five largest certificates](proofs/README.md#large-5g-eap-tls-certificates) still need that check. The full certificate checker is confined to the separate certificate project.
+Only [5G EAP-TLS replay](proofs/External/_5g_eap_tls/pk_ausf_source/ReplaySetup.lean) retains the historical algebra import in the main study package. The `proofs/` package therefore still fetches tamarin-algebra. Of 567 indexed proofs that originally loaded it, 562 have been checked with the import removed. The [five largest certificates](proofs/README.md#large-5g-eap-tls-certificates) still need that check. The full certificate checker is confined to the separate certificate project.
 
 Original contributions by Cas Cremers, Kevin Milner, and Théophile Wallez are under [CC BY 4.0](LICENSE). Third-party inputs retain their original terms. Consult the corresponding case descriptors and notices.

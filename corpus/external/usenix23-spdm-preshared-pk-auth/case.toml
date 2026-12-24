@@ -1,0 +1,218 @@
+# See ../../README.md for the case descriptor fields.
+title = "SPDM 1.2 key exchange with pre-shared public keys (USENIX Security 2023)"
+
+[source]
+url = "https://github.com/AnalysisSPDM/FormalModel/blob/f7da86820ab23d6e04695fac54b71e761158646e/preshared_pk_auth.spthy"
+# The accompanying LICENSE states the terms for the models distributed here.
+licence = "CC-BY-4.0"
+
+[[file]]
+path = "preshared_pk_auth.spthy"
+sha256 = "9c02b1954e3851ca3bb5cb85b5ce35805ae37420ce9509f00635b9929c84db93"
+plain = false
+
+[[variant]]
+file = "preshared_pk_auth.spthy"
+flags = ["Auth", "Sanity"]
+doc = "the published recipe (case_studies.tamjson): Auth and Sanity add only lemmas. The restricted reading with fs is the case usenix23-spdm-preshared-pk-fs, whose file is byte-identical"
+namespace = "spdm_pk_auth"
+module = "External.usenix23_spdm_preshared_pk_auth.preshared_pk_auth.Variants.Auth_Sanity.Theory"
+
+[variant.paper]
+reference = "Cas Cremers, Alexander Dax, Aurora Naska: \"Formal Analysis of SPDM: Security Protocol and Data Model version 1.2\", USENIX Security 2023"
+url = "https://www.usenix.org/conference/usenixsecurity23/presentation/cremers-spdm"
+notes = "The authors' USENIX submission archive records one result per lemma in a CSV under `TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/` at commit 99bccedf of the companion SPDM-analysis repository, which requires repository access. Its copy of the model file has the same SHA-256 as the public artifact's, unless stated otherwise. The public paper summarizes the analysis in [Table 1](https://www.usenix.org/system/files/usenixsecurity23-cremers-spdm.pdf#page=15). The published recipe is [case_studies.tamjson](https://github.com/AnalysisSPDM/FormalModel/blob/f7da86820ab23d6e04695fac54b71e761158646e/case_studies.tamjson), which lacks a comma after `\"preshared_pk_fs.spthy\"` and is therefore not valid JSON; the archive's copy has the comma. The archived CSV of this file lists the eight lemmas that only `fs` enables (secretfirst to SamePartnerPerSessionResp), so that run set fs, which adds six restrictions. Its verdicts concern the restricted model, the reading of usenix23-spdm-preshared-pk-fs, not this one. Table 1 reports Mutual Authentication 1 and Handshake Secrecy for this model without the restriction that it notes for Forward Secrecy; the claims of these two lemmas cite it."
+
+[[variant.claim]]
+lemma = "versiontypes"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Submission results CSV row 1 records verified from a run with fs, whose six restrictions this reading does not have."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_pk_auth.spthy.csv#L1"
+
+[[variant.claim]]
+lemma = "IVCATranscriptType"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Submission results CSV row 2 records verified from a run with fs, whose six restrictions this reading does not have."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_pk_auth.spthy.csv#L2"
+
+[[variant.claim]]
+lemma = "RVCATranscriptType"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Submission results CSV row 3 records verified from a run with fs, whose six restrictions this reading does not have."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_pk_auth.spthy.csv#L3"
+
+[[variant.claim]]
+lemma = "IKETranscriptType"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Submission results CSV row 4 records verified from a run with fs, whose six restrictions this reading does not have."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_pk_auth.spthy.csv#L4"
+
+[[variant.claim]]
+lemma = "RKETranscriptType"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Submission results CSV row 5 records verified from a run with fs, whose six restrictions this reading does not have."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_pk_auth.spthy.csv#L5"
+
+[[variant.claim]]
+lemma = "UniqueThreadsInit"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Submission results CSV row 6 records verified from a run with fs, whose six restrictions this reading does not have."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_pk_auth.spthy.csv#L6"
+
+[[variant.claim]]
+lemma = "UniqueThreadsResp"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Submission results CSV row 7 records verified from a run with fs, whose six restrictions this reading does not have."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_pk_auth.spthy.csv#L7"
+
+[[variant.claim]]
+lemma = "SecretLtk"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Submission results CSV row 8 records verified from a run with fs, whose six restrictions this reading does not have."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_pk_auth.spthy.csv#L8"
+
+[[variant.claim]]
+lemma = "SecretRootkey"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Submission results CSV row 9 records verified from a run with fs, whose six restrictions this reading does not have."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_pk_auth.spthy.csv#L9"
+
+[[variant.claim]]
+lemma = "SingleRespHandshakePerSessionId"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Submission results CSV row 10 records verified from a run with fs, whose six restrictions this reading does not have."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_pk_auth.spthy.csv#L10"
+
+[[variant.claim]]
+lemma = "SingleInitHandshakePerSessionId"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Submission results CSV row 11 records verified from a run with fs, whose six restrictions this reading does not have."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_pk_auth.spthy.csv#L11"
+
+[[variant.claim]]
+lemma = "secret_major_init_side_honest"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Submission results CSV row 12 records verified from a run with fs, whose six restrictions this reading does not have."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_pk_auth.spthy.csv#L12"
+
+[[variant.claim]]
+lemma = "secret_major_init_side"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Table 1, Preshared Public Keys, Handshake Secrecy (Definition 5, the Requester's side): proven."
+url = "https://www.usenix.org/system/files/usenixsecurity23-cremers-spdm.pdf#page=15"
+
+[[variant.claim]]
+lemma = "secret_major_resp_side"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Submission results CSV row 14 records verified from a run with fs, whose six restrictions this reading does not have."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_pk_auth.spthy.csv#L14"
+
+[[variant.claim]]
+lemma = "resp_authentication_before_finish"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Submission results CSV row 23 records verified from a run with fs, whose six restrictions this reading does not have."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_pk_auth.spthy.csv#L23"
+
+[[variant.claim]]
+lemma = "mutual_authentication_weak"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Submission results CSV row 24 records verified from a run with fs, whose six restrictions this reading does not have."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_pk_auth.spthy.csv#L24"
+
+[[variant.claim]]
+lemma = "mutual_authentication_TLS"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Submission results CSV row 25 records verified from a run with fs, whose six restrictions this reading does not have."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_pk_auth.spthy.csv#L25"
+
+[[variant.claim]]
+lemma = "mutual_authentication"
+result = "verified"
+kind = "paper or artifact claim"
+evidence = "Table 1, Preshared Public Keys, Mutual Authentication 1 (Definition 3): proven."
+url = "https://www.usenix.org/system/files/usenixsecurity23-cremers-spdm.pdf#page=15"
+
+[[variant.claim]]
+lemma = "can_reach_VCA_init"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Submission results CSV row 27 records verified from a run with fs, whose six restrictions this reading does not have."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_pk_auth.spthy.csv#L27"
+
+[[variant.claim]]
+lemma = "can_reach_VCA_resp"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Submission results CSV row 28 records verified from a run with fs, whose six restrictions this reading does not have."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_pk_auth.spthy.csv#L28"
+
+[[variant.claim]]
+lemma = "can_reach_ke_req_init"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Submission results CSV row 29 records verified from a run with fs, whose six restrictions this reading does not have."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_pk_auth.spthy.csv#L29"
+
+[[variant.claim]]
+lemma = "can_reach_ke_rec_init"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Submission results CSV row 30 records verified from a run with fs, whose six restrictions this reading does not have."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_pk_auth.spthy.csv#L30"
+
+[[variant.claim]]
+lemma = "can_reach_ke_resp"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Submission results CSV row 31 records verified from a run with fs, whose six restrictions this reading does not have."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_pk_auth.spthy.csv#L31"
+
+[[variant.claim]]
+lemma = "can_reach_end_mutualAuth_resp"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Submission results CSV row 32 records verified from a run with fs, whose six restrictions this reading does not have."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_pk_auth.spthy.csv#L32"
+
+[[variant.claim]]
+lemma = "can_send_receive_message"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Submission results CSV row 33 records verified from a run with fs, whose six restrictions this reading does not have."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_pk_auth.spthy.csv#L33"
+
+[[variant.claim]]
+lemma = "can_keyupdate_init"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Submission results CSV row 34 records verified from a run with fs, whose six restrictions this reading does not have."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_pk_auth.spthy.csv#L34"
+
+[[variant.claim]]
+lemma = "can_endsession"
+result = "undetermined"
+kind = "configuration or statement mismatch"
+evidence = "Submission results CSV row 35 records verified from a run with fs, whose six restrictions this reading does not have."
+url = "https://projects.cispa.saarland/alexander.dax/SPDM-analysis/-/blob/99bccedf012496b585bb86759dc5448602c1cf25/TamarinModels/ModelsV2_UsenixSubmission/TamarinModels/results/recent_results_preshared_pk_auth.spthy.csv#L35"
+
+[[skip]]
+file = "preshared_pk_auth.spthy"
+flags = ["fast", "fs", "oracle"]
+reason = "not set by the published recipe for this file; fs and oracle give the restricted reading, which the case usenix23-spdm-preshared-pk-fs reads from the byte-identical preshared_pk_fs.spthy"

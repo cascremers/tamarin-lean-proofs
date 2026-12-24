@@ -1,0 +1,31 @@
+[[file]]
+path = "csf26-ac/fast/KCL07.spthy"
+module = "Distribution.examples.csf26_ac.fast.KCL07.Theory"
+
+[[file]]
+path = "csf26-ac/fast/NSLPK3xor.spthy"
+module = "Distribution.examples.csf26_ac.fast.NSLPK3xor.Theory"
+
+[[file]]
+path = "csf26-ac/fast/chaum_offline_anonymity.spthy"
+module = "Distribution.examples.csf26_ac.fast.chaum_offline_anonymity.Theory"
+
+[[file]]
+path = "csf26-ac/jcs19-xor-UD/LAK06_state.spthy"
+module = "Distribution.examples.csf26_ac.jcs19_xor_UD.LAK06_state.Csf26LAK06state"
+
+[[file]]
+path = "csf26-ac/jcs19-xor-UD/LD07.spthy"
+module = "Distribution.examples.csf26_ac.jcs19_xor_UD.LD07.Csf26LD07"
+
+[[file]]
+path = "csf26-ac/jcs19-xor-UD/OTYT06.spthy"
+module = "Distribution.examples.csf26_ac.jcs19_xor_UD.OTYT06.Csf26OTYT06"
+
+[[file]]
+path = "csf26-ac/multiset-UD/csf18-alethea/alethea_selectionphase_malS.spthy"
+module = "Distribution.examples.csf26_ac.multiset_UD.csf18_alethea.alethea_selectionphase_malS.ACAletheaSelectionMalS"
+
+[[file]]
+path = "csf26-ac/toy_voting_system/toy_voting_system_not_diff.spthy"
+module = "Distribution.examples.csf26_ac.toy_voting_system.toy_voting_system_not_diff.Theory"

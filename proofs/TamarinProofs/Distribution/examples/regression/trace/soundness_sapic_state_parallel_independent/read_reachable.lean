@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.regression.trace.soundness_sapic_state_parallel_independent.read_reachable
-
-theorem TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_state_parallel_independent.read_reachable.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessSapicStateParallelIndependent.deep _root_.SoundnessSapicStateParallelIndependent.read_reachable.deep :=
-  _root_.SoundnessSapicStateParallelIndependent.read_reachable.holds

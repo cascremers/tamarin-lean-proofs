@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.CorpusLarge.SamlSso.helper_tls_Cannot_Send_As_Honest_Server_2
-
-theorem TamarinProofs.Large.saml_sso.SAML_signed_norelaystate_weakid_corpus_ClientSP.helper_tls_Cannot_Send_As_Honest_Server_2.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SAML_signed_norelaystate_weakid_ClientSP.deep _root_.SAML_signed_norelaystate_weakid_ClientSP.helper_tls_Cannot_Send_As_Honest_Server_2.deep :=
-  _root_.SAML_signed_norelaystate_weakid_ClientSP.helper_tls_Cannot_Send_As_Honest_Server_2.holds

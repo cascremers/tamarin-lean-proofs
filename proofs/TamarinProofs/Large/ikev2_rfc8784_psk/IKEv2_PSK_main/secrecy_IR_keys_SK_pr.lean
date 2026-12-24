@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.CorpusLarge.Ikev2Rfc8784Psk.secrecy_IR_keys_SK_pr
-
-theorem TamarinProofs.Large.ikev2_rfc8784_psk.IKEv2_PSK_main.secrecy_IR_keys_SK_pr.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.IKEv2PSK_main.deep _root_.IKEv2PSK_main.secrecy_IR_keys_SK_pr.deep :=
-  _root_.IKEv2PSK_main.secrecy_IR_keys_SK_pr.holds

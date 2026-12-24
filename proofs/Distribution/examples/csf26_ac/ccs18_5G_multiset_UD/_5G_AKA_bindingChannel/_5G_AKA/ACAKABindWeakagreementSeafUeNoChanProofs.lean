@@ -1,0 +1,27 @@
+import Distribution.examples.csf26_ac.ccs18_5G_multiset_UD._5G_AKA_bindingChannel._5G_AKA.Correspondence
+import TamarinDyLean.Replay.Semantics
+import ProofReuse.AKA.Trace
+
+#tamarin_dylean «5G_aka».deep as «5G_aka».Replay
+namespace «5G_aka».Replay
+open DY Tamarin
+
+#aka_ac_trace BSeafUeNoChan add
+
+#tamarin_model_correspondence
+
+theorem restrictions_hold : theoryData.restrictionsHold s22 :=
+  TamarinDyLean.Replay.restrictions _ _ (by native_decide)
+
+theorem weakagreement_seaf_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev_semantics :
+    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV theoryData weakagreement_seaf_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev.deep := by
+  intro valid
+  have holds := (semantics_iff weakagreement_seaf_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev.deep
+    (by repeat (first | exact List.Mem.head _ | apply List.Mem.tail)) (by decide +kernel)).1
+    valid s22 reachable linear restrictions_hold
+  exact TamarinDyLean.ev_false (actionAt_iff s22) (by native_decide) holds
+
+theorem weakagreement_seaf_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev_refutation : ¬ weakagreement_seaf_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev :=
+  fun valid => weakagreement_seaf_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev_semantics (weakagreement_seaf_ue_noAsyKeyRev_noSupiRev_noSqnRev_noChanRev.semantics_iff.2 valid)
+
+end «5G_aka».Replay

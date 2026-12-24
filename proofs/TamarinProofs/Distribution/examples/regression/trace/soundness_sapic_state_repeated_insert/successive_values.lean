@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.regression.trace.soundness_sapic_state_repeated_insert.successive_values
-
-theorem TamarinProofs.Distribution.examples.regression.trace.soundness_sapic_state_repeated_insert.successive_values.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.SoundnessSapicStateRepeatedInsert.deep _root_.SoundnessSapicStateRepeatedInsert.successive_values.deep :=
-  _root_.SoundnessSapicStateRepeatedInsert.successive_values.holds

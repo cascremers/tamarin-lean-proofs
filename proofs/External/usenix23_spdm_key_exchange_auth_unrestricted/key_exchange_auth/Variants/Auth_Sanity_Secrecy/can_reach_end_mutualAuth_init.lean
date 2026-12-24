@@ -1,0 +1,7 @@
+import External.usenix23_spdm_key_exchange_auth.key_exchange_auth.Variants.Auth_Sanity_Secrecy_fast.can_reach_end_mutualAuth_init
+import External.usenix23_spdm_key_exchange_auth_unrestricted.key_exchange_auth.Variants.Auth_Sanity_Secrecy.Admissibility
+
+theorem spdm_kex_unrestricted.can_reach_end_mutualAuth_init.proof : spdm_kex_unrestricted.can_reach_end_mutualAuth_init :=
+  spdm_kex_unrestricted.of_fast spdm_kex.can_reach_end_mutualAuth_init.proof
+
+#tamarin_check_axioms spdm_kex_unrestricted.can_reach_end_mutualAuth_init.proof

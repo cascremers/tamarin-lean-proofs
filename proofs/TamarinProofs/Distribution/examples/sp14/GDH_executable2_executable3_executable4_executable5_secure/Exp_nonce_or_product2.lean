@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.GDHNonceProofs
-
-theorem TamarinProofs.Distribution.examples.sp14.GDH_executable2_executable3_executable4_executable5_secure.Exp_nonce_or_product2.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.GDH_executable2_executable3_executable4_executable5_secure.deep _root_.GDH_executable2_executable3_executable4_executable5_secure.Exp_nonce_or_product2.deep :=
-  _root_.GDH_executable2_executable3_executable4_executable5_secure.Exp_nonce_or_product2.holds

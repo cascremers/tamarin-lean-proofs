@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.CorpusLarge.SsiReference.CS25_5_accepted_presentation_requires_checked_request_binding
-
-theorem TamarinProofs.Large.ssi_reference.ss_theory.CS25_5_accepted_presentation_requires_checked_request_binding.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.CS25_5_accepted_presentation_requires_checked_request_binding.deep :=
-  _root_.Reference_SSI.CS25_5_accepted_presentation_requires_checked_request_binding.holds

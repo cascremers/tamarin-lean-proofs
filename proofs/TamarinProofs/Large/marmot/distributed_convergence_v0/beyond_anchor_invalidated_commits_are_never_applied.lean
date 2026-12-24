@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.CorpusLarge.Marmot.beyond_anchor_invalidated_commits_are_never_applied
-
-theorem TamarinProofs.Large.marmot.distributed_convergence_v0.beyond_anchor_invalidated_commits_are_never_applied.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.beyond_anchor_invalidated_commits_are_never_applied.deep :=
-  _root_.distributed_convergence_v0.beyond_anchor_invalidated_commits_are_never_applied.holds

@@ -1,0 +1,2029 @@
+# Settings for examples/esorics23-bluetooth/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[skip]]
+file = "esorics23-bluetooth/models/ble.spthy"
+flags = ["InitECDHUnpatched", "LowEntropyKeysize", "NoLowEntropyLegacy", "NoLowEntropySecure", "NoMalleableC1", "RespECDHUnpatched"]
+reason = "optional cryptographic weakness/patch configuration modifiers in esorics23-bluetooth/README.md (applied on top of the 169 default pairing configurations)"
+
+[[skip]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+flags = ["InitECDHUnpatched", "NoLowEntropyLegacy", "NoLowEntropySecure", "RespECDHUnpatched", "RespLegPEio"]
+reason = "optional cryptographic weakness/patch configuration modifiers in esorics23-bluetooth/README.md (plus commented-out TODO example RespLegPEio at line 249)"
+
+[[skip]]
+file = "esorics23-bluetooth/models/mesh.spthy"
+flags = ["*"]
+reason = "The equations failed the confluence check (equationsCheckC), and Tamarin timed out after 300 seconds. Lean elaborated the trace propositions for all 64 published Mesh configurations in a separate check."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWLegJW"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegJWLegJW.Theory"
+flags = ["InitLeg", "InitLegJW", "RespLeg", "RespLegJW", "LegJWLegJW"]
+doc = "Published BLE LegJWLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWLegPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegJWLegPEi.Theory"
+flags = ["InitLeg", "InitLegJW", "RespLeg", "RespLegPE", "RespLegPEi", "LegJWLegPEi"]
+doc = "Published BLE LegJWLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWLegPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegJWLegPEo.Theory"
+flags = ["InitLeg", "InitLegJW", "RespLeg", "RespLegPE", "RespLegPEo", "LegJWLegPEo"]
+doc = "Published BLE LegJWLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWLegPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegJWLegPEio.Theory"
+flags = ["InitLeg", "InitLegJW", "RespLeg", "RespLegPE", "RespLegPEio", "LegJWLegPEio"]
+doc = "Published BLE LegJWLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWLegOOB"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegJWLegOOB.Theory"
+flags = ["InitLeg", "InitLegJW", "RespLeg", "RespLegOOB", "LegJWLegOOB"]
+doc = "Published BLE LegJWLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiLegJW"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEiLegJW.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespLeg", "RespLegJW", "LegPEiLegJW", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BLE LegPEiLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiLegPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEiLegPEi.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespLeg", "RespLegPE", "RespLegPEi", "LegPEiLegPEi", "InputInput"]
+doc = "Published BLE LegPEiLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiLegPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEiLegPEo.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespLeg", "RespLegPE", "RespLegPEo", "LegPEiLegPEo", "InputOutput"]
+doc = "Published BLE LegPEiLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiLegPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEiLegPEio.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespLeg", "RespLegPE", "RespLegPEio", "LegPEiLegPEio", "InputInout"]
+doc = "Published BLE LegPEiLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiLegOOB"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEiLegOOB.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespLeg", "RespLegOOB", "LegPEiLegOOB", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BLE LegPEiLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoLegJW"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEoLegJW.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespLeg", "RespLegJW", "LegPEoLegJW", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE LegPEoLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoLegPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEoLegPEi.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespLeg", "RespLegPE", "RespLegPEi", "LegPEoLegPEi", "OutputInput"]
+doc = "Published BLE LegPEoLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoLegPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEoLegPEo.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespLeg", "RespLegPE", "RespLegPEo", "LegPEoLegPEo", "OutputOutput"]
+doc = "Published BLE LegPEoLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoLegPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEoLegPEio.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespLeg", "RespLegPE", "RespLegPEio", "LegPEoLegPEio", "OutputInout"]
+doc = "Published BLE LegPEoLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoLegOOB"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEoLegOOB.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespLeg", "RespLegOOB", "LegPEoLegOOB", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE LegPEoLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioLegJW"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEioLegJW.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespLeg", "RespLegJW", "LegPEioLegJW", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BLE LegPEioLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioLegPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEioLegPEi.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespLeg", "RespLegPE", "RespLegPEi", "LegPEioLegPEi", "InoutInput"]
+doc = "Published BLE LegPEioLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioLegPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEioLegPEo.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespLeg", "RespLegPE", "RespLegPEo", "LegPEioLegPEo", "InoutOutput"]
+doc = "Published BLE LegPEioLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioLegPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEioLegPEio.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespLeg", "RespLegPE", "RespLegPEio", "LegPEioLegPEio", "InoutInout"]
+doc = "Published BLE LegPEioLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioLegOOB"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEioLegOOB.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespLeg", "RespLegOOB", "LegPEioLegOOB", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BLE LegPEioLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBLegJW"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegOOBLegJW.Theory"
+flags = ["InitLeg", "InitLegOOB", "RespLeg", "RespLegJW", "LegOOBLegJW"]
+doc = "Published BLE LegOOBLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBLegPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegOOBLegPEi.Theory"
+flags = ["InitLeg", "InitLegOOB", "RespLeg", "RespLegPE", "RespLegPEi", "LegOOBLegPEi"]
+doc = "Published BLE LegOOBLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBLegPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegOOBLegPEo.Theory"
+flags = ["InitLeg", "InitLegOOB", "RespLeg", "RespLegPE", "RespLegPEo", "LegOOBLegPEo"]
+doc = "Published BLE LegOOBLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBLegPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegOOBLegPEio.Theory"
+flags = ["InitLeg", "InitLegOOB", "RespLeg", "RespLegPE", "RespLegPEio", "LegOOBLegPEio"]
+doc = "Published BLE LegOOBLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBLegOOB"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegOOBLegOOB.Theory"
+flags = ["InitLeg", "InitLegOOB", "RespLeg", "RespLegOOB", "LegOOBLegOOB"]
+doc = "Published BLE LegOOBLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWSecJW"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecJW", "SecJWSecJW"]
+doc = "Published BLE SecJWSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWSecPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecJWSecPEi.Theory"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecPE", "RespSecPEi", "SecJWSecPEi"]
+doc = "Published BLE SecJWSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWSecPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecJWSecPEo.Theory"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecPE", "RespSecPEo", "SecJWSecPEo"]
+doc = "Published BLE SecJWSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWSecPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecJWSecPEio.Theory"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecPE", "RespSecPEio", "SecJWSecPEio"]
+doc = "Published BLE SecJWSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWSecNC"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecJWSecNC.Theory"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecNC", "SecJWSecNC"]
+doc = "Published BLE SecJWSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWSecOOBi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecJWSecOOBi.Theory"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecOOB", "RespSecOOBi", "SecJWSecOOBi"]
+doc = "Published BLE SecJWSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWSecOOBo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecJWSecOOBo.Theory"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecOOB", "RespSecOOBo", "SecJWSecOOBo"]
+doc = "Published BLE SecJWSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWSecOOBio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecJWSecOOBio.Theory"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecOOB", "RespSecOOBio", "SecJWSecOOBio"]
+doc = "Published BLE SecJWSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiSecJW"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEiSecJW.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecJW", "SecPEiSecJW", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BLE SecPEiSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiSecPEi"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecPE", "RespSecPEi", "SecPEiSecPEi", "InputInput"]
+doc = "Published BLE SecPEiSecPEi configuration in esorics23-bluetooth/README.md."
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEiSecPEi.Theory"
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiSecPEo"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecPE", "RespSecPEo", "SecPEiSecPEo", "InputOutput"]
+doc = "Published BLE SecPEiSecPEo configuration in esorics23-bluetooth/README.md."
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEiSecPEo.Theory"
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiSecPEio"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecPE", "RespSecPEio", "SecPEiSecPEio", "InputInout"]
+doc = "Published BLE SecPEiSecPEio configuration in esorics23-bluetooth/README.md."
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEiSecPEio.Theory"
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiSecNC"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEiSecNC.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecNC", "SecPEiSecNC", "InputOutput"]
+doc = "Published BLE SecPEiSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiSecOOBi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEiSecOOBi.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecOOB", "RespSecOOBi", "SecPEiSecOOBi", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BLE SecPEiSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiSecOOBo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEiSecOOBo.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecOOB", "RespSecOOBo", "SecPEiSecOOBo", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BLE SecPEiSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiSecOOBio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEiSecOOBio.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecOOB", "RespSecOOBio", "SecPEiSecOOBio", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BLE SecPEiSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoSecJW"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEoSecJW.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecJW", "SecPEoSecJW", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE SecPEoSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoSecPEi"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecPE", "RespSecPEi", "SecPEoSecPEi", "OutputInput"]
+doc = "Published BLE SecPEoSecPEi configuration in esorics23-bluetooth/README.md."
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEoSecPEi.Theory"
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoSecPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEoSecPEo.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecPE", "RespSecPEo", "SecPEoSecPEo", "OutputOutput"]
+doc = "Published BLE SecPEoSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoSecPEio"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecPE", "RespSecPEio", "SecPEoSecPEio", "OutputInout"]
+doc = "Published BLE SecPEoSecPEio configuration in esorics23-bluetooth/README.md."
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEoSecPEio.Theory"
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoSecNC"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEoSecNC.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecNC", "SecPEoSecNC", "OutputOutput"]
+doc = "Published BLE SecPEoSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoSecOOBi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEoSecOOBi.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecOOB", "RespSecOOBi", "SecPEoSecOOBi", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE SecPEoSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoSecOOBo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEoSecOOBo.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecOOB", "RespSecOOBo", "SecPEoSecOOBo", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE SecPEoSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoSecOOBio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEoSecOOBio.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecOOB", "RespSecOOBio", "SecPEoSecOOBio", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE SecPEoSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioSecJW"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEioSecJW.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecJW", "SecPEioSecJW", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BLE SecPEioSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioSecPEi"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecPE", "RespSecPEi", "SecPEioSecPEi", "InoutInput"]
+doc = "Published BLE SecPEioSecPEi configuration in esorics23-bluetooth/README.md."
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEioSecPEi.Theory"
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioSecPEo"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecPE", "RespSecPEo", "SecPEioSecPEo", "InoutOutput"]
+doc = "Published BLE SecPEioSecPEo configuration in esorics23-bluetooth/README.md."
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEioSecPEo.Theory"
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioSecPEio"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecPE", "RespSecPEio", "SecPEioSecPEio", "InoutInout"]
+doc = "Published BLE SecPEioSecPEio configuration in esorics23-bluetooth/README.md."
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEioSecPEio.Theory"
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioSecNC"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEioSecNC.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecNC", "SecPEioSecNC", "InoutOutput"]
+doc = "Published BLE SecPEioSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioSecOOBi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEioSecOOBi.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecOOB", "RespSecOOBi", "SecPEioSecOOBi", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BLE SecPEioSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioSecOOBo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEioSecOOBo.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecOOB", "RespSecOOBo", "SecPEioSecOOBo", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BLE SecPEioSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioSecOOBio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEioSecOOBio.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecOOB", "RespSecOOBio", "SecPEioSecOOBio", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BLE SecPEioSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCSecJW"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecNCSecJW.Theory"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecJW", "SecNCSecJW", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE SecNCSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCSecPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecNCSecPEi.Theory"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecPE", "RespSecPEi", "SecNCSecPEi", "OutputInput"]
+doc = "Published BLE SecNCSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCSecPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecNCSecPEo.Theory"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecPE", "RespSecPEo", "SecNCSecPEo", "OutputOutput"]
+doc = "Published BLE SecNCSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCSecPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecNCSecPEio.Theory"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecPE", "RespSecPEio", "SecNCSecPEio", "OutputInout"]
+doc = "Published BLE SecNCSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCSecNC"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecNC", "SecNCSecNC", "OutputOutput"]
+doc = "Published BLE SecNCSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCSecOOBi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecNCSecOOBi.Theory"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecOOB", "RespSecOOBi", "SecNCSecOOBi", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE SecNCSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCSecOOBo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecNCSecOOBo.Theory"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecOOB", "RespSecOOBo", "SecNCSecOOBo", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE SecNCSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCSecOOBio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecNCSecOOBio.Theory"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecOOB", "RespSecOOBio", "SecNCSecOOBio", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE SecNCSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiSecJW"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBiSecJW.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecJW", "SecOOBiSecJW"]
+doc = "Published BLE SecOOBiSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiSecPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBiSecPEi.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecPE", "RespSecPEi", "SecOOBiSecPEi"]
+doc = "Published BLE SecOOBiSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiSecPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBiSecPEo.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecPE", "RespSecPEo", "SecOOBiSecPEo"]
+doc = "Published BLE SecOOBiSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiSecPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBiSecPEio.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecPE", "RespSecPEio", "SecOOBiSecPEio"]
+doc = "Published BLE SecOOBiSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiSecNC"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBiSecNC.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecNC", "SecOOBiSecNC"]
+doc = "Published BLE SecOOBiSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiSecOOBi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBiSecOOBi.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecOOB", "RespSecOOBi", "SecOOBiSecOOBi"]
+doc = "Published BLE SecOOBiSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiSecOOBo"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecOOB", "RespSecOOBo", "SecOOBiSecOOBo"]
+doc = "Published BLE SecOOBiSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiSecOOBio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBiSecOOBio.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecOOB", "RespSecOOBio", "SecOOBiSecOOBio"]
+doc = "Published BLE SecOOBiSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoSecJW"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBoSecJW.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecJW", "SecOOBoSecJW"]
+doc = "Published BLE SecOOBoSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoSecPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBoSecPEi.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecPE", "RespSecPEi", "SecOOBoSecPEi"]
+doc = "Published BLE SecOOBoSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoSecPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBoSecPEo.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecPE", "RespSecPEo", "SecOOBoSecPEo"]
+doc = "Published BLE SecOOBoSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoSecPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBoSecPEio.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecPE", "RespSecPEio", "SecOOBoSecPEio"]
+doc = "Published BLE SecOOBoSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoSecNC"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBoSecNC.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecNC", "SecOOBoSecNC"]
+doc = "Published BLE SecOOBoSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoSecOOBi"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecOOB", "RespSecOOBi", "SecOOBoSecOOBi"]
+doc = "Published BLE SecOOBoSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoSecOOBo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBoSecOOBo.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecOOB", "RespSecOOBo", "SecOOBoSecOOBo"]
+doc = "Published BLE SecOOBoSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoSecOOBio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBoSecOOBio.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecOOB", "RespSecOOBio", "SecOOBoSecOOBio"]
+doc = "Published BLE SecOOBoSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioSecJW"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBioSecJW.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecJW", "SecOOBioSecJW"]
+doc = "Published BLE SecOOBioSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioSecPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBioSecPEi.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecPE", "RespSecPEi", "SecOOBioSecPEi"]
+doc = "Published BLE SecOOBioSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioSecPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBioSecPEo.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecPE", "RespSecPEo", "SecOOBioSecPEo"]
+doc = "Published BLE SecOOBioSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioSecPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBioSecPEio.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecPE", "RespSecPEio", "SecOOBioSecPEio"]
+doc = "Published BLE SecOOBioSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioSecNC"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBioSecNC.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecNC", "SecOOBioSecNC"]
+doc = "Published BLE SecOOBioSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioSecOOBi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBioSecOOBi.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecOOB", "RespSecOOBi", "SecOOBioSecOOBi"]
+doc = "Published BLE SecOOBioSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioSecOOBo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBioSecOOBo.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecOOB", "RespSecOOBo", "SecOOBioSecOOBo"]
+doc = "Published BLE SecOOBioSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioSecOOBio"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecOOB", "RespSecOOBio", "SecOOBioSecOOBio"]
+doc = "Published BLE SecOOBioSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWSecJW"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegJWSecJW.Theory"
+flags = ["InitLeg", "InitLegJW", "RespSec", "RespSecJW", "LegJWSecJW"]
+doc = "Published BLE LegJWSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWSecPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegJWSecPEi.Theory"
+flags = ["InitLeg", "InitLegJW", "RespSec", "RespSecPE", "RespSecPEi", "LegJWSecPEi"]
+doc = "Published BLE LegJWSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWSecPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegJWSecPEo.Theory"
+flags = ["InitLeg", "InitLegJW", "RespSec", "RespSecPE", "RespSecPEo", "LegJWSecPEo"]
+doc = "Published BLE LegJWSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWSecPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegJWSecPEio.Theory"
+flags = ["InitLeg", "InitLegJW", "RespSec", "RespSecPE", "RespSecPEio", "LegJWSecPEio"]
+doc = "Published BLE LegJWSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWSecNC"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegJWSecNC.Theory"
+flags = ["InitLeg", "InitLegJW", "RespSec", "RespSecNC", "LegJWSecNC"]
+doc = "Published BLE LegJWSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWSecOOBi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegJWSecOOBi.Theory"
+flags = ["InitLeg", "InitLegJW", "RespSec", "RespSecOOB", "RespSecOOBi", "LegJWSecOOBi"]
+doc = "Published BLE LegJWSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWSecOOBo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegJWSecOOBo.Theory"
+flags = ["InitLeg", "InitLegJW", "RespSec", "RespSecOOB", "RespSecOOBo", "LegJWSecOOBo"]
+doc = "Published BLE LegJWSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegJWSecOOBio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegJWSecOOBio.Theory"
+flags = ["InitLeg", "InitLegJW", "RespSec", "RespSecOOB", "RespSecOOBio", "LegJWSecOOBio"]
+doc = "Published BLE LegJWSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiSecJW"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEiSecJW.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespSec", "RespSecJW", "LegPEiSecJW", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BLE LegPEiSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiSecPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEiSecPEi.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespSec", "RespSecPE", "RespSecPEi", "LegPEiSecPEi", "InputInput"]
+doc = "Published BLE LegPEiSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiSecPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEiSecPEo.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespSec", "RespSecPE", "RespSecPEo", "LegPEiSecPEo", "InputOutput"]
+doc = "Published BLE LegPEiSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiSecPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEiSecPEio.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespSec", "RespSecPE", "RespSecPEio", "LegPEiSecPEio", "InputInout"]
+doc = "Published BLE LegPEiSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiSecNC"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEiSecNC.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespSec", "RespSecNC", "LegPEiSecNC", "InputOutput"]
+doc = "Published BLE LegPEiSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiSecOOBi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEiSecOOBi.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespSec", "RespSecOOB", "RespSecOOBi", "LegPEiSecOOBi", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BLE LegPEiSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiSecOOBo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEiSecOOBo.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespSec", "RespSecOOB", "RespSecOOBo", "LegPEiSecOOBo", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BLE LegPEiSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEiSecOOBio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEiSecOOBio.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEi", "RespSec", "RespSecOOB", "RespSecOOBio", "LegPEiSecOOBio", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BLE LegPEiSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoSecJW"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEoSecJW.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespSec", "RespSecJW", "LegPEoSecJW", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE LegPEoSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoSecPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEoSecPEi.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespSec", "RespSecPE", "RespSecPEi", "LegPEoSecPEi", "OutputInput"]
+doc = "Published BLE LegPEoSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoSecPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEoSecPEo.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespSec", "RespSecPE", "RespSecPEo", "LegPEoSecPEo", "OutputOutput"]
+doc = "Published BLE LegPEoSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoSecPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEoSecPEio.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespSec", "RespSecPE", "RespSecPEio", "LegPEoSecPEio", "OutputInout"]
+doc = "Published BLE LegPEoSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoSecNC"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEoSecNC.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespSec", "RespSecNC", "LegPEoSecNC", "OutputOutput"]
+doc = "Published BLE LegPEoSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoSecOOBi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEoSecOOBi.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespSec", "RespSecOOB", "RespSecOOBi", "LegPEoSecOOBi", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE LegPEoSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoSecOOBo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEoSecOOBo.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespSec", "RespSecOOB", "RespSecOOBo", "LegPEoSecOOBo", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE LegPEoSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEoSecOOBio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEoSecOOBio.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEo", "RespSec", "RespSecOOB", "RespSecOOBio", "LegPEoSecOOBio", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE LegPEoSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioSecJW"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEioSecJW.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespSec", "RespSecJW", "LegPEioSecJW", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BLE LegPEioSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioSecPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEioSecPEi.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespSec", "RespSecPE", "RespSecPEi", "LegPEioSecPEi", "InoutInput"]
+doc = "Published BLE LegPEioSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioSecPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEioSecPEo.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespSec", "RespSecPE", "RespSecPEo", "LegPEioSecPEo", "InoutOutput"]
+doc = "Published BLE LegPEioSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioSecPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEioSecPEio.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespSec", "RespSecPE", "RespSecPEio", "LegPEioSecPEio", "InoutInout"]
+doc = "Published BLE LegPEioSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioSecNC"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEioSecNC.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespSec", "RespSecNC", "LegPEioSecNC", "InoutOutput"]
+doc = "Published BLE LegPEioSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioSecOOBi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEioSecOOBi.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespSec", "RespSecOOB", "RespSecOOBi", "LegPEioSecOOBi", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BLE LegPEioSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioSecOOBo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEioSecOOBo.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespSec", "RespSecOOB", "RespSecOOBo", "LegPEioSecOOBo", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BLE LegPEioSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegPEioSecOOBio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegPEioSecOOBio.Theory"
+flags = ["InitLeg", "InitLegPE", "InitLegPEio", "RespSec", "RespSecOOB", "RespSecOOBio", "LegPEioSecOOBio", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BLE LegPEioSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBSecJW"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegOOBSecJW.Theory"
+flags = ["InitLeg", "InitLegOOB", "RespSec", "RespSecJW", "LegOOBSecJW"]
+doc = "Published BLE LegOOBSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBSecPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegOOBSecPEi.Theory"
+flags = ["InitLeg", "InitLegOOB", "RespSec", "RespSecPE", "RespSecPEi", "LegOOBSecPEi"]
+doc = "Published BLE LegOOBSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBSecPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegOOBSecPEo.Theory"
+flags = ["InitLeg", "InitLegOOB", "RespSec", "RespSecPE", "RespSecPEo", "LegOOBSecPEo"]
+doc = "Published BLE LegOOBSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBSecPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegOOBSecPEio.Theory"
+flags = ["InitLeg", "InitLegOOB", "RespSec", "RespSecPE", "RespSecPEio", "LegOOBSecPEio"]
+doc = "Published BLE LegOOBSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBSecNC"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegOOBSecNC.Theory"
+flags = ["InitLeg", "InitLegOOB", "RespSec", "RespSecNC", "LegOOBSecNC"]
+doc = "Published BLE LegOOBSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBSecOOBi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegOOBSecOOBi.Theory"
+flags = ["InitLeg", "InitLegOOB", "RespSec", "RespSecOOB", "RespSecOOBi", "LegOOBSecOOBi"]
+doc = "Published BLE LegOOBSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBSecOOBo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegOOBSecOOBo.Theory"
+flags = ["InitLeg", "InitLegOOB", "RespSec", "RespSecOOB", "RespSecOOBo", "LegOOBSecOOBo"]
+doc = "Published BLE LegOOBSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "LegOOBSecOOBio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.LegOOBSecOOBio.Theory"
+flags = ["InitLeg", "InitLegOOB", "RespSec", "RespSecOOB", "RespSecOOBio", "LegOOBSecOOBio"]
+doc = "Published BLE LegOOBSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWLegJW"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecJWLegJW.Theory"
+flags = ["InitSec", "InitSecJW", "RespLeg", "RespLegJW", "SecJWLegJW"]
+doc = "Published BLE SecJWLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWLegPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecJWLegPEi.Theory"
+flags = ["InitSec", "InitSecJW", "RespLeg", "RespLegPE", "RespLegPEi", "SecJWLegPEi"]
+doc = "Published BLE SecJWLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWLegPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecJWLegPEo.Theory"
+flags = ["InitSec", "InitSecJW", "RespLeg", "RespLegPE", "RespLegPEo", "SecJWLegPEo"]
+doc = "Published BLE SecJWLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWLegPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecJWLegPEio.Theory"
+flags = ["InitSec", "InitSecJW", "RespLeg", "RespLegPE", "RespLegPEio", "SecJWLegPEio"]
+doc = "Published BLE SecJWLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecJWLegOOB"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecJWLegOOB.Theory"
+flags = ["InitSec", "InitSecJW", "RespLeg", "RespLegOOB", "SecJWLegOOB"]
+doc = "Published BLE SecJWLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiLegJW"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEiLegJW.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespLeg", "RespLegJW", "SecPEiLegJW", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BLE SecPEiLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiLegPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEiLegPEi.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespLeg", "RespLegPE", "RespLegPEi", "SecPEiLegPEi", "InputInput"]
+doc = "Published BLE SecPEiLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiLegPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEiLegPEo.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespLeg", "RespLegPE", "RespLegPEo", "SecPEiLegPEo", "InputOutput"]
+doc = "Published BLE SecPEiLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiLegPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEiLegPEio.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespLeg", "RespLegPE", "RespLegPEio", "SecPEiLegPEio", "InputInout"]
+doc = "Published BLE SecPEiLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEiLegOOB"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEiLegOOB.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespLeg", "RespLegOOB", "SecPEiLegOOB", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BLE SecPEiLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoLegJW"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEoLegJW.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespLeg", "RespLegJW", "SecPEoLegJW", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE SecPEoLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoLegPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEoLegPEi.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespLeg", "RespLegPE", "RespLegPEi", "SecPEoLegPEi", "OutputInput"]
+doc = "Published BLE SecPEoLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoLegPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEoLegPEo.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespLeg", "RespLegPE", "RespLegPEo", "SecPEoLegPEo", "OutputOutput"]
+doc = "Published BLE SecPEoLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoLegPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEoLegPEio.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespLeg", "RespLegPE", "RespLegPEio", "SecPEoLegPEio", "OutputInout"]
+doc = "Published BLE SecPEoLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEoLegOOB"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEoLegOOB.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespLeg", "RespLegOOB", "SecPEoLegOOB", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE SecPEoLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioLegJW"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEioLegJW.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespLeg", "RespLegJW", "SecPEioLegJW", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BLE SecPEioLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioLegPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEioLegPEi.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespLeg", "RespLegPE", "RespLegPEi", "SecPEioLegPEi", "InoutInput"]
+doc = "Published BLE SecPEioLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioLegPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEioLegPEo.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespLeg", "RespLegPE", "RespLegPEo", "SecPEioLegPEo", "InoutOutput"]
+doc = "Published BLE SecPEioLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioLegPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEioLegPEio.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespLeg", "RespLegPE", "RespLegPEio", "SecPEioLegPEio", "InoutInout"]
+doc = "Published BLE SecPEioLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecPEioLegOOB"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecPEioLegOOB.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespLeg", "RespLegOOB", "SecPEioLegOOB", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BLE SecPEioLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCLegJW"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecNCLegJW.Theory"
+flags = ["InitSec", "InitSecNC", "RespLeg", "RespLegJW", "SecNCLegJW", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE SecNCLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCLegPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecNCLegPEi.Theory"
+flags = ["InitSec", "InitSecNC", "RespLeg", "RespLegPE", "RespLegPEi", "SecNCLegPEi", "OutputInput"]
+doc = "Published BLE SecNCLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCLegPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecNCLegPEo.Theory"
+flags = ["InitSec", "InitSecNC", "RespLeg", "RespLegPE", "RespLegPEo", "SecNCLegPEo", "OutputOutput"]
+doc = "Published BLE SecNCLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCLegPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecNCLegPEio.Theory"
+flags = ["InitSec", "InitSecNC", "RespLeg", "RespLegPE", "RespLegPEio", "SecNCLegPEio", "OutputInout"]
+doc = "Published BLE SecNCLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecNCLegOOB"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecNCLegOOB.Theory"
+flags = ["InitSec", "InitSecNC", "RespLeg", "RespLegOOB", "SecNCLegOOB", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BLE SecNCLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiLegJW"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBiLegJW.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespLeg", "RespLegJW", "SecOOBiLegJW"]
+doc = "Published BLE SecOOBiLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiLegPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBiLegPEi.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespLeg", "RespLegPE", "RespLegPEi", "SecOOBiLegPEi"]
+doc = "Published BLE SecOOBiLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiLegPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBiLegPEo.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespLeg", "RespLegPE", "RespLegPEo", "SecOOBiLegPEo"]
+doc = "Published BLE SecOOBiLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiLegPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBiLegPEio.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespLeg", "RespLegPE", "RespLegPEio", "SecOOBiLegPEio"]
+doc = "Published BLE SecOOBiLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBiLegOOB"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBiLegOOB.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespLeg", "RespLegOOB", "SecOOBiLegOOB"]
+doc = "Published BLE SecOOBiLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoLegJW"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBoLegJW.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespLeg", "RespLegJW", "SecOOBoLegJW"]
+doc = "Published BLE SecOOBoLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoLegPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBoLegPEi.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespLeg", "RespLegPE", "RespLegPEi", "SecOOBoLegPEi"]
+doc = "Published BLE SecOOBoLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoLegPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBoLegPEo.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespLeg", "RespLegPE", "RespLegPEo", "SecOOBoLegPEo"]
+doc = "Published BLE SecOOBoLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoLegPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBoLegPEio.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespLeg", "RespLegPE", "RespLegPEio", "SecOOBoLegPEio"]
+doc = "Published BLE SecOOBoLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBoLegOOB"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBoLegOOB.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespLeg", "RespLegOOB", "SecOOBoLegOOB"]
+doc = "Published BLE SecOOBoLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioLegJW"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBioLegJW.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespLeg", "RespLegJW", "SecOOBioLegJW"]
+doc = "Published BLE SecOOBioLegJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioLegPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBioLegPEi.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespLeg", "RespLegPE", "RespLegPEi", "SecOOBioLegPEi"]
+doc = "Published BLE SecOOBioLegPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioLegPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBioLegPEo.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespLeg", "RespLegPE", "RespLegPEo", "SecOOBioLegPEo"]
+doc = "Published BLE SecOOBioLegPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioLegPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBioLegPEio.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespLeg", "RespLegPE", "RespLegPEio", "SecOOBioLegPEio"]
+doc = "Published BLE SecOOBioLegPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/ble.spthy"
+name = "SecOOBioLegOOB"
+module = "Distribution.examples.esorics23_bluetooth.models.ble.Variants.SecOOBioLegOOB.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespLeg", "RespLegOOB", "SecOOBioLegOOB"]
+doc = "Published BLE SecOOBioLegOOB configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINiLegPINi"
+flags = ["InitLeg", "InitLegPINi", "RespLeg", "RespLegPINi", "LegPINiLegPINi", "InputInput"]
+doc = "Published BREDR LegPINiLegPINi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINiLegPINo"
+flags = ["InitLeg", "InitLegPINi", "RespLeg", "RespLegPINo", "LegPINiLegPINo", "InputOutput"]
+doc = "Published BREDR LegPINiLegPINo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINiLegPINio"
+flags = ["InitLeg", "InitLegPINi", "RespLeg", "RespLegPINio", "LegPINiLegPINio", "InputInout"]
+doc = "Published BREDR LegPINiLegPINio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINoLegPINi"
+flags = ["InitLeg", "InitLegPINo", "RespLeg", "RespLegPINi", "LegPINoLegPINi", "OutputInput"]
+doc = "Published BREDR LegPINoLegPINi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINoLegPINo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINoLegPINo.Theory"
+flags = ["InitLeg", "InitLegPINo", "RespLeg", "RespLegPINo", "LegPINoLegPINo", "OutputOutput"]
+doc = "Published BREDR LegPINoLegPINo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINoLegPINio"
+flags = ["InitLeg", "InitLegPINo", "RespLeg", "RespLegPINio", "LegPINoLegPINio", "OutputInout"]
+doc = "Published BREDR LegPINoLegPINio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINioLegPINi"
+flags = ["InitLeg", "InitLegPINio", "RespLeg", "RespLegPINi", "LegPINioLegPINi", "InoutInput"]
+doc = "Published BREDR LegPINioLegPINi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINioLegPINo"
+flags = ["InitLeg", "InitLegPINio", "RespLeg", "RespLegPINo", "LegPINioLegPINo", "InoutOutput"]
+doc = "Published BREDR LegPINioLegPINo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINioLegPINio"
+flags = ["InitLeg", "InitLegPINio", "RespLeg", "RespLegPINio", "LegPINioLegPINio", "InoutInout"]
+doc = "Published BREDR LegPINioLegPINio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecJWSecJW"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecJW", "SecJWSecJW"]
+doc = "Published BREDR SecJWSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecJWSecPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecJWSecPEi.Theory"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecPE", "RespSecPEi", "SecJWSecPEi"]
+doc = "Published BREDR SecJWSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecJWSecPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecJWSecPEo.Theory"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecPE", "RespSecPEo", "SecJWSecPEo"]
+doc = "Published BREDR SecJWSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecJWSecPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecJWSecPEio.Theory"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecPE", "RespSecPEio", "SecJWSecPEio"]
+doc = "Published BREDR SecJWSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecJWSecNC"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecJWSecNC.Theory"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecNC", "SecJWSecNC"]
+doc = "Published BREDR SecJWSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecJWSecOOBi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecJWSecOOBi.Theory"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecOOB", "RespSecOOBi", "SecJWSecOOBi"]
+doc = "Published BREDR SecJWSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecJWSecOOBo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecJWSecOOBo.Theory"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecOOB", "RespSecOOBo", "SecJWSecOOBo"]
+doc = "Published BREDR SecJWSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecJWSecOOBio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecJWSecOOBio.Theory"
+flags = ["InitSec", "InitSecJW", "RespSec", "RespSecOOB", "RespSecOOBio", "SecJWSecOOBio"]
+doc = "Published BREDR SecJWSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEiSecJW"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEiSecJW.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecJW", "SecPEiSecJW", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BREDR SecPEiSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEiSecPEi"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecPE", "RespSecPEi", "SecPEiSecPEi", "InputInput"]
+doc = "Published BREDR SecPEiSecPEi configuration in esorics23-bluetooth/README.md."
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEiSecPEi.Theory"
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEiSecPEo"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecPE", "RespSecPEo", "SecPEiSecPEo", "InputOutput"]
+doc = "Published BREDR SecPEiSecPEo configuration in esorics23-bluetooth/README.md."
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEiSecPEo.Theory"
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEiSecPEio"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecPE", "RespSecPEio", "SecPEiSecPEio", "InputInout"]
+doc = "Published BREDR SecPEiSecPEio configuration in esorics23-bluetooth/README.md."
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEiSecPEio.Theory"
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEiSecNC"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEiSecNC.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecNC", "SecPEiSecNC", "InputOutput"]
+doc = "Published BREDR SecPEiSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEiSecOOBi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEiSecOOBi.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecOOB", "RespSecOOBi", "SecPEiSecOOBi", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BREDR SecPEiSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEiSecOOBo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEiSecOOBo.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecOOB", "RespSecOOBo", "SecPEiSecOOBo", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BREDR SecPEiSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEiSecOOBio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEiSecOOBio.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespSec", "RespSecOOB", "RespSecOOBio", "SecPEiSecOOBio", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BREDR SecPEiSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEoSecJW"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEoSecJW.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecJW", "SecPEoSecJW", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BREDR SecPEoSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEoSecPEi"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecPE", "RespSecPEi", "SecPEoSecPEi", "OutputInput"]
+doc = "Published BREDR SecPEoSecPEi configuration in esorics23-bluetooth/README.md."
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEoSecPEi.Theory"
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEoSecPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEoSecPEo.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecPE", "RespSecPEo", "SecPEoSecPEo", "OutputOutput"]
+doc = "Published BREDR SecPEoSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEoSecPEio"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecPE", "RespSecPEio", "SecPEoSecPEio", "OutputInout"]
+doc = "Published BREDR SecPEoSecPEio configuration in esorics23-bluetooth/README.md."
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEoSecPEio.Theory"
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEoSecNC"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEoSecNC.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecNC", "SecPEoSecNC", "OutputOutput"]
+doc = "Published BREDR SecPEoSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEoSecOOBi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEoSecOOBi.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecOOB", "RespSecOOBi", "SecPEoSecOOBi", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BREDR SecPEoSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEoSecOOBo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEoSecOOBo.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecOOB", "RespSecOOBo", "SecPEoSecOOBo", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BREDR SecPEoSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEoSecOOBio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEoSecOOBio.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespSec", "RespSecOOB", "RespSecOOBio", "SecPEoSecOOBio", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BREDR SecPEoSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEioSecJW"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEioSecJW.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecJW", "SecPEioSecJW", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BREDR SecPEioSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEioSecPEi"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecPE", "RespSecPEi", "SecPEioSecPEi", "InoutInput"]
+doc = "Published BREDR SecPEioSecPEi configuration in esorics23-bluetooth/README.md."
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEioSecPEi.Theory"
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEioSecPEo"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecPE", "RespSecPEo", "SecPEioSecPEo", "InoutOutput"]
+doc = "Published BREDR SecPEioSecPEo configuration in esorics23-bluetooth/README.md."
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEioSecPEo.Theory"
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEioSecPEio"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecPE", "RespSecPEio", "SecPEioSecPEio", "InoutInout"]
+doc = "Published BREDR SecPEioSecPEio configuration in esorics23-bluetooth/README.md."
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEioSecPEio.Theory"
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEioSecNC"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEioSecNC.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecNC", "SecPEioSecNC", "InoutOutput"]
+doc = "Published BREDR SecPEioSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEioSecOOBi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEioSecOOBi.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecOOB", "RespSecOOBi", "SecPEioSecOOBi", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BREDR SecPEioSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEioSecOOBo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEioSecOOBo.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecOOB", "RespSecOOBo", "SecPEioSecOOBo", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BREDR SecPEioSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEioSecOOBio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEioSecOOBio.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespSec", "RespSecOOB", "RespSecOOBio", "SecPEioSecOOBio", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BREDR SecPEioSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecNCSecJW"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecNCSecJW.Theory"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecJW", "SecNCSecJW", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BREDR SecNCSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecNCSecPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecNCSecPEi.Theory"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecPE", "RespSecPEi", "SecNCSecPEi", "OutputInput"]
+doc = "Published BREDR SecNCSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecNCSecPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecNCSecPEo.Theory"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecPE", "RespSecPEo", "SecNCSecPEo", "OutputOutput"]
+doc = "Published BREDR SecNCSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecNCSecPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecNCSecPEio.Theory"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecPE", "RespSecPEio", "SecNCSecPEio", "OutputInout"]
+doc = "Published BREDR SecNCSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecNCSecNC"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecNC", "SecNCSecNC", "OutputOutput"]
+doc = "Published BREDR SecNCSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecNCSecOOBi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecNCSecOOBi.Theory"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecOOB", "RespSecOOBi", "SecNCSecOOBi", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BREDR SecNCSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecNCSecOOBo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecNCSecOOBo.Theory"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecOOB", "RespSecOOBo", "SecNCSecOOBo", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BREDR SecNCSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecNCSecOOBio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecNCSecOOBio.Theory"
+flags = ["InitSec", "InitSecNC", "RespSec", "RespSecOOB", "RespSecOOBio", "SecNCSecOOBio", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BREDR SecNCSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBiSecJW"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBiSecJW.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecJW", "SecOOBiSecJW"]
+doc = "Published BREDR SecOOBiSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBiSecPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBiSecPEi.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecPE", "RespSecPEi", "SecOOBiSecPEi"]
+doc = "Published BREDR SecOOBiSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBiSecPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBiSecPEo.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecPE", "RespSecPEo", "SecOOBiSecPEo"]
+doc = "Published BREDR SecOOBiSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBiSecPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBiSecPEio.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecPE", "RespSecPEio", "SecOOBiSecPEio"]
+doc = "Published BREDR SecOOBiSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBiSecNC"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBiSecNC.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecNC", "SecOOBiSecNC"]
+doc = "Published BREDR SecOOBiSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBiSecOOBi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBiSecOOBi.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecOOB", "RespSecOOBi", "SecOOBiSecOOBi"]
+doc = "Published BREDR SecOOBiSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBiSecOOBo"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecOOB", "RespSecOOBo", "SecOOBiSecOOBo"]
+doc = "Published BREDR SecOOBiSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBiSecOOBio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBiSecOOBio.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespSec", "RespSecOOB", "RespSecOOBio", "SecOOBiSecOOBio"]
+doc = "Published BREDR SecOOBiSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBoSecJW"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBoSecJW.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecJW", "SecOOBoSecJW"]
+doc = "Published BREDR SecOOBoSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBoSecPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBoSecPEi.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecPE", "RespSecPEi", "SecOOBoSecPEi"]
+doc = "Published BREDR SecOOBoSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBoSecPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBoSecPEo.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecPE", "RespSecPEo", "SecOOBoSecPEo"]
+doc = "Published BREDR SecOOBoSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBoSecPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBoSecPEio.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecPE", "RespSecPEio", "SecOOBoSecPEio"]
+doc = "Published BREDR SecOOBoSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBoSecNC"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBoSecNC.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecNC", "SecOOBoSecNC"]
+doc = "Published BREDR SecOOBoSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBoSecOOBi"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecOOB", "RespSecOOBi", "SecOOBoSecOOBi"]
+doc = "Published BREDR SecOOBoSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBoSecOOBo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBoSecOOBo.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecOOB", "RespSecOOBo", "SecOOBoSecOOBo"]
+doc = "Published BREDR SecOOBoSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBoSecOOBio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBoSecOOBio.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespSec", "RespSecOOB", "RespSecOOBio", "SecOOBoSecOOBio"]
+doc = "Published BREDR SecOOBoSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBioSecJW"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBioSecJW.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecJW", "SecOOBioSecJW"]
+doc = "Published BREDR SecOOBioSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBioSecPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBioSecPEi.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecPE", "RespSecPEi", "SecOOBioSecPEi"]
+doc = "Published BREDR SecOOBioSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBioSecPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBioSecPEo.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecPE", "RespSecPEo", "SecOOBioSecPEo"]
+doc = "Published BREDR SecOOBioSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBioSecPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBioSecPEio.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecPE", "RespSecPEio", "SecOOBioSecPEio"]
+doc = "Published BREDR SecOOBioSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBioSecNC"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBioSecNC.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecNC", "SecOOBioSecNC"]
+doc = "Published BREDR SecOOBioSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBioSecOOBi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBioSecOOBi.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecOOB", "RespSecOOBi", "SecOOBioSecOOBi"]
+doc = "Published BREDR SecOOBioSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBioSecOOBo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBioSecOOBo.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecOOB", "RespSecOOBo", "SecOOBioSecOOBo"]
+doc = "Published BREDR SecOOBioSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBioSecOOBio"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespSec", "RespSecOOB", "RespSecOOBio", "SecOOBioSecOOBio"]
+doc = "Published BREDR SecOOBioSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINiSecJW"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINiSecJW.Theory"
+flags = ["InitLeg", "InitLegPINi", "RespSec", "RespSecJW", "LegPINiSecJW", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BREDR LegPINiSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINiSecPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINiSecPEi.Theory"
+flags = ["InitLeg", "InitLegPINi", "RespSec", "RespSecPE", "RespSecPEi", "LegPINiSecPEi", "InputInput"]
+doc = "Published BREDR LegPINiSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINiSecPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINiSecPEo.Theory"
+flags = ["InitLeg", "InitLegPINi", "RespSec", "RespSecPE", "RespSecPEo", "LegPINiSecPEo", "InputOutput"]
+doc = "Published BREDR LegPINiSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINiSecPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINiSecPEio.Theory"
+flags = ["InitLeg", "InitLegPINi", "RespSec", "RespSecPE", "RespSecPEio", "LegPINiSecPEio", "InputInout"]
+doc = "Published BREDR LegPINiSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINiSecNC"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINiSecNC.Theory"
+flags = ["InitLeg", "InitLegPINi", "RespSec", "RespSecNC", "LegPINiSecNC", "InputOutput"]
+doc = "Published BREDR LegPINiSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINiSecOOBi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINiSecOOBi.Theory"
+flags = ["InitLeg", "InitLegPINi", "RespSec", "RespSecOOB", "RespSecOOBi", "LegPINiSecOOBi", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BREDR LegPINiSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINiSecOOBo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINiSecOOBo.Theory"
+flags = ["InitLeg", "InitLegPINi", "RespSec", "RespSecOOB", "RespSecOOBo", "LegPINiSecOOBo", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BREDR LegPINiSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINiSecOOBio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINiSecOOBio.Theory"
+flags = ["InitLeg", "InitLegPINi", "RespSec", "RespSecOOB", "RespSecOOBio", "LegPINiSecOOBio", "InputInput", "InputOutput", "InputInout"]
+doc = "Published BREDR LegPINiSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINoSecJW"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINoSecJW.Theory"
+flags = ["InitLeg", "InitLegPINo", "RespSec", "RespSecJW", "LegPINoSecJW", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BREDR LegPINoSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINoSecPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINoSecPEi.Theory"
+flags = ["InitLeg", "InitLegPINo", "RespSec", "RespSecPE", "RespSecPEi", "LegPINoSecPEi", "OutputInput"]
+doc = "Published BREDR LegPINoSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINoSecPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINoSecPEo.Theory"
+flags = ["InitLeg", "InitLegPINo", "RespSec", "RespSecPE", "RespSecPEo", "LegPINoSecPEo", "OutputOutput"]
+doc = "Published BREDR LegPINoSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINoSecPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINoSecPEio.Theory"
+flags = ["InitLeg", "InitLegPINo", "RespSec", "RespSecPE", "RespSecPEio", "LegPINoSecPEio", "OutputInout"]
+doc = "Published BREDR LegPINoSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINoSecNC"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINoSecNC.Theory"
+flags = ["InitLeg", "InitLegPINo", "RespSec", "RespSecNC", "LegPINoSecNC", "OutputOutput"]
+doc = "Published BREDR LegPINoSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINoSecOOBi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINoSecOOBi.Theory"
+flags = ["InitLeg", "InitLegPINo", "RespSec", "RespSecOOB", "RespSecOOBi", "LegPINoSecOOBi", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BREDR LegPINoSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINoSecOOBo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINoSecOOBo.Theory"
+flags = ["InitLeg", "InitLegPINo", "RespSec", "RespSecOOB", "RespSecOOBo", "LegPINoSecOOBo", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BREDR LegPINoSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINoSecOOBio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINoSecOOBio.Theory"
+flags = ["InitLeg", "InitLegPINo", "RespSec", "RespSecOOB", "RespSecOOBio", "LegPINoSecOOBio", "OutputInput", "OutputOutput", "OutputInout"]
+doc = "Published BREDR LegPINoSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINioSecJW"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINioSecJW.Theory"
+flags = ["InitLeg", "InitLegPINio", "RespSec", "RespSecJW", "LegPINioSecJW", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BREDR LegPINioSecJW configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINioSecPEi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINioSecPEi.Theory"
+flags = ["InitLeg", "InitLegPINio", "RespSec", "RespSecPE", "RespSecPEi", "LegPINioSecPEi", "InoutInput"]
+doc = "Published BREDR LegPINioSecPEi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINioSecPEo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINioSecPEo.Theory"
+flags = ["InitLeg", "InitLegPINio", "RespSec", "RespSecPE", "RespSecPEo", "LegPINioSecPEo", "InoutOutput"]
+doc = "Published BREDR LegPINioSecPEo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINioSecPEio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINioSecPEio.Theory"
+flags = ["InitLeg", "InitLegPINio", "RespSec", "RespSecPE", "RespSecPEio", "LegPINioSecPEio", "InoutInout"]
+doc = "Published BREDR LegPINioSecPEio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINioSecNC"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINioSecNC.Theory"
+flags = ["InitLeg", "InitLegPINio", "RespSec", "RespSecNC", "LegPINioSecNC", "InoutOutput"]
+doc = "Published BREDR LegPINioSecNC configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINioSecOOBi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINioSecOOBi.Theory"
+flags = ["InitLeg", "InitLegPINio", "RespSec", "RespSecOOB", "RespSecOOBi", "LegPINioSecOOBi", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BREDR LegPINioSecOOBi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINioSecOOBo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINioSecOOBo.Theory"
+flags = ["InitLeg", "InitLegPINio", "RespSec", "RespSecOOB", "RespSecOOBo", "LegPINioSecOOBo", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BREDR LegPINioSecOOBo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "LegPINioSecOOBio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.LegPINioSecOOBio.Theory"
+flags = ["InitLeg", "InitLegPINio", "RespSec", "RespSecOOB", "RespSecOOBio", "LegPINioSecOOBio", "InoutInput", "InoutOutput", "InoutInout"]
+doc = "Published BREDR LegPINioSecOOBio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecJWLegPINi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecJWLegPINi.Theory"
+flags = ["InitSec", "InitSecJW", "RespLeg", "RespLegPINi", "SecJWLegPINi"]
+doc = "Published BREDR SecJWLegPINi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecJWLegPINo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecJWLegPINo.Theory"
+flags = ["InitSec", "InitSecJW", "RespLeg", "RespLegPINo", "SecJWLegPINo"]
+doc = "Published BREDR SecJWLegPINo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecJWLegPINio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecJWLegPINio.Theory"
+flags = ["InitSec", "InitSecJW", "RespLeg", "RespLegPINio", "SecJWLegPINio"]
+doc = "Published BREDR SecJWLegPINio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEiLegPINi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEiLegPINi.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespLeg", "RespLegPINi", "SecPEiLegPINi", "InputInput"]
+doc = "Published BREDR SecPEiLegPINi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEiLegPINo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEiLegPINo.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespLeg", "RespLegPINo", "SecPEiLegPINo", "InputOutput"]
+doc = "Published BREDR SecPEiLegPINo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEiLegPINio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEiLegPINio.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEi", "RespLeg", "RespLegPINio", "SecPEiLegPINio", "InputInout"]
+doc = "Published BREDR SecPEiLegPINio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEoLegPINi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEoLegPINi.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespLeg", "RespLegPINi", "SecPEoLegPINi", "OutputInput"]
+doc = "Published BREDR SecPEoLegPINi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEoLegPINo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEoLegPINo.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespLeg", "RespLegPINo", "SecPEoLegPINo", "OutputOutput"]
+doc = "Published BREDR SecPEoLegPINo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEoLegPINio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEoLegPINio.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEo", "RespLeg", "RespLegPINio", "SecPEoLegPINio", "OutputInout"]
+doc = "Published BREDR SecPEoLegPINio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEioLegPINi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEioLegPINi.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespLeg", "RespLegPINi", "SecPEioLegPINi", "InoutInput"]
+doc = "Published BREDR SecPEioLegPINi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEioLegPINo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEioLegPINo.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespLeg", "RespLegPINo", "SecPEioLegPINo", "InoutOutput"]
+doc = "Published BREDR SecPEioLegPINo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecPEioLegPINio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecPEioLegPINio.Theory"
+flags = ["InitSec", "InitSecPE", "InitSecPEio", "RespLeg", "RespLegPINio", "SecPEioLegPINio", "InoutInout"]
+doc = "Published BREDR SecPEioLegPINio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecNCLegPINi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecNCLegPINi.Theory"
+flags = ["InitSec", "InitSecNC", "RespLeg", "RespLegPINi", "SecNCLegPINi", "OutputInput"]
+doc = "Published BREDR SecNCLegPINi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecNCLegPINo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecNCLegPINo.Theory"
+flags = ["InitSec", "InitSecNC", "RespLeg", "RespLegPINo", "SecNCLegPINo", "OutputOutput"]
+doc = "Published BREDR SecNCLegPINo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecNCLegPINio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecNCLegPINio.Theory"
+flags = ["InitSec", "InitSecNC", "RespLeg", "RespLegPINio", "SecNCLegPINio", "OutputInout"]
+doc = "Published BREDR SecNCLegPINio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBiLegPINi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBiLegPINi.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespLeg", "RespLegPINi", "SecOOBiLegPINi"]
+doc = "Published BREDR SecOOBiLegPINi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBiLegPINo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBiLegPINo.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespLeg", "RespLegPINo", "SecOOBiLegPINo"]
+doc = "Published BREDR SecOOBiLegPINo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBiLegPINio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBiLegPINio.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBi", "RespLeg", "RespLegPINio", "SecOOBiLegPINio"]
+doc = "Published BREDR SecOOBiLegPINio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBoLegPINi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBoLegPINi.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespLeg", "RespLegPINi", "SecOOBoLegPINi"]
+doc = "Published BREDR SecOOBoLegPINi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBoLegPINo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBoLegPINo.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespLeg", "RespLegPINo", "SecOOBoLegPINo"]
+doc = "Published BREDR SecOOBoLegPINo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBoLegPINio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBoLegPINio.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBo", "RespLeg", "RespLegPINio", "SecOOBoLegPINio"]
+doc = "Published BREDR SecOOBoLegPINio configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBioLegPINi"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBioLegPINi.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespLeg", "RespLegPINi", "SecOOBioLegPINi"]
+doc = "Published BREDR SecOOBioLegPINi configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBioLegPINo"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBioLegPINo.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespLeg", "RespLegPINo", "SecOOBioLegPINo"]
+doc = "Published BREDR SecOOBioLegPINo configuration in esorics23-bluetooth/README.md."
+
+[[variant]]
+file = "esorics23-bluetooth/models/bredr.spthy"
+name = "SecOOBioLegPINio"
+module = "Distribution.examples.esorics23_bluetooth.models.bredr.Variants.SecOOBioLegPINio.Theory"
+flags = ["InitSec", "InitSecOOB", "InitSecOOBio", "RespLeg", "RespLegPINio", "SecOOBioLegPINio"]
+doc = "Published BREDR SecOOBioLegPINio configuration in esorics23-bluetooth/README.md."

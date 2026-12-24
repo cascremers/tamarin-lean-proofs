@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTests.XorLD07WAAttackProofs
-
-theorem TamarinProofs.Distribution.examples.jcs19_xor.LD07_proof_WA_attack.helping_tag_start.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.LD07_WA_attack.deep _root_.LD07_WA_attack.helping_tag_start.deep :=
-  _root_.LD07_WA_attack.helping_tag_start.holds

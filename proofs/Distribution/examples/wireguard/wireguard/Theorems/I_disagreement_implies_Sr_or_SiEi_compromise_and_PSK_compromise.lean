@@ -1,0 +1,11 @@
+import Distribution.examples.wireguard.wireguard.WireguardSecrecyProofs
+import Distribution.examples.wireguard.wireguard.Correspondence.SecrecyTheory
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `WireGuard.I_disagreement_implies_Sr_or_SiEi_compromise_and_PSK_compromise` of `examples/wireguard/wireguard.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Distribution.examples.wireguard.wireguard.I_disagreement_implies_Sr_or_SiEi_compromise_and_PSK_compromise.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.WireGuard.deep _root_.WireGuard.I_disagreement_implies_Sr_or_SiEi_compromise_and_PSK_compromise.deep :=
+  WireGuard.I_disagreement_implies_Sr_or_SiEi_compromise_and_PSK_compromise.semantics_iff.2 WireGuard.I_disagreement_implies_Sr_or_SiEi_compromise_and_PSK_compromise_proof
+#semantics_holds_axioms TamarinProofs.Distribution.examples.wireguard.wireguard.I_disagreement_implies_Sr_or_SiEi_compromise_and_PSK_compromise.holds via WireGuard.I_disagreement_implies_Sr_or_SiEi_compromise_and_PSK_compromise_proof

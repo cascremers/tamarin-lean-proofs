@@ -1,0 +1,10 @@
+import External.marmot.distributed_convergence_v0.effective_depth_selection_requires_score_order
+import TamarinDyLean.SemanticsHolds
+
+set_option autoImplicit false
+
+/-- `distributed_convergence_v0.effective_depth_selection_requires_score_order` of `corpus-large/marmot/distributed_convergence_v0.spthy` holds in Tamarin's trace semantics. -/
+theorem TamarinProofs.Large.marmot.distributed_convergence_v0.effective_depth_selection_requires_score_order.holds :
+    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.distributed_convergence_v0.deep _root_.distributed_convergence_v0.effective_depth_selection_requires_score_order.deep :=
+  distributed_convergence_v0.effective_depth_selection_requires_score_order.proof
+#semantics_holds_axioms TamarinProofs.Large.marmot.distributed_convergence_v0.effective_depth_selection_requires_score_order.holds via distributed_convergence_v0.effective_depth_selection_requires_score_order.proof

@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.CorpusLarge.SsiReference.helper_signature_check_implies_item_verification
-
-theorem TamarinProofs.Large.ssi_reference.ss_theory.helper_signature_check_implies_item_verification.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.Reference_SSI.deep _root_.Reference_SSI.helper_signature_check_implies_item_verification.deep :=
-  _root_.Reference_SSI.helper_signature_check_implies_item_verification.holds

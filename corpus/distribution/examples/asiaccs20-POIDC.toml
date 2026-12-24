@@ -1,0 +1,15 @@
+[[file]]
+path = "asiaccs20-POIDC/proofs/PROOF_OIDC_CodeFlow_no_ClientSecret.spthy"
+module = "Distribution.examples.asiaccs20_POIDC.proofs.PROOF_OIDC_CodeFlow_no_ClientSecret.Theory"
+
+[[file]]
+path = "asiaccs20-POIDC/proofs/PROOF_OIDC_CodeFlow_with_ClientSecret.spthy"
+module = "Distribution.examples.asiaccs20_POIDC.proofs.PROOF_OIDC_CodeFlow_with_ClientSecret.Theory"
+
+[[file]]
+path = "asiaccs20-POIDC/proofs/PROOF_POIDC.spthy"
+module = "Distribution.examples.asiaccs20_POIDC.proofs.PROOF_POIDC.Theory"
+
+[[file]]
+path = "asiaccs20-POIDC/proofs/PROOF_POIDC_pairwise.spthy"
+module = "Distribution.examples.asiaccs20_POIDC.proofs.PROOF_POIDC_pairwise.Theory"

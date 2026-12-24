@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsTrace.IdBasedPrintedIBS1RedirectProofs
-
-theorem TamarinProofs.Distribution.examples.idbased.proofs.BP_IBS_1_full_without_secrecy.Strong_Forward_Secrecy_key.fails :
-    ¬ Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BP_IBS_1__BPIBS_1_ORACLE_auth_4004.deep _root_.BP_IBS_1__BPIBS_1_ORACLE_auth_4004.Strong_Forward_Secrecy_key.deep :=
-  _root_.BP_IBS_1__BPIBS_1_ORACLE_auth_4004.Strong_Forward_Secrecy_key.fails

@@ -1,0 +1,399 @@
+# Settings for examples/csf18-xor/ in the Tamarin distribution.
+# See ../../README.md for the case descriptor fields.
+
+[[file]]
+path = "csf18-xor/CH07.spthy"
+
+[file.paper]
+reference = "Jannik Dreier, Lucca Hirschi, Sasa Radomirovic, Ralf Sasse: \"Automated Unbounded Verification of Stateful Cryptographic Protocols with Exclusive OR\". CSF 2018 (IEEE 31st Computer Security Foundations Symposium), pp. 359-373, 2018"
+url = "https://doi.org/10.1109/CSF.2018.00033"
+notes = "Fig. 12 (page 14 of the Dundee copy) lists per protocol and property a verified/attack mark; rows were matched to lemmas by protocol and property (aliveness, recent aliveness, non-injective agreement tag/reader, *helping* lemma names). Section IV-G (page 13) says every theory has an executability lemma and all are verified. The four LAK06_state_*.spthy files are Tamarin exports of LAK06_state.spthy with one stored proof or attack each; the stored lemma gets a saved-proof claim, the others the table result. The authors' per-lemma comments (FINDS ATTACK/PROOF AUTOMATICALLY, PROVEN, FALSIFIED) agree with the table everywhere."
+
+[[file.claim]]
+lemma = "recentalive_tag"
+result = "falsified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"recent aliveness tag\" for CH07 as an attack; the authors annotate the lemma \"FINDS ATTACK AUTOMATICALLY\"."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "recentalive_reader"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"recent aliveness reader\" for CH07 as verified; the authors annotate the lemma \"FINDS PROOF AUTOMATICALLY\"."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_tag"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"non-inj. agree. tag (k xor r1 xor r2)\" for CH07 as verified; the file's active Commit/Running facts use the data k XOR r1 XOR r2 (the (k, r1, r2) variant, an attack in the table, is commented out)."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "noninjectiveagreement_reader"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"non-inj. agree. reader (k xor r1 xor r2)\" for CH07 as verified; the file's active Commit/Running facts use the data k XOR r1 XOR r2 (the (k, r1, r2) variant, an attack in the table, is commented out)."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "executable"
+result = "verified"
+kind = "author group claim"
+evidence = "Section IV-G of the CSF paper says every theory contains an executability lemma and that all of them are verified; the authors annotate this one \"SHOWS CORRECT EXECUTION\"."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=13"
+
+[[file]]
+path = "csf18-xor/CRxor.spthy"
+
+[file.paper]
+reference = "Jannik Dreier, Lucca Hirschi, Sasa Radomirovic, Ralf Sasse: \"Automated Unbounded Verification of Stateful Cryptographic Protocols with Exclusive OR\". CSF 2018 (IEEE 31st Computer Security Foundations Symposium), pp. 359-373, 2018"
+url = "https://doi.org/10.1109/CSF.2018.00033"
+notes = "Fig. 12 (page 14 of the Dundee copy) lists per protocol and property a verified/attack mark; rows were matched to lemmas by protocol and property (aliveness, recent aliveness, non-injective agreement tag/reader, *helping* lemma names). Section IV-G (page 13) says every theory has an executability lemma and all are verified. The four LAK06_state_*.spthy files are Tamarin exports of LAK06_state.spthy with one stored proof or attack each; the stored lemma gets a saved-proof claim, the others the table result. The authors' per-lemma comments (FINDS ATTACK/PROOF AUTOMATICALLY, PROVEN, FALSIFIED) agree with the table everywhere."
+
+[[file.claim]]
+lemma = "alive"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"aliveness tag\" for CR-xor as verified; the authors annotate the lemma \"FINDS PROOF AUTOMATICALLY\"."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "recentalive_tag"
+result = "falsified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"recent aliveness tag\" for CR-xor as an attack; the authors annotate the lemma \"FINDS ATTACK AUTOMATICALLY\"."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "executable"
+result = "verified"
+kind = "author group claim"
+evidence = "Section IV-G of the CSF paper says every theory contains an executability lemma and that all of them are verified; the authors annotate this one \"SHOWS CORRECT EXECUTION\"."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=13"
+
+[[file]]
+path = "csf18-xor/KCL07.spthy"
+
+[file.paper]
+reference = "Jannik Dreier, Lucca Hirschi, Sasa Radomirovic, Ralf Sasse: \"Automated Unbounded Verification of Stateful Cryptographic Protocols with Exclusive OR\". CSF 2018 (IEEE 31st Computer Security Foundations Symposium), pp. 359-373, 2018"
+url = "https://doi.org/10.1109/CSF.2018.00033"
+notes = "Fig. 12 (page 14 of the Dundee copy) lists per protocol and property a verified/attack mark; rows were matched to lemmas by protocol and property (aliveness, recent aliveness, non-injective agreement tag/reader, *helping* lemma names). Section IV-G (page 13) says every theory has an executability lemma and all are verified. The four LAK06_state_*.spthy files are Tamarin exports of LAK06_state.spthy with one stored proof or attack each; the stored lemma gets a saved-proof claim, the others the table result. The authors' per-lemma comments (FINDS ATTACK/PROOF AUTOMATICALLY, PROVEN, FALSIFIED) agree with the table everywhere."
+
+[[file.claim]]
+lemma = "recentalive_tag"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"recent aliveness tag\" for KCL07 (modification: XORed pair) as verified; the authors annotate the lemma \"PROOF FOUND AUTOMATICALLY\"."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "executable"
+result = "verified"
+kind = "author group claim"
+evidence = "Section IV-G of the CSF paper says every theory contains an executability lemma and that all of them are verified; the authors annotate this one \"SHOWS CORRECT EXECUTION\"."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=13"
+
+[[file]]
+path = "csf18-xor/LAK06.spthy"
+
+[file.paper]
+reference = "Jannik Dreier, Lucca Hirschi, Sasa Radomirovic, Ralf Sasse: \"Automated Unbounded Verification of Stateful Cryptographic Protocols with Exclusive OR\". CSF 2018 (IEEE 31st Computer Security Foundations Symposium), pp. 359-373, 2018"
+url = "https://doi.org/10.1109/CSF.2018.00033"
+notes = "Fig. 12 (page 14 of the Dundee copy) lists per protocol and property a verified/attack mark; rows were matched to lemmas by protocol and property (aliveness, recent aliveness, non-injective agreement tag/reader, *helping* lemma names). Section IV-G (page 13) says every theory has an executability lemma and all are verified. The four LAK06_state_*.spthy files are Tamarin exports of LAK06_state.spthy with one stored proof or attack each; the stored lemma gets a saved-proof claim, the others the table result. The authors' per-lemma comments (FINDS ATTACK/PROOF AUTOMATICALLY, PROVEN, FALSIFIED) agree with the table everywhere."
+
+[[file.claim]]
+lemma = "helpingSecrecy"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"*helpingSecrecy\" for LAK06 as verified; the authors annotate the lemma \"PROVEN, instant autoproof\"."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "noninjectiveagreementTAG"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"non-injective agreement tag\" for LAK06 as verified; the authors annotate the lemma \"PROVEN, autoproof (~1 minute CPU)\"."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "noninjectiveagreementREADER"
+result = "falsified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"non-injective agreement reader\" for LAK06 as an attack; the authors annotate the lemma \"FALSIFIED, quick autoproof\"."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "executable"
+result = "verified"
+kind = "author group claim"
+evidence = "Section IV-G of the CSF paper says every theory contains an executability lemma and that all of them are verified; the authors annotate this one \"PROVEN, instant autoproof\"."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=13"
+
+[[file]]
+path = "csf18-xor/LAK06_state.spthy"
+module = "Distribution.examples.csf18_xor.LAK06_state.Csf18XorLak06State"
+
+[file.paper]
+reference = "Jannik Dreier, Lucca Hirschi, Sasa Radomirovic, Ralf Sasse: \"Automated Unbounded Verification of Stateful Cryptographic Protocols with Exclusive OR\". CSF 2018 (IEEE 31st Computer Security Foundations Symposium), pp. 359-373, 2018"
+url = "https://doi.org/10.1109/CSF.2018.00033"
+notes = "Fig. 12 (page 14 of the Dundee copy) lists per protocol and property a verified/attack mark; rows were matched to lemmas by protocol and property (aliveness, recent aliveness, non-injective agreement tag/reader, *helping* lemma names). Section IV-G (page 13) says every theory has an executability lemma and all are verified. The four LAK06_state_*.spthy files are Tamarin exports of LAK06_state.spthy with one stored proof or attack each; the stored lemma gets a saved-proof claim, the others the table result. The authors' per-lemma comments (FINDS ATTACK/PROOF AUTOMATICALLY, PROVEN, FALSIFIED) agree with the table everywhere."
+
+[[file.claim]]
+lemma = "helpingUpdateKey"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"*helpingUpdateKey\" for LAK06-state as verified; the authors annotate the lemma \"PROVEN, quick manual proof that could be automatized very easily\"."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "helpingStackHash"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"*helpingStackHash\" for LAK06-state as verified; the authors annotate the lemma \"PROVEN, instant autoproof\"."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "noninjectiveagreementTAG"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"non-injective agreement tag\" for LAK06-state as verified; the authors annotate the lemma \"PROVEN, semi-manual proof: quite long but a lot of sub-cases can be proved auto. using the associated oracle\"."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "noninjectiveagreementREADER"
+result = "falsified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"non-injective agreement reader\" for LAK06-state as an attack; the authors annotate the lemma \"FALSIFIED, attack found automatically\"."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "executable"
+result = "verified"
+kind = "author group claim"
+evidence = "Section IV-G of the CSF paper says every theory contains an executability lemma and that all of them are verified; the authors annotate this one \"PROVEN, manual proof (straightforward), see associated file\"."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=13"
+
+[[file]]
+path = "csf18-xor/LAK06_state_attack-nonInjectiveAgreementReader.spthy"
+
+[file.paper]
+reference = "Jannik Dreier, Lucca Hirschi, Sasa Radomirovic, Ralf Sasse: \"Automated Unbounded Verification of Stateful Cryptographic Protocols with Exclusive OR\". CSF 2018 (IEEE 31st Computer Security Foundations Symposium), pp. 359-373, 2018"
+url = "https://doi.org/10.1109/CSF.2018.00033"
+notes = "Fig. 12 (page 14 of the Dundee copy) lists per protocol and property a verified/attack mark; rows were matched to lemmas by protocol and property (aliveness, recent aliveness, non-injective agreement tag/reader, *helping* lemma names). Section IV-G (page 13) says every theory has an executability lemma and all are verified. The four LAK06_state_*.spthy files are Tamarin exports of LAK06_state.spthy with one stored proof or attack each; the stored lemma gets a saved-proof claim, the others the table result. The authors' per-lemma comments (FINDS ATTACK/PROOF AUTOMATICALLY, PROVEN, FALSIFIED) agree with the table everywhere."
+
+[[file.claim]]
+lemma = "executable"
+result = "verified"
+kind = "author group claim"
+evidence = "Section IV-G of the CSF paper says every theory contains an executability lemma and that all of them are verified; the authors annotate this one \"PROVEN, manual proof (straightforward), see associated file\"; this file is Tamarin's export of LAK06_state.spthy and leaves the lemma as sorry."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=13"
+
+[[file.claim]]
+lemma = "helpingStackHash"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"*helpingStackHash\" for LAK06-state as verified; the authors annotate the lemma \"PROVEN, instant autoproof\"; this file is Tamarin's export of LAK06_state.spthy and leaves the lemma as sorry."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "helpingUpdateKey"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"*helpingUpdateKey\" for LAK06-state as verified; the authors annotate the lemma \"PROVEN, quick manual proof that could be automatized very easily\"; this file is Tamarin's export of LAK06_state.spthy and leaves the lemma as sorry."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "noninjectiveagreementREADER"
+result = "falsified"
+kind = "saved proof"
+evidence = "Tamarin's exported LAK06_state model with a saved attack: the proof tree ends in \"SOLVED // trace found\"; Fig. 12 of the CSF paper reports the same result for LAK06-state."
+url = "csf18-xor/LAK06_state_attack-nonInjectiveAgreementReader.spthy#L1194"
+
+[[file.claim]]
+lemma = "noninjectiveagreementTAG"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"non-injective agreement tag\" for LAK06-state as verified; the authors annotate the lemma \"PROVEN, semi-manual proof: quite long but a lot of sub-cases can be proved auto. using the associated oracle\"; this file is Tamarin's export of LAK06_state.spthy and leaves the lemma as sorry."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file]]
+path = "csf18-xor/LAK06_state_proof-executability.spthy"
+
+[file.paper]
+reference = "Jannik Dreier, Lucca Hirschi, Sasa Radomirovic, Ralf Sasse: \"Automated Unbounded Verification of Stateful Cryptographic Protocols with Exclusive OR\". CSF 2018 (IEEE 31st Computer Security Foundations Symposium), pp. 359-373, 2018"
+url = "https://doi.org/10.1109/CSF.2018.00033"
+notes = "Fig. 12 (page 14 of the Dundee copy) lists per protocol and property a verified/attack mark; rows were matched to lemmas by protocol and property (aliveness, recent aliveness, non-injective agreement tag/reader, *helping* lemma names). Section IV-G (page 13) says every theory has an executability lemma and all are verified. The four LAK06_state_*.spthy files are Tamarin exports of LAK06_state.spthy with one stored proof or attack each; the stored lemma gets a saved-proof claim, the others the table result. The authors' per-lemma comments (FINDS ATTACK/PROOF AUTOMATICALLY, PROVEN, FALSIFIED) agree with the table everywhere."
+
+[[file.claim]]
+lemma = "executable"
+result = "verified"
+kind = "saved proof"
+evidence = "Tamarin's exported LAK06_state model with a saved proof: one branch ends in \"SOLVED // trace found\" (other branches are left as sorry, which does not matter for an exists-trace lemma); Fig. 12 of the CSF paper reports the same result for LAK06-state."
+url = "csf18-xor/LAK06_state_proof-executability.spthy#L1298"
+
+[[file.claim]]
+lemma = "helpingStackHash"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"*helpingStackHash\" for LAK06-state as verified; the authors annotate the lemma \"PROVEN, instant autoproof\"; this file is Tamarin's export of LAK06_state.spthy and leaves the lemma as sorry."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "helpingUpdateKey"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"*helpingUpdateKey\" for LAK06-state as verified; the authors annotate the lemma \"PROVEN, quick manual proof that could be automatized very easily\"; this file is Tamarin's export of LAK06_state.spthy and leaves the lemma as sorry."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "noninjectiveagreementREADER"
+result = "falsified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"non-injective agreement reader\" for LAK06-state as an attack; the authors annotate the lemma \"FALSIFIED, attack found automatically\"; this file is Tamarin's export of LAK06_state.spthy and leaves the lemma as sorry."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "noninjectiveagreementTAG"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"non-injective agreement tag\" for LAK06-state as verified; the authors annotate the lemma \"PROVEN, semi-manual proof: quite long but a lot of sub-cases can be proved auto. using the associated oracle\"; this file is Tamarin's export of LAK06_state.spthy and leaves the lemma as sorry."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file]]
+path = "csf18-xor/LAK06_state_proof-nonInjectiveAgreementTag.spthy"
+
+[file.paper]
+reference = "Jannik Dreier, Lucca Hirschi, Sasa Radomirovic, Ralf Sasse: \"Automated Unbounded Verification of Stateful Cryptographic Protocols with Exclusive OR\". CSF 2018 (IEEE 31st Computer Security Foundations Symposium), pp. 359-373, 2018"
+url = "https://doi.org/10.1109/CSF.2018.00033"
+notes = "Fig. 12 (page 14 of the Dundee copy) lists per protocol and property a verified/attack mark; rows were matched to lemmas by protocol and property (aliveness, recent aliveness, non-injective agreement tag/reader, *helping* lemma names). Section IV-G (page 13) says every theory has an executability lemma and all are verified. The four LAK06_state_*.spthy files are Tamarin exports of LAK06_state.spthy with one stored proof or attack each; the stored lemma gets a saved-proof claim, the others the table result. The authors' per-lemma comments (FINDS ATTACK/PROOF AUTOMATICALLY, PROVEN, FALSIFIED) agree with the table everywhere."
+
+[[file.claim]]
+lemma = "executable"
+result = "verified"
+kind = "author group claim"
+evidence = "Section IV-G of the CSF paper says every theory contains an executability lemma and that all of them are verified; the authors annotate this one \"PROVEN, manual proof (straightforward), see associated file\"; this file is Tamarin's export of LAK06_state.spthy and leaves the lemma as sorry."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=13"
+
+[[file.claim]]
+lemma = "helpingStackHash"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"*helpingStackHash\" for LAK06-state as verified; the authors annotate the lemma \"PROVEN, instant autoproof\"; this file is Tamarin's export of LAK06_state.spthy and leaves the lemma as sorry."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "helpingUpdateKey"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"*helpingUpdateKey\" for LAK06-state as verified; the authors annotate the lemma \"PROVEN, quick manual proof that could be automatized very easily\"; this file is Tamarin's export of LAK06_state.spthy and leaves the lemma as sorry."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "noninjectiveagreementREADER"
+result = "falsified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"non-injective agreement reader\" for LAK06-state as an attack; the authors annotate the lemma \"FALSIFIED, attack found automatically\"; this file is Tamarin's export of LAK06_state.spthy and leaves the lemma as sorry."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "noninjectiveagreementTAG"
+result = "verified"
+kind = "saved proof"
+evidence = "Tamarin's exported LAK06_state model with a saved proof: the proof tree is closed, with no sorry or open goal; it uses the reuse lemmas, which this file leaves as sorry and LAK06_state_proof-secrecy.spthy proves; Fig. 12 of the CSF paper reports the same result for LAK06-state."
+url = "csf18-xor/LAK06_state_proof-nonInjectiveAgreementTag.spthy#L1132"
+
+[[file]]
+path = "csf18-xor/LAK06_state_proof-secrecy.spthy"
+
+[file.paper]
+reference = "Jannik Dreier, Lucca Hirschi, Sasa Radomirovic, Ralf Sasse: \"Automated Unbounded Verification of Stateful Cryptographic Protocols with Exclusive OR\". CSF 2018 (IEEE 31st Computer Security Foundations Symposium), pp. 359-373, 2018"
+url = "https://doi.org/10.1109/CSF.2018.00033"
+notes = "Fig. 12 (page 14 of the Dundee copy) lists per protocol and property a verified/attack mark; rows were matched to lemmas by protocol and property (aliveness, recent aliveness, non-injective agreement tag/reader, *helping* lemma names). Section IV-G (page 13) says every theory has an executability lemma and all are verified. The four LAK06_state_*.spthy files are Tamarin exports of LAK06_state.spthy with one stored proof or attack each; the stored lemma gets a saved-proof claim, the others the table result. The authors' per-lemma comments (FINDS ATTACK/PROOF AUTOMATICALLY, PROVEN, FALSIFIED) agree with the table everywhere."
+
+[[file.claim]]
+lemma = "executable"
+result = "verified"
+kind = "author group claim"
+evidence = "Section IV-G of the CSF paper says every theory contains an executability lemma and that all of them are verified; the authors annotate this one \"PROVEN, manual proof (straightforward), see associated file\"; this file is Tamarin's export of LAK06_state.spthy and leaves the lemma as sorry."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=13"
+
+[[file.claim]]
+lemma = "helpingStackHash"
+result = "verified"
+kind = "saved proof"
+evidence = "Tamarin's exported LAK06_state model with a saved proof: the proof tree is closed, with no sorry or open goal (it may use the reuse lemma helpingUpdateKey, proven just above); Fig. 12 of the CSF paper reports the same result for LAK06-state."
+url = "csf18-xor/LAK06_state_proof-secrecy.spthy#L1185"
+
+[[file.claim]]
+lemma = "helpingUpdateKey"
+result = "verified"
+kind = "saved proof"
+evidence = "Tamarin's exported LAK06_state model with a saved proof: the proof tree is closed, with no sorry or open goal; Fig. 12 of the CSF paper reports the same result for LAK06-state."
+url = "csf18-xor/LAK06_state_proof-secrecy.spthy#L1088"
+
+[[file.claim]]
+lemma = "noninjectiveagreementREADER"
+result = "falsified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"non-injective agreement reader\" for LAK06-state as an attack; the authors annotate the lemma \"FALSIFIED, attack found automatically\"; this file is Tamarin's export of LAK06_state.spthy and leaves the lemma as sorry."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "noninjectiveagreementTAG"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"non-injective agreement tag\" for LAK06-state as verified; the authors annotate the lemma \"PROVEN, semi-manual proof: quite long but a lot of sub-cases can be proved auto. using the associated oracle\"; this file is Tamarin's export of LAK06_state.spthy and leaves the lemma as sorry."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file]]
+path = "csf18-xor/NSLPK3xor.spthy"
+
+[file.paper]
+reference = "Jannik Dreier, Lucca Hirschi, Sasa Radomirovic, Ralf Sasse: \"Automated Unbounded Verification of Stateful Cryptographic Protocols with Exclusive OR\". CSF 2018 (IEEE 31st Computer Security Foundations Symposium), pp. 359-373, 2018"
+url = "https://doi.org/10.1109/CSF.2018.00033"
+notes = "Fig. 12 (page 14 of the Dundee copy) lists per protocol and property a verified/attack mark; rows were matched to lemmas by protocol and property (aliveness, recent aliveness, non-injective agreement tag/reader, *helping* lemma names). Section IV-G (page 13) says every theory has an executability lemma and all are verified. The four LAK06_state_*.spthy files are Tamarin exports of LAK06_state.spthy with one stored proof or attack each; the stored lemma gets a saved-proof claim, the others the table result. The authors' per-lemma comments (FINDS ATTACK/PROOF AUTOMATICALLY, PROVEN, FALSIFIED) agree with the table everywhere."
+
+[[file.claim]]
+lemma = "nonce_secrecy"
+result = "falsified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports \"nonce secrecy\" for NSL-xor as an attack; the authors annotate the lemma \"FINDS EXPECTED ATTACK AUTOMATICALLY\"."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "injective_agree"
+result = "falsified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports attacks on both \"injective agreement initiator\" and \"injective agreement responder\" for NSL-xor; this lemma states injective agreement for both roles at once, and the authors annotate it \"FINDS EXPECTED ATTACK AUTOMATICALLY\"."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "session_key_setup_possible"
+result = "verified"
+kind = "author group claim"
+evidence = "Section IV-G of the CSF paper says every theory contains an executability lemma and that all of them are verified; the authors annotate this one \"SHOWS CORRECT EXECUTION\" (this exists-trace consistency check is the theory's executability lemma)."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=13"
+
+[[file]]
+path = "csf18-xor/chaum_offline_anonymity.spthy"
+
+[file.paper]
+reference = "Jannik Dreier, Lucca Hirschi, Sasa Radomirovic, Ralf Sasse: \"Automated Unbounded Verification of Stateful Cryptographic Protocols with Exclusive OR\". CSF 2018 (IEEE 31st Computer Security Foundations Symposium), pp. 359-373, 2018"
+url = "https://doi.org/10.1109/CSF.2018.00033"
+notes = "Fig. 12 (page 14 of the Dundee copy) lists per protocol and property a verified/attack mark; rows were matched to lemmas by protocol and property (aliveness, recent aliveness, non-injective agreement tag/reader, *helping* lemma names). Section IV-G (page 13) says every theory has an executability lemma and all are verified. The four LAK06_state_*.spthy files are Tamarin exports of LAK06_state.spthy with one stored proof or attack each; the stored lemma gets a saved-proof claim, the others the table result. The authors' per-lemma comments (FINDS ATTACK/PROOF AUTOMATICALLY, PROVEN, FALSIFIED) agree with the table everywhere."
+
+[[file.claim]]
+lemma = "coins"
+result = "verified"
+kind = "published run summary"
+evidence = "Fig. 12 of the CSF paper reports the helping lemma \"*coins\" for Chaum Offline (modification: no phases) as verified with an oracle; the authors annotate the lemma \"PROOF Requires oracle, see associated oracle file\"."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=14"
+
+[[file.claim]]
+lemma = "exec"
+result = "verified"
+kind = "author group claim"
+evidence = "Section IV-G of the CSF paper says every theory contains an executability lemma and that all of them are verified; the authors annotate this one \"SHOWS CORRECT EXECUTION\"."
+url = "https://discovery.dundee.ac.uk/ws/files/28309079/CSF2018_XOR.pdf#page=13"

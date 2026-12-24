@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinTestsConfig.BluetoothBleSecOOBoSecNCInitChannelSafetyProofs
-
-theorem TamarinProofs.Distribution.examples.esorics23_bluetooth.models.ble_SecOOBoSecNC.secOOBo_secNC_auth_init.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.BluetoothLowEnergyPairing_SecOOBoSecNC.deep _root_.BluetoothLowEnergyPairing_SecOOBoSecNC.secOOBo_secNC_auth_init.deep :=
-  _root_.BluetoothLowEnergyPairing_SecOOBoSecNC.secOOBo_secNC_auth_init.holds

@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.csf17.counter_protocol.exists_detect_no_R_compromise
-
-theorem TamarinProofs.Distribution.examples.csf17.counter_protocol.exists_detect_no_R_compromise.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.counter_example.deep _root_.counter_example.exists_detect_no_R_compromise.deep :=
-  _root_.counter_example.exists_detect_no_R_compromise.holds

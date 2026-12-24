@@ -1,5 +1,0 @@
-import TamarinSemanticsHolds.TamarinReplay.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_LocalAuth_CopyIAD_OnlinePIN_High.wellformedness_test
-
-theorem TamarinProofs.Distribution.examples.fm24_cardpayments.offlineAndOnlineAuthorized.models_n_proofs.C8_LocalAuth_CopyIAD_OnlinePIN_High.wellformedness_test.holds :
-    Tamarin.Semantics.Holds Tamarin.Semantics.FV Tamarin.Semantics.PV _root_.C8_LocalAuth_CopyIAD_OnlinePIN_High.deep _root_.C8_LocalAuth_CopyIAD_OnlinePIN_High.wellformedness_test.deep :=
-  _root_.C8_LocalAuth_CopyIAD_OnlinePIN_High.wellformedness_test.holds
